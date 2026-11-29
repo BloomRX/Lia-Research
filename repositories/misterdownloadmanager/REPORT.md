@@ -15,8 +15,8 @@
 | HEAD atual | `37b721627988aeb2f50b83b606f079fce755d860` (conferido em 2026-11-20) |
 | Versão/commit | `d9a9ef0` (2026-11-17), release `v0.5.2` (2026-11-09) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `anefzaoui/misterdownloadmanager` · HEAD `f648a0c2bc58` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `anefzaoui/misterdownloadmanager` · HEAD `56c1860911ec` · ≥100 commits desde 2026-11-20 · release `v0.5.2@2026-11-09` · ★19.001 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-18 |
 | Recomendação | **REFERENCE_ONLY** para o produto; **`ADAPT`** apenas se usado como processo externo via MCP |
 | Licença | **GPL-3.0** (`CONFIRMED`) |
@@ -262,3 +262,16 @@ sem análise, ou habilitar download arbitrário por agente.
 | Conclusão | Recomendação **reavaliada e mantida**: `REFERENCE_ONLY` para o produto (GPL) e `ADAPT` apenas se usado como processo externo via MCP. O fuzzing novo não muda a licença. |
 | Próxima revisão | 90 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `56c1860911ec` | `37b721627988` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | `v0.5.2@2026-11-09` | analisado: d9a9ef0 (2026-11-17), release v0.5.2 (2026-11-09) |
+| Estrelas | 19.001 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY para o produto; ADAPT apenas se usado como processo externo via MCP` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

@@ -405,3 +405,23 @@ entregue sem empurrar a pergunta de volta.
 ---
 
 Voltar: índice `RESEARCH-INDEX.md` (seção 1) · `governance/LICENSE-AND-PROVENANCE-POLICY.md` §7 · `projects/lia-agent-hub/skills/SKILL-LICENSE-CONSOLIDATION.md` §3 · `decisions/PENDING/DR-0004-STUDIO-THIRD-PARTY-ZIP.md`.
+
+## 15. 2026-11-28 — o upstream do `img2threejs` foi executado por direito próprio
+
+`LR-STUDIO-013` §8.4 abriu o repositório de origem (`img2threejs/img2threejs`, tag `v2.0.1`) e
+rodou as suítes dele num sandbox sem navegador:
+
+| Medido no upstream | Valor | Comparado com o que este dossiê registrou no vendor |
+|---|---|---|
+| `python3 -m unittest discover -s forge/tests` | **Ran 1.416 tests in 71,13 s · OK (skipped=64)**, exit 0, **sem instalar nada** (`forge/requirements.txt` declara zero dependência de terceiros) | §6: "Ran 1.418 tests em 139 s → 2 failures, 64 skipped" no `img2threejs` vendorizado |
+| `npm test` (o instalador) | 20/20 em 9,64 s, com um teste chamado *"local edits in an existing managed release are never overwritten"* | o vendoring não tinha razão para alterar o instalador |
+
+**Conciliação, sem retratação:** os `64 skipped` batem exatamente entre os dois números, e as
+**2 falhas** do vendor são os dois testes de formato que só existem no invólucro (frontmatter
+`version:` aninhado em `metadata:` e badge do README) — ou seja, a contagem do vendor (1.418) e a
+do upstream (1.416) não são divergência, são dois corpus de teste com dois arquivos a mais um do
+outro. O que §13 concluiu ("a falha não é do `img2threejs`, é do vendoring") continua de pé e
+agora tem o número do lado de lá. O resto da rodada documentou ainda o formato que este dossiê
+elogiou no vendor e que veio do upstream: `SKILL.md` de 466 linhas tratado como *always-loaded
+router* com **teto de palavras em CI** (`scripts/ci/skill-budget.json`, `max_words 4300`) — ver
+`cross-project/agents/SKILLS-MCP-LANDSCAPE.md` §4 (atualização de 2026-11-28).

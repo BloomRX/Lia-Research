@@ -146,6 +146,7 @@ animação funciona ou fica boa.
 | `LR-FORGE-007` (2D→3D) | **não substitui** nenhum pipeline. Live2D é 2D por construção — não gera malha, não exporta GLB, não serve para jogo 3D |
 | `LR-FORGE-008` (produção) | acrescenta uma etapa que não estava no assessment: **animação 2D sem DCC**, para personagem 2D (VTuber, jogo 2D, diálogo) |
 | `LR-AGENT-012` (skills) | **é a referência mais próxima** do que uma skill do Forge deveria parecer: gerador + validador independente + verificação visual + Definition of Done + docs para agente |
+| `LR-FORGE-025` (still2rig-psd, **mesmo autor**) | **é o elo anterior da mesma cadeia**, não um concorrente: o `still2rig-psd` produz as **camadas** a partir de uma imagem estática (See-through em Colab ou geração de imagem do Codex) e este resolve o movimento **depois** que elas existem. Os dois são MIT, os dois têm `AGENTS.md`, os dois usam MediaPipe e o mesmo padrão gerador+validador+verificação, e nos dois a regra central é **proibir o agente de forçar o que a estrutura não permite**. Conferido em 2026-11-27: ★336 para cá, ★183 para lá, nenhum release de nenhum dos dois · `repositories/still2rig-psd/REPORT.md` §11 |
 | Hardware (`LR-STUDIO-007` §5) | roda em navegador com WebGL; nada de CUDA. Não resolve o gargalo de geração de imagem, mas não é bloqueado pela RX 580 — `UNVALIDATED` quanto a desempenho real |
 
 ## 7. Recomendação de pesquisa (não de adoção)
@@ -160,6 +161,11 @@ animação funciona ou fica boa.
    proprietário (§4).
 4. **Registrar a assimetria de licença** no material do Forge: MIT no repositório, proprietário
    no Core, e um release license por faturamento. É o tipo de detalhe que vira problema tarde.
+5. **Ler os dois juntos, nesta ordem.** `LR-FORGE-025` (`shinshin86/still2rig-psd`) mostra o que acontece
+   quando o mesmo autor trata a **entrada de camadas** com contrato: 34 entradas com `source`→`target`, `required`,
+   `requiredForProduction` e 7 glob de descarte, tolerância de registro e fixture negativa obrigatória no `motion-qa`.
+   A conclusão que vale para Live2D é a mesma dos dois repositórios: o limite não é o formato, é **o que a
+   arte permite** — e o produto honesto devolve "isso não dá", não um resultado aproximado.
 
 ## 8. Não validado (`UNVALIDATED` / `BLOCKED`)
 

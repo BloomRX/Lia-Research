@@ -26,6 +26,7 @@
 | `LR-STUDIO-004` | Composição/geração 2D·3D e crates de formato (leitura hostil, `craft-docpath`) | `repositories/artcraft/REPORT.md` | pesquisa externa (novo) |
 | `LR-AGENT-010` | Edição determinística como alternativa a geração (custo, fidelidade, privacidade) | `cross-project/agents/ARTCRAFT-SKILL-PACK.md` | derivado de `LR-STUDIO-004` |
 | `LR-VEC-001` | Vetorização raster→SVG como serviço externo (API beta + MCP): contrato, limites, preço e o que os termos proíbem | `repositories/perfectvector/REPORT.md` | triagem dirigida pedida pelo dono (2026-11-26) |
+| `LR-FORGE-025` | Imagem estática → PSD em camadas com agente: contrato de bundle com hash, portões numéricos e a skill de 462 linhas | `repositories/still2rig-psd/REPORT.md` | pesquisa externa (novo) |
 
 ## 2. Pesquisa existente mantida na origem
 
@@ -128,3 +129,71 @@ API em beta + MCP oficial. Recomendação da base: **não integrar** nada disto 
 O trabalho que a pesquisa **autoriza** no Forge é local: a medição da alternativa aberta (VTracer, MIT)
 está em `LR-VEC-001` §8, com as quatro imagens sintéticas, os 5 parâmetros que o binding aceita e o
 desvio de cor medido. Isso roda sem rede, sem crédito e sem contrato de terceiro.
+
+## 7. Handoff — decomposição de imagem em camadas (2026-11-27)
+
+Pesquisa: `LR-FORGE-025` (`repositories/still2rig-psd/REPORT.md`) — `shinshin86/still2rig-psd`, MIT, ★183,
+72 commits de um só autor, `v0.1 alpha`, sem CI e sem release. **Não é candidato a dependência do Forge**: é
+a prova executada de como se especifica uma etapa raster→camadas, e foi executada aqui (179/180 testes do
+autor, mais o pipeline `prepare → import → finalize` rodado com material sintético).
+
+| Peça a levar | Onde está | O que resolve no Forge 2.0 |
+|---|---|---|
+| Contrato de bundle: `run-manifest.json` com `schemaVersion`, `producer`, `input.sha256`, revisão do motor e `artifacts[]` com `bytes` + `sha256` | `LR-FORGE-025` §5 e E9 | qualquer motor externo (Blender, difusão, um decompositor nosso) entra **sem** o Forge conhecer o motor — só o manifesto |
+| O buraco do manifesto: `artifacts: []` passou no import como `verified: true` (3× reproduzido) | `LR-FORGE-025` §5 e R4 | se o Forge adotar manifesto de troca, a checagem mínima é **presença por camada obrigatória**, não o hash dos listados |
+| Ordem de composição como portão, não como gosto (`neck` atrás de `face`, expressões atrás de `front hair`, `frontHairInFront`) | `configs/layer-map.json` + `scripts/inspect_layers.py`, §6 | é o formato que falta ao `DR-0021` (proveniência `schemaVersion: 3`, ainda `PENDING`) e a `LR-FORGE-010`: ordem de camadas hoje é **convenção do documento**, não veredito executável. O índice do Forge §5 já registra o custo desse tipo de lacuna ("24 capacidades *planned* nunca implementadas — estado registrado em código, não validado") |
+| "uma camada não representa duas profundidades; tem de haver arte de trás e de frente" | `docs/quality-gates.md` (limitação da gola), lida em `LR-FORGE-025` §6 | é o caso que `LR-STUDIO-009` (vistas) e `LR-FORGE-007` (2D→3D) ainda não nomearam |
+| Proibir o agente de inventar o que a arte não tem: *"Never fake an expression in a neutral-only source image by bending the neutral eyes, brows or mouth"*; teto de 12 gerações com recusa explícita na 13ª | `AGENTS.md` + `README.md` (rota Codex), §1 e §6 | regra de **honestidade de origem**, não de gosto: é o análogo de desenho da exigência que a base faz a si mesma em `governance/EVIDENCE-STANDARDS.md` (`CONFIRMED` × `REPORTED`) — um ativo gerado por modelo tem de dizer que foi, e um placeholder não pode entrar como expressão de produção |
+| Fixture negativa obrigatória no portão de movimento (`motion-qa --negative-fixture` **tem de falhar**) | `configs/motion-qa-contract.json`, §6 | é o que `LR-FORGE-024` elogiou no conversor do Animama (uma checagem estática que **prova** a alegação de privacidade, C1) e o que falta a qualquer portão que nunca recebeu um caso deliberadamente errado. A própria base tem precedentes: `tools/test_validate.py` (78 testes) é o autoteste do `validate.py` — mas nenhum dos dois tem fixture negativa para as checagens de licença |
+
+O que a pesquisa **não** autoriza: adotar a L4/CUDA (a casa é AMD — `LR-HW-001`), adotar o See-through como
+motor (★5.938 na re-contagem de 2026-11-28 — 5.932 quando a rodada de 2026-11-27 o registrou; Apache-2.0, **0 releases**,
+HEAD 2026-11-14, ~49 commits à frente do pin) era **posto na fila em `RESEARCH-ROADMAP.md` P-16**: não há P-16 na base (o roadmap
+para em P-15 e não contém a string `P-16`), e `grep -i see-through` no roadmap e em `RESEARCH-BACKLOG.md` devolvia **0** — a fila
+agora existe, aberta como item 8 de `RESEARCH-BACKLOG.md` nesta data), nem chamar serviço de geração de imagem com material oficial da Lia
+(`LR-FORGE-025` §9, R7). A pergunta que fica para o produto não é "qual modelo", é **"quem desenha o que está
+escondido, e com que orçamento de chamadas"**.
+
+## 8. Handoff — three.js medido como superfície de agente (2026-11-28)
+
+Vem de `LR-STUDIO-013`. Para o Forge o interesse não é renderizar, é **a borda**:
+
+| Peças do three.js que tocam o pipeline de ativo | O que a medição mostrou | Por que registrar |
+|---|---|---|
+| `examples/jsm/exporters/` (8) e `generators/` (16) | existem como addons importáveis por `three/addons/...`, sem dependência de build | é o caminho de saída se um dia o Forge quiser um formato web sem escrever um exportador |
+| `@pixiv/three-vrm-materials-mtoon` | 3.6.0 publicado 2026-11-24 enquanto `LR-UI-006` registra o pin `^3.5.5` | com `^0.x`/`^3.x` o pin de três.js/VRM é uma **jaula de minor**: nada sobe sozinho (`LR-STUDIO-013` §5.3) |
+| `docs/TOKEN_COST.md` do `img2threejs` (1.416 testes executados aqui) | ~80k–180k tokens por objeto, **declaradamente estimativa e não benchmark**, com os scripts determinísticos a ~2k–5k | é o primeiro custo por operação de agente que a base mede em fonte primária; `LR-FORGE-025` §13 mediu segundos e bytes, ninguém tinha medido token |
+
+O portão que o Forge deveria copiar não é de render: é o **`skill_budget.py`** do `img2threejs`
+(teto de palavras do `SKILL.md` em arquivo, com baseline e "raise only deliberately, with
+justification in the PR"). Nada nesta base orça o que um agente carrega por tarefa — ver
+`LR-STUDIO-013` §9.2. E a restrição segue valendo: nada de GPU paga/nuvem aqui (a casa é AMD,
+`LR-HW-001`), e **nenhum render foi verificado** — o `test-unit`/`test-e2e` do three.js está
+`BLOCKED` neste sandbox por falta de Chromium.
+
+## 9. Handoff — recuperação interna (R33) e o estado de cada peça (R34, 2026-11-29)
+
+A rodada 33 mediu **47** componentes primeiro-party na matriz (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4 e
+`data/inventory/internal-components-2026-11-28.tsv`), e a rodada 34 abriu uma linha por componente em
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` com cinco estados separados — **pesquisa · recomendação · decisão de adoção ·
+implementação · validação real**. A regra da casa vale: a pesquisa mede e recomenda, **não decide**
+(`MISSION.md` §3), e nada aqui foi executado.
+
+Para o Forge a régua está **capada por acesso**, e isso é o fato mais importante desta seção: das 18 linhas
+da frente `F-A*`, **12** não têm como ser acompanhadas daqui (o destino não tem árvore legível: `gh api
+repos/BloomRX/Lia-Forge` → 403, re-medido em 2026-11-29, e o mesmo 403 no `git/trees` do commit
+`5b460111fe` que o próprio Desktop cita como fonte do exemplo).
+
+| O que a pesquisa entrega ao Forge | Estado medido |
+|---|---|
+| 18 componentes da frente `F-A*`, 6 em P0/P1 (`F-A1` agente no Blender · `F-A3` esqueleto de **56** ossos · `F-A8` receita declarativa · `F-A9` máscaras/identidade · `F-A10` projeção multiview sob MIT · `F-A12` licença por artefato) | **recomendação feita, decisão pendente** — 0 registros em `decisions/` |
+| `F-A3`: o `rig_profiles.py` (234 linhas / 10.248 B, puro, sem `bpy`) como vocabulário único de conformidade | **EM CURSO NO VIZINHO**: o Desktop escreveu o gate dele em branch — `check-native-avatar-rig.mjs` cresceu de 25.670 B para **27.901 B** em `Lia-Project@codex/forge-humanoid-stage` (`e42ac87a74`, ahead 6 / 16 arquivos) |
+| `F-A12`: licença por artefato como dado | **precedente do produto já existe**: a fixture `robo-pendulo.vrm` (47.888 B) entrou no Desktop **com `robo-pendulo.LICENSE` (1.172 B, MIT) ao lado** — é o padrão que a rodada 33 pediu no §5 `R-1` |
+| `R-1`/`R-2`: 169 arquivos / 290.588.957 B de `assets/` + 11 `.zip` / 109.897.978 B em `3d-create@arena` | **ABERTOS** — head inalterado (`9e4bc91f71`) e nenhuma linha `CREDITS` na árvore; enquanto estiverem na branch pública, nada ali é recuperável pelo Forge |
+
+Rodada 04 da issue #1 pede ao Forge "repetir as 11 saídas Three.js + Manifold no Windows com o Khronos
+glTF Validator e testar rig esquelético" (`REPORTED`, ensaio em Linux). O complemento interno é direto: o
+"rig esquelético" já tem vocabulário escrito em casa (`F-A3`), e o validador de geometria também
+(`F-A16`: `probes/` com 5 JSON / 257.123 B).
+
+Voltar: `README.md` · o handoff completo por linha está no TSV de acompanhamento.

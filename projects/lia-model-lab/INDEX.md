@@ -88,3 +88,24 @@ O projeto está **pausado por decisão do dono** (2026-11-20: "Manter o Model La
 Windows ser entregue"), e a validação hardware que ele exige não pode ser executada neste ambiente de
 qualquer forma. Então a pendência aqui é de acesso, não de revisão vencida: ao reabrir o Lab, a primeira
 medição é `git ls-tree -r --name-only origin/main`, e não um novo inventário de candidatas.
+
+## 6. Handoff — recuperação interna (R33) e o estado de cada peça (R34, 2026-11-29)
+
+A rodada 33 mediu **47** componentes primeiro-party na matriz (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4 e
+`data/inventory/internal-components-2026-11-28.tsv`), e a rodada 34 abriu uma linha por componente em
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` com cinco estados separados — **pesquisa · recomendação · decisão de adoção ·
+implementação · validação real**. A regra da casa vale: a pesquisa mede e recomenda, **não decide**
+(`MISSION.md` §3), e nada aqui foi executado.
+
+Três linhas da matriz falam do Model Lab, e as três são de **método**, não de modelo:
+
+| Linha | O que a casa já tem | Estado |
+|---|---|---|
+| `D-D3` bancada de medição | `LiaVoiceStudio/run-lab.bat` (97.446 B, poliglota, um arquivo) com SHA-256 conferido do instalador, `lab/reports/environment.md` (15.618 B) e `lab/reports/evidence/a6-audiocpp-vulkan.txt` (2.628 B) | **AGUARDANDO** — o `BLOCKED` da Model Lab continua válido *para este sandbox*; o instrumento existe na máquina do dono |
+| `S-C3` bancada de avaliação com ficha | `ChibiCreate/config/model_eval_registry.yaml` (36.137 B) + `models.lock.yaml` (29.922 B) + `quality_gates.yaml` (2.366 B) | **AGUARDANDO** — formato pronto para ser o molde da ficha do Lab |
+| `E-E11` sonda de memória/ambiente | `ChibiCreate/scripts/chibi/memprobe.py` (14.636 B) com `tests/test_memprobe.py` (5.542 B) escrito | **AGUARDANDO** |
+
+Nada aqui reabre a pausa do Lab (decisão do dono em 2026-11-20: manter pausado até a máquina Windows ser
+entregue) — apenas registra que a medição em gfx803/Vulkan deixou de ser "não existe" para "existe em outro
+repositório, esperando autorização de uso". A Rodada 04 não menciona o Lab; a menção mais próxima é o aceite
+de Windows das demais frentes, que é o mesmo hardware.

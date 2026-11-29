@@ -17,9 +17,9 @@
 | HEAD atual | `dfe833cd69e2eafe28f9c4f352f66c60704b1374` (conferido em 2026-11-20) |
 | Versão/commit analisado | `3dd26d4` (2026-11-17T14:49:06Z), tag `v9.3.0.dev3610` |
 | Data da pesquisa | 2026-11-17 |
-| Última verificação | 2026-11-17 |
+| Última verificação | 2026-11-28 |
 | Licença | MIT (API do GitHub: `mit`, 2026-11-20; arquivo `LICENSE` não relido) |
-| Upstream conferido | 2026-11-20 · `homeassistant-ai/ha-mcp` · HEAD `955af7bf42a4` · mudou desde a análise (conteúdo novo não lido) |
+| Upstream conferido | 2026-11-28 · `homeassistant-ai/ha-mcp` · HEAD `c8ea7ae269f4` · ≥100 commits desde 2026-11-17 · release `v9.3.0@2026-11-25` · ★8.154 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-01-19 |
 | Responsável | Research Orchestrator |
 | Recomendação | **ADAPT** (integração opcional; não adotar como dependência do Core) |
@@ -371,3 +371,16 @@ nenhuma dependência, nenhum código de terceiros incorporado.
 | Conclusão | Recomendação **reavaliada e mantida em `ADAPT`** (integração opcional, nunca dependência do Core). O piso de Python 3.14 é uma nova condição de contorno e vai para a seção de riscos. |
 | Próxima revisão | 60 dias (superfície residencial + mudança de requisito de runtime). |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-17`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `master` | `c8ea7ae269f4` | `dfe833cd69e2` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-17 |
+| Release mais nova | `v9.3.0@2026-11-25` | — |
+| Estrelas | 8.154 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT (integração opcional; não adotar como dependência do Core)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

@@ -116,12 +116,24 @@ produto.
 | `tests/test_workflow_action_pins.py` (303 linhas) + `test_actions_pinned.py` + job semanal `action-pin-verify.yml` | `debpalash/VoiceStudio` | teste Python falha fora da CI; o job semanal resolve o que o teste não pode (SHA ≠ rótulo) |
 | `scripts/check.py` + `scripts/annotation-table.py` determinístico | `appflowy-ai-plugins` | `note:`/`ok` com exit code; tabela gerada precisa bater |
 | `ai-involvement-check.yml` | `opf/openproject` | `::error::` anotado no log + rótulo errado no PR; **nunca** exit ≠ 0 |
+| `self-test` dentro do produto (**sem CI nenhum**) | `shinshin86/still2rig-psd` (2026-11-27) | 7 invariantes, 2 delas de governança: `pinnedRevision` (o commit pinado do motor precisa ser 40 hex em `configs/default.json`) e `privateStateIgnored` (o `.gitignore` precisa cobrir o diretório de estado). Falha = teste vermelho local; nada bloqueia o merge, porque não existe workflow no repo |
 | `SECURITY.md` + `.well-known/security.txt` + `security-audit.yml` + `check-prisma-migrations.yml` + `i18n.yml` | `calcom/cal.diy` | gate específico por classe de deriva (schema, i18n não usado, dependência) |
 
 A regularidade que se pode afirmar daqui: **nenhum dos sete automatiza a declaração de autoria**; todos os
 que têm peso automatizam *a forma* (metadado, espelho, pin, lint, ameaça). Isso importa para a Lia porque
 é o contrário do medo comum ("vamos ter de vigiar se o agente fez o código"): o que se verifica
 automaticamente é o artefato, e a autoria fica como declaração com formato.
+
+Um quarto ponto de dados, entrado em 2026-11-27 com `LR-FORGE-025` (`shinshin86/still2rig-psd`), testa a
+frase pelo lado que nenhum dos sete testa: lá a camada (c) existe **sem nenhum gate** — 55 dos 72 commits
+(76%) trazem `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, um traz `Claude Fable 5.1`, e o
+padrão não é decorativo porque as duas instruções que mandam o agente parar (*"if the same problem fails
+twice, stop and report"*, *"never relax limits solely to force an import pass"*) estão escritas no
+`AGENTS.md` de 99 linhas. A camada (b) existe, mas mora **dentro do produto** (`self-test`, 7 invariantes,
+2 delas sobre o próprio repo) e não no merge: não há `.github/`. É o caso-limite da nossa conclusão —
+declaração massiva e verificação automática, sem qualquer instrumento de política; se ele vale, a camada
+(c) não é o que torna as outras duas confiáveis, e sim a **rotina do autor**. Registro sem alterar a
+conclusão: para a Lia o que falta é o gate, não a boa-fé.
 
 ## 5. O que isto significa para o processo desta casa (proposta, não decisão)
 > **Escopo desta seção** — o que segue é recomendação técnica desta base, não instrução para nenhum app. Se vale, cabe e é possível implementar em cada projeto é decisão do dono (`MISSION.md` §3: o Research não aprova nada).

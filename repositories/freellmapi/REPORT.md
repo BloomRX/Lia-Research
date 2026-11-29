@@ -14,8 +14,8 @@
 | Proveniência do SHA | **CANDIDATO_POR_DATA** — leitura de `main` em 2026-11-19 sem SHA registrado; candidato = último commit antes do fim do dia, NÃO confirmado |
 | HEAD atual | `7ad9097fd9d83bc3e1af0f925ea813a913b18dde` (conferido em 2026-11-20) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `tashfeenahmed/freellmapi` · HEAD `dd0fb7135174` · sem SHA analisado registrado |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `tashfeenahmed/freellmapi` · HEAD `abbdc526d293` · 78 commits desde 2026-11-20 · release `v0.16.51@2026-11-27` · ★59.364 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2026-12-20 |
 | Recomendação | **REFERENCE_ONLY** — o desenho de roteamento/orçamento serve; o serviço, não |
 | Licença | MIT (`CONFIRMED`) — a licença do **software**, não dos provedores que ele agrega |
@@ -191,3 +191,16 @@ termos de uso.
 | Conclusão | Recomendação **reavaliada e mantida em `REFERENCE_ONLY`**: nada no intervalo muda o fato de que o valor está na lista, e a lista vence em 30 dias. |
 | Próxima revisão | 30 dias (é o objeto com prazo mais curto do catálogo). |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `abbdc526d293` | `7ad9097fd9d8` (do catálogo) |
+| Commits desde a nossa verificação | 78 commits | última verificação em 2026-11-20 |
+| Release mais nova | `v0.16.51@2026-11-27` | — |
+| Estrelas | 59.364 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY — o desenho de roteamento/orçamento serve; o serviço, não` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

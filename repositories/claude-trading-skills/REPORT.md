@@ -15,8 +15,8 @@
 | HEAD atual | `f95e770591b56fd83b9917175f5a7e8fe9ac47dc` (conferido em 2026-11-20) |
 | Versão/commit | `a627d17` (2026-11-17) — sem releases/tags |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `tradermonty/claude-trading-skills` · HEAD `f95e770591b5` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `tradermonty/claude-trading-skills` · HEAD `a598d5631968` · ≥100 commits desde 2026-11-20 · sem release publicado · ★8.747 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-18 |
 | Recomendação | **ADAPT** (apenas padrões de organização) |
 | Licença | MIT (`CONFIRMED`, © 2026 TraderMonty) |
@@ -224,3 +224,16 @@ o catálogo do Hub sem decisão.
 | Conclusão | Recomendação **reavaliada e mantida em `ADAPT`** (apenas padrões de organização). O resultado `PARTIAL` está no log e não vira `TESTED`: suíte com 161 itens não concluídos não é suíte verde. |
 | Próxima revisão | 90 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `a598d5631968` | `f95e770591b5` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | nenhuma release publicada | analisado: a627d17 (2026-11-17) — sem releases/tags |
+| Estrelas | 8.747 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT (apenas padrões de organização)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

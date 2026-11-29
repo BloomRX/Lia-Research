@@ -16,8 +16,8 @@
 | Versão analisada | `main` no HEAD de 2026-11-25 (`pushed_at 2026-11-25T13:09:35Z`) · criado 2023-12-12 |
 | Proveniência do conteúdo | medido por nós: censo de árvore, leitura do `AGENTS.md` (171 linhas) e dos 2 `SKILL.md` |
 | Data | 2026-11-25 |
-| Última verificação | 2026-11-25 · `gh api` + `git/trees/HEAD?recursive=1` (`truncated: false`) |
-| Upstream conferido | **94.709 ★** · 11.403 forks · **1.303 issues abertas** · `language: Go` (3.549 `.go` na árvore — o núcleo migrou de Python para Go: 167 `.py` apenas) · 7.324 entradas / 6.587 blobs / 66,6 MB · **2 `SKILL.md`** · **3 caminhos `LICENSE`** · 4 workflows · 902 commits nos últimos 30 dias |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `infiniflow/ragflow` · HEAD `70ed4c95d7eb` · ≥100 commits desde 2026-11-25 · release `v1.0.0@2026-11-06` · ★94.840 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2026-12-09 |
 | Licença | **Apache-2.0** — `LICENSE` raiz de **11.357 B**; os outros dois caminhos `LICENSE` são **código do produto** (`internal/dao/license.go`, `internal/entity/license.go`), não arquivos de licença |
 | Confiança | Alta no que foi lido; zero quanto ao motor (não executado) |
@@ -145,3 +145,17 @@ A "Core Stance" do ragflow é a versão mais explícita que li da regra que esta
 deleção e nós por registro visível — e a base tem de continuar escolhendo a segunda opção, porque nosso
 produto é a memória da pesquisa. O ponto de atrito que fica para o dono do Forge é exatamente esse: apagar é
 mais barato do que retificar; quem paga o custo da escolha não é quem decide.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-25`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `70ed4c95d7eb` | sem SHA registrado |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-25 |
+| Release mais nova | `v1.0.0@2026-11-06` | analisado: main no HEAD de 2026-11-25 (pushed_at 2026-11-25T13:09:35Z) · criado 2023-12-12 |
+| Estrelas | 94.840 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY — sugestão ao dono: guardar a política de legado do AGENTS.md (6 princípios, §3) como referência de texto; o motor não tem caso de uso medido na Lia` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

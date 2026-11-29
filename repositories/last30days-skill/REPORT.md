@@ -18,8 +18,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — conferido contra o HEAD de `main` na coleta |
 | HEAD atual | `e63f8e8732f1` |
 | Data | 2026-11-22 |
-| Última verificação | 2026-11-22 |
-| Upstream conferido | 2026-11-22 · HEAD `e63f8e87` · sem mudança desde a análise |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `mvanhorn/last30days-skill` · HEAD `3fd946546afd` · 70 commits desde 2026-11-22 · release `v4.8.0@2026-11-27` · ★76.428 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-20 |
 | Licença | MIT (`CONFIRMED` em `LICENSE`, © 2026 Matt Van Horn; também declarada no frontmatter da Skill) |
 | Confiança | Alta para estrutura, empacotamento e segurança declarada; média para comportamento de rede (não exercitado) |
@@ -203,3 +203,17 @@ consumo" deixe de ser promessa e passe a ser asserção verificável.
 ---
 
 Voltar: índice `RESEARCH-INDEX.md` (seção 1) · contexto em `cross-project/agents/SKILLS-MCP-LANDSCAPE.md`.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-22`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `3fd946546afd` | `e63f8e8732f1` (do catálogo) |
+| Commits desde a nossa verificação | 70 commits | última verificação em 2026-11-22 |
+| Release mais nova | `v4.8.0@2026-11-27` | analisado: e63f8e8732f1 (main, 2026-11-21T21:44Z) · tag v4.5.0 |
+| Estrelas | 76.428 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

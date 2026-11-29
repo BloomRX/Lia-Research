@@ -16,8 +16,8 @@
 | Versão analisada | `main` no HEAD de 2026-11-25 (`pushed_at 2026-11-25T23:07:00Z`, o mesmo minuto da coleta) |
 | Proveniência do conteúdo | medido por nós: censo de árvore, leitura de `AGENTS.md` (257 linhas), do `CLAUDE.md`, dos 12 `SKILL.md` (tamanhos) e do `provider-research/SKILL.md` (8.160 B) por inteiro |
 | Data | 2026-11-25 |
-| Última verificação | 2026-11-25 · `gh api` + `git/trees/HEAD?recursive=1` (`truncated: false`) |
-| Upstream conferido | **17.439 ★** · 3.185 forks · 587 issues abertas · Python · 2.616 entradas / 2.256 blobs / **53,0 MB** · 1.781 `.py` · **68 `.md`** · 12 `SKILL.md` · **12 workflows** (1 deles `license-check.yaml`) · **3 caminhos `LICENSE`** |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `pipecat-ai/pipecat` · HEAD `fed424ba855a` · 70 commits desde 2026-11-25 · release `v1.17.0@2026-11-22` · ★17.488 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2026-12-09 |
 | Licença | **BSD-2-Clause** na raiz (`LICENSE`); mais um `LICENSE-shadcn.md` dentro de `src/pipecat/cli/templates/client/_pipecat_ui/src/components/ui/` — ou seja, **a licença do componente de terceiro vendorizado no template do CLI mora ao lado do componente**, não no `README` |
 | Confiança | Alta no que foi lido; **zero** quanto ao comportamento de voz/tempo real, que não tem como ser medido aqui |
@@ -156,3 +156,17 @@ Nosso `agents/SKILLS-OPERATING-SET.md` mantém 48 registros de Skills sem nenhum
 e quando não podem ser usadas sozinhas**. O pipecat tem isso resolvido por campo de manifesto
 (`disable-model-invocation: true` nas operações com consequência externa) — é o elo que falta na nossa
 discussão de `DR-0020`, e custa uma linha de frontmatter por Skill, não um framework.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-25`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `fed424ba855a` | sem SHA registrado |
+| Commits desde a nossa verificação | 70 commits | última verificação em 2026-11-25 |
+| Release mais nova | `v1.17.0@2026-11-22` | analisado: main no HEAD de 2026-11-25 (pushed_at 2026-11-25T23:07:00Z, o mesmo minuto da coleta) |
+| Estrelas | 17.488 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — sugestão ao dono: as três práticas de higiene abaixo (Skills de manutenção, LICENSE-shadcn.md por componente vendorizado, license-check.yaml no CI)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

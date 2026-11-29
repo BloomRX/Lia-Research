@@ -26,6 +26,8 @@
 | `LR-AGENT-010` | Pacote de 8 Skills de edição (ArtCraft) — opção adicional, habilitada pelo usuário | `cross-project/agents/ARTCRAFT-SKILL-PACK.md` | derivado de `LR-STUDIO-004` |
 | `LR-AGENT-011` | Memória compartilhada e handoff com dono/reivindicação única | `repositories/ai-memory/REPORT.md` | pesquisa externa (novo) |
 | `LR-MODEL-006` | Orçamento por chave + failover para adapters de provider | `repositories/freellmapi/REPORT.md` | pesquisa externa (novo) |
+| `LR-FORGE-025` | `shinshin86/still2rig-psd` — Skill de 462 linhas com números de tolerância, teto de chamadas e cláusula de não-uso; MCP do projeto declarado em `.codex/config.toml` com `approval: prompt` | `repositories/still2rig-psd/REPORT.md` §7 e §9 | pesquisa externa (novo) |
+| `LR-STUDIO-013` | three.js r187 e o entorno de agente: o `llms.txt` **gerado** do JSDoc com §"Instructions for Large Language Models", o `img2threejs` que trata o `SKILL.md` como roteador com **teto de palavras em CI**, e o servidor MCP oficial que devolve 2 tools e um resource de UI | `repositories/threejs/REPORT.md` | pesquisa externa (novo) |
 
 ## 2. Documentos do Hub que permanecem na origem (fonte canônica)
 
@@ -88,3 +90,59 @@ O texto acima é o registro de 2026-11-17.
 | (novo) contratos publicados | a `main` traz `docs/architecture/CAPABILITY-INVENTORY-CONTRACT.md` (`inventoryVersion: 1`; `revision` = "mesmo valor e digest diferente é conflito"; `complete` = "omissões nunca apagam registros"), `SUPERVISED-EXECUTION-V1.md` + `docs/schemas/supervised-execution-v1.schema.json`, `docs/examples/**` (incl. `intake/demo-conflict-same-revision.json`), `INVENTORY-INTAKE.md`, `CENTRAL-CAPABILITY-GOVERNANCE.md`. **Leitura pendente da base**: nada aqui foi comparado com `LR-MCP-004`/`LR-AGENT-019` ainda |
 | `docs/DECISION-REGISTER.md` e o registro de integração | a seção *Referências* do registro cita `docs/research/INTEGRATION-CANDIDATES.md` nomeando **MCPVault e ai-memory** como evidência externa do Hub — e registra "Nenhuma decisão foi promovida nesta rodada". É o gancho do `LR-CMP-006` §5.1, não uma recomendação desta base |
 | piloto do Project no Hub | **VALIDAÇÃO EXECUTADA POR ELES, NÃO POR NÓS**: 28 Skills materializadas, verificador recusando Skill sem `SKILL.md`, 28 pins / 7 testes / 88 subtestes verdes em checkout Windows `J:/Lia/migration/agent-hub/project-pilot-3153c8b` @ `807c0b1`; corte remoto pendente; 23 de 51 Skills fora do corte por origem/licença/escopo (`docs/operations/LIA-PROJECT-PILOT-HANDOFF.md`) |
+
+## 7. Handoff — a Skill que contém o contrato, e a aprovação por projeto (2026-11-27)
+
+Pesquisa: `LR-FORGE-025` (`repositories/still2rig-psd/REPORT.md`) — `.agents/skills/still2rig-psd/SKILL.md`
+(462 linhas) + `AGENTS.md` (99 linhas, 30 regras) + `.codex/config.toml` do projeto, **todos lidos no arquivo**.
+
+| Item | O que o objeto faz | O que isso muda de discussão no Hub |
+|---|---|---|
+| `description` da Skill com **cláusula de não-uso** | *"Use for Still2Rig PSD conversion, repair, import, or QA requests; do not use for unrelated PSD editing or general browser automation."* | as Skills de produto da Lia não definem quando **não** devem ser chamadas; é texto de frontmatter, custo zero, e é o que o `LR-CMP-004` não mede |
+| a Skill carrega os **números** | tolerância de registro 8 px, 34 camadas / 4 obrigatórias, orçamento de 7–8 gerações com recusa na 13ª, "nunca afrouxe um limiar para forçar um import" | o `SKILL-WORKFLOW-MANIFEST` (`LR-AGENT-009`) diz que a Skill **aponta** e o documento manda. Este caso é o contra-exemplo honesto: quando a Skill contém o limite, ela é verificável e o repo tem que manter os dois em sincronia — e aqui há **teste cobrindo a Skill** (a suíte do autor a lê) |
+| MCP registrado **por projeto** | `.codex/config.toml`: `mcp_servers.colab-mcp` com `command = "scripts/start-colab-mcp.sh"`, `tool_timeout_sec = 3660`, `default_tools_approval_mode = "prompt"`, `required = false`, e a regra explícita de não tocar no `~/.codex/config.toml` do usuário | argumento concreto e lido em produção alheia para as `DR-0011`/`DR-0012` (`PENDING` desde 2026-11-20): servidor MCP com **zero** ferramentas de escrita no mundo, timeout maior que o trabalho, `required: false` para não quebrar quem não tem Colab |
+| segredo tratado como segredo dentro do produto | URL do runtime com token descrita como segredo nos docs; `0o600` + `wx`; asserção de que o token não aparece na UI | é o par do `LR-SEC-001`; nada no Hub hoje **testa** ausência de segredo em superfície de texto |
+| versão pinada por **privacidade**, não por reprodutibilidade | `@mediapipe/tasks-vision` preso em 0.10.21 com o motivo no `docs/security.md`: versões novas (inclusive a 1.0.1) *"introduce external metrics reporting"* + "Nenhum CDN é usado" | o `data/external/pinned-targets.tsv` tem 10 colunas e **nenhuma de motivo** (conferido no cabeçalho em 2026-11-27) — é o gap `E-9` (versionamento semântico) visto pelo outro lado: a casa registra *qual* versão, nunca *por que* ela não pode subir |
+| Skill escrita **para** o agente, com números dentro | a `SKILL.md` de 462 linhas embute tolerância de registro (8 px), o contrato de 34 camadas e o teto de 12 chamadas, e o `AGENTS.md` proíbe afrouxar qualquer um deles para passar no portão | `E-4` pedia um manifesto de workflow; `LR-AGENT-009` respondeu com `SKILL-WORKFLOW-MANIFEST.md` (§7: consumidores declaram faixa, o catálogo recusa ambiguidade). Este objeto é um caso externo vivo da mesma regra — com a diferença de que aqui a Skill e o código **têm de** bater, porque há teste cobrindo os dois |
+| aviso de licença **dentro do payload — e só ele** | o `LICENSE.txt` do terceiro redistribuído mora em `webui/third-party/`, ao lado do código que ele cobre | é a "correção mínima" que `SKILL-LICENSE-CONSOLIDATION.md` §4 pede ao Hub (o aviso viaja dentro da própria pasta), e o espelho exato do achado do `governance/LICENSE-AND-PROVENANCE-POLICY.md:120`: lá o `## Origem` aponta o commit mas o texto MIT fica na raiz do repo; aqui o texto viaja mas **nenhum** registro aponta o commit de origem nem o que mudou. O `UPSTREAM.md` obrigatório "se de terceiro" (`LR-AGENT-009` §4) fecha os dois lados, e este objeto é o caso medido que justifica a regra |
+
+Ressalva que o Hub deve registrar junto: o objeto é `v0.1 alpha`, um mantenedor, sem CI, e redistribui um
+arquivo de terceiro modificado sem registrar o commit de origem (`rigger.js`, 246 linhas em 31 hunks contra o
+upstream). Nada disso recomenda integração; recomenda leitura da Skill e do `AGENTS.md` como forma.
+
+## 8. Handoff — o que a rodada three.js traz para o Hub (2026-11-28)
+
+Quatro fatos novos, todos medidos em `LR-STUDIO-013`, mais a pergunta que cada um abre:
+
+| Fato | Onde | Pergunta para o Hub |
+|---|---|---|
+| O three.js publica `llms.txt` (274 B) apontando para `docs/llms.txt` (5.404 B) e `docs/llms-full.txt` (378.970 B), e os três são **saída de `utils/llms/build.js`**, reproduzidos byte a byte aqui | §3, §7 (T4) | o Hub tem Skills em `projects/lia-agent-hub/skills/` **sem** nenhum material derivado para agente versionado — faz sentido um `build-agent-docs` ou isso é prematuro com 16 Skills? |
+| O `img2threejs` v2.0.1 tem `scripts/ci/skill-budget.json` = `{max_words: 4300, baseline_words: 4102}` e o `SKILL.md` enviado está em **4.234 palavras** (98,5% do teto) | §8.4 | o catálogo do Hub não tem **orçamento de contexto por Skill**. Um ratchet com baseline declarada custa ~40 linhas de Python e é verificável em CI |
+| O mesmo repo declara o `SKILL.md` como *"the always-loaded router"* com uma linha por regra e o contrato no `grimoire/` (31 `.md`, 36.454 palavras ≈ 8,6× o roteador) | §8.4 | confirma a regra do manifesto (`LR-AGENT-009` §4: "não substitui o texto, não duplica o texto") com um caso de 22.023 estrelas — e dá a proporção empirical de 1:8,6 entre roteador e contrato |
+| O servidor MCP oficial de three.js (`@modelcontextprotocol/server-threejs@2.0.4`) expõe **2 tools** — `show_threejs_scene` (`{code, height}`, com `default` no schema) e `learn_threejs` (2.849 caracteres de doc, entrada vazia) — e **1 resource** `ui://threejs/mcp-app.html` com `mimeType: text/html;profile=mcp-app` | §8.1 | **MCP Apps** é um resource de UI, não um tool de texto: o panorama em `cross-project/mcp/MCP-LANDSCAPE.md` não tinha essa categoria, e `DR-0011` (campos de catalogação de servidor MCP) não prevê `resources` nem perfis de MIME de UI |
+
+Detalhe de versionamento que vale como regra de catálogo: o `learn_threejs` escreve *"Three.js library (r181)"* e o pacote depende de `three ^0.181.0`, que resolve no máximo `0.181.x` — enquanto o three.js está em r187. **Um número de versão dentro de uma Skill/documento de agente só é honesto se o autor declarar como ele é atualizado**; o `img2threejs` declara (`version:` no frontmatter + CHANGELOG + badge), o exemplo oficial não. É o contra-ponto exato ao `LR-FORGE-025` §13, e os dois entram na mesma discussão de `LR-AGENT-009`.
+
+Nada aqui muda `DR-0011`/`DR-0012` (`PENDING`, Data 2026-11-17): a rodada fornece material, não decide. A instalação de MCP continua não-automática por regra da casa (`cross-project/mcp/MCP-LANDSCAPE.md` §5).
+
+## 9. Handoff — recuperação interna (R33) e o estado de cada peça (R34, 2026-11-29)
+
+A rodada 33 mediu **47** componentes primeiro-party na matriz (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4 e
+`data/inventory/internal-components-2026-11-28.tsv`), e a rodada 34 abriu uma linha por componente em
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` com cinco estados separados — **pesquisa · recomendação · decisão de adoção ·
+implementação · validação real**. A regra da casa vale: a pesquisa mede e recomenda, **não decide**
+(`MISSION.md` §3), e nada aqui foi executado.
+
+| Linha | Recomendação | Estado em 2026-11-29 (medido) |
+|---|---|---|
+| `H-B3` verificador de proveniência (o gate do **E-7**) | **reutilizar** — não há nada a escrever | **EM DECISÃO**: `gh api repos/BloomRX/Lia-AgentHub/pulls` → **PR #1 `open`**, head `a4bbb4749c`, 3 commits / 3 arquivos; `main` parada em `8c14ec85a7`. Diferença atual: `adapters/packager.py` 14.620 → **18.644 B** e `tests/security/test_integrity_and_packages.py` 7.942 → **10.500 B** |
+| `H-B1` a Skill `alethe` v19 | **reutilizar** como pacote de origem | **NÃO INICIADA** no Hub; o pacote existe e está na `main` do **Desktop** (23 arquivos / 1.450.260 B, `SKILL.md` 21.461 B com `metadata.version: "19"`) |
+| `H-B2` as 21 Skills do Desktop (18 `lia-*` de processo) | **reutilizar** por descoberta progressiva, sem mover arquivos | **NÃO INICIADA**; só 1 das 21 tem `LICENSE` (`alethe/LICENSE`, 1.069 B) — redistribuir as outras 20 é pergunta de licença, não de código |
+| `H-B4` política de execução segura («nunca faz») | **adaptar** do `3d-sprite/tools` | **EQUIVALENTE PRESENTE** no Desktop (o `test_project_cli.py` da pasta tools, 24.928 B) — é o fork do DevKit, não uma política do Hub |
+| `H-B5` piloto de Skills do Project | **reutilizar** o desenho de evidência | **PRESENTE**: `docs/operations/LIA-PROJECT-PILOT-HANDOFF.md` (1.358 B) + `evidence/block1-probe-{after,before}.json` (373 / 515 B) na branch `a4bbb4749c` |
+
+Rodada 04 põe na mesa do Hub o `RTK` com **−93,3% / −71,0%** de tokens locais de conteúdo e **48/48
+evidências** por corpus, mas com uma falha própria documentada: *perdeu um aviso novo em 4 dos casos*. Isso
+não muda o `E-7`: o gate de proveniência continua a um merge, e um resultado que descarta avisos é
+justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, o README de catálogo) está
+`open` na mesma fila.

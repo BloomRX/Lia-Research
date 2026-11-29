@@ -54,3 +54,27 @@ Caso de teste dessa regra, auditado em 2026-11-22: `repositories/blender-ai-mcp-
 de 12,8 MB, com ★2.590 em 3 dias. O issue #65 do projeto mostra o que a regra acima previne: um
 servidor local que aceita caminho de arquivo arbitrário e devolve o conteúdo em base64 para uma API
 externa é exatamente o tipo de tool call que **nunca** deve passar sem aprovação explícita.
+
+## 6. MCP Apps e o que a regra previne em 2026-11-28
+
+Descoberta da rodada `LR-STUDIO-013` (three.js r187), registrada aqui porque muda o vocabulário
+do panorama, não o catálogo:
+
+- **`ui://` como resource, com perfil de MIME próprio.** O `@modelcontextprotocol/server-threejs@2.0.4`
+  (publicado do `modelcontextprotocol/ext-apps`, diretório `examples/threejs-server`) expõe 2 tools
+  (`show_threejs_scene`, `learn_threejs`) **e** um resource `ui://threejs/mcp-app.html` com
+  `mimeType: text/html;profile=mcp-app` — medidos em stdio, não lidos de README. O `ext-apps` se
+  descreve como "standard for UIs embedded AI chatbots, served by MCP servers" (★3.167, criado
+  2025-11-21, licença **NOASSERTION** pela API).
+- Isso não é uma "third tool"; é uma **saída de UI**. O §4 deste documento pede ao ecossistema
+  decidir campos de catalogação — a categoria "o servidor devolve HTML de app" não estava prevista
+  em lugar nenhum, e `DR-0011` não tem campo para `resources`.
+- A regra do §5 provou-se de novo, em duas variantes menores: `basementstudio/mcp-three` (★26,
+  **sem `LICENSE` no repo**, push 2026-11-01) e `threenative-asset-mcp@0.21.4` no npm com licença
+  **`UNLICENSED`** e ★7. Não são malware alegado — são o caso em que "licença e escopo visíveis"
+  simplesmente não existem para o usuário decidir. Menos grave que `LR-SEC-008`, mesma categoria:
+  sem licença lida, não se instala, não se lista como candidato.
+- As duas maiores listas de MCP do ecossistema **não** têm servidor de three.js: `modelcontextprotocol/servers`
+  e `punkpeye/awesome-mcp-servers`, 0 ocorrências de "three" no README de cada uma (medido por `grep`).
+  O que existe está espalhado em ★136, ★29, ★26, ★2 — sinal de categoria ainda não consolidada, não
+  de ausência de demanda.

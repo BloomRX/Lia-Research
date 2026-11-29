@@ -10,10 +10,10 @@
 | Branch padrão | `main` |
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
-| Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **44 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-26, 34 objetos) |
-| Arquivos Markdown | 220 (contagem de 2026-11-26, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
-| Relatórios externos | 59 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
-| Catálogo | `catalog/catalog.tsv` — 59 linhas, gerado de `tools/build_catalog.py` |
+| Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28, 36 objetos; a linha de cima dizia 44/34 — contagem velha de 2026-11-26, corrigida por `uniq -c`, não por memória) |
+| Arquivos Markdown | 226 (contagem de 2026-11-29, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
+| Relatórios externos | 61 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
+| Catálogo | `catalog/catalog.tsv` — 61 linhas, gerado de `tools/build_catalog.py` |
 | Decisões (governança) | 2 aceita · 12 pendentes · 3 rejeitadas · 2 referência · 2 pastas vazias por desenho |
 
 > **Aviso de escopo.** Este repositório registra *pesquisa*, não *implementação*.
@@ -206,10 +206,14 @@ A regra aplicada: **nenhum diretório vazio** e nenhuma pasta criada para "compl
 | Índices e changelog | PASS (`RESEARCH-INDEX`, `-ROADMAP`, `-CHANGELOG`) |
 | Links, IDs, segredos e estrutura validados | PASS — `python3 tools/validate.py` (18 verificações): 0 erros |
 | Re-auditoria de upstream (2026-11-20) | 22/22 existem · 10 com commits novos · 0 links mortos (`audits/REAUDIT-2026-11-20.md`) |
+| Re-auditoria de upstream (2026-11-28) | **61/61 conferidos**: 54 existem · 2 com 404 · 2 arquivados (1 visto pela ferramenta; `AppFlowy-Cloud` é objeto de org, achado por sonda) · 22 com ≥30 commits novos · 14 com release mais nova que a verificação · **0 recomendações alteradas** · nada de conteúdo novo foi lido (`audits/REAUDIT-2026-11-28.md`) |
+| Consolidação tecnológica (2026-11-28) | Rodadas 01–03 da `BloomRX/Lia-Research#1` consolidadas em **5 frentes** com capacidade existente · lacuna · referência · reutilizar/adaptar/desenvolver · requisito · aceite · encaminhamento · licença; **15** objetos públicos sondados por `gh api`, **14** na fila de triagem, **0** dossiês novos e **0** `estado_pesquisa` alterados (`audits/TECH-TRANSFER-2026-11-28.md`) |
+| Acompanhamento da recuperação interna (2026-11-29) | 35 ponteiros re-conferidos · **3 moveram** (o Studio **mesclou** o contrato de animação na `main`; o Hub abriu PR #1/#2; o Desktop moveu o gate de avatar) · régua de **5 estados** para as 47 linhas da matriz · **Rodada 04** da issue #1 consolidada em 6 frentes + 6 oportunidades complementares (`audits/RECOVERY-FOLLOWUP-2026-11-29.md`) · 0 execuções, 0 produtos alterados |
+| Recuperação de tecnologia interna (2026-11-28) | **47 componentes** em **14 repositórios próprios** × **35 branches** lidas por `gh api` (6.317 blobs, 35/35 árvores sem truncamento): matriz em `data/inventory/internal-components-2026-11-28.tsv`, **44 handoffs** por frente, **3** registros de não-reuso e **8** retificações de descrição (`audits/INTERNAL-RECOVERY-2026-11-28.md`); **0** produtos alterados, **0** ensaios executados |
 | Criação de personagens (2026-11-20, revisada em 2026-11-20 UTC) | **10 IDs, 10 documentos Markdown e 1 matriz com 51 registros** (46 da rodada 7.0 + 3 da 7.1 + 2 da 7.2), 3 pipelines propostos; **nada executado** e nenhum peso baixado (`cross-project/character-creation/CHARACTER-CREATION-RESEARCH.md`) |
 | Reauditoria técnica (2026-11-20) | 22 objetos reavaliados · 3.576 commits no intervalo · 0 recomendações alteradas · 1 motivo alterado (`audits/TECHNICAL-REAUDIT-2026-11-20.md`) |
 | Validador próprio | `python3 tools/validate.py` (18 verificações, data dinâmica) e `python3 tools/test_validate.py` (**78 testes**) |
-| Testes de software executados | **44 linhas** em `data/testing/test-log.tsv`, cobrindo **34** objetos: **15** execuções locais com suíte completa, **10** com smoke de script, **8** parciais e **11** bloqueios com motivo (por nível: 1 × 34 · 2 × 9 · 3 × 1). Contagem de 2026-11-26, reproduzível com `tail -n +2 data/testing/test-log.tsv | cut -f7 | sort | uniq -c` |
+| Testes de software executados | **56 linhas** em `data/testing/test-log.tsv`, cobrindo **36** objetos: **22** execuções locais com suíte completa, **12** com smoke de script, **9** parciais e **13** bloqueios com motivo (por nível: 1 × 36 · 2 × 14 · 3 × 6). Contagem de 2026-11-28, reproduzível com `tail -n +2 data/testing/test-log.tsv | cut -f7 | sort | uniq -c` |
 | Catálogo gerado do cabeçalho dos relatórios | PASS — `tools/build_catalog.py --check` |
 | Fase 4 (medição em hardware) | **NOT RUN** — exige execução na máquina do usuário |
 | Revisão humana da entrega | **PENDENTE** — protocolo em `agents/REVIEW-PROTOCOL.md` |

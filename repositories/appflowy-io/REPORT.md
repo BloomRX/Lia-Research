@@ -16,8 +16,8 @@
 | Versão analisada | árvore de HEAD medida em 2026-11-24 (UTC) via API; `AppFlowy` release `0.15.1` de 2026-11-15; `appflowy-editor` 6.1.0 de 2025-12-08; `AppFlowy-SelfHost-Commercial` 0.9.159 de 2025-11-20 |
 | Proveniência do conteúdo | **medido por nós** (API do GitHub + clone raso do `appflowy-ai-plugins`); nada aqui vem de post de blog nem de material de marketing |
 | Data | 2026-11-24 |
-| Última verificação | 2026-11-24 · `gh api orgs/AppFlowy-IO/repos?per_page=100` (página 2 vazia → 27 é o total) |
-| Upstream conferido | 2026-11-24 · nenhum fork nosso; leitura direta da árvore e do arquivo LICENSE de cada repositório |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `AppFlowy-IO` (org, 27 repositórios — contagem conferida hoje) · **`AppFlowy-Cloud` arquivado**, push 2026-09-11, release mais nova `0.9.64` @2025-07-04; flagship `AppFlowy` ★79.668 com push 2026-11-15 · mudou desde a análise
 | Próxima revisão | 2027-02-24 |
 | Licença | **AGPL-3.0 na maioria** (AppFlowy, AppFlowy-Cloud, AppFlowy-Collab, AppFlowy-LAI, AppFlowy-Web, AppFlowy-Web-Clipper, appflowy-ai-plugins, AppFlowy-Supabase, AppFlowy-Chat, AppFlowy-Theme, AppFlowy-Cloud-Billing-Client, template Supabase); `appflowy-editor` **dual AGPL-3.0 + MPL-2.0**; **`AppFlowy-SelfHost-Commercial` não tem arquivo LICENSE** — só o `SELF_HOST_LICENSE_AGREEMENT.md`; `AppFlowy-Website`, `AppFlowy-Builder`, `AppFlowy-Web-Editor`, `AppFlowy-CI`, `AppFlowy-Gotrue`, `AppFlowy-Docker-CI` sem licença; `auth` MIT; `supabase` e `AppFlowy-with-AppFlowy-Cloud-Build` Apache-2.0 (`CONFIRMED` pela leitura de cada arquivo) |
 | Confiança | Alta para o censo e para as licenças (lidas no arquivo); média para "o que o binário distribui" — nada foi compilado aqui |
@@ -261,3 +261,22 @@ Voltar: índice `RESEARCH-INDEX.md` (seção 1) · catálogo `catalog/catalog.ts
 licença por diretório: `cross-project/licensing/SPLIT-LICENSE-SCAN.md` · objeto transportável:
 `cross-project/mcp/APPFLOWY-AI-PLUGINS-GATES.md` · org comparado na mesma leva:
 `repositories/opf-openproject/REPORT.md`.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+A contagem da org bate (ainda **27 repositórios públicos**, `gh api orgs/AppFlowy-IO`), mas a
+composição mudou desde a nossa leitura de 2026-11-24: **`AppFlowy-IO/AppFlowy-Cloud` está
+arquivado** — `archived: true`, último push 2026-09-11, release mais nova `0.9.64` de 2025-07-04,
+★2.019 com 114 issues abertas. É o repositório do backend self-host, ou seja: o lado que a Lia
+olharia para *rodar* o AppFlowy é justamente o que virou leitura, e o `tools/check_upstream.py`
+não o alcança mais como upstream único (a pasta é de org, sem `owner/repo@sha` no cabeçalho →
+sai como `sem-upstream-unico` na saída bruta).
+
+O que continua vivo na org, medido hoje por push: `auth` (2026-11-27), `AppFlowy-SelfHost-Commercial`
+(★27, 2026-11-27), `AppFlowy-Web` (★363, 2026-11-27), `AppFlowy-CI` (2026-11-27), `AppFlowy-Website`
+(2026-11-25), `AppFlowy-Builder` (2026-11-18) e o flagship `AppFlowy` (★79.668, push 2026-11-15).
+A hipótese de que o self-host passou a viver em `AppFlowy-SelfHost-Commercial` é **inferência** — o
+nome e a data batem, mas nenhum changelog foi lido, e licença dual em produto comercial é assunto
+para o §de licenças deste dossiê, não para esta conferência. Nada aqui altera a recomendação
+registrada; o que altera é o endereço: quem for copiar contrato de self-host deve ler o repositório
+arquivado como **foto de 2026-09-11**, não como especificação atual.

@@ -44,6 +44,7 @@ O Forge produz assets para jogos — ou seja, produz **conteúdo distribuível**
 | ZIP de 9,9 MB de terceiros no Lia-Studio | MIT (identificado por reconstrução: pacote das tags v0.4.14→v0.5.0) | falta registrar tag + hash no aviso do Studio (`DR-0004`) |
 | Skills AIRI vendorizadas (29) | a verificar | `RESEARCH_ONLY` até auditoria |
 | Fontes OFL em ManimGX/Meldwork | OFL-1.1 | embutir ok; vender a fonte isolada, não |
+| `webui/public/rigger.js` do `still2rig-psd` (`LR-FORGE-025`) | MIT do `852wa/Anime2.5DRig`, licença ao lado em `webui/third-party/` | **o pior tipo de caso**: a licença cobre (MIT permite modificar e redistribuir) e a proveniência não há — 246 linhas em 31 hunks diferentes do upstream, sem `upstream@sha` nem nota do que mudou. Medido byte a byte em 2026-11-27 |
 
 ## 5. Lacuna
 

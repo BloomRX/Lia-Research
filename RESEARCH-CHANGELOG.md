@@ -9,6 +9,416 @@ Tipos: `ADD` (pesquisa nova) · `FIX` (correção) · `CONSOLIDATE` (digest) · 
 ---
 ---
 
+## 2026-11-29 (UTC) — fechamento operacional da recuperação + Rodada 04 da issue #1: 35 ponteiros re-conferidos, 3 se mexeram, 47 linhas com régua de 5 estados
+
+`CONSOLIDATE` · Pedido do proprietário (**R34**): concluir o encaminhamento operacional da recuperação interna,
+consolidar as descobertas públicas da nova rodada da issue #1 em **oportunidades complementares** e acompanhar os
+componentes separando pesquisa · recomendação · decisão de adoção · implementação · validação real, sem repetir as
+auditorias de 2026-11-28 e sem alterar produto. Saída: `audits/RECOVERY-FOLLOWUP-2026-11-29.md` (9 seções) + 2
+inventários novos + 6 seções de handoff nos índices de produto.
+
+- **Método.** `gh api repos/<r>/branches?per_page=100` nos 14 repositórios, head a head com
+  `data/inventory/internal-repos-2026-11-28.tsv` (35 ponteiros); `git/trees/<sha>?recursive=1` em 6 árvores
+  (810 · 242 · 242 · 199 · 199 · 282 entradas, `truncated=false` nas 6); `compare` em 4 intervalos; `contents` +
+  `base64 -d` em 5 arquivos. **0 execuções, 0 decisões tomadas, 0 acessos privados pedidos, 0 produtos alterados.**
+- **A conferência.** 32 ponteiros iguais, **3** moveram, 0 apagados, 0 branches novas: `Lia-Studio@main`
+  `0e7b994919` → `6ef8f4cb1c`, `Lia-Studio@feat/forge-v1-json-workspace-20261126` → `dec11b2638`,
+  `Lia-Project@codex/forge-humanoid-stage` `14bfa81ef4` → `e42ac87a74`.
+- **O que os implementadores fizeram.** `S-C1` foi **mesclado** (`Merge pull request #2`, 26 commits / 25 arquivos,
+  12 adicionados na `main`): `.github/workflows/forge-v1-contract.yml` (1.326 B), 5 fixtures
+  `tests/fixtures/forge-v1-official/*.json`, `app/static/forge-animation.{html,js}` (3.644 / 9.192 B),
+  `tools/verify_forge_v1_electron.cjs`, `tests/test_forge_animation.py` e `tests/test_forge_animation_webview.mjs`;
+  `docs/ANIMATION-AUTHORING-V1.md` modificado (+118). O gap **E-7** do Hub saiu da pesquisa e virou **PR #1 `open`**
+  (`a4bbb4749c`; `packager.py` +4.024 B, teste de integridade +2.558 B) com o **PR #2 `open`** (`67408b8bc6`).
+  `Lia-Forge` continua **403**, e `3d-create@arena/01a0d27a-3d-create` está inalterado (`9e4bc91f71`) → `R-1`/`R-2` seguem abertos.
+- **Régua de 5 estados** (`data/inventory/internal-recovery-tracking-2026-11-29.tsv`, 47 × 12). Decisão de adoção:
+  `AGUARDANDO` 31 · `AGUARDANDO DONO` 1 (`F-A3`) · `NÃO ACOMPANHÁVEL` 7 (destino sem árvore legível) · `ABERTA` (risco) 3 ·
+  `JÁ INCORPORADO` 2 · `EM DECISÃO` 1 · `DECIDIDA` 1 · `EM CURSO` 1. Implementação: `IMPLEMENTADA` 1 ·
+  `IMPLEMENTANDO` 1 · `EM CURSO NO PRODUTO VIZINHO` 1 · `PRESENTE` 2 · `EQUIVALENTE PRESENTE` 5 · `NÃO INICIADA` 27 (26 no destino, 1 na `main` do Hub) ·
+  `não verificável` 7 · `n/a` 3. **Validação real: nenhuma linha** — `data/testing/test-log.tsv` tem 56 registros, 0 primeiro-party.
+- **Rodada 04 da issue #1 consolidada** (corpo 9.523 → 12.742 caracteres; 0 comentários): **345 de 836** IDs, 105 fichas
+  recuperadas e **1 em quarentena** (HairDeck, que coincidiu com outro vídeo), 165 complementares (138 com revisão pendente);
+  36 células Linux no Hub com `alethe` (subtree `37f2f2f78e`, 23 arquivos / 1.450.260 B, `version: 19`) + `RTK`
+  (**−93,3% / −71,0% de tokens de conteúdo**, 48/48 evidências por corpus, **1 aviso perdido em 4 casos**); Forge com
+  **11 saídas** Three.js + Manifold / Blender no validador Khronos e **12** casos de volume; Studio com **1.664** casos
+  estruturais, **128** reparos, **520** verificações Godot headless; Personagens com **6** defeitos de fixture multiview e
+  round-trip GLB preservando morph; Desktop + Foundation com **6** combinações Chromium e WCAG 2.2. Métricas reconciliadas,
+  não corrigidas: **−81,9% / −62,2%** do total da chamada (R02/R03) ≠ **−93,3% / −71,0%** do conteúdo local (R04).
+- **6 oportunidades complementares** escritas como "ligar as pontas, não instalar": harness pareado + protocolo dos 4 avisos (P1) ·
+  `rig_profiles.py` (56 ossos) convergindo com o gate do Desktop em vez de dois esqueletos privados (P1) · registrar que o gate
+  mesclado do Studio **não** cobre o runtime Godot (P2) · os 6 defeitos como linhas de `quality_gates.yaml` (P1) · acessibilidade
+  ausente no Project — **0** ocorrências de `a11y`/`accessib`/`aria-`/`screen-reader`/`teclado`/`keyboard` em 686 blobs — antes de
+  nova dependência E2E (P2) · resolver a quarentena do HairDeck com o hairdeck da casa (P3).
+- **Padrão que virou política em vez de prescrição.** O Desktop versionou `robo-pendulo.LICENSE` (1.172 B, MIT) ao lado de
+  `robo-pendulo.vrm` (47.888 B) — o `CREDITS`-por-arquivo que a rodada 33 pediu para o `3d-create`; e o relatório
+  `docs/reports/LIA-DESKTOP-FORGE-HUMANOID-WINDOWS.md` (90 linhas) documenta o defeito medido de `VRM.update()` sobre o
+  `AnimationMixer` (cosseno de `leftUpperArm` = `1` onde −60° previa `0,5`), com o gate `check-native-avatar-rig.mjs`
+  crescendo 25.670 → **27.901 B**.
+
+Propagação: `data/inventory/internal-repoint-2026-11-29.tsv` (35 × 6) e o TSV de acompanhamento · `projects/{lia-forge,
+lia-agent-hub,lia-studio,lia-project,lia-model-lab,lia-design-foundation}/INDEX.md` com a seção de handoff (26 · 21 · 29 · 28 ·
+20 · 24 linhas) · `audits/INTERNAL-RECOVERY-2026-11-28.md` §9 com o apontador · `RESEARCH-INDEX.md` §6 (+4) ·
+`RESEARCH-BACKLOG.md` §5 (itens **26–30**) · `audits/README.md` · `README.md`. 0 dossiês novos · 0 `estado_pesquisa` alterado ·
+0 produtos tocados · `governance/` intocada (100%). Gates: 0 erros, 0 avisos, 7 notas pré-existentes · `test_validate.py` 78 · `build_catalog.py --check` OK.
+
+---
+## 2026-11-28 (UTC) — recuperação da tecnologia interna: 14 repositórios, 35 branches, 47 componentes, 44 handoffs, 0 produtos tocados
+
+`CONSOLIDATE` · Pedido do proprietário (**R33**): levantar a tecnologia **primeira-party** espalhada pelos
+repositórios da casa e transformá-la em matriz de recuperação + handoffs por produto, preferindo
+reutilizar/consolidar a obra existente a recomendar reconstrução, sem abrir material de terceiros ou
+privado. Saída: `audits/INTERNAL-RECOVERY-2026-11-28.md` (366 linhas, 9 seções) + 5 inventários em
+`data/inventory/`.
+
+- **Método.** `gh api users/BloomRX/repos` (14 públicos; `orgs/BloomRX` = 404) · `branches?per_page=100` +
+  `commits/<sha>` nas **35 branches** · `compare/main...<branch>` (ahead/behind/arquivos) ·
+  `git/trees/<sha>?recursive=1` nas 35 (6.317 blobs, `truncated = false` em 35/35) · `contents/<arquivo>` +
+  `base64 -d` em **43** caminhos próprios (42 lidos, 1 × 404 registrado) · sonda de `LICENSE`/`LICENSE.md`
+  em 10 repos. Cada número do digest saiu de um seletor sobre a árvore lida, não de README.
+- **Achado estrutural.** O `main` não é o produto: **21/21** branches não-`main` estão à frente,
+  **13 de 14** repositórios têm trabalho fora da `main`, **574** commits fora dela (707 somando as 21
+  branches; as 2 sobreposições foram medidas par a par). Em `ChibiCreate`, `SilksongREA`,
+  `animations-free` e `Lia-VRM-Tests` a `main` tem **1 arquivo** (13–18 B); em `3d-create` e `3d-sprite`
+  tem 6 (102.372 B, só o DevKit).
+- **Matriz.** `data/inventory/internal-components-2026-11-28.tsv` — **47 × 17** (componente, repo, commit,
+  caminhos, tamanho, estado real, dependências, proveniência, licença, produto, equivalente atual,
+  lacuna, estratégia, testes necessários, encaminhamento, prioridade, classificação). Classes:
+  reutilização **25** · adaptação **10** · pendente de validação **4** · referência técnica **3** ·
+  já incorporado **2** · bloqueado **2** · obsoleto **1**. Prioridades: P0 **2** · P1 **16** · P2 **20** ·
+  P3 **6** · P4 **3**. 302.599.662 B mapeados, dos quais 290,6 MB são `3d-create/assets/` de terceiros
+  (linha vermelha) — sobram ~12 MB de material realmente recuperável.
+- **Handoffs (44).** Forge **18** · Agent Hub **5** · Studio **5** · Desktop **5** · transversal **11** ·
+  mais **3** registros de não-reuso (`R-1`/`R-2`/`R-3`). Exemplos: o contrato de esqueleto já escrito em
+  `3d-create/agent/bloom_agent/rig_profiles.py` (234 linhas / 10.248 B, **56** ossos, 4 perfis, importável
+  sem `bpy`); o nó de projeção multiview próprio sob MIT lido (9 arquivos / 67.106 B, torch puro, 3 testes
+  de CPU); a Skill `alethe` v19 e o pacote de Skills do Desktop (`Lia-Project@main/.agents/skills`:
+  43 arquivos / 1.496.148 B, **21** `SKILL.md` / 67.349 B, **18** `lia-*` de processo / 41.696 B, só 1 com
+  `LICENSE`); `verify_alpha.py` (11.655 B) + 39 suítes na `main` como aceite pronto do Studio; o verificador de
+  proveniência do Hub que fecharia o gap **E-7** sem escrever nada novo.
+- **Retificações (8).** A Desktop não tem mais `airi/` na `main`; o Hub não tem `data/`/`evidence/`/
+  `rooms/` na raiz (as evidências estão em `docs/operations/evidence/`); receita declarativa já existe em
+  `ChibiCreate/scripts/chibi/recipe.py` (195 linhas, `artifact_sha256` + `approval_status`, negando
+  bit-exatidão); `ComfyUI_Colab` tem 5 fluxos em `Workflows/` e índice de 45 linhas, não 23; o
+  `run-lab.bat` (97.446 B) é a bancada de medição em Windows+AMD que a Model Lab nunca pôde rodar aqui;
+  o DevKit tem **5 versões do `project_cli.py`** (69.003 · 67.982 · 64.159 · 63.959 · 63.586 B) com
+  `DevKit.bat` idêntico (blob `70111a72`) em 4 e **5.604 B** no `Lia-Project` — a tabela do
+  `audits/TECH-TRANSFER-2026-11-28.md` §D.1 acertou as datas e errou os três bytes que ela citava;
+  **12 de 14** repositórios próprios não têm licença legível; e `Lia-VRM-Tests` continua vazio (1 blob,
+  15 B), contradizendo o `projects/lia-forge/INDEX.md` §5.
+- **Autocorreção desta rodada.** A primeira versão do digest saiu com **15** caminhos citados como se
+  fossem desta base — eram `tools/…` de outros repositórios, um arquivo de casos de teste em
+  `data/testing/` que a base não tem, e um índice de projeto que mudou de nome —, uma matriz de
+  **55 × 18** descrevendo o que no disco era **47 × 17**, e um número de volume (**466**) copiado de
+  rascunho anterior. Tudo foi recomposto a partir das árvores e re-medido (`compare` entre branches do
+  mesmo repo → **574**), e `python3 tools/validate.py` fechou em **0 erros · 0 avisos · 7 notas** — o
+  validador é quem revelou os 15 caminhos, não a revisão do texto.
+- **Limites.** Nada foi executado: 0 linhas novas em `data/testing/test-log.tsv` (régua:
+  `governance/EVIDENCE-STANDARDS.md`), nenhum número de README de produto conferido; `Lia-Forge` e os
+  outros 5 repositórios privados não foram lidos (`gh api` → `Resource not accessible by integration`),
+  e 18 dos 44 handoffs terminam num ponto de contato que só fecha com acesso autorizado. 0 dossiês
+  novos, 0 `estado_pesquisa` alterados (`governance/INVESTIGATION-PROTOCOL.md` §4.6), nenhum arquivo de
+  produto tocado, nenhum acesso privado pedido.
+
+Propagação: `data/inventory/internal-{repos,trees,components,access,files-read}-2026-11-28.tsv` (novos) ·
+`README.md` (225 `.md` + linha da rodada) · `audits/README.md` (linha + saída bruta) ·
+`RESEARCH-INDEX.md` §6 (6 linhas) · `RESEARCH-BACKLOG.md` §5 (itens **21–25**) · esta entrada.
+
+---
+## 2026-11-28 (UTC) — consolidação das Rodadas 01–03 da issue #1 em 5 frentes: 15 objetos públicos sondados, 14 postos na fila, 0 dossiês escritos
+
+Pedido do proprietário: consolidar as descobertas públicas das três rodadas da `BloomRX/Lia-Research#1` em
+oportunidades concretas por frente — **Lia Forge · Lia Agent Hub · Lia Studio · Lia Desktop · qualidade
+transversal** — sem reiniciar catálogo, sem duplicar investigação e sem tocar nos produtos. Saída:
+`audits/TECH-TRANSFER-2026-11-28.md` (595 linhas, 6 seções + fila + riscos).
+
+- **Método.** `gh api repos/BloomRX/Lia-Research/issues/1` (body de 9.523 caracteres, `open`, 0 comentários) e
+  `fetch_page` em 2 chunks para ler a issue inteira; `grep -rliE` por **18 termos** sobre `--include="*.md"` em
+  todo o repositório, para apurar cobertura antes de escrever qualquer coisa; `gh api` (repo +
+  `releases/latest` + `tags` + `contents/LICENSE` + `languages` + `contributors`) em **15 objetos** nomeados pela
+  issue; leitura de `Cargo.toml` do RTK e do `LICENSE.MD` do Blockbench; confronto com as tabelas de lacuna e de
+  conferência dos 6 `projects/*/INDEX.md`, com `ecosystem/CROSS-PROJECT-CAPABILITIES.md`,
+  `ecosystem/SHARED-TECHNOLOGY-MAP.md` e as 12 DRs em `decisions/PENDING/`. **Nenhum** material privado,
+  `J:\CleanRoom` ou pacote proprietário foi pedido; **nenhum** ensaio da issue foi reexecutado.
+- **O que a contagem mostrou.** `Pixal3D`, `MeshFlow`, `SkinTokens`, `rtk`, `MoCapAnything`, `RGBMocap`,
+  `AStarGrid2D`, `Blockbench`, `GLTFExporter`, `gltf-transform` e `tiktoken`/`o200k` têm **0 arquivos** na base;
+  `PixelArtistry`, `UltraTex` e `Motion2MixamoRig` têm **1** (a lista do §3 do INDEX do Forge, sem dossiê);
+  `MagmaDev` (4) e `Stefan 3D` (2) aparecem só como **autoria de vídeo**; `alethe` tem cobertura real (**29**
+  arquivos, 59 linhas). Godot aparece em 15 arquivos como dependência, mas **0 linhas** no índice dos 61 objetos.
+  Consequência: a entrega é digest de consolidação, não 11 dossiês novos (`DR-0019` §4.6).
+- **Números públicos medidos nesta rodada** (todos `CONFIRMED` por `gh api`): `rtk-ai/rtk` ★88.065 · `develop` @
+  2026-11-28 · release `v1.2.1` @ 2026-11-19 · 1.748 issues · 215 contribuidores; `TencentARC/Pixal3D` ★2.700 ·
+  MIT · **0 releases, 0 tags** · 2 contribuidores; `facebookresearch/meshflow` ★533 · `NOASSERTION` (11.485 B);
+  `JannisX11/blockbench` ★6.261 · **GPL-3.0** (cabeçalho lido) · `v5.2.2`; `MaxLiu22/Motion2MixamoRig` ★2.090 ·
+  Apache-2.0 · `v0.1.8`; `toyxyz/toyxyz_RGBMocap` ★3.922 · `NOASSERTION` · releases **Unreal/Live Link**;
+  `AniMotionLab/MoCapAnythingV2` ★**2** · **sem `LICENSE`** (404); `Kc1t/alethe-orchestrate-skill` ★184 · MIT ·
+  0 releases; `godotengine/godot` ★120.983 · MIT; `openai/tiktoken` ★19.734 · MIT.
+- **Achado de licença que muda a decisão.** A API do GitHub marca `rtk-ai/rtk` como `Apache-2.0`, mas o
+  `Cargo.toml` diz que o binário distribuído **linka `rtk-engine` sob BUSL-1.1** com *Additional Use Grant* para
+  produção como parte daquele binário, e que `libsqlite3-sys`/`rusqlite 0.34` é **pinado à mão em dois lockfiles**.
+  Registrado como `PENDENTE` de leitura, com `v1.2.1` ↔ `0.49.0` **não reconciliado** (declarado não verificado).
+- **Transferência, por frente (o essencial).** Forge: o "contrato funcional de asset" **não precisa ser
+  inventado** — `LR-FORGE-025` §5/E9 já especifica `run-manifest.json` com `schemaVersion`/`producer`/
+  `input.sha256`/`artifacts[]` e o buraco documentado (`artifacts: []` aceito como `verified: true`, 3×) define a
+  checagem mínima; `configs/layer-map.json`, `scripts/inspect_layers.py`, `configs/motion-qa-contract.json`
+  (fixture negativa que **tem de falhar**) e `docs/quality-gates.md` já são gates no formato certo; o padrão de
+  revisão visual vem de `LR-FORGE-009`. Hub: `LR-AGENT-016`/`LR-STUDIO-010`/`LR-CMP-004` cobrem gate de Skill,
+  `LR-AGENT-017` cobra onde mora a licença (E-1, 47 skills), `LR-AGENT-018` cobra versionamento (E-9),
+  `LR-STUDIO-013` (`llms.txt` + 836 páginas geradas) cobra carregamento progressivo, e o manifesto é
+  `LR-AGENT-009`/`DR-0020` — nada de sistema novo; o que falta é **medição de custo** (0 arquivos com `tiktoken`).
+  Studio: as retificações de 2026-11-26 valem — o ZIP versionado é `docs/Mr-Mak-Skills-Free.zip` de **3.352.656 B**
+  ("9,9 MB" é o extraído) e são **0** `SKILL.md` na `main` (a autoria migrou para o Hub), com `LICENSE` MIT
+  (1.539 B) na raiz; o pouso concreto é a **evidência Windows aberta** (partes **7, 9 e 10 FAIL**,
+  `godot/unreal/unity_on_path: false`) — a mesma variável que o ensaio da issue deixou pendente. Desktop: a memória
+  **já tem contrato em código** (`lia/core/src/memory/{contracts,store,context}.ts` +
+  `lia/core/test/memory-store.test.ts`, 1.355/8.791/2.132/6.811 B na `main`), o gate de fronteira vem de
+  `LR-FORGE-022` (gate de IPC) e a expressão de avatar de `LR-UI-006` (24 emoções persistentes) +
+  `LR-FORGE-024`; visão/multimodal continua `NOT RUN` (`RESEARCH-ROADMAP.md` R-4). Qualidade: **3 colunas** no
+  `data/testing/test-log.tsv` (`front`, `requirement`, `verdict`) em vez de tracker novo, porque a lacuna real é
+  cobertura — **36** `object_id` testados contra **61** dossiês (25 sem linha).
+- **Propagação.** 5 itens novos na fila do `RESEARCH-BACKLOG.md` §5 (**16–20**); **6** lacunas novas no
+  `RESEARCH-INDEX.md` §6, incluindo duas divergências de ponteiro achadas ao escrever (o §5 do INDEX do Hub liga
+  **E-4** a `LR-AGENT-002`, que é `tradermonty/claude-trading-skills`, quando a proposta é `LR-AGENT-009`; e
+  `DR-0019` está duplicado como protocolo aceito e como decisão proposta no §4-bis); linha da rodada no `README.md`
+  e no índice de `audits/README.md`, que **não listava** `audits/RECONCILIACAO-OPERACIONAL-2026-11-26.md` —
+  corrigido aqui de passagem.
+- **Licenças lidas na origem (e 3 retificações ao rótulo da API).** O `NOASSERTION` do GitHub engana em três casos:
+  `toyxyz/toyxyz_RGBMocap` tem `LICENSE` **MIT** (1.753 B) e o obstáculo real é ser **Unreal/Live Link-first**
+  (`unreal-rgbmocap-connect-v0.5.0` @ 2026-11-20); `facebookresearch/meshflow` é a
+  **“FAIR Noncommercial Research License” v1** (26-05-2026) com a *FAIR Acceptable Use Policy* incorporada — **não
+  comercial confirmado**, não pendente; e `AniMotionLab/MoCapAnythingV2` não tem licença **em lugar nenhum** (raiz,
+  `contents/LICENSE`, campo `license` do `package.json`, README) — verificado por três vias, portanto não é pendência
+  a abrir: é objeto sem licença. Os dois repositórios do PixelArtistry têm **MIT parcial** (só os arquivos autorais;
+  "Third-party node packs and models used by the workflows are not included here and keep their own licenses").
+  A afirmação da issue sobre o **FLUX.2 Klein Base 9B** está **confirmada** no §`License` do `README.md`:
+  **FLUX Non-Commercial License v2.1** para o modelo (rodar = uso não comercial), **node pack do `MostAadTech`
+  GPL-3.0 desde a v2.0**, e as **texturas de saída** livres para uso comercial **exceto** treinar modelo concorrente —
+  nuance que separa "documentar o formato do pipeline" de "autorizar o uso do modelo". O repo oficial
+  `yiboz2001/UltraTex` declara só "This code is released under the MIT License", **nada sobre pesos**.
+- **Autolimite.** 7 arquivos foram lidos no inteiro (5 `LICENSE`, o `Cargo.toml` do RTK e o §`License` do README do
+  `PixelArtistry-UltraTex`), cobrindo 6 objetos, mais a ausência de licença conferida no `MoCapAnythingV2`; dos
+  outros 8 objetos sondados, só metadados da API. Nenhuma afirmação de qualidade interna sobre
+  eles. Nenhum `estado_pesquisa` foi alterado, e nenhum número das rodadas deixou de ser `REPORTED`
+  (ensaio executado na máquina do dono, em Linux). Gates da base após a rodada: `tools/build_catalog.py --check`
+  em dia (61 linhas) · `tools/validate.py` **0 erros** · `tools/test_validate.py` **78 testes `OK`** · contagem de
+  `.md` do `README.md` refeita (223 → **224**).
+
+---
+
+## 2026-11-28 (UTC) — varredura dos 61 upstreams: 2 repositórios que deixaram de responder, 2 arquivados, 1 ponteiro fora da história do branch, e 5 defeitos de medição na própria ferramenta
+
+Pedido do proprietário: "veja se teve atualizações nos repositórios originais dos itens do nosso catálogo e
+já atualize suas pesquisas". Rodada de **conferência de ponteiro**, não de releitura: `tools/check_upstream.py`
+foi estendido e rodou sobre os **61** objetos (a varredura anterior, de 2026-11-20, cobria 22). Saída bruta em
+`data/inventory/upstream-reaudit-2026-11-28.tsv` (61 linhas + cabeçalho, 14 colunas); digest em
+`audits/REAUDIT-2026-11-28.md`.
+
+- **Números da varredura:** 54 `existe=SIM` · **2 com 404** · 5 sem upstream único por desenho (org / serviço /
+  paisagem) · por SHA: **10 mudaram**, 8 inalterados, 36 sem SHA no cabeçalho · por janela
+  (`commits?since=<Última verificação do catálogo>`): **≥100 em 11**, ≥30 em 22, **0 em 24** · **14** objetos com
+  release publicada depois da nossa última verificação (a lista nominal está em `audits/REAUDIT-2026-11-28.md` §3.1) · **2 arquivados** (`daytonaio/daytona`,
+  `AppFlowy-IO/AppFlowy-Cloud`) · licença: a `spdx` da matriz comparada com a
+  `licenca_api` da varredura dá **0 divergências** nos 57 conferíveis — os 4 que a comparação bruta marca são os 4
+  que a matriz já descreve como não-SPDX único (`chatwoot`, `daytona`, `rescript-lang`, `unslop`).
+- **29 dossiês atualizados** no que a varredura permite atualizar (`goose` entrou com 22 commits, abaixo do corte de 30, porque havia release nova na janela — o critério está declarado no §1.1 do digest): a linha `Upstream conferido` passa a trazer
+  HEAD, contagem de commits, release mais nova e ★ de hoje; `Última verificação` vai a 2026-11-28; e cada um
+  recebe a seção `## Reavaliação de ponteiro — 2026-11-28` com a tabela "hoje × o que a base tinha". O catálogo é
+  refluido daqui (`divergencia_upstream` = **SIM** em **29** linhas (onde o ponteiro se moveu)) — gerado, não editado.
+- **Os 5 casos que viraram conteúdo, não só ponteiro:** `LR-SEC-008` — repositório **e conta** apagados (404
+  duplo), e o mesmo ZIP de 12.849.331 B continua publicado em **8 clonagens** `blender-ai-copilot-*` criadas no
+  mesmo dia (★494–518, 719 downloads somados, árvore = `LICENSE` + `README.md` + `docs/download-button.svg`, README
+  mandando baixar um arquivo com **outro nome**: `mcp-for-blender-pro.zip` × asset `blender-ai-mcp-addon.zip`) →
+  `REJECT` confirmado e generalizado; `LR-PROV-002` — arquivamento confirmado, **0 commits** desde 2026-11-25,
+  `daytonaio/docs` também arquivado, e o aviso do README fixa a licença na **tag `v0.190.0`** (copiar `LICENSE` do
+  branch padrão de um repo arquivado é outra coisa); `LR-FORGE-015` — backend self-host arquivado em 2026-09-11 com
+  a org ainda em 27 repositórios; `LR-PROV-001` — `routerhubSI/litellm` dava `existe=SIM` em 2026-11-20 e hoje dá
+  404 nos três caminhos (REST, o commit `187f936cb345` que registramos, e o `node_id` que a própria listagem da org
+  devolve), enquanto a listagem segue mostrando as duas entradas; `LR-FORGE-013` — `compare` responde `behind`: o
+  `main` está **18 commits atrás** do commit que analisamos, que continua alcançável por SHA mas fora da história do
+  branch, e a org tem uma branch só.
+- **FIX — quatro defeitos de medição na ferramenta, todos pegos antes de publicar:** (i) o resolvedor lia
+  `owner/repo@sha` no texto **inteiro** e devolvia `actions/checkout` como upstream de `threejs`, `dyad` e
+  `animama-avatar-converter`, com ★9.053 e `mudou=SIM` falsos — agora procura só nas linhas `Fontes` /
+  `Versão analisada`, com escada `Nome` → `Fonte oficial` → `EXTRA`; (ii) `https://github.com/orgs/<nome>` era lido
+  como `owner/repo`, o que faria `rescript-lang`, `routerhub` e `landscape-skill-noise` parecerem apagados — entrou
+  `NOT_A_REPO` e o estado **`sem-upstream-unico`**, distinto de `NAO`; (iii) **janela circular, erro meu**:
+  `commits?since` era lido do cabeçalho que a própria rodada reescreve, e na segunda execução `plannotator` caiu de
+  ≥100 para **10** commits — a ferramenta passou a ler a janela de `catalog/catalog.tsv`, com `setdefault` para o
+  cabeçalho não vencê-la; sem isso, 21 das 22 linhas de movimento estariam erradas para baixo; (iv) `commits?since`
+  conta por **data do commit**, não por push — por isso `openjarvis` dá 0 commits *e* `mudou=SIM` ao mesmo tempo, e
+  a coluna é piso, não contagem. Duas limitações ficam declaradas, não consertadas: `releases/latest` ignora
+  pré-releases (`artcraft v0.24.0-rc.2` e a linha `ha-mcp v9.4.0.dev*` só aparecem em `tags`) e ★ flutua com
+  limpeza de contas (`daytona` ★71.271 → ★71.254, −17, sem explicação acessível de fora).
+- **FIX — dois números mortos consertados no caminho:** (a) `RESEARCH-INDEX.md` §5 dizia "17 repositórios com SHA no
+  cabeçalho" para `data/external/pinned-targets.tsv`, que tem **14 linhas** (todas com SHA de 40 caracteres);
+  contado hoje, **31** relatórios trazem `SHA completo` de 40 no próprio cabeçalho — o 17 não se reconcilia com
+  nenhum dos dois, então sai como número não reproduzível, não como "corrigido para 14"; (b) `data/README.md` não
+  lista os TSV de varredura (lista só o inventário fundador), e foi deixado assim de propósito: os dois arquivos de
+  conferência estão em `audits/README.md` e no §5 do índice, que é onde a casa os consulta.
+- **O que não mudou, e por quê:** nenhum `Estado da pesquisa` alterado (o validador trata `STALE` como diagnóstico,
+  e no `LR-SEC-008` o desaparecimento **confirma** o `REJECT` em vez de tornar a pesquisa obsoleta); nenhuma licença
+  reclassificada; **nenhuma linha nova em `data/testing/test-log.tsv`** — varredura de ponteiro não é tentativa de
+  verificação no sentido do `governance/TESTING-PROTOCOL.md` §2, e o log fica em **56 linhas / 36 objetos**; nenhum
+  binário baixado ou hasheado (o host de assets `release-assets.githubusercontent.com` está fora da allowlist do
+  sandbox: `curl` volta com `302` e zero bytes), então "as oito clonagens distribuem o mesmo arquivo" fica como
+  **hipótese forte, não fato medido**.
+- **Gate:** `erros: 0 · avisos: 0 · notas: 7` · **78** testes do validador passando · catálogo em dia (61 objetos) ·
+  **223** `.md` (+1 nesta rodada) · 61 relatórios · test-log 56 linhas / 36 objetos (inalterado, com o motivo
+  declarado acima) · `README.md` §9 e `audits/README.md` com a linha da nova rodada.
+
+## 2026-11-28 (UTC) — three.js r187: a biblioteca que a base citava cinco vezes sem nunca ter medido, e o inventário de Skills/MCP que girava em volta dela
+
+Objeto novo: `mrdoob/three.js` → `LR-STUDIO-013` (`repositories/threejs/REPORT.md`), `Estado: TESTED`,
+`Resultado: PARTIAL`, `Recomendação: ADAPT`, licença **MIT** lida no arquivo (21 linhas, sem `NOTICE`).
+Vem do pedido do proprietário — "veja o que já temos, pesquise mais a fundo, procure skills, mcps e
+outros; isso pode ser muito usado pelos apps com IA". O grep inicial deu **cinco** dossiês que usam
+three.js (`LR-STUDIO-006`, `LR-STUDIO-012`, `LR-UI-006`, `LR-FORGE-020`, `LR-FORGE-025`) e **nenhum**
+sobre a biblioteca; a tabela de abertura do §1 fecha essa dívida item por item. Seis linhas entraram em
+`data/testing/test-log.tsv` (56 linhas, 36 objetos — contagem de 2026-11-28).
+
+- **ADD** `LR-STUDIO-013` — ★119.572 · 37.057 forks · 2.523 watchers · 402 issues · **48.717 commits** ·
+  **2.638 contribuidores** · criado 2010-03-23 · branch padrão `dev` · r187 (`7e89746a…`, 2026-10-30) com
+  **285 commits** de `dev` à frente na data da medição · 315 versões npm desde `0.54.0` (2012) com
+  hotfixes `0.185.1`/`0.186.1` · **zero dependências de execução** e `engines` ausente.
+- **O achado central, medido:** three.js publica `llms.txt` na raiz apontando para `docs/llms.txt`
+  (5.404 B / 159 linhas) e `docs/llms-full.txt` (378.970 B / 8.596 linhas), **gerados** por
+  `utils/llms/build.js` (648 linhas, Turndown) a partir do JSDoc/HTML, com um §"Instructions for Large
+  Language Models" cuja primeira regra é **negar a alucinação clássica** (o `<script src="…/r128/three.min.js">`)
+  e cuja versão é injetada do `package.json`.
+- **Executado (reprodutibilidade, não "os testes passam"):** `npm run build` → **6/6 arquivos de `build/`
+  byte-idênticos** aos versionados (6,85 s); `node utils/llms/build.js` → **3/3 `llms*.txt` idênticos e
+  836/836 páginas `docs/pages/*.html.md` idênticas** (`diff -rq` = 0 linhas, 3,22 s); `npm run lint-core`
+  limpo em 12,56 s; `npm run test-treeshake` e smoke em Node. O portão institucional que explica por que
+  isso é verdade: `.github/workflows/protected-folders.yml` **proíbe** PR de não-maintainer de tocar
+  `build/**` e `docs/**` por serem auto-gerados.
+- **Números de superfície e de piso:** 443 exports em `three`, 637 em `three/webgpu`, 819 em `three/tsl`
+  (medidos por `import`); `WebGPURenderer` é `undefined` no entry WebGL; hello-world de 21 linhas custa
+  **520.080 B min / 124.494 B gzip** contra 783.569 B do bundle completo; 621 exemplos registrados em
+  `examples/files.json` (a diferença para os 622 `.html` é `index.html`) com **webgpu 243 > webgl 221**;
+  17 `@deprecated since rNNN` (16 com substituto) e **nenhum texto de política** em `README`/`CONTRIBUTING`.
+- **Bloqueio medido, não presumido:** `npm run test-unit` falha em `ChromeLauncher.resolveExecutablePath`
+  (`test/unit/puppeteer.unit.js:85`) — sem Chromium no sandbox, **nenhum pixel foi verificado**, inclusive nos
+  621 exemplos. `api.npmjs.org` fora da allowlist ⇒ taxa de download é `NOT_RUN`, não `BLOCKED`.
+- **ADD (inventário §8 do dossiê) — a superfície de agente em volta do three.js, executada onde dava:**
+  `@modelcontextprotocol/server-threejs@2.0.4` (do `modelcontextprotocol/ext-apps`, `examples/threejs-server`)
+  handshakeado em stdio → **2 tools** (`show_threejs_scene` com `{code,height}` e `default` no schema;
+  `learn_threejs` devolvendo **2.849 caracteres** de doc com `r181` dentro), **1 resource** `ui://threejs/mcp-app.html`
+  de `mimeType: text/html;profile=mcp-app`, 0 prompts, e `three ^0.181.0` resolvendo **0.181.2** com a
+  biblioteca em r187; `img2threejs/img2threejs` v2.0.1 (★22.023, Apache-2.0) com `npm test` **20/20** e
+  **1.416 testes OK · 64 skipped · 71,13 s sem instalar dependência**; os **7 MCPs menores** de §8.2 e os
+  **2 apps** de §8.5, todos listados com ★/licença/data e **nenhum executado**; e as duas maiores listas de MCP do ecossistema com **0** ocorrências de "three".
+- **CONSOLIDATE — relações recíprocas escritas nos dois sentidos:** `projects/lia-studio/INDEX.md` (§1, §5, novo §8 →
+  §9 "Handoff — three.js como superfície de agente"), `projects/lia-forge/INDEX.md` (novo §8 com a borda de export,
+  a jaula de `^0.182.0` e o custo por token), `projects/lia-agent-hub/INDEX.md` (novo §8 com orçamento de Skill,
+  router-vs-contrato e MCP Apps), `cross-project/mcp/MCP-LANDSCAPE.md` (novo §6: `ui://` como resource de UI —
+  categoria que `DR-0011` não prevê), `cross-project/agents/SKILLS-MCP-LANDSCAPE.md` (atualização 2026-11-28 com os
+  três polos de Skill), e notas datadas em `mr-mak-workspace` (novo §15, conciliando **1.416 do upstream × 1.418 do
+  vendor**, com os 64 skipped batendo dos dois lados), `awesome-gamedev-agent-skills` (novo §14: são **3** Skills de
+  three.js, e a verificação é por `renderer.info`, não por pixel), `animama` (novo §15: pins `^0.x` são jaula de
+  minor; `three-vrm-materials-mtoon` já em 3.6.0) e `charakuru` (novo §15: MIT sem `NOTICE`, e o `files` do three.js
+  deixa licenças de terceiros fora do pacote npm).
+- **FIX — quatro ponteiros mortos consertados no caminho:** (i) `projects/lia-forge/INDEX.md` §7 dizia que a auditoria
+  do See-through estava "na fila em `RESEARCH-ROADMAP.md` P-16" — **não existe P-16** (o roadmap para em P-15) e
+  `grep -i see-through` no roadmap e no backlog dava 0; a fila agora existe, como item 8 de `RESEARCH-BACKLOG.md`;
+  (ii) o título `## 1. Tecnologia externa — auditoria (59 objetos)` estava defasado em dois (a tabela tinha 60 linhas
+  de objeto, agora 61); (iii) `LR-LIC-005` no índice dizia "59 objetos na tabela-mestra" contra 61 em
+  `data/inventory/license-matrix.tsv`; (iv) o `README.md` ainda dizia "44 linhas … 34 objetos" no `Status` enquanto o
+  §9 dizia 50/35 — ambos agora 56/36, contados por `uniq -c`. **Retificação de ponteiro:** a entrada de 2026-11-27
+  registra o handoff do `LR-FORGE-025` em `projects/lia-forge/INDEX.md` §8; ele está no **§7** — o §8 é o da rodada de
+  hoje, e o changelog é append-only, então a correção mora aqui.
+- **Contagem de estrelas re-medida:** See-through ★5.932 (coleta de 2026-11-27, registrada em `LR-FORGE-025`) →
+  **★5.934** no re-contagem de 2026-11-28 → **★5.938** na medição de hoje citada no índice do Forge. Três números,
+  três datas: mantidos por extenso em vez de "atualizados" para o mais recente, porque o `Proveniência` de cada
+  dossiê se refere ao dia em que olhou.
+- **Auditoria de rotina (`governance/RESEARCH-GOVERNANCE.md` §8) vencida e executada em fatia.** O gatilho
+  é "trimestre ou 50 pesquisas publicadas" — a base passou dos 50 (61 relatórios) nesta rodada, e a última
+  amostragem registrada era de 2026-11-27. Itens 1 e 2 do protocolo rodaram inteiros (`validate.py` `0 · 0 · 7`;
+  `build_catalog.py --check` ⇒ `catalog.tsv em dia (61 linhas)`; nenhuma `Próxima revisão` vencida). O item 3
+  (amostragem de 10%) foi feito em **7** relatórios escolhidos por passo fixo sobre a ordenação de caminho
+  (`ai-design-skills`, `bisqit`, `claude-code-game-studios`, `hairdeck`, `misterdownloadmanager`, `pipecat`,
+  `skillevaluator` = 11,5%): todo `Resultado de execução` amostrado bate com as linhas do `test-log.tsv`,
+  nenhum `TESTED` está sem linha de log, e as versões/commits citados nos dossiês são os mesmos do log.
+  Três descobertas, **nenhuma corrigida às cegas**: (i) a regra de ciclo está em dois lugares com números
+  diferentes — §7 da governança diz 60–90 dias para repositório ativo e 90 para segurança, o `RESEARCH-INDEX.md`
+  diz 180 dias — e os dossiês usam os dois (as `Próxima revisão 2026-12-09` de `hairdeck`/`pipecat` são Data+14,
+  deliberadas e justificadas na própria célula; `ai-design-skills` usa 90); (ii) **24 relatórios** carregam uma
+  segunda linha `| Próxima revisão | 90 dias. |` dentro do bloco de reauditoria — valor em duração, não em data, e
+  `daytona` tem três; é resíduo de template, listado no backlog em vez de editado em massa; (iii) a mesma versão é
+  escrita com dois comprimentos (`456d9e0` no dossiê × `456d9e0d` no log) — segunda vocabulário para um fato, a
+  classe de erro que a casa já trata como lacuna, não como erro de contagem.
+
+- **Gate:** `erros: 0 · avisos: 0 · notas: 7` · **78** testes do validador passando · catálogo em dia
+  (**61 objetos**) · `README.md` e `RESEARCH-INDEX.md` conferidos contra os arquivos (222 `.md`, 61 relatórios,
+  61 linhas de dados em `license-matrix.tsv` (62 com cabeçalho), 56 linhas de log em 36 objetos, 22 · 12 · 9 · 13 por resultado e 1 × 36 / 2 × 14 / 3 × 6 por nível).
+
+## 2026-11-27 (UTC) — `still2rig-psd`: a primeira suíte de um autor externo executada inteira aqui, e um fork silencioso que a licença cobre mas a proveniência não
+
+Objeto novo: `shinshin86/still2rig-psd` → `LR-FORGE-025` (`repositories/still2rig-psd/REPORT.md`),
+`Estado: TESTED`, `Resultado: PARTIAL`, `Recomendação: ADAPT`, licença **MIT** lida no arquivo. É o
+primeiro objeto desta base cuja **suíte de testes do próprio autor** foi executada de ponta a ponta, e
+o primeiro em que um pipeline real do produto rodou aqui (`prepare → import → finalize`) com material
+sintético. Seis linhas entraram em `data/testing/test-log.tsv` (50 linhas, 35 objetos — contagem de
+2026-11-27, reproduzível com o comando do rodapé do `README.md` §9).
+
+- **ADD** `LR-FORGE-025` — ★183 · 16 forks · 1.177 kB · **72 commits de um só autor** · **0 releases e 0
+  tags** · 13 PRs, todos mergeados por ele · criado 2026-08-29 · HEAD `b5c1bed…` de 2026-11-11, que é o
+  merge do PR #15 *"Build PSDs with Codex image generation instead of See-through"* · **sem `.github/`**,
+  ou seja, sem CI. 24.388 linhas de código (sem `node_modules`) em 159 arquivos: `src` 2.630 `.mjs`,
+  `scripts` 4.830 `.py`, `test` 4.422, `webui` 11.303, `colab` 251. CLI com 22 comandos, uma Skill de
+  462 linhas e um `AGENTS.md` de 99 linhas / 30 regras.
+- **Executado (nível 3, quatro linhas + uma de nível 2 + um bloqueio).** `node --test`: **179 de 180**
+  passando em 165,4 s com o `Pillow==12.1.1` do `requirements-local.txt`; sem ele, 103/77 com
+  `ModuleNotFoundError: No module named 'PIL'`. A falha restante é do **meu** sandbox (falta o Chromium
+  do Playwright, e `src/cli.mjs:787` prefere lançar `Error(stderr)` a imprimir JSON) — registrada como
+  tal, não como defeito do objeto. `self-test`: `ok:true` em 7 invariantes, dois deles de governança
+  (`pinnedRevision` exige 40 hex; `privateStateIgnored` lê o `.gitignore`). `doctor`: `ok:false` só por
+  `colabMcpGo` ausente, com o `go install …@v0.0.0-20260824110853-5c9e997958bf` literal nos `fixes`.
+- **Pipeline local executado:** PNG sintético 1280×1280 → `prepare` (grava `input.sha256`) → bundle com as
+  34 camadas do contrato gerado pelo `test/make_result_bundle.py` → `import` (`files: 33`, `verified: true`,
+  0,12 s) → `finalize` (16,77 s) → `output/lia-e2e4.psd` de **2.201.705 B** com `psdSha256` registrado,
+  contact sheet de 188.005 B e `qa-report.json`/`psd-build.json` em **0600**. A cadeia de cinco elos de
+  SHA-256 que o `docs/architecture.md` promete fecha no trecho que dá para fechar sem conta Google.
+- **Sondas de portão (é o que a Lia leva):** com arte sintética cheia, `registration.errorsPx.mouth = 30`
+  contra `mouthDistance: 8` ⇒ `expressionRegistration:false`; refazendo a boca como **contorno fino no lugar
+  exato**, o erro caiu para **0,707 px** e **só essa flag** virou `true` — as checagens são independentes e
+  nomeiam a causa. `expressionArtwork:false` nos dois jobs (boca fechada de 4.927 px contra limite de 549;
+  `fillRatio 0,7907` contra 0,65). `structuralPass:true` com `productionReady:false` nos dois, e o JSON já
+  traz `limitations` dentro dele. Limites de entrada: 186.298.199 B recusado pelo `maximumInputBytes`; PNG
+  sem assinatura `.png`, GIF e `.txt` recusados; **40×40 aceito — não há piso de dimensão**. ZIP hostil:
+  `../../evil.txt` e symlink para `/etc/passwd` recusados, nada escrito fora do job.
+- **Lacuna material encontrada executando:** bundle com `artifacts: []` passa no `import`
+  (`files: 0`, `verified: true`, reproduzido 3×) e só explode no `finalize` com
+  `could not locate a See-through layer directory`. A verificação prova os artefatos **listados**, não que os
+  obrigatórios **existem**. É o argumento concreto para a regra que falta no `LR-LIC-004`
+  (`ASSET-PROVENANCE-REGISTRY`): manifesto sem contagem mínima de artefatos por camada obrigatória.
+- **Licença × proveniência, medido byte a byte:** `webui/public/rigger.js` (744 linhas, 34.274 B,
+  `65fac0a4…`) é o runtime MIT do `852wa/Anime2.5DRig` **redistribuído e modificado** — 246 linhas em 31
+  hunks contra o upstream (`52edffba…`, 35.524 B), que perde a tabela `ALIAS_GROUPS` (28 grupos com apelidos
+  em japonês) e ganha `SLOTS(depth,group,phys)`. O `LICENSE.txt` do autor original está lá
+  (`webui/third-party/`), o `NOTICE.md` diz "derived", mas **nenhum registro do commit de origem nem do que
+  mudou**. MIT cobre o uso; não cobre a proveniência — entrada registrada na tabela-mestra de
+  `LR-LIC-005` e no `data/inventory/license-matrix.tsv` (60 registros).
+- **Relações estabelecidas na base** (por grep, não por suposição): `LR-FORGE-009` é o **mesmo autor** e o elo
+  anterior da cadeia — o digest dele cobria o limite *"só os parâmetros que o modelo já tem"*; este dossiê
+  cobre o que falta antes disso (criar as camadas), e os dois compartilham o `AGENTS.md` que **proíbe o agente
+  de forçar quando a estrutura não permite** —pointer recíproco acrescentado em
+  `LIVE2D-MOTION-AUTHORING-RESEARCH.md` §6/§7. Em `AI-INVOLVEMENT-DECLARATIONS.md` (`LR-AGENT-014`) entrou o
+  quarto ponto de dados que faltava: **55 dos 72 commits** com trailer `Co-Authored-By` de modelo
+  (54 × `Claude Opus 5.5`, 1 × `Claude Fable 5.1`), camada (a) completa, camada (c) espontânea, camada (b)
+  **sem CI** — a verificação mora dentro do produto e não bloqueia nada. Pistas de relação com `LR-VEC-001`
+  (mesmo problema, dois formatos de custo), `LR-CMP-004`/`LR-STUDIO-010` (a SKILL nunca passou pelos
+  validadores abertos da casa — item 7 da fila) e `LR-AGENT-009`/`LR-VOICE-003` (pins com motivo escrito).
+- **Handoffs escritos nos três projetos:** `projects/lia-forge/INDEX.md` §8 (contrato de bundle + ordem de
+  composição como portão + o caso "duas profundidades exigem arte separada"); `projects/lia-agent-hub/INDEX.md`
+  §7 (a forma da Skill de 462 linhas, o orçamento duro de 12 chamadas e o `approval_mode` **por projeto**);
+  `projects/lia-studio/INDEX.md` §8 (o preview local bem-comportado: 127.0.0.1, 16 KiB, `X-…-Action`, sem CORS,
+  locação de 1,5 s, nada em disco — checklist positivo contra o link de 24 h do `LR-VEC-001`).
+- **Divergência registrada, não copiada:** o `docs/security.md` deste repo manda *"not place the audit report
+  inside the repository being audited"*; esta base guarda as auditorias em `audits/`, dentro do repo, porque o
+  alvo é o próprio conteúdo da base. Registrado no dossiê §4 para a diferença ficar explícita.
+- **Gate:** `erros: 0 · avisos: 0 · notas: 7` · 78 testes do validador passando · catálogo em dia
+  (**60 objetos**) · `README.md` e `RESEARCH-INDEX.md` conferidos contra os arquivos (221 `.md`, 60 relatórios,
+  50 linhas de log em 35 objetos, 19 · 10 · 9 · 12 por resultado e 1 × 35 / 2 × 10 / 3 × 5 por nível).
+
 ## 2026-11-26 (UTC) — Auto-auditoria da rodada anterior: uma tentativa sem log, três contagens mortas e quatro claims que eu não podia fazer
 
 Passagem de verificação sobre o que a própria rodada do PerfectVector escreveu. Cinco achados, todos

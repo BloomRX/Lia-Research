@@ -16,8 +16,8 @@
 | Versão analisada | `main` no HEAD de 2026-11-25 · criado 2025-04-18 · primeira release `v0.1.0` em 2025-05-08 |
 | Proveniência do conteúdo | medido por nós: censo de árvore, clone com filtro de blob, leitura direta de `SKILL.md`, `analyzer.py`, `readers.py`, `installer.py`, `skill_review_waivers.py`, dos 4 schemas de contrato, do `evals.json` e do workflow de CI |
 | Data | 2026-11-25 |
-| Última verificação | 2026-11-25 · `gh api` + `git/trees/HEAD?recursive=1` (`truncated: false`) + `search/commits` |
-| Upstream conferido | **85.802 ★** · 601 issues abertas · 5.472 entradas / 4.820 blobs / **85,8 MB de árvore** · 2.715 `.py`, 160 `.vue`, 94 `.tsx` · **33 `SKILL.md`, 66 `AGENTS.md`** · 21 workflows · **535 commits nos últimos 30 dias** · MIT · homepage `deerflow.tech` |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `bytedance/deer-flow` · HEAD `712feb5ae840` · 75 commits desde 2026-11-25 · release `v2.2.0@2026-11-04` · ★85.883 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2026-12-09 |
 | Licença | **MIT** na raiz; a árvore tem **7 arquivos `LICENSE*`** (medido no censo de 5.472 entradas), 4 deles dentro de `examples/deerflow-extension-*`; o `LICENSE` raiz **declara o produto em inglês, não o código** — texto literal em `repositories/deer-flow/REPORT.md` §Licença abaixo |
 | Confiança | Alta no que foi lido e no que rodou; **zero** quanto a executar o harness (não instalável aqui, ver §6) |
@@ -229,3 +229,17 @@ do formato `B`.
 | 2 de 6 casos de eval reproduzíveis pela camada determinística | `OBSERVED` | comparação com `expected_readiness` do `evals.json` |
 | o gate deles × o gate da Anthropic (matriz de discordância 78/11/5 × 39/36/4) | `OBSERVED` | cruza em `comparisons/SKILL-GATE-COMPARISON.md` §4, feito neste sandbox |
 | comportamento do agente, sandbox real, qualidade de output | `NOT_RUN` | exigiria o runtime + modelos com custo; nada aqui afirma isso |
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-25`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `712feb5ae840` | sem SHA registrado |
+| Commits desde a nossa verificação | 75 commits | última verificação em 2026-11-25 |
+| Release mais nova | `v2.2.0@2026-11-04` | analisado: main no HEAD de 2026-11-25 · criado 2025-04-18 · primeira release v0.1.0 em 2025-05-08 |
+| Estrelas | 85.883 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — sugestão ao dono: importar o formato (contrato JSON Schema + waiver datado + escada de asserção); o produto em si fica como observação, não como adoção` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

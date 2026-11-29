@@ -27,8 +27,7 @@
 | 07 | `briiirussell/cybersecurity-skills` | Skills de segurança para agentes de código (JS, 2 MB) | MIT | 526 | B | triado — sobrepõe `LR-SEC-007`; comparar |
 | 08 | `chenxiachan/textfold` | "dobra" papers/páginas/arquivos em 5 níveis de detalhe, com zoom semântico (Python) | Apache-2.0 | 1.286 | B | triado — ideia útil para leitura longa |
 | 09 | `erkamyaman/rust-anything` | migra app para Rust peça por peça, conferindo comportamento gravado a cada passo (Rust) | MIT | 5.540 | B | triado — técnica de verificação diferencial |
-| 10 | `Bodila51/gtavi-claudecode` | plugin que transforma lives de GTA 6 em cortes verticais para redes (Python) | MIT | 1.001 | C | triado — domínio fora do escopo; pipeline de corte é a única parte reaproveitável |
-| 11 | `net-merge/net-merge` | agrega várias conexões de internet ao mesmo tempo (Go, WAN/TUN) | MIT | 3.431 | C | triado — não há requisito de rede nos apps |
+| 10 | `Bodila51/gtavi-claudecode` | plugin que transforma lives de GTA 6 em cortes verticais para redes (Python) | MIT | 1.001 | C | triado — domínio fora do escopo; pipeline de corte é a única parte reaproveitável || 11 | `net-merge/net-merge` | agrega várias conexões de internet ao mesmo tempo (Go, WAN/TUN) | MIT | 3.431 | C | triado — não há requisito de rede nos apps |
 
 ## 2. Os 9 sites e serviços
 
@@ -79,92 +78,73 @@ existe relatório e não existe ID — dizer "avaliado" aqui seria mentira.
 | 4 | `canirunai` como pré-filtro do catálogo de 44 modelos | dá utilidade imediata sem prometer medição |
 | 5 | `langfuse` × `sentry` para a lacuna `R-2` | observabilidade nunca pesquisada |
 | 6 | Vectorização: **Inkscape 1.4.4 + Potrace 1.16 no mesmo harness** dos 4 casos sintéticos do VTracer | é o único passo que dá à Lia um número próprio sem depender do contrato de um terceiro — `LR-VEC-001` §8 e a trilha D-2 do roadmap |
+| 7 | Passar os **dois validadores de Skill abertos** (`LR-AGENT-016` `skillcheck` e `LR-AGENT-017` `skill-auditor`) sobre a `.agents/skills/still2rig-psd/SKILL.md` de 462 linhas | é a única Skill de terceiro desta base que **contém números de tolerância e um teto de 12 chamadas**; `LR-CMP-004` mediu os gates em 173 pacotes e nunca viu um caso assim (`LR-FORGE-025` §13)
+| 8 | Auditar **`shitagaki-lab/see-through`** (★5.938 em 2026-11-28, Apache-2.0, **0 releases**, pin `7f139bb2…` de 2026-08-05 com ~49 commits atrás do HEAD) | é o motor de decomposição real por trás do `LR-FORGE-025`, e o próprio dossiê o aponta como "o objeto a auditar, não este orquestrador". A base afirmava desde 2026-11-27 que ele estava "na fila em `RESEARCH-ROADMAP.md` P-16": **não havia P-16 nem este item** — a fila é aqui, aberta em 2026-11-28 (`projects/lia-forge/INDEX.md` §7 retificado) |
+| 9 | Executar **`DmitriyGolub/threejs-devtools-mcp`** (★136, MIT, npm `0.5.0` de 2026-10-14) e ler **`LICENSE` de `modelcontextprotocol/ext-apps`** (a API detecta `NOASSERTION`) | o inventário de `LR-STUDIO-013` §8.2 tem 7 MCPs de three.js e **nenhum foi aberto por dentro**; o que importa num servidor que "inspeciona e **edita** cena, material e shader em tempo real" é o canal de escrita no runtime do app — exatamente a classe de risco que `LR-SEC-008` trata por metadado e nenhuma medição nossa cobre. O `LICENSE` do repo do MCP Apps é pré-requisito de qualquer uso do exemplo oficial |
+| 10 | Rodar os dois validadores abertos (`LR-AGENT-016` `skillcheck`, `LR-AGENT-017` `skill-auditor`) sobre **`SKILL.md` do `img2threejs` v2.0.1** (466 linhas / 4.234 palavras) | é o primeiro caso conhecido em que o autor **já orçou a própria Skill** (`scripts/ci/skill-budget.json`: teto 4.300 palavras, baseline 4.102): a saída do validador pode ser confrontada com o portão do autor, e não só com o nosso gosto — o complemento direto do item 7 |
+| 11 | Unificar o **ciclo de revisão** declarado: `governance/RESEARCH-GOVERNANCE.md` §7 diz 60–90 dias para
+  repositório ativo e 90 para segurança; `RESEARCH-INDEX.md` diz 180 dias. Os dossiês usam os dois, e 24 deles
+  carregam uma segunda linha `| Próxima revisão | 90 dias. |` em duração (não data) dentro do bloco de
+  reauditoria — `daytona` tem três. Escolher um texto só e fazer os cabeçalhos baterem |
+  Achados (i) e (ii) da amostragem de 11,5% registrada na rodada de 2026-11-28 |
+
+| 12 | **Reler o conteúdo novo dos 11 objetos no teto da varredura** (`plannotator`, `artcraft`, `ai-memory`,
+  `cap`, `ha-mcp`, `misterdownloadmanager`, `openidea`, `ragflow`, `sculptforge`, `vercel-ui`,
+  `claude-trading-skills`), começando pelos quatro que têm `ADAPT` **e** release nova: `ha-mcp` (≥100 commits,
+  `v9.3.0` @2026-11-25), `ai-memory` (`v3.6.4` @2026-11-27), `plannotator` (`v0.29.6` @2026-11-27),
+  `sculptforge` (seis releases em 8 dias) | varredura de 2026-11-28: a conferência foi de ponteiro, não de conteúdo |
+| 13 | Registrar a clonagem `blender-ai-copilot-*` como **padrão**, não como objeto: 8 repositórios com o mesmo
+  asset de 12.849.331 B e ★494–518, criados no mesmo dia — e re-medir se seguem no ar | `LR-SEC-008` §final;
+  o hash continua NÃO VERIFICADO (host de assets fora da allowlist do sandbox) |
+| 14 | Decidir o que fazer de um objeto cujo upstream **some**: `LR-SEC-008` e `LR-PROV-001` agora têm
+  `existe=NAO` na saída bruta, e a evidência de licença do primeiro passou a ser o registro do dossiê, não o
+  arquivo | pergunta de política para `governance/LICENSE-AND-PROVENANCE-POLICY.md` §7 |
+| 15 | `LR-FORGE-013` (`anymachine`): o commit analisado está fora da história do `main` — re-escolher o
+  ponteiro (tag? branch? o HEAD de hoje?) antes de qualquer nova leitura | `compare` = `behind`, 18 atrás |
+| 16 | Abrir dossiê de **`rtk-ai/rtk`** lendo `engine/LICENSE`, `DISCLAIMER.md`, `INSTALL.md` e `CHANGELOG.md` — e
+  reconciliar a release `v1.2.1` com `[package] version = "0.49.0"` na `develop` — **antes** de qualquer ensaio de
+  uso na bancada | é a referência pública com maior impacto direto no Hub (★88.065, `v1.2.1` @ 2026-11-19) e a única
+  com **dual-license** (CLI Apache-2.0 + núcleo `rtk-engine` BUSL-1.1 linkado no binário); números da issue:
+  100.872→18.216 e 70.212→26.520 tokens, 72→48 chamadas, fixture 35.630→357 bytes com alerta/erro/exit code
+  preservados — nada disso foi reexecutado aqui (`audits/TECH-TRANSFER-2026-11-28.md` §B.3, item 16 da fila §7) |
+| 17 | Triagem em bloco do eixo 3D que a issue executou: **`TencentARC/Pixal3D`** (MIT, `master` @ 2026-09-01,
+  ★2.700, **0 releases e 0 tags** → pin só por commit), **`pixelartistry/PixelArtistry-Pixal3D-Multiview`** (MIT,
+  ★34), **`facebookresearch/meshflow`** (`NOASSERTION`, `LICENSE` de 11.485 B, ★533) e
+  **`Aero-Ex/ComfyUI-SkinTokens`** (MIT, ★89) — uma linha de inventário cada, dossiê só para o que passar |
+  geração/retopo são o pedido explícito da Rodada 02/03 e 0 arquivo da base os menciona hoje |
+| 18 | Decidir **o que a casa pode registrar** sobre o UltraTex depois de lida a licença: o `README.md` de
+  **`pixelartistry/PixelArtistry-UltraTex`** confirma a afirmação da issue — `FLUX.2 Klein base 9B` (e os GGUF) sob a
+  **FLUX Non-Commercial License v2.1** da Black Forest Labs, `LICENSE` **MIT só para os arquivos autorais**, node pack
+  do `MostAadTech` **GPL-3.0 desde a v2.0**, e **saídas** de textura liberadas para uso comercial **exceto** treinar
+  modelo concorrente | a pergunta de licença está **respondida nesta rodada** (§A.8); o que sobra é de política de
+  registro: pode-se documentar o *formato* do pipeline sem autorizar o *uso do modelo* — e o mesmo `LICENSE` de
+  `pixelartistry/PixelArtistry-Split-Character` foi lido (MIT parcial) |
+| 19 | Decidir o encaixe dos três que a base não tem e a engine exige: **`godotengine/godot`** (MIT, `master` @
+  2026-11-26 — 0 linhas de Godot nos 61 objetos do índice), **`JannisX11/blockbench`** (**GPL-3.0**, `v5.2.2` @
+  2026-10-08 → usar o precedente de parecer do `DR-0013`, e como app externo) e **`openai/tiktoken`** (MIT) como
+  régua de medição; e fechar o descarte de **`AniMotionLab/MoCapAnythingV2`** (★2, sem `LICENSE`, 2 contribuidores)
+  | são APIs/réguas/contratos de requisito, não adoções — `DR-0019` §4.6 pede linha de inventário, não dossiê |
+| 20 | Medir **custo de token por skill** na carga real da casa (saída de `tools/build_catalog.py --check`,
+  `tools/validate.py` e `tools/test_validate.py`) com `tiktoken` `o200k_base`, e escrever o protótipo de
+  **manifesto com lote + checkpoint + retomada** do `LR-AGENT-009` dentro desta base, sem tocar no Hub | fecha a
+  lacuna declarada `NOT RUN` de custo (§E-M3) e dá número ao gap **E-4** antes de qualquer decisão de produto |
+
+| 21 | **Tirar os 383 MB de material de terceiros da branch de produto**: `BloomRX/3d-create@9e4bc91f71` tem `assets/` com **169 arquivos / 290.588.957 B** e `plugins/*.zip` com **13 / 109.905.523 B** (maior blob 87.779.394 B), contra o `plugins/README.md` do próprio repositório ("uso pessoal/estudo; não redistribuir"), e `grep -c CREDITS` na árvore = **0**. Ação proposta ao dono: `git rm --cached` na branch (histórico intacto), `CREDITS.md` por arquivo e a decisão LFS-fora-do-git | **P0** da matriz (`R-1`/`R-2`): é repositório público, e nada que esteja ali pode ser recomendado para reuso enquanto estiver |
+| 22 | Publicar **`LICENSE` própria** nos **12** repositórios que não têm — a API devolve `license: null` em 13 e `NOASSERTION` em 1; lido direto, só `Lia-Studio/LICENSE` (MIT, 1.539 B) e este repositório (`LICENSE.md`, 1.087 B) existem, e os outros **10 testados** dão 404 — e escrever a regra em `governance/LICENSE-AND-PROVENANCE-POLICY.md` | sem licença própria, "reutilizar o que é nosso" vira "assumir risco sobre o que é nosso"; é pré-requisito de qualquer `F-A*` virar código (`audits/INTERNAL-RECOVERY-2026-11-28.md` §6 item 7) |
+| 23 | Fechar as **5 decisões de branch** abertas com uma pergunta única ao dono — *mesclar na `main`, reabrir ou arquivar?* — `Lia-Studio@feat/forge-v1-json-workspace-20261126` (22 commits / 18 arquivos), `Lia-AgentHub@feat/file-provenance-pilot-20261126` (3 / 3), `Lia-Project@codex/forge-humanoid-stage` (4 / 15), `Lia-Project@codex/desktop-home-v2-r04` (2 / 29), `LiaVoiceStudio@arena/e6163ffc-liavoicestudio` (40 / 300) | é a rodada 34 proposta no fim do digest: enquanto a resposta não existir, cada rodada descobre por acaso o que já foi feito — e o merge do Hub é o que fecha o gap **E-7** sem escrever nada novo |
+| 24 | Nomear a **cópia canônica do DevKit** e obrigar o `devkit.json` na raiz de cada produto: o script `project_cli.py` da pasta tools existe em **5 tamanhos** (69.003 `3d-create` · 67.982 `Lia-Project` · 64.159 `3d-sprite` · 63.959 `Lia-Go` · 63.586 `Lia-Studio`) com 4 autores e 3 datas, `DevKit.bat` é **idêntico** (blob `70111a72…`) em 4 dos 5 e diferente (5.604 B) no `Lia-Project`; só o `Lia-Studio` não tem o `devkit.json` na raiz (tem o exemplo na pasta tools) | sem canônico nomeado, o item **1** desta fila continua reproduzindo cinco coisas diferentes (`E-E5`) |
+| 25 | Adotar o contrato de esqueleto que a casa já escreveu — `3d-create/agent/bloom_agent/rig_profiles.py` (234 linhas / 10.248 B): **56** ossos em `CANONICAL_BONES`, **50** com par `.L/.R`, **30** de dedo (`thumb/index/middle/ring/pinky.1–3`), 4 perfis (`metahuman`/`vrm2`/`mixamo`/`custom`), importável sem `bpy` — e registrar nos índices que a casa **tem** esqueleto canônico nomeado (56 ossos) — hoje nenhum índice da base nomeia um, e o único dossiê de rig da base (`LR-FORGE-024`, `raymond-van/animama-avatar-converter`) aponta para terceiro | é a linha mais barata da matriz (`F-A3`, `reutilização` pura): evita reimplementar dentro de produto um vocabulário que já está escrito, testável e versionado (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4.1, linha `F-A3`) |
+| 26 | Fechar as **4 decisões de branch** que sobraram (a quinta se fechou sozinha): `Lia-AgentHub` PR #1 e PR #2 `open` (`a4bbb4749c` / `67408b8bc6`), `Lia-Project@codex/forge-humanoid-stage` (`e42ac87a74`, ahead 6 / 16 arquivos), `Lia-Project@codex/desktop-home-v2-r04` (parado em `77ff5885d5`), `LiaVoiceStudio@arena/e6163ffc-liavoicestudio` (head `464d2455f5`) — pergunta única ao dono: **mesclar, reabrir ou arquivar** | é o que transforma a matriz em fila: 32 das 47 linhas seguem sem decisão (31 `AGUARDANDO` + 1 `AGUARDANDO DONO`) exatamente por isso (`audits/RECOVERY-FOLLOWUP-2026-11-29.md` §1 e §3) |
+| 27 | Escrever o **protocolo dos 4 casos de aviso perdido** do `RTK` (a issue relata que ele «preservou códigos de saída e falhas, mas perdeu um aviso novo nos quatro casos») como fixture da frente de qualidade, copiando o formato das 5 fixtures `forge-v1-official` que acabaram de entrar na `main` do Studio | é o único modo de responder ao aceite da Rodada 04 sem Windows e sem API paga — e testa exatamente o que o gate de proveniência do Hub existe para pegar |
+| 28 | Converter os **6 defeitos da fixture multiview** (Rodada 04) em linhas de portão dentro do `quality_gates.yaml` do `ChibiCreate` (2.366 B; hoje declara `INPUT_VALID` ≥512/≤67.108.864 px e `max_semitransparent_ratio: 0.15`) | a casa tem o portão e o nó de projeção (`F-A10`: 9 arquivos / 67.106 B, MIT, 3 testes de CPU); falta o conjunto de defeitos, que é dado, não código |
+| 29 | Abrir **uma** linha em `governance/LICENSE-AND-PROVENANCE-POLICY.md`: licença de artefato de terceiro registrada **no arquivo ao lado** (`<asset>.LICENSE`), citando e datando o precedente do Desktop (`robo-pendulo.LICENSE`, 1.172 B) | é o caminho mais barato para o `R-1`/`R-2` e casa com o `F-A12` (índice «gerado por script, não edite à mão») — 12 dos 14 repositórios próprios seguem sem `LICENSE` |
+| 30 | Reexecutar a **régua de 5 estados** só para as **18** linhas P0/P1 (P0 2 + P1 16) contra as árvores dos 4 produtos e os `compare` das branches, atualizando `data/inventory/internal-recovery-tracking-2026-11-29.tsv` | acompanhamento é estrutural: 3 ponteiros se mexeram em um dia e a base não teria visto nada sem a conferência (`audits/RECOVERY-FOLLOWUP-2026-11-29.md` §8.4) |
+### Achado novo em 2026-11-27 — o que um manifesto de bundle não garante
+
+`LR-FORGE-025` §5 e §12 (R4): o `import` aceita um `run-manifest.json` com `artifacts: []` e responde `verified: true`; o erro só aparece um passo depois, no `finalize`. A verificação de hash prova os artefatos listados, **não a existência dos artefatos obrigatórios**. Isso é exatamente o buraco que o registro de proveniência proposto (`LR-LIC-004`, `DR-0021`) precisa fechar para a Lia: entrada de manifesto sem "todo `required: true` do contrato tem arquivo com hash conferido" não é manifesto verificado. Não é decisão desta base — é um item a discutir quando o Forge mexer no formato de troca.
+
+### Achado novo em 2026-11-28 — a documentação de agente não chega pelo `npm install`
+
+`LR-STUDIO-013` §4 e §7: o `package.json` do three.js declara em `exports` o subpath `./examples/fonts/*`, mas o campo `files` é `[build, examples/jsm, LICENSE, package.json, README.md, src]` — no tarball publicado (`three-0.187.0.tgz`, 1.277 entradas) **não há `examples/fonts/` nem `docs/`**, logo as 836 páginas de API em Markdown (`docs/pages/*.html.md`) e os dois `llms*.txt` só existem no repositório e no site. Consequência prática: quem monta um agente contra o pacote npm **não** recebe o corpus de docs por tabela, e a "fonte de verdade para o modelo" precisa ser uma decisão explícita (baixar docs no build, apontar para a URL, ou gerar do JSDoc como o three.js faz). Vale para a Lia antes de qualquer Skill que cite API de terceiro com número dentro.
 
 ## 6. Limites desta triagem
-
-**Cercas da rodada de 2026-11-26**, para esta fila não virar promessa de outra coisa: não reabrimos a
-auditoria de fornecedores já estudados (`ai-memory` entrou como evidência existente, com o dossiê
-intacto); não alteramos produto algum (a Research recomenda); **não esperamos** pelo PC com Radeon RX 580
-para concluir o que as evidências disponíveis sustentam — as três validações ligadas a ele continuam
-`NOT RUN`, com os 90 s de conferência quando o equipamento chegar; o **Model Lab permanece pausado**;
-e **Obsidian é ferramenta do usuário, não dependência da Lia** — a ligação é à pasta e ao formato. **PerfectVector (2026-11-26) entrou como triagem dirigida do dono, não como fila desta**:
-  nenhum pedido autenticado foi feito ao serviço (sem conta, sem chave, sem crédito), e a comparação de
-  fidelidade não é «deixamos de medir» — está **bloqueada pelo §10 do Terms do fornecedor**, que proíbe usar
-  entrada, saída, preview ou metadado em avaliação, benchmark ou construção de dataset.
-- Os 6 candidatos da §3 têm **licença informada pela API**, não lida no arquivo (`langfuse`
-  e `litellm` aparecem como `NOASSERTION` justamente por isso).
-- Nada desta fila foi executado; `Resultado de execução` de todos os itens é `NOT_RUN`.
-- Triagem é ordem de fila, não conclusão técnica: item `C` aqui pode voltar se o contexto
-  do ecossistema mudar.
-
-- **Não executei** nenhum dos 11 repositórios; estrelas e tamanho vêm da API.
-- **Não li** README completo de 8 dos 11 repositórios — só metadados e descrição.
-- **Não verifiquei** a licença do motor open source do Graphify — continua pendência.
-- **Verifiquei em 2026-11-26** a licença do Obsidian, que estava pendente: `obsidian.md/license`
-  (página de 2025-02-20) diz que o app é "free for all purposes, including personal, commercial,
-  and non-profit use", sem conta, com dados locais e conteúdo do autor do usuário; o binário segue
-  proprietário. Registrado em `LR-CMP-006` §6.
-- `lousa-ia.vercel.app` não foi inspecionado a fundo.
-- A lista `github.com/topics/ai-qa` é uma **fonte**, e o que dela saiu está no §3 por
-  metadados, não por leitura.
-
-## 7. Decisões da fila — 2026-11-20
-
-Resultado da rodada de triagem pós-reauditoria. Cada item recebe **uma** decisão, com motivo.
-Prioridade aqui é ordem de execução, não valor intrínseco.
-
-### 7.1. Os 17 triados
-
-| # | Item | Decisão | Motivo | Ordem |
-|---:|---|---|---|---|
-| 01 | `bitbonsai/mcpvault` (MCP de vault Obsidian) | **investigado em 2026-11-26** (`LR-MCP-005`, ensaio executado; decisão de uso em `LR-CMP-006`) | fecha duas lacunas de uma vez: memória/notes de agente e servidor MCP com dado pessoal. Superfície de leitura de arquivo sensível é o que `LR-MCP-002` não cobre | 3 |
-| 02 | `docs.astral.sh/uv` | **investigar (curto)** | tooling de Python de todos os scripts desta base e dos 5 projetos; já aparece como duplicata em 3 lugares, então a investigação é de consolidação | 4 |
-| 03 | `pypi`/`mcp` servers restantes | **aguardar evidência** | lista de servidores sem caso de uso concreto pedido por projeto; sem demanda, seria catálogo por catálogo | — |
-| 04 | `sentry.io` | **comparar** com `langfuse` | mesma pergunta (observabilidade de erro × observabilidade de LLM); comparar antes de investigar separado | 5 |
-| 05 | `obsidian.md` | **permanece como referência do usuário**, não como dependência da Lia | objeto de produtividade do proprietário; licença conferida na fonte em 2026-11-26 (ver §limites) — a Lia se liga à pasta e ao formato, nunca ao binário | — |
-| 06 | `lousa-ia.vercel.app` | **rejeitar** | app de terceiro sem código público, sem licença verificável, sem função que a Lia não tenha | — |
-| 07 | `graphify.com` | **investigar (segurança primeiro)** | SaaS com MCP que recebe código do repositório; a pergunta não é utilidade, é o que sai da máquina. Trilha: §8 | 6 |
-| 08 | `canirunai.kc1t.com` | **rejeitar como fonte de validação** | estima, não mede. Útil como pré-filtro; usado como prova viraria exatamente o erro que `LR-MODEL-004` denuncia | — |
-| 09 | `akitaonrails/ai-memory` | **feito** | `LR-AGENT-011` publicado | — |
-| 10 | `cloudflare/security-audit-skill` | **feito** | `LR-SEC-007` publicado | — |
-| 11 | `tashfeenahmed/freellmapi` | **feito** | `LR-MODEL-006` publicado | — |
-| 12 | `promptfoo/promptfoo` | **investigar — prioridade 1** | é a resposta mais direta à lacuna mais antiga da base: "0 Skills medidas". Testa prompt, agente e RAG; permite medir Skill com entrada sintética (Nível 1) | **1** |
-| 13 | `confident-ai/deepeval` | **comparar** com `promptfoo` | mesma família (avaliação de LLM); investigar os dois em paralelo e comparar, não em sequência | 2 |
-| 14 | `langfuse/langfuse` | **investigar (self-host)** | preenche `R-2` (observabilidade). Licença `NOASSERTION` na API: ler o arquivo antes de qualquer conclusão | 7 |
-| 15 | `BerriAI/litellm` | **investigar como upstream** | `DR-0005` rejeitou o **fork**; avaliar o original é pergunta diferente e continua aberta | 8 |
-| 16 | `modelcontextprotocol/servers` | **permanecer como referência** | coleção de servidores de exemplo; útil como lista, não como objeto único de relatório | — |
-| 17 | `astral-sh/uv` | **não duplicar** | é o item 02 desta lista. Uma entrada só, com nota de deduplicação | — |
-
-### 7.2. Os 6 candidatos adicionais da triagem original
-
-| Item | Decisão | Motivo |
-|---|---|---|
-| `promptfoo` | **investigar (1)** | ver 7.1 #12 — resolve lacuna de teste, não só catálogo |
-| `deepeval` | **comparar (2)** | par natural de `promptfoo`; comparar evita dois relatórios que dizem o mesmo |
-| `langfuse` | **investigar (7)** | observabilidade; licença a confirmar no arquivo |
-| `litellm` | **investigar como upstream (8)** | origem do gateway rejeitado no fork |
-| `modelcontextprotocol/servers` | **referência** | coleção, não objeto |
-| `astral-sh/uv` | **deduplicado** | já é o item 02; não vira linha própria |
-
-Nenhum item recebeu prioridade "C" como desculpa: os três que saem da fila (`lousa-ia`,
-`canirunai` como fonte, `sentry` isolado) saem por motivo escrito — licença ausente, método
-que não mede, e pergunta já coberta por comparação.
-
-### 7.3. Por que esta ordem
-
-1. **`promptfoo`, 2. `deepeval`** — a base tem 25 relatórios e 20 linhas de teste, das quais
-   apenas 5 são execução real. A lacuna não é "saber mais tecnologias", é **provar** o que
-   já está catalogado. Ferramenta de avaliação ataca isso.
-2. **`mcpvault`, 4. `uv`** — MCP é a superfície que mais cresce no ecossistema; `uv` é
-   infraestrutura de todo script Python desta base.
-3. **`sentry` × `langfuse`, 7. `graphify`** — observabilidade e o caso "SaaS que lê o
-   repositório", que é o risco mais concreto de vazamento em 2026.
-4. **`litellm` (upstream)** — só depois de saber se observabilidade e avaliação mudam a
-   conclusão de `DR-0005`.
-
-### 7.4. Regra que vale para esta fila
-
-Item entra em investigação quando tem **pergunta respondível**, não quando é interessante.
-A pergunta vai escrita no cabeçalho do relatório; se não couber em uma frase, o item volta
-para a fila.
-

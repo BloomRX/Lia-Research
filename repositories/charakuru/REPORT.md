@@ -289,3 +289,20 @@ o uso se enquadra e quando isso é reavaliado".
 | 113 links internos, 0 quebrados | `OBSERVED` | script próprio de checagem de link relativo nos 24 `.md` |
 | PRs não aceitos; sem CI | `OBSERVED` | `CONTRIBUTING.md` lido; `.github/` contém só `ISSUE_TEMPLATE/` |
 | Comportamento do app, qualidade das Skills, custo Tripo | `NOT_RUN` | dá para medir (abrir o ZIP, rodar o app) — não é bloqueio de ferramenta, é escolha de escopo: exige conta e instalação; vira `DR` pendente se o dono quiser |
+
+## 15. 2026-11-28 — o caso de three.js, do lado de fora
+
+`LR-STUDIO-013` mediu o que o `three.js` exige de quem redistribui. Para as cinco notas de
+terceiros deste dossiê (§8/§14) o resultado é de confirmação, não de correção: **MIT não impõe
+`NOTICE`** — o `LICENSE` do three.js tem 21 linhas, `Copyright © 2010-2026 three.js authors`, e não
+há `NOTICE` na raiz do repositório. Então o `public/vendor/THREE-LICENSE.txt` que o Charakuru
+preserva é prática acima da obrigação, e é o que a base elogia em `governance/LICENSE-AND-PROVENANCE-POLICY.md`.
+
+O contraste que vale registrar é o do **conteúdo vizinho**: three.js tem licenças de terceiros
+espalhadas na árvore (`examples/fonts/LICENSE`, `examples/fonts/droid/NOTICE`,
+`docs/scripts/prettify/Apache-License-2.0.txt`, licença por modelo em `examples/models/**`) e o
+pacote npm publicado carrega **só** `LICENSE` + `examples/jsm/misc/SculptGL.LICENSE.txt` (1.277
+entradas, medido no tarball) — porque o campo `files` é `[build, examples/jsm, LICENSE,
+package.json, README.md, src]`. Ou seja: copiar *da biblioteca instalada* é um espaço de licença
+menor que copiar *do repositório*. É a mesma distinção que o título deste dossiê faz —
+"o repositório é só documentação: o kit está num ZIP".

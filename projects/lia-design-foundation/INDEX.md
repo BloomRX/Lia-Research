@@ -66,3 +66,28 @@ a porta programática aceita 3 formatos e devolve 1 tipo de arquivo).
 | Retenção do editor on-line e da conta (≈3 meses / ≈30 dias) | **REPORTED** — está em `/product-facts.md` e `/docs/mcp.md`, não conferido na Privacy Policy do site (documento seguinte na fila) |
 | Licença dos 23 `.svg` do workspace de identidade | **ABSENTE** no repositório (404 na API de licença); é pergunta de governança do produto, não desta base |
 | Medição da alternativa aberta em escala real (VTracer + Inkscape 1.4.4 + Potrace 1.16 sobre os ativos da Lia, tudo local) | **PARCIAL** — 4 casos sintéticos medidos aqui; os binários `inkscape`/`potrace`/`autotrace`/`vtracer` não existem neste sandbox, e nenhuma imagem real da marca foi processada |
+
+## 6. Handoff — recuperação interna (R33) e o estado de cada peça (R34, 2026-11-29)
+
+A rodada 33 mediu **47** componentes primeiro-party na matriz (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4 e
+`data/inventory/internal-components-2026-11-28.tsv`), e a rodada 34 abriu uma linha por componente em
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` com cinco estados separados — **pesquisa · recomendação · decisão de adoção ·
+implementação · validação real**. A regra da casa vale: a pesquisa mede e recomenda, **não decide**
+(`MISSION.md` §3), e nada aqui foi executado.
+
+A frente Design Foundation aparece pela primeira vez com encaminhamento próprio na **Rodada 04** da issue
+"Desktop e Foundation": fixture Chromium aprovada em 6 combinações de modo/janela com menu contextual, foco,
+confirmação e eventos, e o aceite pedido em Electron com teclado, leitor de tela e múltiplos monitores
+(WCAG 2.2). Estado: **pesquisa e recomendação fora desta base, implementação não iniciada** — `Lia-Design-Foundation`
+segue **404** para esta sessão (medido na rodada 33 e reconfirmado no varrimento de 26 nomes), então não há
+árvore para acompanhar.
+
+O que a casa tem e é emprestável, medido: `E-E10` — o contrato de publicação e handoff de marca do
+`BloomStudios-Branding-Review-TEMP` (`350891e0b8`, 77 blobs / 18.929.995 B; `BRAND_BRIEF.md`,
+`PUBLICATION-MANIFEST.md`, `REFERENCE_INDEX.csv`) — hoje a única peça da casa que já descreve *o que sai
+como marca* e *como se registra a saída*. Estado na régua: **AGUARDANDO** (0 registros em `decisions/`).
+
+Some a isso a linha de acessibilidade medida no `Lia-Project`: **0** ocorrências de `a11y`/`accessib`/
+`aria-`/`screen-reader`/`teclado` nos 686 blobs da `main`. Se a Foundation existe para definir padrão visual,
+o WCAG 2.2 que a issue pede é o primeiro critério que ela pode escrever sem depender de nenhuma peça
+proprietária.

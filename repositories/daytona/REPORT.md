@@ -16,8 +16,8 @@
 | Versão analisada | `main` em 2026-11-25 (último push 2026-07-24) · **última tag `v0.190.0`** · ≥100 tags na primeira página da API |
 | Proveniência do conteúdo | medido por nós: `gh api` do repositório, árvore recursiva, `contents/LICENSE` em `HEAD` e em `v0.190.0`, `orgs/daytonaio/repos`, `orgs/daytona/repos`, `repos/daytona/skills` |
 | Data | 2026-11-25 |
-| Última verificação | 2026-11-25 · `gh api repos/daytonaio/daytona` + `git/trees/HEAD?recursive=1` (`truncated: false`) |
-| Upstream conferido | **71.271 ★** · 5.637 forks · 457 issues abertas · **`archived: true`** · **`license: null`** · **`language: null`** · criado 2024-02-06 |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `daytonaio/daytona` · HEAD `ec4c21b2d597` (branch `main`) · **arquivado, confirmado de novo** · 0 commits desde 2026-11-25 · última release `v0.190.0` @2026-06-23 · ★71.254 · sem mudança desde a análise
 | Próxima revisão | 2027-02-25 (repositório arquivado: não muda sozinho) |
 | Licença | **AGPL-3.0 apenas nas tags**: o `LICENSE` de `v0.190.0` tem 34.522 B e cabeçalho lido "GNU AFFERO GENERAL PUBLIC LICENSE Version 3"; **na `main` não há `LICENSE`** — `contents/LICENSE?ref=main` devolve `404 Not Found`, e o `README` avisa que o uso é livre "under the [LICENSE](…/blob/v0.190.0/LICENSE)" — **o próprio projeto linka a licença por tag, não por branch** |
 | Confiança | Altíssima sobre o estado do repositório (são 3 arquivos, todos lidos); nenhuma sobre o produto privado |
@@ -145,3 +145,25 @@ conteúdo**, que é diferente: a `main` continua viva (o `pushed_at` é de julho
 que extraio e proponho (§5) é que objeto com release tem de ser registrado por **tag**, e objeto sem licença
 na `main` tem de citar a ref em que a licença foi lida. É a mesma disciplina que usamos no `DR-0004` com
 `assets[].digest` — aqui aplicada ao que acontece **depois** que o arquivo some.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+O arquivamento já estava registrado aqui (`archived: true`, em 2026-11-25), então o que a varredura
+acrescenta é a confirmação e três fatos novos, todos medidos por `gh api` e leitura do README:
+
+- **0 commits desde 2026-11-25** e última release em `v0.190.0` (2026-06-23): o objeto está parado,
+  não só marcado — `commits?since=2026-11-25` devolve lista vazia.
+- **`daytonaio/docs` também está arquivado** (push 2026-08-20). Dos repositórios da org que seguem
+  vivos, nenhum é o produto: `homebrew-cli` (★3), `helm-charts` (★24), `sandbox-network-whitelist` (★3),
+  `sysbox-runc` (★0), `terraform-modules` (★2), `.github` (★1). O que a Lia consumiria como
+  infraestrutura de sandbox continua sendo, por construção, o serviço fechado.
+- **O aviso do README diz o que a base vinha inferindo**, textualmente: *"This repository is no longer
+  maintained. As of June 2026, Daytona's core development has moved to a private codebase. This
+  repository will receive no further updates, fixes, or releases. It remains public and free to use,
+  fork, and build on under the LICENSE"* — e o link do `LICENSE` no aviso aponta para a **tag
+  `v0.190.0`**, não para `main`: a licença aplicável ao snapshot é a da última release. Registrar isso
+  porque é o tipo de detalhe que some quando se copia `LICENSE` de um repo arquivado pelo branch padrão.
+
+Estrelas: ★71.271 (registrado em 2026-11-25) → **★71.254 hoje**, ou seja, **−17**. GitHub remove
+estrelas de contas apagadas; não há como confirmar isso de fora, e o número fica como medição.
+Conteúdo novo: não há o que reler — foi essa a conferência.

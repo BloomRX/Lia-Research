@@ -199,6 +199,7 @@ concorrentes diretos dos gates deste documento — não abertos nesta rodada; fi
 
 - O corpus é o que **estes** repositórios distribuem. Não busquei Skills fora dos repositórios pedidos
   (a não ser o tópico do §8), então a taxa de 53/80 "inválidos por chave" pode mudar em outro recorte.
+- Desde 2026-11-27 existe um caso que os dois gates ainda **não** viram: `.agents/skills/still2rig-psd/SKILL.md` (462 linhas, `LR-FORGE-025`) — a única Skill de terceiro desta base que embute números de tolerância, um teto duro de 12 chamadas de geração e uma cláusula de não-uso na `description`. Nenhum dos dois validadores foi rodado sobre ela (item 7 da fila em `RESEARCH-BACKLOG.md` §5); é o melhor material possível para testar o que um gate estrutural deixa passar quando a Skill tem contrato.
 - Não rodei os validadores sobre o acervo do `lia-agent-hub` (não há `SKILL.md` nesta base; os nossos
   registros são `.md` de catálogo). A comparação "nós × eles" fica **`NOT_RUN`** — dá para fazer (escrever
   o mesmo gate em `tools/` e rodar), não é bloqueio de ferramenta.

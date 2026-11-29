@@ -16,8 +16,8 @@
 | Versão analisada | `main` no HEAD de 2026-11-25 (o `pushed_at` da API é o mesmo minuto da coleta) · criado em 2024-08-23 |
 | Proveniência do conteúdo | medido por nós (`gh api` + clone com filtro de blob + leitura de `AGENTS.md`, da árvore e do `SKILL.md`); nada veio de post de terceiros |
 | Data | 2026-11-25 |
-| Última verificação | 2026-11-25 · `gh api repos/aaif-goose/goose` + `git/trees/HEAD?recursive=1` (`truncated: false`) + `search/commits` |
-| Upstream conferido | 56.994 ★ · 523 issues abertas · **3.130 entradas / 2.618 blobs / 366.028.698 B de árvore** · 641 `.rs`, 363 `.md`, 346 `.tsx`, 272 `.ts` · **39 workflows** · **254 commits nos últimos 30 dias** · contributor nº 1 = `dependabot[bot]` (376 contribuições) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `aaif-goose/goose` · HEAD `c546eaa1cd02` · 22 commits desde 2026-11-25 · release v1.61.1 @2026-11-26 · ★.57,085 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2026-12-09 |
 | Licença | **Apache-2.0** — `LICENSE` único na raiz; nenhum `NOTICE` na árvore; nenhuma licença aninhada (medido no censo de 3.130 entradas) |
 | Confiança | Alta na estrutura e na governança (arquivos lidos); **zero** no comportamento — zero execução: não há `cargo`/`rustc` neste sandbox e nada foi compilado; o que foi medido em execução aqui é o censo de árvore, o censo de frontmatter e os dois gates do `LR-CMP-004` aplicados ao corpus onde o goose entra só como contagem |
@@ -144,3 +144,17 @@ aposentou o diretório próprio em favor do registro oficial — é insumo diret
 | 254 commits em 30 dias; `dependabot[bot]` como maior contribuidor | `OBSERVED` | `search/commits?q=repo:…+committer-date:>2026-10-25` (254) e `contributors?per_page=1&anon=true` |
 | compila, roda e escala | `BLOCKED` | sem `cargo`/`rustc` no sandbox; hermit baixaria toolchain de host fora da allowlist |
 | qualidade do runtime como substituto de qualquer coisa da Lia | `NOT_RUN` | não medido; exigiria rodar o agente contra modelos reais com custo |
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. Este objeto está **abaixo do corte de 30 commits** da varredura e foi propagado mesmo assim: entrou uma release nova dentro da janela, que é sinal mais forte que contagem de commits.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `c546eaa1cd02` | sem SHA registrado no cabeçalho |
+| Commits desde a nossa verificação | 22 commits | última verificação em 2026-11-25 |
+| Release mais nova | `v1.61.1` @2026-11-26 | analisado: main no HEAD de 2026-11-25 (o pushed_at da API é o mesmo minuto da coleta) · criado em 2024-08-23 |
+| Estrelas | .57,085 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** A recomendação `ADAPT — sugestão ao dono: o gate de contribuição ("só issue Ready vira PR, e o PR explica como o plano de verificação foi executado") e a decisão de delegar descoberta de servidores MCP ao registro oficial` continua referível à versão analisada; o que muda é que já existe uma release posterior a ela. Tabela completa dos 61 objetos em `audits/REAUDIT-2026-11-28.md`.

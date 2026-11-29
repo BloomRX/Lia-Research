@@ -65,3 +65,25 @@ custo que `LR-AGENT-009` tenta evitar. Adaptar as regras, não o catálogo.
 | `repositories/landscape-skill-noise/REPORT.md` (`LR-AGENT-013`) | triagem negativa: `github.com/skills` é **curso**, não Agent Skill — busca sem `filename:SKILL.md` devolve isso |
 
 Nenhum deforma as regras acima; os três reforçam a última linha — adaptar formato, não catálogo.
+
+### Atualização 2026-11-28 — three.js como caso de escola (roteador com orçamento)
+
+A rodada `LR-STUDIO-013` varreu o entorno de Skills/MCP de uma biblioteca específica e é a
+primeira vez que a base tem **medidos os dois extremos** da escolha que `LR-AGENT-009` formula:
+
+| Polo | Objeto | O que faz com o número |
+|---|---|---|
+| Skill que **contém** o contrato | `shinshin86/still2rig-psd` (`LR-FORGE-025`) | a `SKILL.md` de 462 linhas carrega `8 px` de tolerância, o teto de 12 chamadas e o contrato de 34 camadas — verificável, acoplado ao código |
+| Skill que **proíbe** a si mesma de duplicar o contrato | `img2threejs/img2threejs` v2.0.1 (★22.023, Apache-2.0) | `SKILL.md` = "always-loaded router", 466 linhas / **4.234 palavras**, uma linha por regra, e o resto em `grimoire/` (31 `.md`, 36.454 palavras); **o tamanho é portão de CI**: `scripts/ci/skill-budget.json` com `max_words 4300` e "raise only deliberately, with justification in the PR" |
+| Skill que **verifica a versão antes de escrever** | `threejs-scene-setup` (do `LR-STUDIO-006`, que a base já tinha) | abre com "read the installed `three` version first; addons, defaults and deprecations move every release" e fecha com um `smoke.mjs` que prova render por **contadores** (`renderer.info.render.calls > 0`) e testa perda de contexto WebGL |
+
+Duas coisas entram no landscape e nenhuma estava nele: (i) **orçamento de palavras como
+política de Skill**, com ratchet — nada nesta base orça o que um agente carrega por tarefa;
+(ii) a **doc de agente como artefato gerado** — o three.js produz `llms.txt`/`llms-full.txt` e
+836 páginas `.md` do próprio JSDoc/HTML e bloqueia edição humana do diretório gerado por
+workflow, o que é a versão institucional do "skill aponta, documento manda".
+
+E o inventário de Skills/MCP de uma única tecnologia tem um piso metodológico que a base
+deveria adotar: dos 10 objetos de MCP/app encontrados para three.js, **9 não foram executados** e só o
+exemplo oficial do MCP Apps foi handshakeado. Registrar ★ e licença sem rodar é triagem, não
+testemunho — a coluna `Resultado` do catálogo existe para não confundir os dois.

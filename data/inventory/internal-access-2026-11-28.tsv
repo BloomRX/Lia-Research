@@ -1,0 +1,28 @@
+# 2026-11-28 · mapa de acesso · `BloomRX` é USUÁRIO (`orgs/BloomRX` → 404; `users/BloomRX` → public_repos=14) · método: `gh api repos/BloomRX/<r>` para 26 nomes (14 públicos + 12 citados por documentos da casa) · nenhum clone
+nome	estado_na_sessao	resposta_bruta_da_api
+3d-create	ACESSIVEL	OK private=false base=main
+3d-sprite	ACESSIVEL	OK private=false base=main
+BloomStudios-Branding-Review-TEMP	ACESSIVEL	OK private=false base=main
+ChibiCreate	ACESSIVEL	OK private=false base=main
+ComfyUI_Colab	ACESSIVEL	OK private=false base=main
+Lia-AgentHub	ACESSIVEL	OK private=false base=main
+Lia-Go	ACESSIVEL	OK private=false base=main
+Lia-Project	ACESSIVEL	OK private=false base=main
+Lia-Research	ACESSIVEL	OK private=false base=main
+Lia-Studio	ACESSIVEL	OK private=false base=main
+Lia-VRM-Tests	ACESSIVEL	OK private=false base=main
+LiaVoiceStudio	ACESSIVEL	OK private=false base=main
+SilksongREA	ACESSIVEL	OK private=false base=main
+animations-free	ACESSIVEL	OK private=false base=main
+Lia-Forge	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+agentgamedocs	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+AgentToLia	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+localqwen	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+waifus	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+maidcafe	EXISTE-NAO-LEIVEL (privado; não instalado na sessão)	"{""message"":""Resource not accessible by integration"",""documentation_url"
+Lia-Model-Lab	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"
+Lia-Design-Foundation	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"
+Lia-Agent-Hub	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"
+LiaResearch	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"
+BloomRX.github.com	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"
+Lia-Skills	404 (não existe para este token)	"{""message"":""Not Found"",""documentation_url"":""https://docs.github.com/re"

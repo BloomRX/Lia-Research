@@ -14,8 +14,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — SHA citado no próprio relatório |
 | HEAD atual | `3af21cf94f09f01f76f3b7a6cb2f49defbaa8bbe` (conferido em 2026-11-20) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `storytold/photocraft` · HEAD `359051359fee` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `storytold/photocraft` · HEAD `301922ccef07` · ≥100 commits desde 2026-11-20 · release `v0.23.1@2026-11-12` · ★81.891 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-01-19 |
 | Recomendação | **ADAPT** — o desenho arquitetural, não o código |
 | Licença | **MIT OR Apache-2.0** (dual) em todos os repos verificados `CONFIRMED` |
@@ -343,3 +343,16 @@ segurança na mesma página em que descreve a defesa. É o padrão que esta base
 | Conclusão | Recomendação **reavaliada e mantida em `ADAPT`** (o desenho arquitetural, não o código). O motivo não mudou; o que mudou é a distância entre a versão analisada e o HEAD — qualquer adoção futura precisa repinar no SHA do dia da decisão. |
 | Próxima revisão | 60 dias (antes: 90) — rotatividade alta. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `301922ccef07` | `3af21cf94f09` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | `v0.23.1@2026-11-12` | — |
+| Estrelas | 81.891 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — o desenho arquitetural, não o código` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

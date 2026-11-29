@@ -240,3 +240,24 @@ responsável do projeto.
 
 
 Voltar: `RESEARCH-INDEX.md` · `catalog/catalog.tsv` · `cross-project/licensing/ASSET-PROVENANCE-REGISTRY.md`
+
+## 14. 2026-11-28 — as Skills de three.js deste pacote, lidas por dentro
+
+`LR-STUDIO-013` §8.3 precisou a linha que a base tinha (`skills/web-engines/` = 6 Skills sobre
+"Phaser 4.2, PixiJS 8.22, three.js r187"): são **3** as Skills de three.js —
+`threejs-scene-setup`, `threejs-materials-lighting`, `threejs-gltf-loading` — e `skills/web-engines/`
+tem 7 entradas (6 Skills + `README.md`). Lido inteiro, `threejs-scene-setup/SKILL.md` (247 linhas,
+11.469 B) acrescenta duas coisas que os portões desta base ainda não nomeiam:
+
+1. a primeira instrução da Skill é **ler a versão instalada** (`package.json` ou import map), com a
+   justificativa "addons, defaults and deprecations move every release" — que a medição do three.js
+   confirma: `r187` está **285 commits** atrás de `dev` em 29 dias, e 17 anotações
+   `@deprecated since rNNN` vivem só no JSDoc do `src/`, sem política escrita em `README`/`CONTRIBUTING`;
+2. a verificação é por **contador de render**, não por pixel: `smoke.mjs` espera
+   `window.renderer.info.render.calls > 0`, extrai `info.render.{calls,triangles}` e
+   `info.memory.geometries`, e **perde e restaura o contexto WebGL** de propósito. É o teste de
+   render mais barato que esta base viu descrito — e o único que dá para *escrever* num sandbox sem
+   GPU, mesmo sem poder executá-lo (o navegador continua o bloqueio real).
+
+Nada disso altera a recomendação `ADAPT` deste dossiê; o que muda é a força do argumento — o pacote
+não é só catálogo de Skills, ele tem Skill com portão de versão dentro.

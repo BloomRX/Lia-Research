@@ -15,8 +15,8 @@
 | HEAD atual | — (organização: sem HEAD único; ver §Fontes) |
 | Versão/commit analisado | não aplicável (serviço comercial + repos de marketing); commits individuais listados em §16 |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `routerhubSI/litellm` · HEAD `187f936cb345` · sem SHA analisado registrado |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `routerhubSI` (org, 11 repositórios listados) · os dois forks `litellm` e `litellm-docs` **não resolvem mais**: `GET /repos` devolve 404, o commit que registramos (`187f936cb345`) dá 404 e o `node_id` devolvido pela própria listagem da org dá `Could not resolve to a node` · mudou desde a análise
 | Próxima revisão | 2027-11-20 |
 | Recomendação | **REJECT** (com `PENDENTE` nos fatos não verificáveis) |
 | Licença | MIT nos repositórios de marketing; **serviço sem termos verificáveis** |
@@ -270,3 +270,29 @@ o serviço como opção recomendada.
 | Conclusão | Recomendação **reavaliada e mantida em `REJECT`**. Os termos continuam `BLOCKED` como lacuna declarada. |
 | Próxima revisão | 365 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28: os dois forks que citamos deixaram de resolver
+
+Este dossiê registrou, em 2026-11-20, o HEAD `187f936cb345` de `routerhubSI/litellm`. Hoje três
+caminhos diferentes dizem que esse objeto não está acessível, e um quarto diz que ele existe:
+
+| Sonda | Resultado |
+|---|---|
+| `gh api repos/routerhubSI/litellm` | **404 Not Found** |
+| `gh api repos/routerhubSI/litellm/commits/187f936cb345` | **404** — o commit que registramos não responde |
+| `gh api graphql` pelo `node_id` que a *própria listagem da org* devolve (`R_kgDOVenX-Q`) | `Could not resolve to a node` |
+| `gh api orgs/routerhubSI/repos` | lista `litellm` e `litellm-docs`, `fork: true`, `visibility: public`, `archived: false`, `disabled: false`, `pushed_at` 2026-11-01 |
+| `gh api orgs/routerhubSI` | org existe, **11 repositórios públicos**, criada 2026-10-24, blog `routerhub.si` |
+
+Ou seja: a listagem da org está defasada em relação ao que os endpoints de repositório respondem.
+Não dá para distinguir, de fora, remoção do fork, conversão em repositório privado ou
+derrubada por denúncia — **isso fica como `NÃO VERIFICADO`**, e o motivo pelo qual a base não
+decide com base em listas de org sem checar o item. O `parent` do fork também vem vazio (`-`) na
+listagem, enquanto o upstream real (`BerriAI/litellm`) está vivo: ★64.047, push 2026-11-28.
+
+O que isso muda aqui: nada na conclusão — o §de recomendação deste dossiê é exatamente
+*opacidade do backend* —, mas reforça com um fato novo: o material público que existia para
+inferir esse backend está, em parte, inacessível. A contagem da org que o dossiê tinha
+("11 repositórios, quase todos material de SEO") confere item por item hoje, e os nomes são os
+mesmos: `deepseek-uncensored`, `kimi-uncensored`, `uncensored-models`, `routerhub-model-evals`,
+`litellm`, `litellm-docs`, `openrouter-alternative`, `uncensored-vs-abliterated-ai`,
+`uncensored-ai-api`, `.github`, `glm-5.3-abliterated`.

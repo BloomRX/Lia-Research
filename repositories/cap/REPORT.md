@@ -16,8 +16,8 @@
 | Versão analisada | `cap-v0.6.3` (release 2026-11-11) |
 | Proveniência do conteúdo | **medido por nós** na API (árvore recursiva `truncated: false`, workflows, LICENSE integral, AGENTS.md integral); **nenhum código executado** |
 | Data | 2026-11-24 |
-| Última verificação | 2026-11-24 · 25.499★ · 2.424 forks · Rust 57,0 / TypeScript 36,4 / Swift 1,8 |
-| Upstream conferido | 2026-11-24 · 6.154 blobs em 7.239 entradas · `size` 1.022.103 KB · 35 arquivos de workflow |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `CapSoftware/Cap` · HEAD `efe94b1d3c9c` · ≥100 commits desde 2026-11-24 · release `cap-v0.6.3@2026-11-11` · ★25.708 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-24 |
 | Licença | **dividida no próprio arquivo** (`NOASSERTION` na API é consequência disso): "All code residing in the `cap-camera*` and `scap-*` families of crates is licensed under the MIT License (see licenses/LICENSE-MIT)" · "All third party components … original license" · "All other content not mentioned above is available under the **AGPLv3**". O diretório `licenses/` contém **só** `LICENSE-MIT` |
 | Confiança | Alta para o que está nos arquivos; nenhuma para comportamento de captura/hardware — nada foi compilado |
@@ -220,3 +220,17 @@ diretório: `cross-project/licensing/SPLIT-LICENSE-SCAN.md` · outro objeto da m
 comercial na árvore: `repositories/chatwoot/REPORT.md` · arquivos de instrução a agentes desta casa:
 `agents/AGENT-WORKFLOW.md` · débitos que o ratchet resolveria: `RESEARCH-CHANGELOG.md` (avisos CRLF
 recorrentes).
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-24`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `efe94b1d3c9c` | sem SHA registrado |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-24 |
+| Release mais nova | `cap-v0.6.3@2026-11-11` | analisado: cap-v0.6.3 (release 2026-11-11) |
+| Estrelas | 25.708 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — o AGENTS.md deles (125 linhas) é o documento de instruções a agentes mais executável que medi até aqui; nada de código` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

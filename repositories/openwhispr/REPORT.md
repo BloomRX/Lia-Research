@@ -16,8 +16,8 @@
 | Versão analisada | `v1.12.0` (release 2026-11-17) · push em 2026-11-24 (no dia da medição) |
 | Proveniência do conteúdo | **medido por nós** via API (repo, release, workflows, `agent-skills/`, `docs/`, LICENSE, SECURITY.md); nada foi executado nem baixado |
 | Data | 2026-11-24 |
-| Última verificação | 2026-11-24 · 12.132★ · 1.614 forks · **519 issues abertas** · 27 watchers · `size` 363.936 KB |
-| Upstream conferido | 2026-11-24 · `has_discussions: true`, `has_wiki: false` · 19 workflows |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `OpenWhispr/openwhispr` · HEAD `6d4a7d367990` · 30 commits desde 2026-11-24 · release `v1.12.2@2026-11-25` · ★12.337 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-24 |
 | Licença | **MIT** (`LICENSE` lido: "MIT License / Copyright (c) 2024 OpenWhispr Team"); nenhum LICENSE adicional por diretório foi procurado nesta passada (limitação em §6) |
 | Confiança | Alta para o que está nos arquivos; nenhuma para acurácia de transcrição, que é o assunto real do produto |
@@ -214,3 +214,17 @@ Voltar: índice `RESEARCH-INDEX.md` (seção 1) · catálogo `catalog/catalog.ts
 `repositories/voicestudio/REPORT.md` · digest de voz desta casa: `cross-project/voice/VOICE-STACK-DIGEST.md`
 · hardware da Lia: `cross-project/hardware/WINDOWS-AMD-COMPATIBILITY.md` · formato de divulgação
 comparado: `repositories/bisqit/REPORT.md` (`LR-FORGE-014` §9).
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-24`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `6d4a7d367990` | sem SHA registrado |
+| Commits desde a nossa verificação | 30 commits | última verificação em 2026-11-24 |
+| Release mais nova | `v1.12.2@2026-11-25` | analisado: v1.12.0 (release 2026-11-17) · push em 2026-11-24 (no dia da medição) |
+| Estrelas | 12.337 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — três artefatos: docs/network-allowlist.md, o par de Skills operacionais do produto, e a tabela de versões suportadas` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

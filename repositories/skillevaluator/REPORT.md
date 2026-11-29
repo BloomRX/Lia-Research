@@ -18,8 +18,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — conferido contra o HEAD de `main` na coleta |
 | HEAD atual | `4964c8b301cadbc121e126c268d06e201047133c` (muito ativo: push no dia da análise) |
 | Data | 2026-11-22 |
-| Última verificação | 2026-11-22 |
-| Upstream conferido | 2026-11-22 · HEAD `4964c8b3` · sem mudança desde a análise |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `NVIDIA/SkillEvaluator` · HEAD `5efcbacc3f40` · 66 commits desde 2026-11-22 · release `v1.2.1@2026-11-25` · ★4.616 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-20 |
 | Licença | Apache-2.0 (`CONFIRMED` em `LICENSE`, `NOTICE` e SPDX em 301 de 306 arquivos do `src`) |
 | Confiança | Alta para estrutura, documentação e bloqueio; média para os números de regras (não contados) |
@@ -199,3 +199,17 @@ uso em CI local do Hub volta à mesa.
 ---
 
 Voltar: índice `RESEARCH-INDEX.md` (seção 1) · esquema `catalog/CATALOG-SCHEMA.md` · contexto em `cross-project/agents/SKILLS-MCP-LANDSCAPE.md` e `projects/lia-agent-hub/INDEX.md`.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-22`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `5efcbacc3f40` | `4964c8b301ca` (do catálogo) |
+| Commits desde a nossa verificação | 66 commits | última verificação em 2026-11-22 |
+| Release mais nova | `v1.2.1@2026-11-25` | analisado: 4964c8b301cadbc121e126c268d06e201047133c (main, 2026-11-21T20:38Z) |
+| Estrelas | 4.616 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

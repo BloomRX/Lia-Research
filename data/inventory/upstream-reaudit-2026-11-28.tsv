@@ -1,0 +1,62 @@
+pasta	upstream	existe	branch	sha_analisado	sha_atual	mudou	licenca_api	pushed_at	arquivado	estrelas	nota	commits_desde	release_mais_nova
+ai-design-skills	elayadesign/ai-design-skills	SIM	main	456d9e0d3e2d	456d9e0d3e2d	nao	MIT	2026-11-01	nao	16849	por `Fontes` (com SHA)	0	
+ai-memory	akitaonrails/ai-memory	SIM	main		e1abfd715888	sem-sha	MIT	2026-11-27	nao	16532	por `Fonte oficial` (URL, sem SHA)	100	v3.6.4@2026-11-27
+animama-avatar-converter	raymond-van/animama-avatar-converter	SIM	main		d9f77cab6b35	sem-sha	MIT	2026-11-26	nao	5	por `Nome` (sem SHA no cabeçalho)	6	v0.2.0@2026-11-26
+animama	raymond-van/animama	SIM	main		85c9b7838e24	sem-sha	AGPL-3.0	2026-11-28	nao	161	por `Nome` (sem SHA no cabeçalho)	73	
+anthropics-skills	anthropics/skills	SIM	main		e4bb5d960d87	sem-sha	SEM_LICENCA_DETECTADA	2026-11-16	nao	201574	por `Nome` (sem SHA no cabeçalho)	0	
+anymachine	apekshik/anymachine	SIM	main		81ec09070161	sem-sha	MIT	2026-11-23	nao	1254	por `Fonte oficial` (URL, sem SHA)	18	
+appflowy-io	—	sem-upstream-unico				—					sem upstream único (org, serviço ou paisagem)		
+artcraft	storytold/photocraft	SIM	main	a858d42a5028	301922ccef07	SIM	Apache-2.0	2026-11-28	nao	81891	pasta 'artcraft', upstream storytold/photocraft; por `Fontes` (com SHA)	100	v0.23.1@2026-11-12
+awesome-gamedev-agent-skills	gamedev-skills/awesome-gamedev-agent-skills	SIM	main	c6ca6c41c839	c6ca6c41c839	nao	Apache-2.0	2026-11-12	nao	11762	por `Fontes` (com SHA)	0	v2.0.0@2026-11-11
+bisqit	—	sem-upstream-unico				—					sem upstream único (org, serviço ou paisagem)		
+blender-ai-mcp-addon	bookwjitchieni1986/blender-ai-mcp-addon	NAO									API: Not Found; por `Fonte oficial` (URL, sem SHA)		
+breeze-tts-2	breezeblue-ai/breeze-tts	SIM	main		a43d19e718b3	sem-sha	Apache-2.0	2026-11-17	nao	1828	por `Fonte oficial` (URL, sem SHA)	0	
+brutal	ahwootech/BRUTAL	SIM	main	c4c62f552868	c4c62f552868	nao	NOASSERTION	2026-11-12	nao	2565	por `Fontes` (com SHA)	0	v2026.10.1@2026-10-23
+cal-diy	calcom/cal.diy	SIM	main		ae027bb70e69	sem-sha	MIT	2026-11-13	nao	50438	por `Nome` (sem SHA no cabeçalho)	0	v6.2.0@2026-03-01
+cap	CapSoftware/Cap	SIM	main		efe94b1d3c9c	sem-sha	NOASSERTION	2026-11-27	nao	25708	por `Nome` (sem SHA no cabeçalho)	100	cap-v0.6.3@2026-11-11
+charakuru	nanocle/Charakuru	SIM	main		8eb22f6c6700	sem-sha	NOASSERTION	2026-11-02	nao	1880	por `Nome` (sem SHA no cabeçalho)	0	v1.1.1@2026-11-02
+chatwoot	chatwoot/chatwoot	SIM	develop		bbc5c8a169fb	sem-sha	NOASSERTION	2026-11-28	nao	40699	por `Nome` (sem SHA no cabeçalho)	44	v4.20.2@2026-11-28
+claude-bughunter	elementalsouls/Claude-BugHunter	SIM	main	b63ae349afad	9b7fc8dcf599	SIM	MIT	2026-11-27	nao	26265	por `Fontes` (com SHA)	36	v2.1@2026-06-05
+claude-code-game-studios	Donchitos/Claude-Code-Game-Studios	SIM	main	abc0de79d6ce	abc0de79d6ce	nao	MIT	2026-11-09	nao	41211	por `Fontes` (com SHA)	0	v1.3.0@2026-11-09
+claude-trading-skills	tradermonty/claude-trading-skills	SIM	main	a627d17dd1d8	a598d5631968	SIM	MIT	2026-11-28	nao	8747	por `Fontes` (com SHA)	100	
+cloudflare-security-audit-skill	cloudflare/security-audit-skill	SIM	main		c1c8a8c14710	sem-sha	MIT	2026-09-14	nao	79319	por `Fonte oficial` (URL, sem SHA)	0	
+daytona	daytonaio/daytona	SIM	main		ec4c21b2d597	sem-sha	SEM_LICENCA_DETECTADA	2026-07-24	SIM	71254	por `Nome` (sem SHA no cabeçalho)	0	v0.190.0@2026-06-23
+deer-flow	bytedance/deer-flow	SIM	main		712feb5ae840	sem-sha	MIT	2026-11-28	nao	85883	por `Nome` (sem SHA no cabeçalho)	75	v2.2.0@2026-11-04
+dyad	dyad-sh/dyad	SIM	main		3abec4139ba6	sem-sha	NOASSERTION	2026-11-24	nao	22469	por `Nome` (sem SHA no cabeçalho)	0	v1.24.0@2026-11-23
+freellmapi	tashfeenahmed/freellmapi	SIM	main		abbdc526d293	sem-sha	MIT	2026-11-27	nao	59364	por `Fonte oficial` (URL, sem SHA)	78	v0.16.51@2026-11-27
+goose	aaif-goose/goose	SIM	main		c546eaa1cd02	sem-sha	Apache-2.0	2026-11-27	nao	57085	por `Nome` (sem SHA no cabeçalho)	22	v1.61.1@2026-11-26
+ha-mcp	homeassistant-ai/ha-mcp	SIM	master	3dd26d45fbef	c8ea7ae269f4	SIM	MIT	2026-11-28	nao	8154	por `Fontes` (com SHA)	100	v9.3.0@2026-11-25
+hairdeck	hyz317/HairDeck	SIM	main		2f954d5cc131	sem-sha	Apache-2.0	2026-11-13	nao	1238	por `Nome` (sem SHA no cabeçalho)	0	
+image-render-generative	boschresearch/image-render-generative	SIM	main		ba2a9608e885	sem-sha	Apache-2.0	2024-08-29	nao	0	por `Fonte oficial` (URL, sem SHA)	0	
+jena-image-render	jenalab-com/jena-image-render	SIM	main		3b9276fedf12	sem-sha	MIT	2026-11-26	nao	2	por `Fonte oficial` (URL, sem SHA)	1	
+landscape-skill-noise	—	sem-upstream-unico				—					sem upstream único (org, serviço ou paisagem)		
+last30days-skill	mvanhorn/last30days-skill	SIM	main		3fd946546afd	sem-sha	MIT	2026-11-27	nao	76428	por `Fonte oficial` (URL, sem SHA)	70	v4.8.0@2026-11-27
+manimgx	academa-labs/manimgx	SIM	main	1fb4dd7327bf	1fb4dd7327bf	nao	MIT	2026-11-23	nao	2924	por `Fontes` (com SHA)	0	v0.1.1@2026-10-07
+mcpvault	bitbonsai/mcpvault	SIM	main		5d4e68550e9f	sem-sha	MIT	2026-11-23	nao	1733	por `Nome` (sem SHA no cabeçalho)	0	v0.18.4@2026-11-14
+meldwork	Ryder-Sun/Meldwork	SIM	main	db9b6c84cbb1	db9b6c84cbb1	nao	Apache-2.0	2026-11-16	nao	1606	por `Fontes` (com SHA)	0	
+mempalace	MemPalace/mempalace	SIM	develop		87ae5024d8ee	sem-sha	MIT	2026-11-27	nao	60742	por `Nome` (sem SHA no cabeçalho)	4	v3.12.0@2026-11-12
+misterdownloadmanager	anefzaoui/misterdownloadmanager	SIM	main	d9a9ef0621cb	56c1860911ec	SIM	GPL-3.0	2026-11-28	nao	19001	por `Fontes` (com SHA)	100	v0.5.2@2026-11-09
+mr-mak-workspace	witnesstodark/mr-mak-workspace	SIM	main		f096373fd0a7	sem-sha	MIT	2026-11-20	nao	862	por `Fonte oficial` (URL, sem SHA)	0	v0.6.6@2026-11-20
+open-seo	every-app/open-seo	SIM	main		6f68494e92a6	sem-sha	MIT	2026-11-23	nao	29109	por `Nome` (sem SHA no cabeçalho)	0	v0.1.32@2026-11-23
+openidea	l0ng-ai/openidea	SIM	main	182285647ee2	ba880dac06a9	SIM	Apache-2.0	2026-11-28	nao	10475	por `Fontes` (com SHA)	100	v0.1.54@2026-11-27
+openjarvis	open-jarvis/OpenJarvis	SIM	main	6656b7fed28e	8b07c88e26e4	SIM	Apache-2.0	2026-11-27	nao	19177	por `Fontes` (com SHA)	0	desktop-v1.0.5@2026-11-11
+openwhispr	OpenWhispr/openwhispr	SIM	main		6d4a7d367990	sem-sha	MIT	2026-11-27	nao	12337	por `Nome` (sem SHA no cabeçalho)	30	v1.12.2@2026-11-25
+opf-openproject	—	sem-upstream-unico				—					sem upstream único (org, serviço ou paisagem)		
+parallel-code	johannesjo/parallel-code	SIM	main		05ff91642383	sem-sha	MIT	2026-11-27	nao	1107	por `Nome` (sem SHA no cabeçalho)	20	v5.1.0@2026-10-29
+perfectvector	—	sem-upstream-unico				—					sem upstream único (org, serviço ou paisagem)		
+pipecat	pipecat-ai/pipecat	SIM	main		fed424ba855a	sem-sha	BSD-2-Clause	2026-11-27	nao	17488	por `Nome` (sem SHA no cabeçalho)	70	v1.17.0@2026-11-22
+pixelfx	patch-gg/pixelfx	SIM	main	5294518ce7c7	5294518ce7c7	nao	MIT	2026-11-13	nao	9661	por `Fontes` (com SHA)	0	
+plannotator	backnotprop/plannotator	SIM	main	b5b3077838a1	ca2b32356059	SIM	Apache-2.0	2026-11-28	nao	15444	por `Fontes` (com SHA)	100	v0.29.6@2026-11-27
+ragflow	infiniflow/ragflow	SIM	main		70ed4c95d7eb	sem-sha	Apache-2.0	2026-11-27	nao	94840	por `Nome` (sem SHA no cabeçalho)	100	v1.0.0@2026-11-06
+realtimetts	KoljaB/RealtimeTTS	SIM	master		7443092f11bb	sem-sha	Apache-2.0	2026-11-18	nao	4060	por `Fonte oficial` (URL, sem SHA)	0	v0.8.10@2026-09-27
+rescript-lang	rescript-lang/rescript	SIM	master		ecb21d0a24d0	sem-sha	NOASSERTION	2026-11-27	nao	7490	por `EXTRA` (mapeamento manual desta ferramenta)	52	v12.3.1@2026-08-24
+routerhub	routerhubSI/litellm	NAO									API: Not Found; por `EXTRA` (mapeamento manual desta ferramenta)		
+scrapling	D4Vinci/Scrapling	SIM	main		006ca10c141f	sem-sha	BSD-3-Clause	2026-11-28	nao	106464	por `Nome` (sem SHA no cabeçalho)	3	v0.5.1@2026-11-04
+sculptforge	islandmed/SculptForge	SIM	main	363e2b86cf8d	71c9339abda6	SIM	GPL-3.0	2026-11-28	nao	803	por `Fontes` (com SHA)	100	v0.14.4@2026-11-27
+skillevaluator	NVIDIA/SkillEvaluator	SIM	main		5efcbacc3f40	sem-sha	Apache-2.0	2026-11-26	nao	4616	por `Fonte oficial` (URL, sem SHA)	66	v1.2.1@2026-11-25
+still2rig-psd	shinshin86/still2rig-psd	SIM	main		b5c1bedccf8f	sem-sha	MIT	2026-11-11	nao	183	por `Nome` (sem SHA no cabeçalho)	0	
+superpowers	obra/superpowers	SIM	main		22f0b463e7a5	sem-sha	MIT	2026-11-26	nao	328410	por `Nome` (sem SHA no cabeçalho)	0	v7.0.2@2026-11-03
+threejs	mrdoob/three.js	SIM	dev		a4d33c99c7eb	sem-sha	MIT	2026-11-28	nao	119577	por `Nome` (sem SHA no cabeçalho)	1	r187@2026-10-30
+unslop	theclaymethod/unslop	SIM	main	0f4a07f5ca8b	0f4a07f5ca8b	nao	SEM_LICENCA_DETECTADA	2026-11-14	nao	1253	por `Fontes` (com SHA)	0	
+vercel-ui	vercel-labs/ui	SIM	main	10b3b6c0eccf	8c5d8cf22854	SIM	Apache-2.0	2026-11-28	nao	7794	por `Fontes` (com SHA)	100	
+voicestudio	debpalash/VoiceStudio	SIM	main		96a0dcec29b2	sem-sha	AGPL-3.0	2026-11-28	nao	119438	por `Nome` (sem SHA no cabeçalho)	36	v0.5.8@2026-11-12

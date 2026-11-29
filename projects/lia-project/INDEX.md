@@ -108,3 +108,32 @@ Novo pointer que faltava: `MODEL-CATALOG-DIGEST`/`PROVIDER-ARCHITECTURE-DIGEST`/
 têm hoje equivalentes na `main` (`docs/research/LIA-MODEL-PROVIDER-{CATALOG,ARCHITECTURE,RECOMMENDATIONS}.md`)
 classificados pelo Project como **`Pending transfer`** — ou seja, o catálogo canônico continua
 `lia-capability-catalog/` e a nossa pesquisa entra como insumo a reconciliar, não como substituta.
+
+## 6. Handoff — recuperação interna (R33) e o estado de cada peça (R34, 2026-11-29)
+
+A rodada 33 mediu **47** componentes primeiro-party na matriz (`audits/INTERNAL-RECOVERY-2026-11-28.md` §4 e
+`data/inventory/internal-components-2026-11-28.tsv`), e a rodada 34 abriu uma linha por componente em
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` com cinco estados separados — **pesquisa · recomendação · decisão de adoção ·
+implementação · validação real**. A regra da casa vale: a pesquisa mede e recomenda, **não decide**
+(`MISSION.md` §3), e nada aqui foi executado.
+
+O Desktop é o produto com mais linhas da matriz **já resolvidas dentro de casa** — e o que se moveu nesta
+semana foi exatamente na direção que a rodada 33 apontou.
+
+| Linha | Estado em 2026-11-29 |
+|---|---|
+| `D-D1` memória (`lia/core/src/memory/{contracts,store,context,markdown}.ts`) e `D-D2` voz Kokoro | **JÁ INCORPORADO** na `main` (`bae77237ec`, inalterada) — a recomendação da R33 era *não reintegrar*, e continua sendo |
+| `D-D5` QA de avatar nativo/Home | **EM CURSO**: `codex/forge-humanoid-stage` moveu `14bfa81ef4` → **`e42ac87a74`** (2 commits de 2026-11-29), ahead 4 → **6**, 16 arquivos, com `docs/reports/LIA-DESKTOP-FORGE-HUMANOID-WINDOWS.md` (90 linhas), `presence-avatar-ipc.test.ts` novo e `.github/workflows/lia-native-windows.yml` +9 linhas |
+| `D-D3` bancada de medição Windows+AMD (`run-lab.bat`, 97.446 B) | **AGUARDANDO** — é o instrumento que a Model Lab nunca pôde rodar aqui |
+| `D-D4` corpus PT-BR (`lab/reports/corpus/`, 11 arquivos / 1.854 B) | **AGUARDANDO** — não há caso de voz registrado na pesquisa (0 dos 41 objetos cobertos citam PT-BR) |
+| `E-E5` DevKit em 5 cópias | **PRESENTE como fork**: o `Lia-Project` carrega o `project_cli.py` da pasta tools, de **67.982 B** (o maior dos 5) e `DevKit.bat` de **5.604 B** — os outros 4 têm 1.040 B (`70111a72`) |
+
+Duas coisas que o produto fez sem a pesquisa pedir, e que merecem registro: (i) o documento do Stage traz um
+defeito medido — `VRM.update()` copiando pose por cima do `AnimationMixer`, com o cosseno de `leftUpperArm`
+em `1` onde a trilha de −60° previa `0,5`; (ii) a fixture de terceiros entrou **com `robo-pendulo.LICENSE`
+(1.172 B, MIT) ao lado** e a variante animada nasce só na pasta de evidências. É o padrão que a rodada 33
+pediu para o `3d-create` (`R-1`), resolvido por outro produto.
+
+Lacuna que a régua expôs e ninguém tinha nomeado: a árvore de 686 blobs da `main` devolve **0** ocorrências de
+`a11y`, `accessib`, `aria-`, `screen-reader`, `leitor de tela`, `teclado` e `keyboard` — e a Rodada 04 pede
+justamente Electron com teclado e leitor de tela.

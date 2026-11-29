@@ -16,8 +16,8 @@
 | Versão analisada | `v0.5.8` (release 2026-11-12) · criado em 2026-04-09 |
 | Proveniência do conteúdo | **medido por nós** (API + clone raso filtrado por sparse-checkout + execução de dois arquivos de teste do fornecedor); o comportamento do app não foi observado |
 | Data | 2026-11-24 |
-| Última verificação | 2026-11-24 · `gh api repos/debpalash/VoiceStudio` + `contents/.github/workflows` + clone `--depth 1 --filter=blob:none --sparse` |
-| Upstream conferido | 2026-11-24 · 35 arquivos YAML entre `.github/workflows` e `.github/actions`; censo próprio de `uses:` (ver §4) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `debpalash/VoiceStudio` · HEAD `96a0dcec29b2` · 36 commits desde 2026-11-24 · release `v0.5.8@2026-11-12` · ★119.438 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-24 |
 | Licença | **AGPL-3.0-only**, com `LICENSE-NOTICE.md` dizendo que isso **inclui uso comercial e interno** da aplicação, e que **pesos de modelo, tokenizers e outros assets de terceiros retêm seus próprios termos** (`CONFIRMED` pela leitura dos dois arquivos) |
 | Confiança | Alta para os arquivos de CI/licença lidos e para a execução parcial da suíte; nenhuma para qualidade de áudio/TTS, que não testei |
@@ -220,3 +220,17 @@ Voltar: índice `RESEARCH-INDEX.md` (seção 1) · catálogo `catalog/catalog.ts
 `repositories/openwhispr/REPORT.md` · política de credencial/segredo desta casa:
 `cross-project/security/CREDENTIAL-AUDIT-DIGEST.md` · fronteira de assets:
 `cross-project/licensing/SPLIT-LICENSE-SCAN.md`.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-24`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `96a0dcec29b2` | sem SHA registrado |
+| Commits desde a nossa verificação | 36 commits | última verificação em 2026-11-24 |
+| Release mais nova | `v0.5.8@2026-11-12` | analisado: v0.5.8 (release 2026-11-12) · criado em 2026-04-09 |
+| Estrelas | 119.438 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — sugestão ao dono: levar o conjunto de higiene de fornecedura (testes que provam pinos, verificador semanal que resolve o SHA pela API, LICENSE-NOTICE.md explícito)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

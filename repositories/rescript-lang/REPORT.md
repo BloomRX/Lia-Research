@@ -15,8 +15,8 @@
 | HEAD atual | — (organização: sem HEAD único; ver §Fontes) |
 | Versão/commit | não fixado — análise de **organização**; o compilador é `rescript-lang/rescript` (★7.486) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `rescript-lang/rescript` · HEAD `b2df86941d6e` · sem SHA analisado registrado |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `rescript-lang/rescript` · HEAD `ecb21d0a24d0` · 52 commits desde 2026-11-20 · release `v12.3.1@2026-08-24` · ★7.490 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-11-20 |
 | Recomendação | **REJECT** (adoção de stack) / **REFERENCE_ONLY** (interop e compilação) |
 | Licença | **múltipla**: `compiler/` **LGPL-3.0-or-later**; `compiler/syntax/`, `runtime/`, `belt/`, `rewatch/` **MIT** |
@@ -214,3 +214,16 @@ linguagem de aplicação.
 | Conclusão | Recomendação **reavaliada e mantida em `REJECT`** para adoção de stack, com `REFERENCE_ONLY` para interop — mesma conclusão, agora com a proveniência explicitamente marcada como incompleta. |
 | Próxima revisão | 365 dias (tema estável). |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `master` | `ecb21d0a24d0` | sem SHA registrado |
+| Commits desde a nossa verificação | 52 commits | última verificação em 2026-11-20 |
+| Release mais nova | `v12.3.1@2026-08-24` | analisado: não fixado — análise de organização; o compilador é rescript-lang/rescript (★7.486) |
+| Estrelas | 7.490 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REJECT (adoção de stack) / REFERENCE_ONLY (interop e compilação)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

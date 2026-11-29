@@ -15,7 +15,8 @@
 | HEAD atual | `a9e59e8770f92dd8046c2e5fcc1246eef51bb96a` (conferido em 2026-11-20) |
 | Versão/commit analisado | `6656b7f` (2026-11-17), release `desktop-v1.0.5` (2026-11-11) |
 | Data da pesquisa | 2026-11-17 |
-| Upstream conferido | 2026-11-20 · `open-jarvis/OpenJarvis` · HEAD `a9e59e8770f9` · mudou desde a análise (conteúdo novo não lido) |
+| Upstream conferido | 2026-11-28 · `open-jarvis/OpenJarvis` · HEAD `8b07c88e26e4` · 0 commits desde 2026-11-20 · release `desktop-v1.0.5@2026-11-11` · ★19.177 · **mudou desde a análise** (conteúdo novo não lido)
+| Última verificação | 2026-11-28 |
 | Próxima revisão | 2027-02-18 |
 | Recomendação | **REFERENCE_ONLY** (padrões sim; código não) |
 | Licença | Apache-2.0 (`CONFIRMED`) |
@@ -279,3 +280,16 @@ da Lia.
 | Conclusão | Recomendação **reavaliada e mantida em `REFERENCE_ONLY`**. As correções reduzem risco de dependência, mas não criam motivo de adoção. |
 | Próxima revisão | 90 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `8b07c88e26e4` | `a9e59e8770f9` (do catálogo) |
+| Commits desde a nossa verificação | 0 commits | última verificação em 2026-11-20 |
+| Release mais nova | `desktop-v1.0.5@2026-11-11` | — |
+| Estrelas | 19.177 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY (padrões sim; código não)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

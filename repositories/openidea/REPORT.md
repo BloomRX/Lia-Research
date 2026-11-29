@@ -15,8 +15,8 @@
 | HEAD atual | `6d157c8b711faa27ef8ca065fb04c22cd14c5f43` (conferido em 2026-11-20) |
 | Versão/commit | `1822856` (2026-11-17), release `v0.1.47` + nightly `0.1.48-nightly` |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `l0ng-ai/openidea` · HEAD `e6905f288ea4` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `l0ng-ai/openidea` · HEAD `ba880dac06a9` · ≥100 commits desde 2026-11-20 · release `v0.1.54@2026-11-27` · ★10.475 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-01-19 |
 | Recomendação | **REFERENCE_ONLY** |
 | Licença | Apache-2.0 (`CONFIRMED`) |
@@ -243,3 +243,16 @@ produto, ou adotar plugins de terceiros.
 | Conclusão | Recomendação **reavaliada e mantida em `REFERENCE_ONLY`**. Sem CI verificável no HEAD e com 515 commits de diferença, qualquer conclusão sobre código seria leitura de superfície. |
 | Próxima revisão | 60 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `ba880dac06a9` | `6d157c8b711f` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | `v0.1.54@2026-11-27` | analisado: 1822856 (2026-11-17), release v0.1.47 + nightly 0.1.48-nightly |
+| Estrelas | 10.475 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

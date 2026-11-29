@@ -18,8 +18,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — SHA do `main` lido da API de commits |
 | HEAD atual | `d5e8889eef0bf63527b31f24f363cb31e0038f14` |
 | Data | 2026-11-22 |
-| Última verificação | 2026-11-22 |
-| Upstream conferido | 2026-11-22 · HEAD `d5e8889e` · sem mudanca desde a análise |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `apekshik/anymachine` · HEAD de `main` `81ec09070161` (2026-11-23) · **o commit que analisamos (`d5e8889eef0b`, 2026-11-17) não é ancestral dele**: `compare` responde `behind`, 0 à frente e **18 atrás** · ★1.254, 0 issues · mudou desde a análise
 | Próxima revisão | 2027-02-22 |
 | Licença | **MIT** (`CONFIRMED` em `LICENSE`) |
 | Confiança | Alta para conteúdo e método; baixa para executabilidade fora do Blender |
@@ -172,3 +172,29 @@ segundo degrau e exatamente o que o anymachine mostra existir.
 ---
 
 Voltar: indice `RESEARCH-INDEX.md` (secao 1) · objeto irmao `repositories/image-render-generative/REPORT.md`.
+
+## Reavaliação de ponteiro — 2026-11-28: o commit que analisamos saiu da história do `main`
+
+Medido duas vezes por `gh api repos/apekshik/anymachine/compare/…`:
+
+| Direção do `compare` | `status` | à frente | atrás |
+|---|---|---|---|
+| `d5e8889e…81ec0907` (nosso commit → `main` hoje) | — (a API devolve erro; ver abaixo) | — | — |
+| `81ec0907…d5e8889e` (`main` hoje → nosso commit) | **`behind`** | 0 | **18** |
+
+`tools/check_upstream.py` registrou `sem-sha` para esta pasta porque o SHA que usamos não está no
+campo que a ferramenta lê, não porque o repositório não responda: `gh api repos/apekshik/anymachine/commits/d5e8889eef0b`
+**existe** e devolve `2026-11-17T22:14:34Z` com o mesmo assunto que o dossiê cita
+(*"Ignore local render output"*). O que a comparação mostra é que o `main` de hoje
+(`81ec09070161`, 2026-11-23, *"Distinguish unmeasured spider geometry from passing checks"* #14)
+não contém os 18 commits que estão acima do nosso — o nosso está **à frente** do branch. Duas
+leituras compatíveis com os números: (i) o `main` foi reescrito (force-push) entre 2026-11-17 e
+2026-11-23; (ii) nosso commit vivia numa branch/PR depois removida, e a API de commits o manteve
+alcançável por SHA. **Não há como distinguir as duas de fora**, porque `branches?per_page=10`
+devolve só `main` e o repo não tem mais refs públicas.
+
+O que muda: o `Proveniência do SHA` deste dossiê diz *INFORMADO_NO_RELATORIO — SHA do `main` lido
+da API de commits*, e essa frase está agora mais fraca do que quando foi escrita: o commit ainda é
+citável, mas não é mais alcançável pelo branch. É o caso que justifica a regra de registrar o SHA de
+40 caracteres e não só o branch. Nada no conteúdo foi relido; a recomendação continua valendo para
+o snapshot `d5e8889e`, que é o que temos.

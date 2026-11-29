@@ -16,8 +16,8 @@
 | Versão analisada | `v4.20.1` (release 2026-11-20) · branch padrão **`develop`** (não `main`/`master`) |
 | Proveniência do conteúdo | **medido por nós** via API (LICENSE, `enterprise/LICENSE`, workflow e script de sincronização lidos por inteiro, árvore recursiva `truncated: false`) |
 | Data | 2026-11-24 |
-| Última verificação | 2026-11-24 · 40.449★ · 9.850 forks · 17 workflows + `.circleci/` |
-| Upstream conferido | 2026-11-24 · 10.117 blobs / 11.952 entradas · `enterprise/` = **759 blobs** (7,5 % da árvore) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `chatwoot/chatwoot` · HEAD `bbc5c8a169fb` · 44 commits desde 2026-11-24 · release `v4.20.2@2026-11-28` · ★40.699 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-24 |
 | Licença | **MIT (Expat) exceto o que estiver sob `enterprise/`**, que tem licença própria. O LICENSE raiz é condicional: *"All content that resides under the 'enterprise/' directory of this repository, **if that directory exists**, is licensed under the license defined in 'enterprise/LICENSE'"*. O `enterprise/LICENSE` restringe uso em produção a quem tem "Chatwoot Subscription Terms of Service" (`CONFIRMED` lendo os dois) |
 | Confiança | Alta para os arquivos lidos; nenhuma para o que a automação produz hoje no tracker deles (não tenho acesso a Linear) |
@@ -223,3 +223,17 @@ execução que este objeto corrobora: `cross-project/security/PER-EXECUTION-PERM
 credenciais desta casa: `cross-project/security/CREDENTIAL-AUDIT-DIGEST.md` · objeto da lacuna
 `lia-security-review`: `projects/lia-project/INDEX.md` · pendência relacionada: `RESEARCH-BACKLOG.md`
 item 07.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-24`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `develop` | `bbc5c8a169fb` | sem SHA registrado |
+| Commits desde a nossa verificação | 44 commits | última verificação em 2026-11-24 |
+| Release mais nova | `v4.20.2@2026-11-28` | analisado: v4.20.1 (release 2026-11-20) · branch padrão develop (não main/master) |
+| Estrelas | 40.699 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — sugestão ao dono: levar o desenho do ghsa-linear-sync (advisory em triage → issue com prioridade por severidade → canal humano), adaptado ao formato desta casa` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

@@ -20,8 +20,8 @@
 | HEAD atual | 4ba6db1c5eb3… (o analisado é o tip) |
 | Proveniência do conteúdo | medido por nós: árvore recursiva via API (`truncated: false`), **clone raso real** (`git clone --filter=blob:none` + `sparse-checkout`), leitura de `README.md`, `AGENTS.md`, `SPECS.md`, `SDLC.md` (parcial), `PLANS.md`, `GLOSSARY.md`, `pyproject.toml`, `contracts/versions.json`, `.env.example` (via API), 41 títulos de ADR, 12 ADRs lidos, `licenses/source-review.json` (5.953 entradas) e os 27 arquivos de `licenses/`, além de ~40 arquivos de `src/` e `docs/`. Nada foi baixado de `downloads.animama.ai`, nada de peso de modelo, nada de Git LFS (os `.vrm` do repositório são ponteiros de 132–133 B) |
 | Data | 2026-11-26 |
-| Última verificação | 2026-11-26 · `gh api` + clone + `node`/`python3` de execução local |
-| Upstream conferido | **119 ★** · 13 forks · 16 issues abertas · `license: AGPL-3.0` · `language: TypeScript` · `size_KB 49.642` · criado 2026-09-08 · `pushed_at 2026-11-25T20:18:31Z` · `archived: false` · homepage `https://animama.ai` · **2.353 commits no histórico público**, sendo os dois primeiros "Repo Split" de 2026-09-08 (o histórico anterior é privado) · cadência: 53 commits em 2026-11-24 e 42 em 2026-11-25 |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `raymond-van/animama` · HEAD `85c9b7838e24` · 73 commits desde 2026-11-26 · sem release publicado · ★161 · **mudou desde a análise** (conteúdo novo não lido)
 | Confiança | **Alta** no que foi lido no repositório (código, docs, contratos, licenças, histórico). **Nenhuma** em comportamento: nada do app foi executado; desempenho, voz, render e Windows são `DOCUMENTED` ou `BLOCKED` |
 | Próxima revisão | 2026-12-10 (repositório com ~45 commits/dia na coleta; vence rápido de propósito) |
 
@@ -303,3 +303,37 @@ Nenhuma linha acima é autorização de implementação: é recomendação de pe
 - **Corrobora** a regra de ouro de `LR-AGENT-007` (léxico antes de vetor) com uma implementação independente que levou embeddings a papel opcional; registrar isto não altera nenhuma decisão da Lia.
 - Entra em `comparisons/ANIMAMA-RECOMMENDATION-MATRIX.md` (`LR-CMP-005`) com a matriz de 5 projetos, o dicionário dos seis rótulos do dono e as classificações por achado.
 - A camada de licença (F12/F14) é material direto para `cross-project/licensing/SPLIT-LICENSE-SCAN.md` e `READY-TO-USE-LICENSES.md`, já atualizados com esta rodada.
+
+## 15. 2026-11-28 — o que a medição do three.js diz dos pins deste dossiê
+
+`LR-STUDIO-013` audiu `mrdoob/three.js` (r187) e dois números daqui ficam mais precisos:
+
+- **`three ^0.182.0` é uma jaula de minor.** Com `0.x`, o caret do npm significa
+  `>=0.182.0 <0.183.0` — o Animama **não** pode receber r183…r187 sem bump deliberado. Isso vale
+  para o well-behaved do lado de lá (o `llms.txt` do three.js manda "always use latest version" no
+  import map CDN, que é incompatível com um pin `^0.1xx` em `package.json`), e valeu também para o
+  exemplo oficial de MCP, que depende de `three ^0.181.0` e resolveu `0.181.2` aqui enquanto a
+  biblioteca está em r187.
+- **O ecossistema de addons anda mais rápido que os pins aqui registrados:**
+  `@pixiv/three-vrm-materials-mtoon` está em **3.6.0** (2026-11-24) contra o `@pixiv/three-vrm ^3.5.5`
+  deste dossiê, e `troika-three-text`/`-utils` em 0.54.0 (2026-11-25). É medido por registry, não
+  por teste: nada aqui foi re-executado com versões novas.
+
+Nenhuma das duas coisas muda a recomendação `ADAPT`/o veredito do ADR 0032 ("VRM stays the Avatar
+container"). Registra só que o piso de bundle do three.js — **124.494 B gzip** para um hello-world
+WebGL pelo próprio portão de tree-shaking do projeto — é número a considerar em qualquer mesa sobre
+o preço de um viewer embutido.
+
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-26`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `85c9b7838e24` | `4ba6db1c5eb3` (do catálogo) |
+| Commits desde a nossa verificação | 73 commits | última verificação em 2026-11-26 |
+| Release mais nova | nenhuma release publicada | analisado: main @ 4ba6db1c5eb385b4cfb23b3595df2e3c89ebb6e5 (commit de 2026-11-25T20:18:31Z, igual ao pushed_at) · 0 releases e 1 tag (repo-split/initial-2026-09-08) · instaladores publicados fora do GitHub: macOS 0.1.5, Windows 0.1.6 · backend pyproject.toml diz version = "0.3.0" |
+| Estrelas | 161 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY para o produto e para o código (AGPL-3.0-only ⇒ não entra como dependência nem como base); ADAPT para seis mecanismos descritos em §11, que são de método e não de código` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

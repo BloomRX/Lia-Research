@@ -18,8 +18,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — confirmado por duas vias independentes na re-leitura de 2026-11-22: `refs/tags/v1.0.0` aponta para o objeto de commit `7a235a5c…`, e `commits/main` devolve o mesmo SHA (mensagem "Add docs/images/studio-settings.png", 2026-11-19T14:43:48Z). O tag é `type: commit`, não `type: tag` — não há objeto anotado com data de release |
 | HEAD atual | `7a235a5c0245` (conferido em 2026-11-22) |
 | Data | 2026-11-22 |
-| Última verificação | 2026-11-22 |
-| Upstream conferido | 2026-11-22 · HEAD `7a235a5c` · sem mudança desde a análise |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `bookwjitchieni1986/blender-ai-mcp-addon` · **repositório 404 e a conta do dono 404** · o padrão continua publicado em 8 clones `blender-ai-copilot-*` com o mesmo ZIP de 12.849.331 B · mudou desde a análise
 | Próxima revisão | 2027-02-20 |
 | Licença | MIT no arquivo, com "Copyright (c) 2025 Siddharth Ahuja" — **não é o detentor do conteúdo deste repositório** |
 | Confiança | Alta para todos os fatos estruturais; nenhuma para o conteúdo do ZIP (não baixado) |
@@ -172,3 +172,54 @@ relatório é a razão para que nenhum projeto Lia o cite como dependência.
 ---
 
 Voltar: índice `RESEARCH-INDEX.md` (seção 1) · esquema `catalog/CATALOG-SCHEMA.md` · contexto em `cross-project/agents/BLENDER-MCP-DIGEST.md`.
+
+## Reavaliação de ponteiro — 2026-11-28: o repositório caiu, o padrão não
+
+**O objeto deste dossiê não existe mais.** `gh api repos/bookwjitchieni1986/blender-ai-mcp-addon`
+devolve 404 e `gh api users/bookwjitchieni1986` também — repositório e conta apagados entre a nossa
+leitura (2026-11-22) e hoje. É a primeira vez nesta base que um objeto auditado some do GitHub, e o
+`existe=NAO` na saída bruta de `data/inventory/upstream-reaudit-2026-11-28.tsv` é a única linha com
+esse valor que *não* é artefato de mapeamento.
+
+**O que se multiplicou no lugar:** a busca `blender-ai-copilot in:name` devolve **11 repositórios**, dos
+quais **8 são o mesmo padrão**, criados no mesmo dia e publicando o mesmo binário:
+
+| Clonagem | criado | ★ | asset da release | tamanho do ZIP | downloads |
+|---|---|---|---|---|---|
+| `zovulrira1974/blender-ai-copilot-assets` | 2026-11-12 | 511 | `blender-ai-mcp-addon.zip` @v1.0.0 (2026-11-15) | 12.849.331 B | 86 |
+| `credoksopho1984/blender-ai-copilot-studio` | 2026-11-12 | 518 | idem | 12.849.331 B | 115 |
+| `baiblinocun1986/blender-ai-copilot-hub` | 2026-11-12 | 503 | idem | 12.849.331 B | 99 |
+| `precygtrucqui1981/blender-ai-copilot-lab` | 2026-11-12 | 507 | idem | 12.849.331 B | 97 |
+| `Doug-218/blender-ai-copilot-forge` | 2026-11-12 | 511 | idem | 12.849.331 B | 68 |
+| `benzgasfuncring197110/blender-ai-copilot-bridge` | 2026-11-12 | 494 | idem | 12.849.331 B | 88 |
+| `tiobeharxi1987/blender-ai-copilot-flow` | 2026-11-12 | 517 | idem | 12.849.331 B | 75 |
+| `fumbdendade19718/blender-ai-copilot-desk` | 2026-11-12 | 509 | idem | 12.849.331 B | 91 |
+
+Soma de downloads dos oito: **719**. Três coisas estruturais se repetem em todos, e são as mesmas que
+motivaram o `REJECT`: (i) **árvore sem código-fonte** — a árvore de `blender-ai-copilot-assets` tem
+`LICENSE` (1.096 B), `README.md` (6.940 B) e `docs/download-button.svg` (1.267 B), nada além; (ii) o
+README manda baixar **`mcp-for-blender-pro.zip`**, nome que **não é** o do asset publicado
+(`blender-ai-mcp-addon.zip`) — a marca emprestada está no texto, o pacote é outro; (iii) `LICENSE` MIT
+com *"Copyright (c) 2026 blender-ai-copilot-assets contributors"* — autoricitação genérica, sem autor
+identificável, sobre binário de 12,8 MB.
+
+O projeto cujo nome circula nos READMEs tem um dono público com repositório de verdade:
+`saeedimi/blender-ai-copilot` (criado 2026-08-18, ★0, **5.066 KB** de árvore, release própria
+`v0.8.0.2` com `blender_ai_copilot_extension_FINAL_v0.8.0.2.zip` de **21.052 B**) — dois tamanhos de
+pacote que não têm nada a ver com os 12,8 MB das clonagens. `naveenak02/blender-ai-copilot`
+(2026-04-06) e `snake393/blender-ai-copilot` (2026-11-16) não têm release nenhuma.
+
+**O que não verifiquei, e fica dito:** nenhum ZIP foi baixado, aberto ou hasheado. Comparei
+apenas `size` devolvido pela API — **tamanho idêntico não é identidade de conteúdo**. Tentei
+resolver isso com hash e não deu: o download redireciona para
+`release-assets.githubusercontent.com`, host fora da allowlist deste sandbox (o `curl` volta com
+`302` e zero bytes). Então *"as oito clonagens distribuem o mesmo arquivo"* é **hipótese forte, não
+fato medido**; *"distribuem um arquivo do mesmo tamanho, com o mesmo nome e na mesma data"* é o que
+está medido aqui. Também não afiro causa da remoção do repositório original: 404 não distingue
+remoção por denúncia, exclusão voluntária ou banimento de conta.
+
+**Efeito na recomendação:** nenhum — era `REJECT` e continua `REJECT`, agora com um fato a favor e
+com a observação de que a superfície do risco não dependia daquele repositório. O que muda de
+verdade é o `governance/LICENSE-AND-PROVENANCE-POLICY.md`: `license: MIT` lida no arquivo **não** é
+sinal de confiabilidade quando a conta é descartável, o copyright se auto-cita e o único artefato é
+um binário. Uma política que só pergunta "tem LICENSE e é permissiva?" aceitaria as oito clonagens.

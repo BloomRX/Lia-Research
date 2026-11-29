@@ -14,8 +14,8 @@
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** — SHA citado no próprio relatório |
 | HEAD atual | `c5d5c38123bf01f1223da3225bd3d28a930d028f` (conferido em 2026-11-20) |
 | Data | 2026-11-17 (coleta) · commit do repo é de 2026-11-18 UTC |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `elementalsouls/Claude-BugHunter` · HEAD `0e70a021e59d` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `elementalsouls/Claude-BugHunter` · HEAD `9b7fc8dcf599` · 36 commits desde 2026-11-20 · release `v2.1@2026-06-05` · ★26.265 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-02-18 |
 | Recomendação | **REFERENCE_ONLY** — instalar não; copiar seis mecanismos de engenharia, sim |
 | Licença | **Dupla**: código MIT + conteúdo CC BY 4.0 (`CONFIRMED`) |
@@ -316,3 +316,16 @@ conteúdo.** É a distinção que separa aproveitar engenharia de importar risco
 | Conclusão | Recomendação **reavaliada e mantida em `REFERENCE_ONLY`**: os 65 testes provam que o pacote funciona, não que o engine de pentest deve rodar contra alvo da Lia — isso exige autorização (Nível 3) e escopo escrito. |
 | Próxima revisão | 90 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `9b7fc8dcf599` | `c5d5c38123bf` (do catálogo) |
+| Commits desde a nossa verificação | 36 commits | última verificação em 2026-11-20 |
+| Release mais nova | `v2.1@2026-06-05` | — |
+| Estrelas | 26.265 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY — instalar não; copiar seis mecanismos de engenharia, sim` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

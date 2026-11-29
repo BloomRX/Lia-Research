@@ -14,8 +14,8 @@
 | Proveniência do SHA | **CANDIDATO_POR_DATA** — leitura de `main` em 2026-11-19 sem SHA registrado; candidato = último commit antes do fim do dia, NÃO confirmado |
 | HEAD atual | `6a141858bb88fbd025b144664a37271acd5e0e43` (conferido em 2026-11-20) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `akitaonrails/ai-memory` · HEAD `6a141858bb88` · sem SHA analisado registrado |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `akitaonrails/ai-memory` · HEAD `e1abfd715888` · ≥100 commits desde 2026-11-20 · release `v3.6.4@2026-11-27` · ★16.532 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-01-19 |
 | Recomendação | **ADAPT** — o protocolo de *handoff* e o modelo de memória, não o binário |
 | Licença | MIT (`CONFIRMED` no `LICENSE` e no README) |
@@ -196,3 +196,16 @@ mesmo sem o binário. Se a Lia for adotar uma memória, comparar com `mempalace`
 | Conclusão | Recomendação **reavaliada e mantida em `ADAPT`** (protocolo de *handoff* e modelo de memória). |
 | Próxima revisão | 60 dias — é o objeto com proveniência mais frágil. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `e1abfd715888` | `6a141858bb88` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | `v3.6.4@2026-11-27` | — |
+| Estrelas | 16.532 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `ADAPT — o protocolo de *handoff* e o modelo de memória, não o binário` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.

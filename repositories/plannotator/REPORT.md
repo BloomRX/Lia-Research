@@ -15,8 +15,8 @@
 | HEAD atual | `f61d44dc304ad15ce68cb71acace3abbf3346de0` (conferido em 2026-11-20) |
 | Versão/commit | `b5b3077` (2026-11-17), release `v0.28.67` (2026-11-17) |
 | Data | 2026-11-17 |
-| Última verificação | 2026-11-20 |
-| Upstream conferido | 2026-11-20 · `backnotprop/plannotator` · HEAD `589d4230a6d2` · mudou desde a análise (conteúdo novo não lido) |
+| Última verificação | 2026-11-28 |
+| Upstream conferido | 2026-11-28 · `backnotprop/plannotator` · HEAD `ca2b32356059` · ≥100 commits desde 2026-11-20 · release `v0.29.6@2026-11-27` · ★15.444 · **mudou desde a análise** (conteúdo novo não lido)
 | Próxima revisão | 2027-01-19 |
 | Recomendação | **REFERENCE_ONLY** (avaliar como ponte de revisão humana; não adotar agora) |
 | Licença | Apache-2.0 (`CONFIRMED`) |
@@ -202,3 +202,16 @@ sensível de planos para ele sem política.
 | Conclusão | Recomendação **reavaliada e mantida em `REFERENCE_ONLY`**, agora com ressalva explícita: há check vermelho no HEAD e a arquitetura de plugins multiplataforma não foi avaliada nesta rodada. |
 | Próxima revisão | 60 dias. |
 
+## Reavaliação de ponteiro — 2026-11-28 (varredura de upstream)
+
+Medido por `tools/check_upstream.py`, cuja saída bruta está em `data/inventory/upstream-reaudit-2026-11-28.tsv`. É leitura de API (`gh api`), sem clone e sem execução — conferência de ponteiro, não releitura. A janela de commits é contada a partir de `2026-11-20`, que era a `Última verificação` registrada no catálogo antes desta varredura.
+
+| Fato | Hoje (2026-11-28) | O que a base tinha |
+|---|---|---|
+| HEAD de `main` | `ca2b32356059` | `f61d44dc304a` (do catálogo) |
+| Commits desde a nossa verificação | **≥100** (teto de uma página da API) | última verificação em 2026-11-20 |
+| Release mais nova | `v0.29.6@2026-11-27` | analisado: b5b3077 (2026-11-17), release v0.28.67 (2026-11-17) |
+| Estrelas | 15.444 | |
+| Arquivado | não | |
+
+**Nada do conteúdo novo foi lido e nada foi executado aqui.** O efeito é o gatilho de revisão: a recomendação `REFERENCE_ONLY (avaliar como ponte de revisão humana; não adotar agora)` continua referível à versão analisada, mas essa versão deixou de ser a superfície atual do projeto. Tabela completa dos 61 objetos e os casos que mudam de status em `audits/REAUDIT-2026-11-28.md`.
