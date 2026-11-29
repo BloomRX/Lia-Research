@@ -23,9 +23,12 @@ as rodadas 33/34 e sem nova auditoria: a diretriz foi **incorporada** ao que já
   arquivo aceito). Tomar `DR-0021` teria desviado 4 citações existentes
   (`audits/TECH-TRANSFER-2026-11-28.md`, `cross-project/licensing/ASSET-PROVENANCE-REGISTRY.md`,
   `repositories/superpowers/REPORT.md`). Reconciliar a numeração virou o item **36** da fila.
-- **O que a checagem mediu, em vez de prometer.** Nenhuma das 47 linhas da matriz recomenda módulo novo: os
-  verbos são `reutilizar` 25 · `adaptar` 10 · `pendente de validação` 4 · `referência técnica` 3 · `já incorporado`
-  2 · `bloqueado` 2 · `obsoleto` 1. Aplicando o princípio de 5 perguntas: **já existe → 8 · evoluir → 15 ·
+- **O que a checagem mediu, em vez de prometer.** Nenhuma das 47 linhas da matriz recomenda módulo novo: a coluna `classificacao`
+  dá *Candidato à reutilização* 25 · *Candidato à adaptação* 10 · *Pendente de validação* 4 · *Referência técnica* 3 ·
+  *Já incorporado* 2 · *Bloqueado* 2 · *Obsoleto* 1, e o verbo de `estrategia` dá `reutilizar` 35 · `adaptar` 5 ·
+  `não reutilizar` 3 · `recuperar` 1 · `já incorporado` 1 · `consolidar em um` 1 · `atualizar` 1. A palavra «criar»
+  só aparece em 3 células, sempre negando: `E-E3` «sem criar estrutura nova» · `E-E5` «não criar o sexto» ·
+  `E-E9` «não criar o terceiro». Aplicando o princípio de 5 perguntas: **já existe → 8 · evoluir → 15 ·
   compartilhar → 14 · adaptador → 7 · fora do filtro (risco/passivo) → 3 · módulo independente → 0**. Nenhuma
   recomendação publicada precisou ser retirada ou rebaixada.
 - **Mapa novo, as mesmas 47 linhas** (`data/inventory/internal-consolidation-map-2026-11-29.tsv`, 47 × 12): origem ·

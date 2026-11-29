@@ -41,9 +41,10 @@ filtro por onde uma recomendação passa antes de sair desta base.
 
 | Checagem | Resultado medido |
 |---|---|
-| Alguna das 47 linhas da matriz recomenda módulo novo? | **Nenhuma.** Os 47 `estrategia` usam `reutilizar` (25), `adaptar` (10), `pendente de validação` (4), `referência técnica` (3), `já incorporado` (2), `bloqueado` (2), `obsoleto` (1) — nenhum verbo de criação. |
+| Alguna das 47 linhas da matriz recomenda módulo novo? | **Nenhuma.** Na coluna `classificacao`: *Candidato à reutilização* 25 · *Candidato à adaptação* 10 · *Pendente de validação* 4 · *Referência técnica* 3 · *Já incorporado* 2 · *Bloqueado* 2 · *Obsoleto* 1. No verbo declarado de `estrategia`: `reutilizar` 35 · `adaptar` 5 · `não reutilizar` 3 · `recuperar` 1 · `já incorporado` 1 · `consolidar em um` 1 · `atualizar` 1. |
 | Alguma das 6 oportunidades complementares da rodada 34 propõe serviço/interface novo? | **Nenhuma.** Todas são "ligar as pontas": fixture na frente de qualidade, convergência de dois verificadores, registro de lacuna, 6 casos de portão, uma linha de política, uma ficha rebaixada. |
 | Os handoffs criam módulos por repositório de origem? | **Não.** Um handoff é 44 linhas por *produto destino*, não por repo de origem; 26 das 47 linhas já eram multi-produto. |
+| A palavra «criar» aparece em `estrategia`? | Em **3** células apenas, e sempre **negando** criação: `E-E3` «**sem criar estrutura nova**», `E-E5` «**não criar o sexto**» (DevKit), `E-E9` «**não criar o terceiro**» (CI). A matriz já estava do lado da diretriz antes de a diretriz existir. |
 | Algum projeto de jogo entrou como candidato a módulo? | **Não.** `maidcafe`, `waifus` e `ProjectRacers` não aparecem em nenhuma linha da matriz: os três são **inacessíveis** nesta sessão (403) e nunca foram lidos. |
 | Houve capacidade duplicada criada pela pesquisa? | **Não** — e a própria base já combatia isso: o item `E-E5` existe porque **o DevKit está em 5 cópias divergentes** (69.003 · 67.982 · 64.159 · 63.959 · 63.586 B), e a recomendação é nomear **uma** canônica, não escrever a sexta. |
 

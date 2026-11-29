@@ -259,7 +259,8 @@ auditoria: nada foi re-medido aqui além de uma conferência de existência (§1
 
 | Checagem | Resultado |
 |---|---|
-| Linhas das 47 que recomendam módulo novo | **0** — os verbos da matriz são `reutilizar` 25 · `adaptar` 10 · `pendente de validação` 4 · `referência técnica` 3 · `já incorporado` 2 · `bloqueado` 2 · `obsoleto` 1 |
+| Linhas das 47 que recomendam módulo novo | **0.** `classificacao`: Candidato à reutilização 25 · Candidato à adaptação 10 · Pendente de validação 4 · Referência técnica 3 · Já incorporado 2 · Bloqueado 2 · Obsoleto 1. Verbo de `estrategia`: `reutilizar` 35 · `adaptar` 5 · `não reutilizar` 3 · `recuperar` 1 · `já incorporado` 1 · `consolidar em um` 1 · `atualizar` 1 |
+| Onde a palavra «criar» aparece na matriz | Em **3** células, todas negando: `E-E3` «sem criar estrutura nova» · `E-E5` «não criar o sexto» · `E-E9` «não criar o terceiro» |
 | Pergunta do princípio de adoção que resolve cada linha | **1 (já existe) → 8 · 2 (evoluir) → 15 · 3 (compartilhar) → 14 · 4 (adaptador) → 7 · fora do filtro (risco/passivo) → 3 · 5 (módulo independente) → 0** |
 | Linhas reconhecidas como transversais (uma implementação, N consumidores) | **26** das 47 — exatamente as capacidades que a diretriz manda não duplicar: animação, spritesheet, texturização, exportação, proveniência, licenciamento, validação |
 | Handoffs por **repositório de origem** | **nenhum**: os 44 handoffs são por **produto destino** — o inventário nunca tratou repo como fronteira arquitetural |
