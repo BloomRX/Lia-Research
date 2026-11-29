@@ -1,0 +1,33 @@
+{
+  "threeRevision": "187",
+  "cases": {
+    "procedural": {
+      "errors": 0,
+      "warnings": 0,
+      "parts": 3,
+      "eventAngleRad": 0,
+      "afterEventAngleRad": 0.3504888421971423
+    },
+    "authoredContour": {
+      "errors": 0,
+      "warnings": 0,
+      "parts": 3,
+      "eventAngleRad": 0,
+      "afterEventAngleRad": 0.3504888421971423
+    },
+    "styleVariant": {
+      "errors": 0,
+      "warnings": 0,
+      "parts": 3,
+      "eventAngleRad": 0,
+      "afterEventAngleRad": 0.3504888421971423
+    },
+    "dense": {
+      "errors": 0,
+      "warnings": 0,
+      "parts": 3,
+      "eventAngleRad": 0,
+      "afterEventAngleRad": 0.3504888421971423
+    }
+  }
+}

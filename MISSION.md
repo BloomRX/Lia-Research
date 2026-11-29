@@ -124,6 +124,19 @@ separadamente, **sem** importar regra de gameplay, identidade artística ou comp
 
 O objetivo é **consolidar tecnologias, não reproduzir a fragmentação histórica dos repositórios**.
 
+### 4.2. Direção do produto ditada pelo dono: pergunta encerrada, escolha ainda aberta (`DR-0025`, 2026-11-29)
+
+O proprietário determinou que o **Lia Forge** evolui para ter **motor de produção próprio e independente**
+(núcleo que cria, edita, valida e empacota uma produção completa sem Blender, Krita, ComfyUI, serviço pago
+nem Agent Hub instalado; interoperabilidade por arquivos ou adaptadores opcionais). Isso **encerra** para o
+Research a pergunta "núcleo próprio ou dependência externa": reabri-la como recomendação em abstrato está fora
+de escopo. E **não** autoriza: stack, bibliotecas, primeiro piloto, pacote no instalador, app, serviço ou
+interface novos, nem implementação em produto — e nada do que §4.1 exige deixa de valer. O que a base entrega
+sobre isso é
+medição e painel de decisão: `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` (`LR-FORGE-051`) com o mapa de
+17 capacidades, as cinco arquiteturas e as três provas reproduzíveis; o gate de homologação em Windows está em
+`docs/WINDOWS.md` da mesma pasta e continua `NOT RUN`.
+
 ## 5. O que o Research nunca faz
 
 | Proibido | Motivo |

@@ -1,0 +1,232 @@
+{
+ "what": "reexecução independente da prova integrada do Forge Engine pela revisão de integração",
+ "object_id": "LR-FORGE-051",
+ "date": "2026-11-29",
+ "fixture": "project.json (lab.signal-beacon) do pacote LIA-FORGE-ENGINE-PACOTE-PARA-INTEGRACAO.zip",
+ "package_sha256": "622f116e77537e164a439f8e3536110279d775d0fa51d74b8666c25eabb8c4c6",
+ "commands": [
+  "python3 -B engine_lab.py project.json build/single",
+  "python3 -B verify_lab.py build/verification --trials 7"
+ ],
+ "environment": {
+  "system": "Linux-6.1.158+-x86_64-with-glibc2.36",
+  "python": "3.11.2",
+  "gpu": "unused CPU-only",
+  "trialsPerVariant": 7
+ },
+ "reference_environment": {
+  "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "gpu": "unused CPU-only"
+ },
+ "externalCalls": {
+  "apiCalls": 0,
+  "externalApplicationCalls": 0
+ },
+ "cases": {
+  "procedural": {
+   "revision": "ccfdd93eb766fc0b126ead3fe05745547f303da81ada946caec3855c27bfb81f",
+   "revision_identica": true,
+   "triangulos": {
+    "obtido": 104,
+    "referencia": 104
+   },
+   "glb_bytes": {
+    "obtido": 5236,
+    "referencia": 5236
+   },
+   "cpu_ms": {
+    "p50_obtido": 194.49,
+    "p50_referencia": 160.11,
+    "p95_obtido": 198.89,
+    "p95_referencia": 167.81
+   },
+   "sameBytesPerPlatform": true,
+   "artefatos": {
+    "atlas.png": {
+     "bytes": 4646,
+     "sha256": "a32af3958a5bb17fbcbcc3a0709ae7b37679361e5e47761927cfa65de3a92a5e",
+     "identico_a_referencia": true
+    },
+    "beacon.glb": {
+     "bytes": 5236,
+     "sha256": "4ed672e90a282f013c3172992a890b75770f2764efe6de6bbc67b14850ec103c",
+     "identico_a_referencia": true
+    },
+    "poster.png": {
+     "bytes": 929,
+     "sha256": "ec9e8e78646660fe58a7ac162a5cf51175a0a1961bd0b38c8f62a8c60730702e",
+     "identico_a_referencia": true
+    },
+    "signal.wav": {
+     "bytes": 96044,
+     "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019",
+     "identico_a_referencia": true
+    },
+    "timeline.json": {
+     "bytes": 343,
+     "sha256": "b333cf46ee88fd2d10d9209f4ae682b296b8381b93f554277f53384a111fede9",
+     "identico_a_referencia": true
+    }
+   },
+   "todos_artefatos_identicos": true
+  },
+  "authoredContour": {
+   "revision": "83020e8393777cfe57598ca8ab76e9a1ff50111bb2da4c1163fbb11118552791",
+   "revision_identica": true,
+   "triangulos": {
+    "obtido": 72,
+    "referencia": 72
+   },
+   "glb_bytes": {
+    "obtido": 4656,
+    "referencia": 4656
+   },
+   "cpu_ms": {
+    "p50_obtido": 172.88,
+    "p50_referencia": 140.24,
+    "p95_obtido": 198.8,
+    "p95_referencia": 144.03
+   },
+   "sameBytesPerPlatform": true,
+   "artefatos": {
+    "atlas.png": {
+     "bytes": 4567,
+     "sha256": "a1349c0a3aa6903a09b07b8a3d87a405dfa7bd0681376d55cca5c64dee2a3989",
+     "identico_a_referencia": true
+    },
+    "beacon.glb": {
+     "bytes": 4656,
+     "sha256": "7b445d97504b61f4089957dedbf433c37ba372f94d95051f73182dd3ac8dc266",
+     "identico_a_referencia": true
+    },
+    "poster.png": {
+     "bytes": 904,
+     "sha256": "5b7795314b763fb7d56d6d4283c03c15e1da171b9ccc26074be9976ea4069a91",
+     "identico_a_referencia": true
+    },
+    "signal.wav": {
+     "bytes": 96044,
+     "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019",
+     "identico_a_referencia": true
+    },
+    "timeline.json": {
+     "bytes": 340,
+     "sha256": "dc3947d1a4976b75b6e68326a8206165893e277e0427c58719b8885c6e79152f",
+     "identico_a_referencia": true
+    }
+   },
+   "todos_artefatos_identicos": true
+  },
+  "styleVariant": {
+   "revision": "9b74fa0c6c7ec5b7fc1dc0f95ae42a88664740d4e1eb6cfaa32862d923987209",
+   "revision_identica": true,
+   "triangulos": {
+    "obtido": 104,
+    "referencia": 104
+   },
+   "glb_bytes": {
+    "obtido": 5268,
+    "referencia": 5268
+   },
+   "cpu_ms": {
+    "p50_obtido": 193.72,
+    "p50_referencia": 155.15,
+    "p95_obtido": 198.82,
+    "p95_referencia": 174.56
+   },
+   "sameBytesPerPlatform": true,
+   "artefatos": {
+    "atlas.png": {
+     "bytes": 4499,
+     "sha256": "ec55f08e548853efdc7c833d108857b0d0f9bebd67de46cd06ae4283b37f37c0",
+     "identico_a_referencia": true
+    },
+    "beacon.glb": {
+     "bytes": 5268,
+     "sha256": "b2cc7f0eaf63b3ab307e4c7c56346a7f26527cfc5eaa793eec5364abc5a22870",
+     "identico_a_referencia": true
+    },
+    "poster.png": {
+     "bytes": 909,
+     "sha256": "8e99a733bc60a3e87b541986a1bd0915a78e43f958e6029f1fb1999917e88891",
+     "identico_a_referencia": true
+    },
+    "signal.wav": {
+     "bytes": 96044,
+     "sha256": "c471968fa385740ec7a54d86b18456d11f75a975ff34bc52c5725d0df8946927",
+     "identico_a_referencia": true
+    },
+    "timeline.json": {
+     "bytes": 343,
+     "sha256": "20719fd7cabf8ed57de8e3bddf29be04ac8de4eece0497ee31d6cef101663a8e",
+     "identico_a_referencia": true
+    }
+   },
+   "todos_artefatos_identicos": true
+  },
+  "dense": {
+   "revision": "24e64c7646de0a0e0625683e2ee21111db2ea1b32d587e683a2e0f81bb331eed",
+   "revision_identica": true,
+   "triangulos": {
+    "obtido": 392,
+    "referencia": 392
+   },
+   "glb_bytes": {
+    "obtido": 10428,
+    "referencia": 10428
+   },
+   "cpu_ms": {
+    "p50_obtido": 360.75,
+    "p50_referencia": 284.87,
+    "p95_obtido": 365.62,
+    "p95_referencia": 310.62
+   },
+   "sameBytesPerPlatform": true,
+   "artefatos": {
+    "atlas.png": {
+     "bytes": 4551,
+     "sha256": "f7e95c90e3c4d584913118ba470074a5a6c468eee5e90d2de8bd82ae825d3a1a",
+     "identico_a_referencia": true
+    },
+    "beacon.glb": {
+     "bytes": 10428,
+     "sha256": "eb77aa5cbc845aa80d9cfe72f5d0959f98d29fb689f1e41f58befc0a2686197a",
+     "identico_a_referencia": true
+    },
+    "poster.png": {
+     "bytes": 925,
+     "sha256": "2d639a3a5f199e3b447a1072a7d3b6f8e0c371144d8f24df695a3290bc84929d",
+     "identico_a_referencia": true
+    },
+    "signal.wav": {
+     "bytes": 96044,
+     "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019",
+     "identico_a_referencia": true
+    },
+    "timeline.json": {
+     "bytes": 343,
+     "sha256": "7547bdd763e37cd56bfdada8b5376ef2a05483f3b549a8a5d12b2e8298da90a8",
+     "identico_a_referencia": true
+    }
+   },
+   "todos_artefatos_identicos": true
+  }
+ },
+ "flags_match": {
+  "invalidTimelineRejectedBeforePublishing": true,
+  "stylePreservesGeometry": true,
+  "contourPreservesAudio": true
+ },
+ "verdict": {
+  "revisoes_e_artefatos_byte_a_byte_identicos": true,
+  "casos": {
+   "procedural": true,
+   "authoredContour": true,
+   "styleVariant": true,
+   "dense": true
+  },
+  "tempos_nao_comparaveis": "p50/p95 diferem por host e Python; byte-identity de artefatos é o que se compara",
+  "licao": "a prova depende só da biblioteca padrão e de entradas fixas; nenhuma dependência externa foi necessária"
+ }
+}

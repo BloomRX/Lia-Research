@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 83 objetos externos (87 linhas com sub-documentos) + 5 dossiês internos + 35 digests transversais + **6 comparações** + 19 registros de governança (contados em `decisions/`: 12 `PENDING` + 2 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` tem as 19 linhas) + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 84 objetos externos (88 linhas com sub-documentos) + 5 dossiês internos + 35 digests transversais + **6 comparações** + 19 registros de governança (contados em `decisions/`: 12 `PENDING` + 2 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` tem as 19 linhas) + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -36,9 +36,11 @@ outro documento e não aqui, o outro documento está errado.
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
 > anteriores à contribuição da rodada 06: §1 passou a 87 linhas (65 + as 22 fichas novas; 83 objetos e
 > 4 sub-documentos de `LR-MCP-001`, que nunca tiveram linha própria no catálogo) e §3 a 35 com a
-> `LR-LIC-007`. Contado no arquivo entre os títulos de seção: os 83 IDs do catálogo estão todos em §1, e a diferença nos dois
+> `LR-LIC-007`. Contado no arquivo entre os títulos de seção: os IDs do catálogo estão todos em §1, e a diferença nos dois
 > sentidos é zero além dos 4 sub-documentos (`catálogo − §1` = ∅). É o mesmo número que a linha “Itens” deste
-> cabeçalho já declarava — o título de §1 e o de §3 é que estavam atrasados.
+> cabeçalho já declarava — o título de §1 e o de §3 é que estavam atrasados. Em 2026-11-29 a trilha do
+> Forge Engine soma uma linha a §1 (`LR-FORGE-050`, ficha de repositório) e uma a §3 (`LR-FORGE-051`, digest
+> transversal): 84 objetos e 88 linhas em §1, 36 em §3, com o catálogo regenerado por `tools/build_catalog.py` e as contagens do `README.md` refeitas.
 
 `Estado` — DISCOVERED · TRIAGED · INVESTIGATING · DOCUMENTED · TESTED · PARTIALLY_TESTED ·
 NOT_TESTED · BLOCKED · STALE · SUPERSEDED · CONFLICTING
@@ -52,7 +54,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (83 objetos · 87 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (84 objetos · 88 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -152,6 +154,7 @@ tem autoridade para criar).
 | `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | GPL-3.0-or-later AND CC0-1.0 | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/mpfb/REPORT.md` |
 | `LR-FORGE-046` | CharMorph | GPL-3.0-or-later AND NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/charmorph/REPORT.md` |
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/avatar-creator-blender/REPORT.md` |
+| `LR-FORGE-050` | `moh4696/open-3d-skills` | MIT | DOCUMENTED | **ADAPT** | — nenhuma | alta para estática (19/19 hashes conferidos), pendente para execução | `repositories/open-3d-skills/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 
@@ -174,7 +177,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (35)
+## 3. Digests transversais (36)
 
 | ID | Tema | Documento |
 |---|---|---|
@@ -212,6 +215,7 @@ valendo como os cinco projetos inventariados.
 | `LR-AGENT-014` | declaração de envolvimento de IA: o gate do OpenProject (script de 129 linhas) comparado com os outros sete | `cross-project/agents/AI-INVOLVEMENT-DECLARATIONS.md` |
 | `LR-MCP-004` | `confirm: true` como JSON Schema e `tools_integrity` — o par de plugins MCP do AppFlowy (verificador executado) | `cross-project/mcp/APPFLOWY-AI-PLUGINS-GATES.md` |
 | `LR-LIC-007` | Add-ons e direitos por componente do 3d-create | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` |
+| `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
 
 ## 3-bis. Comparações
@@ -264,11 +268,11 @@ Histórico das rodadas, em ordem cronológica (todas em 2026-11-20 UTC):
 Os três pipelines completos estão em `CHARACTER-2D-TO-3D-PIPELINES.md` §4 (IDs de pipeline
 não recebem LR próprio: são propostas, não objetos auditáveis).
 
-## 4. Decisões (12 abertas + 7 tomadas)
+## 4. Decisões (12 abertas + 8 tomadas)
 
 | Estado | IDs | Pasta |
 |---|---|---|
-| ACCEPTED (2) | DR-0006 (repositório público) · DR-0019 (protocolo contínuo de links) | `decisions/ACCEPTED/` |
+| ACCEPTED (3 + 1 a mover) | DR-0006 (repositório público) · DR-0019 (protocolo contínuo de links) · DR-0024 (consolidação funcional) · DR-0025 (motor próprio do Forge) | `decisions/ACCEPTED/` — o arquivo de DR-0014, promovida em 2026-11-29, ainda está em `PENDING/`; o índice de `decisions/ACCEPTED/README.md` já a lista |
 | PENDING (12) | DR-0001…DR-0004, DR-0007…DR-0014 | `decisions/PENDING/` |
 | REJECTED (3) | DR-0005, DR-0015, DR-0016 | `decisions/REJECTED/` |
 | REFERENCE-ONLY (2) | DR-0017, DR-0018 | `decisions/REFERENCE-ONLY/` |

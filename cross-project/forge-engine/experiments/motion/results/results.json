@@ -1,0 +1,74 @@
+{
+  "audio": {
+    "absolute_peak_dbfs": -8.113788868569408,
+    "clock_ticks_per_sample": 5,
+    "event_sample_index": 29600,
+    "first_nonzero_latency_samples": 1,
+    "first_nonzero_sample_index": 29601,
+    "sample_count": 72000,
+    "sha256": "daa8cab26797fbed6da30a33c503c579ea5925f912ae0bb7382c69d29bb42788"
+  },
+  "event": {
+    "appearance_frame": 19,
+    "appearance_frame_tick": 152152,
+    "frame_quantization_ticks": 4152,
+    "id": "synthetic-sash-contact-001",
+    "normal": [
+      0.01296887,
+      0.07562727,
+      -0.99705182
+    ],
+    "position_m": [
+      0.03746409,
+      0.58436918,
+      -0.00210651
+    ],
+    "tick": 148000,
+    "timeline_ticks_per_second": 240000,
+    "type": "surface_contact",
+    "vertex_id": 55,
+    "vfx_duration_ticks": 52800,
+    "vfx_seed": 65028
+  },
+  "fixture_id": "synthetic-sash-v1",
+  "frame_ticks": 8008,
+  "machine": "x86_64",
+  "physics_step_ticks": 1000,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "scope": "synthetic CPU only",
+  "variants": {
+    "bake": {
+      "baked_frames_sha256": "f5a6ea7d5e25c74927d7153d29bbf9b9dfa48b823afa0d27fd7c7409a167a02c",
+      "constraints": 392,
+      "final_relative_edge_error": 0.017589857434313072,
+      "first_contact_tick": 148000,
+      "frames": 45,
+      "max_relative_edge_error": 0.039251952536363086,
+      "milliseconds_per_tick_median": 2.582383,
+      "milliseconds_per_tick_p95": 3.00222,
+      "minimum_collider_gap_m": -5.551115123125783e-17,
+      "peak_contact_count": 5,
+      "points": 80,
+      "repeat_same_host_exact": true,
+      "solver_iterations": 8,
+      "steps": 360
+    },
+    "preview": {
+      "baked_frames_sha256": "28dcee4677b2461c94e7d38b820d634d1bc6809f0e07a6e08116af8d4eed1fa3",
+      "constraints": 392,
+      "final_relative_edge_error": 0.03823631110620766,
+      "first_contact_tick": 148000,
+      "frames": 45,
+      "max_relative_edge_error": 0.05882290439138839,
+      "milliseconds_per_tick_median": 0.6029585,
+      "milliseconds_per_tick_p95": 0.794668,
+      "minimum_collider_gap_m": -8.326672684688674e-17,
+      "peak_contact_count": 8,
+      "points": 80,
+      "repeat_same_host_exact": true,
+      "solver_iterations": 1,
+      "steps": 360
+    }
+  }
+}

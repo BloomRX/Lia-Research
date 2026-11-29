@@ -36,6 +36,7 @@ Consultar `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` para o gate d
 | `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | `repositories/mpfb/REPORT.md` | origem e licença por versão |
 | `LR-FORGE-046` | CharMorph | `repositories/charmorph/REPORT.md` | origem e licença por versão |
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | `repositories/avatar-creator-blender/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-050` | open-3d-skills | `repositories/open-3d-skills/REPORT.md` | padrões de cena, captura e QA |
 
 ### Critérios de adoção e QA
 
@@ -43,6 +44,7 @@ Consultar `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` para o gate d
 |---|---|---|---|
 | `LR-FORGE-048` | Consolidação por capacidade e critérios de adoção | `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` | recomendação e evidência |
 | `LR-FORGE-049` | Inspetor de modelos, limitações reproduzidas e QA | `cross-project/character-creation/MODEL-PROBE-QA.md` | recomendação e evidência |
+| `LR-FORGE-051` | Fundação tecnológica do Forge Engine (motor próprio) | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` | direção aprovada por `DR-0025`; stack, libs e piloto pendentes |
 
 ## 1. Pesquisa consolidada no Lia-Research
 

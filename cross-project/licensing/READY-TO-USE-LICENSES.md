@@ -124,6 +124,7 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | sim para código coberto | condicional por licença | `repositories/mpfb/REPORT.md` |
 | `LR-FORGE-046` | CharMorph | sim para código coberto | pendente para pacote | `repositories/charmorph/REPORT.md` |
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | por SKU/componente | por componente, escopo completo bloqueado | `repositories/avatar-creator-blender/REPORT.md` |
+| `LR-FORGE-050` | open-3d-skills | **consumir como skill/padrão** | sim (MIT) | copyright + MIT ao vendorizar; nada de jogo nem arte de terceiro |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

@@ -1,0 +1,1 @@
+{"event":{"audioRate":48000,"audioSample":12000,"frame":6,"id":"beacon.signal","spriteColumn":1},"frames":24,"geometry_method":"parametric","materials":2,"max_abs_angle_rad":0.35048883608047465,"peak_pcm":19779,"sheet":{"anchorPixels":[48,75],"cellPixels":96,"columns":5,"frames":[0,6,8,10,23],"rows":4},"tick_seconds":[1,24],"triangles":104}

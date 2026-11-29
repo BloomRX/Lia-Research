@@ -110,11 +110,18 @@ e é a cláusula que a duplicação de §6 não cobre: vale também para propost
 - **A travessia é única.** Animação, spritesheet, texturização e exportação servem a mais de uma área:
   uma implementação, N consumidores; dois portões privados para o mesmo problema é falha desta política
   (caso real na casa: `rig_profiles.py` do Forge vs. `check-native-avatar-rig.mjs` do Desktop).
-- **As 5 perguntas do princípio de adoção** (`MISSION.md` §4.1) vêm antes de qualquer recomendação de
+- **As 5 perguntas do princípio de adoção** (`MISSION.md` §4.1, com a direção da `DR-0025` registrada em §4.2) vêm antes de qualquer recomendação de
   módulo novo, nesta ordem: já existe · evoluir · compartilhar · adaptador · módulo independente.
 - **Projeto de jogo não é módulo.** `MaidCat Café`, `Waifus`, `ProjectRacers` (e qualquer outro título)
   são consumidores e ambientes de validação dos produtos Lia. Ferramenta genérica de jogo entra na fila
   de reuso **isolada do jogo**, sem regra de gameplay, identidade artística ou componente específico.
+- **Exceção de fronteira (`DR-0025`, 2026-11-29):** o dono determinou que o Lia Forge evolui para ter **motor
+  de produção próprio e independente**. Essa direção encerra a pergunta "núcleo próprio ou dependência de
+  ferramentas externas?" e **não** abre exceção a nenhuma cláusula acima: motor próprio é o núcleo do produto
+  que já existe, não um app, serviço ou repositório novo, e não autoriza stack, pacote, piloto nem implementação
+  (que continuam pendentes do dono). Recomendar "o Forge deveria ter motor próprio" passa a ser recomendação
+  reaberta fora de escopo; o que se pesquisa é paridade por capacidade, custo da fronteira de execução, direitos
+  por componente e desempenho nos perfis-alvo.
 - O instrumento que materializa a política nesta base é `data/inventory/internal-consolidation-map-2026-11-29.tsv`
   (47 linhas × 12: origem, classe da origem, família, transversalidade, alvo existente, pergunta que
   resolve, veredito). Reexecução a cada rodada de recuperação, junto da régua de 5 estados.

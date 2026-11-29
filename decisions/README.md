@@ -74,3 +74,4 @@ inventá-la nem inferi-la de uma recomendação.
 > como **`DR-0024`**: o id livre seguinte, sem usurpar nenhum dos citados.
 
 | DR-0024 | **Consolidação funcional, não fragmentação** (política de recomendação + classificação dos repositórios da casa) | [`ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`](ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md) | não — governança |
+| DR-0025 | Motor próprio do Forge como direção (não autoriza stack nem piloto) | [`ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md`](ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md) | não — governança |

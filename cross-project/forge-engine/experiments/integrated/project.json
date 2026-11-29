@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "lab.signal-beacon",
+  "style": {
+    "background": "#15213C",
+    "primary": "#4E86CF",
+    "accent": "#FFBF62",
+    "ink": "#E8EFFA",
+    "soundHz": 420
+  },
+  "document3d": {
+    "assetId": "lab.signal-beacon.geometry",
+    "method": "parametric",
+    "sides": 12,
+    "radius": 0.58,
+    "height": 0.72
+  },
+  "timeline": {
+    "fpsNumerator": 24,
+    "fpsDenominator": 1,
+    "frames": 24,
+    "event": {"id": "beacon.signal", "frame": 6},
+    "springRate": 11,
+    "damping": 5
+  }
+}

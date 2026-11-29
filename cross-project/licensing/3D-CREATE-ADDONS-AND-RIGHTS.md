@@ -90,6 +90,11 @@ A tabela preserva as menções do histórico com escopo de triagem. Versões, li
 
 O checkpoint por vídeo fica em **371 concluídas e 464 pendentes**, com quatro pedidos de captura e HairDeck em quarentena. As leituras oficiais deste incremento não contam como revisões de transcrição. A prova adicional usa Blender 4.3.2 e uma shape key sintética. O [encaminhamento funcional](../character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md) leva a recuperação de avisos ao preflight de add-ons e reusa os gates de BVH, FBX, multiview e replay. O [registro da rodada](https://github.com/BloomRX/Lia-Research/issues/1) preserva os resultados anteriores.
 
+Estas 22 vias são a camada **direitos verificados**. A arquitetura que cada via serviria está no mapa de capacidades
+e nas decisões candidatas da trilha do motor — resumo em `../forge-engine/FORGE-ENGINE-DIGEST.md` (`LR-FORGE-051`),
+direção registrada pelo dono na `DR-0025`, com stack, bibliotecas e piloto ainda pendentes. A rota aberta de skills
+livres tem dossiê próprio em `../../repositories/open-3d-skills/REPORT.md` (`LR-FORGE-050`).
+
 ## 6. Gates em aberto
 
 Conferir versão adquirida e composição por arquivo. Confirmar outputs e ativação conforme a edição. Homologar Windows x64 com perfis, Steam e máquina alvo. Validar UI, headless, acessos e CPU/GPU isoladamente. A leitura documental não prova instalação, desempenho ou direito sobre conteúdo produzido.

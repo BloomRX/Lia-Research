@@ -1,4 +1,60 @@
 # RESEARCH-CHANGELOG
+## 2026-11-29 · Integração da trilha do Forge Engine (`LR-FORGE-050`, `LR-FORGE-051`, `DR-0025`)
+
+- **O que entrou:** o pacote `LIA-FORGE-ENGINE-PACOTE-PARA-INTEGRACAO.zip` (170.504 B, SHA-256 `622f116e77537e164a439f8e3536110279d775d0fa51d74b8666c25eabb8c4c6`,
+  **49** arquivos, 340.226 B descompactados), entregue por pasta compartilhada porque o anexo não coube no chat. Tornou-se
+  `cross-project/forge-engine/**` (**47** arquivos, contados por extensão: 14 `.md`, 14 `.json`, 4 `.tsv`, 4 `.py`, 3 `.png`,
+  2 `.svg`, 2 `.mjs`, 2 `.txt`, 1 `.wav`, 1 `.glb` — e nenhum `.html`) e `repositories/open-3d-skills/REPORT.md`. O `.zip` **não** entra no
+  repositório: seria duplicar as 49 peças; ele fica preservado fora da base com o hash acima.
+- **Checkpoint conferido antes de copiar qualquer coisa.** A base declarada pelo pacote, `50134d91c2b043465b19dd28c75e6e5004dfbe71`,
+  era exatamente a ponta publicada da branch nesta data. A `DR-0024` e as 22 fichas da rodada 06 continuam no lugar, com os
+  `182d5a8`/`e97bab2`/`5db82e4`/`50134d9` na cadeia — nada foi reescrito nem rebobinado.
+- **Dois IDs novos, nenhuma camada de índice nova.** `LR-FORGE-050` é a ficha do repositório externo `moh4696/open-3d-skills`
+  (MIT, 8 skills, `STATIC_REVIEW_ONLY`, `ADAPT`); `LR-FORGE-051` é o digest do estudo de fundação, e os 10 documentos e
+  3 experimentos ficam **dentro** de `cross-project/forge-engine/` como anexos dele, não como linhas próprias do índice — a
+  mesma regra que já valia para os sub-documentos de `LR-MCP-001`. §1 do índice foi a 88 linhas (84 objetos) e §3 a 36.
+- **As duas matrizes canônicas só ganharam linhas novas.** `data/inventory/license-matrix.tsv` foi de 83 a **84** linhas e
+  `data/testing/test-log.tsv` de 58 a **62** (3 do anexo do pacote + 1 desta reexecução), com os cabeçalhos comparados campo a
+  campo antes de anexar (15 e 10 colunas, idênticos) e a base histórica intocada. Isso exigiu acrescentar `LR-FORGE-050` à
+  tabela-mestra de `cross-project/licensing/READY-TO-USE-LICENSES.md`, que é o par da matriz — sem isso o portão reclama.
+- **Prova reproduzida, não aceita por confiança.** A prova integrada foi reexecutada nesta sandbox a partir dos dois comandos
+  do README do experimento: 7 ensaios × 4 variantes em outro kernel, outra glibc e Python 3.11.2 (o estudo usou 3.12.14), e
+  **5/5 artefatos saíram byte a byte idênticos** em 4/4 variantes, com os mesmos triângulos (104 · 72 · 104 · 392), os mesmos
+  tamanhos de GLB (5.236 · 4.656 · 5.268 · 10.428 B) e as três invariantes iguais; `apiCalls` e `externalApplicationCalls` em
+  **0**. Os tempos **não** são comparáveis entre hosts, e é por isso que a comparação é de hash. Evidência em
+  `data/testing/r07-forge-engine/integrated-reproduction-2026-11-29.json`. As provas de geometria/UV e de física/áudio **não**
+  foram reexecutadas (exigem os wheels cp312 pinados e os pacotes npm dos solvers) e ficam `REPORTED` nesta base; as
+  afirmações internas foram conferidas nos arquivos — 69,66% de ocupação, 9 charts, `tick` 148.000 ⇒ `sample` 29.600 a
+  48 kHz, passo 61 nos dois solvers.
+- **O dossiê `LR-FORGE-050` foi conferido na fonte**, não no anexo: `53beb899` baixado com `git fetch` raso → 64 arquivos na
+  árvore, 8 skills, 11 `.py` todos parseáveis, e os 19 pares `bytes`/`sha256` do survey batendo **19/19**; `LICENSE` MIT com
+  `Copyright (c) 2026 exploraX`. Duas grafas do anexo registradas sem consertar por dentro: o campo `repository` grafa
+  `Moh4696/…` onde o nome canônico é minúsculo, e `Proveniência do SHA` é `INFORMADO_NO_RELATORIO`.
+- **Publicação: nada do pacote precisou ser retido.** A peneira nos 49 arquivos deu **0** caminhos locais absolutos, **0**
+  e-mails, **0** segredos/tokens e **0** cabeçalhos de copyright de terceiro no código; os anexos de terceiros só contêm
+  repositórios e metadados públicos (86 linhas de inventário — 29 com pino, 49 com SPDX, 5 arquivadas — e 66 pins de
+  upstream); os 32 domínios linkados são todos públicos, as quatro únicas chamadas de `subprocess` do pacote estão no verificador rodando o script irmão via `sys.executable`, e os 8 links `BloomRX` são pinados por SHA. Os binários são artefatos sintéticos do
+  próprio estudo, com SHA-256 registrado, e por isso entram. A limitação real da base continua a mesma e foi preservada, não
+  contornada: os projetos de jogo da família seguem citados só como consumidores e ambientes de validação, sem conteúdo lido.
+- **`DR-0025` registrada como aceitação de direção, não de implementação.** `decisions/ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md`:
+  o motor de produção próprio e independente é o destino do Forge; **stack, bibliotecas e primeiro piloto continuam pendentes do
+  proprietário**. Alcance GOVERNANÇA — o `tools/validate.py` exige isso de todo DR e a DR não move nenhuma linha de
+  `data/inventory/internal-consolidation-map-2026-11-29.tsv`: as 47 linhas seguem `novo_modulo_recomendado = NÃO`, porque motor
+  próprio é o núcleo do produto que existe, não um app novo. `MISSION.md` ganhou §4.2 com a pergunta encerrada e as proibições
+  mantidas; `governance/RESEARCH-GOVERNANCE.md` §6.1 ganhou a cláusula de exceção de fronteira; `RESEARCH-ROADMAP.md` ganhou a
+  trilha **G** (baseline M0, stack, libs, piloto, homologação Windows, reprodução das outras duas provas) e
+  `RESEARCH-BACKLOG.md` o item **37**. A `DR-0024` não foi alterada em uma palavra.
+- **Três correções de exatidão feitas na integração** — todas registradas no documento, nenhuma silenciosa: (1)
+  `docs/MAPA-CAPACIDADES.md` definia "Primeira produção" "na seção 7" de um documento que só tem seções 1–4, reatado à coluna
+  `Horizonte` onde as 13 linhas marcadas estão; (2) o `README.md` dizia "18 verificações" do portão sem base nenhuma — o
+  próprio `validate.py` declara 18 em `CHECKS`, e o texto do audit mantém o número agora conferido; (3) o campo `Decisão de
+  adoção` do digest passou de "Pendente do proprietário" para "direção aprovada, stack/libs/piloto pendentes", que é o que a
+  `DR-0025` diz — nem mais, nem menos.
+- **Contagens refeitas por medição:** 268 `.md`, 84 relatórios/objetos/catálogo, `test-log` 62 linhas · 38 objetos
+  (23 `LOCAL_TESTS_PASS` · 17 smoke · 9 parciais · 13 bloqueados · 1 falha), índices §1 88 · §3 36, decisões 3 aceitas ·
+  12 pendentes · 3 rejeitadas · 2 referência. Gate final `python3 tools/validate.py --today 2026-11-29`:
+  **0 erros · 0 avisos · 8 notas** (as 8 notas são as mesmas órfãs estruturais de antes, explicadas em
+  `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §11) e `python3 tools/test_validate.py` com **78 testes OK**.
 
 ## 2026-11-29 · Consolidação na base atual · revisão da contribuição da rodada 06 (`182d5a8`)
 

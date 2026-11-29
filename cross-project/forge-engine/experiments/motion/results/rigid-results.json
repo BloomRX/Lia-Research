@@ -1,0 +1,36 @@
+{
+  "fixture": {
+    "fixed_dt_seconds": 0.008333333333333333,
+    "sphere_radius_m": 0.25,
+    "initial_center_m": 1.5,
+    "collision_surface_y_m": 0,
+    "gravity_m_s2": -9.81
+  },
+  "node": "v24.22.3",
+  "platform": "linux",
+  "arch": "x64",
+  "scope": "single sphere + fixed box, 2s, WASM CPU on one host",
+  "results": {
+    "rapier_npm_0.21.0_deterministic_wasm": {
+      "first_contact_step": 61,
+      "min_height_m": 0.2499312,
+      "final_height_m": 0.2499312,
+      "steps": 240,
+      "pose_sha256_rounded_7dp": "cdb587a9c9165056caac373e5812dbd687f52ecc017ceeadb1b37022d2c24b7e",
+      "step_time_us_p50_single_scene": 11.085999999977503,
+      "step_time_us_p95_single_scene": 27.81100000004244,
+      "snapshotBytes": 3343,
+      "same_host_repeat_matches_to_7dp": true
+    },
+    "jolt_npm_1.1.2_wasm_compat": {
+      "first_contact_step": 61,
+      "min_height_m": 0.25,
+      "final_height_m": 0.25,
+      "steps": 240,
+      "pose_sha256_rounded_7dp": "2e1295a7a1a0961d2f4562dba111891cef8ca1a9658c402a1bbf0d24d793c7a9",
+      "step_time_us_p50_single_scene": 4.025999999953456,
+      "step_time_us_p95_single_scene": 7.770999999991091,
+      "same_host_repeat_matches_to_7dp": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "appearance_frame": 19,
+  "appearance_frame_tick": 152152,
+  "frame_quantization_ticks": 4152,
+  "id": "synthetic-sash-contact-001",
+  "normal": [
+    0.01296887,
+    0.07562727,
+    -0.99705182
+  ],
+  "position_m": [
+    0.03746409,
+    0.58436918,
+    -0.00210651
+  ],
+  "tick": 148000,
+  "timeline_ticks_per_second": 240000,
+  "type": "surface_contact",
+  "vertex_id": 55,
+  "vfx_duration_ticks": 52800,
+  "vfx_seed": 65028
+}
