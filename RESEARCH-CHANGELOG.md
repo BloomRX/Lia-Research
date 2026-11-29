@@ -65,6 +65,15 @@
   `LR-LIC-007` está em §3 do índice e nos dois documentos de licenciamento; `LR-FORGE-048`/`049` estão em §1 do
   índice e no índice do Forge, e **não** entram no catálogo por §6.2. `DR-0024` permanece citada nos 6
   `projects/*/INDEX.md`, na missão (§4.1) e na governança (§6.1) — nada de R35/R36 foi sobrescrito.
+- **Dois títulos de seção do `RESEARCH-INDEX.md` estavam atrasados em relação ao próprio corpo**, e a correção é
+  medida: §1 dizia “(61 objetos)” com 87 linhas de ID (65 antes + as 22 fichas desta contribuição; 83 objetos + 4
+  sub-documentos de `LR-MCP-001`) e §3 dizia “(34)” com 35 linhas (`LR-LIC-007` entra em §3). Conferido nos dois
+  sentidos: os 83 IDs do catálogo estão todos em §1, `catálogo − §1` = ∅, e a diferença inversa é exatamente os 4
+  sub-documentos. O cabeçalho do índice já declarava “83 objetos externos (87 linhas com sub-documentos)” — só os
+  títulos não batiam. Uma linha explicando a contagem foi posta sob `## Legenda`, e nada no corpo das tabelas foi
+  movido. O portão não cobre títulos de seção (a verificação de contagens cobra as linhas do `README.md` e dos
+  índices de projeto): é caso para o item **33** do backlog, não para regra nova nesta consolidação.
+
 - **Portões no estado consolidado:** `tools/validate.py` **0 erros · 0 avisos · 8 notas** · `tools/test_validate.py`
   **OK** · `tools/build_catalog.py --check` `catalog.tsv em dia (83 linhas)`. Nada foi apagado: as 47 linhas da régua
   com seus 7 `NÃO ACOMPANHÁVEL`, os itens 21–30 do backlog, os 27 rótulos `NÃO INICIADA` da régua, as tabelas de dossiê sem

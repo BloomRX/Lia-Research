@@ -33,6 +33,12 @@ outro documento e não aqui, o outro documento está errado.
 - **Conferência de upstream (2026-11-28):** os **61** objetos do catálogo foram conferidos por `tools/check_upstream.py` — 54 existem, 2 devolvem 404 (`blender-ai-mcp-addon`, `routerhubSI/litellm`), 2 estão arquivados (`daytona`, `AppFlowy-Cloud`), 22 têm ≥30 commits desde a última verificação, 1 tem o commit analisado fora da história do branch — e **0 recomendações mudaram**. Digest: `audits/REAUDIT-2026-11-28.md`; bruto: `data/inventory/upstream-reaudit-2026-11-28.tsv`.
 
 ## Legenda
+> **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
+> anteriores à contribuição da rodada 06: §1 passou a 87 linhas (65 + as 22 fichas novas; 83 objetos e
+> 4 sub-documentos de `LR-MCP-001`, que nunca tiveram linha própria no catálogo) e §3 a 35 com a
+> `LR-LIC-007`. Contado no arquivo entre os títulos de seção: os 83 IDs do catálogo estão todos em §1, e a diferença nos dois
+> sentidos é zero além dos 4 sub-documentos (`catálogo − §1` = ∅). É o mesmo número que a linha “Itens” deste
+> cabeçalho já declarava — o título de §1 e o de §3 é que estavam atrasados.
 
 `Estado` — DISCOVERED · TRIAGED · INVESTIGATING · DOCUMENTED · TESTED · PARTIALLY_TESTED ·
 NOT_TESTED · BLOCKED · STALE · SUPERSEDED · CONFLICTING
@@ -46,7 +52,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (61 objetos)
+## 1. Tecnologia externa — auditoria (83 objetos · 87 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -168,7 +174,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (34)
+## 3. Digests transversais (35)
 
 | ID | Tema | Documento |
 |---|---|---|
