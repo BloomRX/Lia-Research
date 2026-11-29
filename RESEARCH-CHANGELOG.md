@@ -17,6 +17,69 @@ Tipos: `ADD` (pesquisa nova) · `FIX` (correção) · `CONSOLIDATE` (digest) · 
 
 `CONSOLIDATE` · `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` agrupa por capacidade, repo de origem, consumidor e gate. A base de vídeos conserva 371 concluídos, 464 pendentes e a quarentena HairDeck. Nenhuma adoção decidida.
 
+## 2026-11-29 (UTC) — diretriz transversal `DR-0024`: consolidação funcional, não fragmentação · 47 linhas relidas por família · **0** pedidos de módulo novo
+
+`DECISION` + `CONSOLIDATE` · Determinação do proprietário, enviada logo depois da publicação da base: a
+recuperação dos repositórios históricos **não** pode resultar em criação indiscriminada de módulos, apps,
+serviços ou UIs independentes, porque a separação histórica dos repositórios não é arquitetura. Sem reiniciar
+as rodadas 33/34 e sem nova auditoria: a diretriz foi **incorporada** ao que já existe.
+
+- **Id escolhido por colisão, não por sequência.** A diretriz entrou como **`DR-0024`** porque
+  `DR-0020`–`DR-0023` estão **reservados por referência** sem arquivo (`RESEARCH-INDEX.md` §4-bis: `DR-0020`
+  manifesto de Skill · `DR-0021` proveniência `schemaVersion: 3` em `LR-LIC-004` · `DR-0022`
+  Grant/Lease/AuditRecord · `DR-0023` ADRs de UI), e `DR-0019` já aparece **duas vezes** (proposta no §4-bis **e**
+  arquivo aceito). Tomar `DR-0021` teria desviado 4 citações existentes
+  (`audits/TECH-TRANSFER-2026-11-28.md`, `cross-project/licensing/ASSET-PROVENANCE-REGISTRY.md`,
+  `repositories/superpowers/REPORT.md`). Reconciliar a numeração virou o item **36** da fila.
+- **O que a checagem mediu, em vez de prometer.** Nenhuma das 47 linhas da matriz recomenda módulo novo: a coluna `classificacao`
+  dá *Candidato à reutilização* 25 · *Candidato à adaptação* 10 · *Pendente de validação* 4 · *Referência técnica* 3 ·
+  *Já incorporado* 2 · *Bloqueado* 2 · *Obsoleto* 1, e o verbo de `estrategia` dá `reutilizar` 35 · `adaptar` 5 ·
+  `não reutilizar` 3 · `recuperar` 1 · `já incorporado` 1 · `consolidar em um` 1 · `atualizar` 1. A palavra «criar»
+  só aparece em 3 células, sempre negando: `E-E3` «sem criar estrutura nova» · `E-E5` «não criar o sexto» ·
+  `E-E9` «não criar o terceiro». Aplicando o princípio de 5 perguntas: **já existe → 8 · evoluir → 15 ·
+  compartilhar → 14 · adaptador → 7 · fora do filtro (risco/passivo) → 3 · módulo independente → 0**. Nenhuma
+  recomendação publicada precisou ser retirada ou rebaixada.
+- **Mapa novo, as mesmas 47 linhas** (`data/inventory/internal-consolidation-map-2026-11-29.tsv`, 47 × 12): origem ·
+  classe da origem · `origem_e_fronteira_arquitetural = NÃO` nas 47 · família funcional · transversalidade ·
+  alvo existente no produto · pergunta do filtro que resolve · veredito · `novo_modulo_recomendado = NÃO` nas 47.
+- **Famílias, com o buraco registrado.** Infraestrutura transversal **26** · Produção 3D **5** · Animação e
+  movimento **4** · Produção 2D **4** · Voz e áudio **2** · acervo **3** · fora das famílias **3** ·
+  **Efeitos visuais 0** — a família existe na taxonomia e não tem candidato recuperado; ficou vazia de propósito,
+  porque preencher taxonomia com módulo é exatamente o que a diretriz veda. **26** linhas são transversais
+  (animação, spritesheet, texturização, exportação, proveniência, licenciamento, validação): uma implementação,
+  vários consumidores. Por frente: `F-A*` 18 = 8 Infra + 5 3D + 3 2D + 2 anim; `H-B*` 5 = Infra; `S-C*` 5; `D-D*` 5;
+  `E-E*` 11 = 9 Infra.
+- **Classificação dos repositórios** (as 10 classes do dono) aplicada aos 14 públicos + 6 origens citadas: produtos
+  (`Lia-Studio` 3 linhas · `Lia-AgentHub` 3 · `Lia-Project` 6) · ferramentas experimentais (`3d-create` 10 ·
+  `3d-sprite` 5) · pipelines (`ChibiCreate` 7 · `ComfyUI_Colab` 4) · biblioteca (`animations-free` 1) · laboratório
+  (`LiaVoiceStudio` 2) · ambiente de validação (`Lia-VRM-Tests` 1) · acervo temporário (`BloomStudios-Branding-Review-TEMP`
+  1) · acervo de pesquisa (`Lia-Research`) · `Lia-Go` e `SilksongREA` **a confirmar** com o dono.
+- **Os jogos, com grafia medida.** `ProjectRacers`, `waifus` e `maidcafe` são **projetos de jogo**: não viram módulos
+  do Forge/Studio/Hub — são consumidores e ambientes de validação. Conferência de existência (só existência):
+  **403** em `ProjectRacers` · `projectracers` · `Waifus` · `waifus` · `maidcafe`; **404** em `project-racers` ·
+  `Project-Racers` · `MaidCat-Cafe` · `MaidCat-Cafe-Game` · `Project-Racers-Game`. O quadro de repositórios
+  **não legíveis** da rodada 33 passa de **6** para **7**. 0 conteúdo lido, 0 alegação sobre o que há dentro.
+- **Onde a política foi escrita (sem criar documento novo por camada).** `MISSION.md` → v2.1 com o §4.1 (as 5
+  perguntas, as famílias, os 12 itens de centralização, a regra dos jogos) e 1 linha nova em §5 · `governance/
+  RESEARCH-GOVERNANCE.md` → §6.1 + **2 proibições absolutas** em §7 · `decisions/ACCEPTED/DR-0024-…` (a diretriz
+  registrada, com o que ela confirma e o que não muda) · `decisions/README.md` e `decisions/ACCEPTED/README.md`
+  completados (`DR-0019` e `DR-0024` estavam fora do índice da pasta) · §10 acrescentado a
+  `audits/RECOVERY-FOLLOWUP-2026-11-29.md` e emenda ao §9 de `audits/INTERNAL-RECOVERY-2026-11-28.md` ·
+  **linha de guarda `DR-0024` nos 6 `projects/*/INDEX.md`** (Forge 23 linhas/17 transversais · Studio 16/12 ·
+  Desktop 18/7 · Hub 10/4 · Model Lab 3/0 · Design Foundation 0/0 — destino declarado, família por família) ·
+  `RESEARCH-BACKLOG.md` §5 itens **31–36** · `RESEARCH-INDEX.md` §6 (+2) e nota de colisão em §4-bis.
+- **Fila que a diretriz abriu** (31–36): nomear o **componente do destino** em cada um dos 44 handoffs · pedir ao dono
+  a classe de 5 nomes e a grafia canônica dos jogos · estender o `tools/validate.py` para exigir as 5 perguntas em
+  linha de criação · consolidar o catálogo de capacidades em índice único (`E-E7`) navegável por família · usar um
+  jogo como primeiro consumidor real de um gate que já existe (única saída para `validação real = 0`) · reconciliar
+  os ids de `DR-*`.
+
+Não executado nesta passada, para não misturar as coisas: a **reexecução da régua para as 18 linhas P0/P1** que o
+§8.1 da rodada 34 propunha (item **30** da fila) continua pendente, e nada dos produtos foi tocado. Gates:
+`tools/validate.py` 0 erros / 0 avisos / 7 notas · `test_validate.py` OK (78) · `build_catalog.py --check` catálogo
+em dia (61 linhas) · 227 arquivos `.md` · 0 dossiês novos · 0 `estado_pesquisa` alterado.
+
+---
 ## 2026-11-29 (UTC) — fechamento operacional da recuperação + Rodada 04 da issue #1: 35 ponteiros re-conferidos, 3 se mexeram, 47 linhas com régua de 5 estados
 
 `CONSOLIDATE` · Pedido do proprietário (**R34**): concluir o encaminhamento operacional da recuperação interna,

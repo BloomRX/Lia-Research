@@ -97,6 +97,28 @@ tecnologia. Três resultados possíveis:
    mais novo, listar as duas posições com evidência, marcar `CONFLICTING` e criar
    item em `decisions/PENDING/`.
 
+# 6.1 Anti-fragmentação funcional (determinação do proprietário, 2026-11-29)
+
+Texto ditado pelo dono em `DR-0024`; o agente registrou, não promulga. Vige sobre **recomendação**,
+e é a cláusula que a duplicação de §6 não cobre: vale também para propostas de código, não só de arquivo.
+
+- **Repositório de origem ≠ fronteira arquitetural.** Um repo antigo é origem tecnológica. Propor
+  módulo porque "existia um repo para isso" é recusado por este critério, sem necessidade de outra análise.
+- **Família antes de módulo.** Capacidade entra na família funcional do produto destino (no Forge:
+  Produção 3D · Produção 2D · Animação e movimento · Efeitos visuais · Infraestrutura transversal de
+  produção). Família sem candidato fica vazia — não se cria conteúdo para preencher taxonomia.
+- **A travessia é única.** Animação, spritesheet, texturização e exportação servem a mais de uma área:
+  uma implementação, N consumidores; dois portões privados para o mesmo problema é falha desta política
+  (caso real na casa: `rig_profiles.py` do Forge vs. `check-native-avatar-rig.mjs` do Desktop).
+- **As 5 perguntas do princípio de adoção** (`MISSION.md` §4.1) vêm antes de qualquer recomendação de
+  módulo novo, nesta ordem: já existe · evoluir · compartilhar · adaptador · módulo independente.
+- **Projeto de jogo não é módulo.** `MaidCat Café`, `Waifus`, `ProjectRacers` (e qualquer outro título)
+  são consumidores e ambientes de validação dos produtos Lia. Ferramenta genérica de jogo entra na fila
+  de reuso **isolada do jogo**, sem regra de gameplay, identidade artística ou componente específico.
+- O instrumento que materializa a política nesta base é `data/inventory/internal-consolidation-map-2026-11-29.tsv`
+  (47 linhas × 12: origem, classe da origem, família, transversalidade, alvo existente, pergunta que
+  resolve, veredito). Reexecução a cada rodada de recuperação, junto da régua de 5 estados.
+
 # 7. Proibições absolutas
 
 - Excluir branch, fazer reset/clean/rebase/force push em repositório de origem.
@@ -106,6 +128,8 @@ tecnologia. Três resultados possíveis:
 - Armazenar token, chave, senha, cookie, credencial ou dado pessoal.
 - Apresentar README de terceiro como resultado comprovado.
 - Apresentar benchmark de terceiro como medição no hardware do usuário.
+- Propor módulo novo sem responder às 5 perguntas do princípio de adoção (§6.1 / `MISSION.md` §4.1).
+- Transformar projeto de jogo em módulo de produto Lia, ou trazer regra de gameplay para os produtos.
 
 # 8. Auditoria
 

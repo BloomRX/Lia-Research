@@ -274,6 +274,14 @@ Ainda **não** abriram arquivo em `decisions/`: são propostas de pesquisa que s
 quando um projeto decide levá-las adiante. Citadas com o número `(proposto)` nos
 documentos, para não perder a referência.
 
+**Colisão conhecida (2026-11-29).** A tabela abaixo reusa `DR-0019`, que também existe como arquivo
+aceito (`decisions/ACCEPTED/DR-0019-PROTOCOLO-CONTINUO-DE-LINKS.md`, o protocolo de links), e reserva
+`DR-0020`–`DR-0023` sem arquivo. A diretriz transversal do proprietário entrou portanto como
+**`DR-0024`** — `decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md` — para não
+usurpar nenhum id citado. A colisão do `DR-0019` já estava **declarada** em §6 abaixo (rotulada
+`DIVERGÊNCIA` desde a rodada da transferência tecnológica); o que a entrada de `DR-0024` acrescenta é a
+fila para fechar as quatro — item **36** de `RESEARCH-BACKLOG.md` §5.
+
 | ID proposto | Decisão | Descrita em | Dono |
 |---|---|---|---|
 | `DR-0019` | matriz capability × provider como gate de CI | `LR-MODEL-005` §11 | Lia-Project |
@@ -333,6 +341,8 @@ forks `litellm*` listados, porém 404 por nome), `rescript-lang` (39), `AppFlowy
 | O DevKit da casa está **forkado em 5 cópias divergentes** — o `project_cli.py` da pasta tools com 69.003 / 67.982 / 64.159 / 63.959 / 63.586 B em 4 autores e 3 datas, `DevKit.bat` idêntico (blob `70111a72…`) em só 4 dos 5, e `Lia-Studio` não tem `devkit.json` na raiz (só o exemplo) — não há cópia canônica nomeada em lugar nenhum | CONFERIDO | `audits/INTERNAL-RECOVERY-2026-11-28.md` §6 item 6 · `data/inventory/internal-components-2026-11-28.tsv` linha `E-E5` |
 | **12 nomes de produto citados nos índices sem repositório público legível**: 6 privados/não instalados (`Lia-Forge`, `waifus`, `maidcafe`, `localqwen`, `AgentToLia`, `agentgamedocs`) e 6 com 404 (`Lia-Model-Lab`, `Lia-Design-Foundation`, `Lia-Agent-Hub`, `LiaResearch`, `BloomRX.github.com`, `Lia-Skills`) — e `Lia-Forge` é o destinatário de 18 dos 44 handoffs | NÃO VERIFICADO (nenhum acesso pedido) | `audits/INTERNAL-RECOVERY-2026-11-28.md` §1.1 · `data/inventory/internal-access-2026-11-28.tsv` |
 | **Fechamento de `S-C1` medido, não alegado**: o `Lia-Studio` mesclou o contrato de animação na `main` (`0e7b994919` → `6ef8f4cb1c`; 210 → 222 blobs, 6.079.814 → 6.158.259 B), com CI, 5 fixtures oficiais e `tools/verify_forge_v1_electron.cjs`; `compare/main...feat` = `behind` 1 | CONFERIDO (ponteiro) — execução do gate segue `REPORTED` | `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §2.1 · `data/inventory/internal-recovery-tracking-2026-11-29.tsv` |
+| Diretriz transversal do dono — **consolidação funcional, não fragmentação**: repositório de origem não é fronteira arquitetural, e **0** das 47 linhas da matriz pede módulo novo (as 5 perguntas resolvem em 1→8 · 2→15 · 3→14 · 4→7 · fora do filtro→3 · 5→**0**) | ACEITA como governança (`DR-0024`) · aplicada por releitura, sem rebaixar nenhuma linha | `decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md` · `data/inventory/internal-consolidation-map-2026-11-29.tsv` |
+| `Efeitos visuais` é família **vazia** na recuperação (0 candidatos) e os **3 jogos** da casa (`ProjectRacers`, `waifus`, `maidcafe`) são ilegíveis (403) e **não** viram módulos — ficam como consumidores e ambientes de validação | REGISTRADO como limite; grafias medidas em 2026-11-29, conteúdo não lido | `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §10.2 e §10.4 |
 | O gap **E-7** do Hub deixou de ser pesquisa: virou **PR #1 `open`** (`a4bbb4749c`, 3 commits / 3 arquivos; `packager.py` +4.024 B e o teste de integridade +2.558 B sobre a `main`) e o README de catálogo é o **PR #2 `open`** (`67408b8bc6`) | AGUARDANDO FUSÃO — nenhum merge, nenhum arquivo de produto tocado por esta base | `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §2.3 |
 | Os dois P0 da recuperação continuam abertos e re-medidos: `3d-create@arena` com head inalterado (`9e4bc91f71`), `assets/` 169 / 290.588.957 B e `plugins/*.zip` 11 / 109.897.978 B em repositório público, 0 linhas `CREDITS` | ABERTO (risco) — o remédio já existe na casa: o Desktop versiona `robo-pendulo.LICENSE` (1.172 B) ao lado de `robo-pendulo.vrm` (47.888 B) | `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §6 |
 | A **Rodada 04** da issue #1 entrou na base: 345 de 836 IDs investigados, 6 frentes com aceite próprio, `alethe`+`RTK` no Hub (−93,3% / −71,0% de tokens **de conteúdo**, 48/48 evidências, 1 aviso perdido em 4 casos), 1.664 casos estruturais no Studio e a **transcrição do HairDeck em quarentena** (coincide com outro vídeo) | REPORTED — ensaios em Linux na máquina do dono; 0 linhas novas em `data/testing/test-log.tsv` | `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §4 e §5 |

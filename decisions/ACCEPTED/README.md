@@ -6,6 +6,8 @@
 | ID | Decisão | Data | Registro |
 |---|---|---|---|
 | `DR-0006` | Lia-Research permanece **público**, com consumo read-only para agentes de projeto | 2026-11-17 | `DR-0006-REPOSITORY-PUBLIC.md` (origem: `Lia-Research@c9e6e97`) |
+| `DR-0019` | Protocolo contínuo de investigação de links — método e autonomia do Research | 2026-11-24 | `DR-0019-PROTOCOLO-CONTINUO-DE-LINKS.md` |
+| `DR-0024` | Consolidação funcional, não fragmentação — 5 perguntas antes de propor módulo + taxonomia dos repositórios da casa | 2026-11-29 | `DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md` |
 
 ## O que continua **não** aceito
 

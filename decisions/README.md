@@ -67,3 +67,10 @@ inventá-la nem inferi-la de uma recomendação.
 | DR-0017 | OpenJarvis mantido como referência | [`REFERENCE-ONLY/DR-0017-OPENJARVIS.md`](REFERENCE-ONLY/DR-0017-OPENJARVIS.md) | não — governança |
 | DR-0018 | OpenIDEA, SculptForge, ManimGX e pixelfx como referência | [`REFERENCE-ONLY/DR-0018-FERRAMENTAS-CRIACAO.md`](REFERENCE-ONLY/DR-0018-FERRAMENTAS-CRIACAO.md) | não — governança |
 | DR-0019 | Protocolo contínuo de investigação de links (método e autonomia do Research) | [`ACCEPTED/DR-0019-PROTOCOLO-CONTINUO-DE-LINKS.md`](ACCEPTED/DR-0019-PROTOCOLO-CONTINUO-DE-LINKS.md) | não — governança |
+| DR-0020…DR-0023 | *(reservados, não escritos)* — propostas citadas em `RESEARCH-INDEX.md` §4-bis e em dossiês: `DR-0020` manifesto de workflow de Skill (`LR-AGENT-009`) · `DR-0021` proveniência `schemaVersion: 3` (`LR-LIC-004`) · `DR-0022` vocabulário Grant/Lease/AuditRecord (`LR-SEC-005`) · `DR-0023` ADRs de UI piloto (`LR-UI-005`) | — | não — governança |
+> **Colisão conhecida, registrada em `RESEARCH-BACKLOG.md` §5 item 36.** `DR-0019` aparece no índice do índice
+> como proposta («matriz capability × provider como gate de CI») **e** como arquivo aceito (o protocolo de links).
+> `DR-0020`–`DR-0023` estão reservados por referência, sem arquivo. Por isso a diretriz de consolidação entrou
+> como **`DR-0024`**: o id livre seguinte, sem usurpar nenhum dos citados.
+
+| DR-0024 | **Consolidação funcional, não fragmentação** (política de recomendação + classificação dos repositórios da casa) | [`ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`](ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md) | não — governança |

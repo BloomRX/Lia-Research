@@ -370,6 +370,13 @@ acompanhamento em `data/inventory/internal-recovery-tracking-2026-11-29.tsv`. Es
 ele é o snapshot de 2026-11-28, e as correções de conteúdo feitas nele (47 × 17, 56 ossos, 574 commits,
 âncoras reais do hairdeck e do pacote de Skills) já estavam aplicadas antes dessa data de referência.
 
+**Emenda de 2026-11-29 (`DR-0024`, consolidação funcional).** Os **6** repositórios não legíveis deste
+digest passam a **7**: `ProjectRacers` — citado pelo dono como projeto de jogo — responde **403** (existe,
+privado), não 404, medido por conferência de existência. A classificação por classe (produto · jogo ·
+ferramenta experimental · biblioteca · pipeline · laboratório · infraestrutura · acervo · ambiente de
+validação) e a releitura das 47 linhas por família funcional estão no §10 do follow-up e em
+`data/inventory/internal-consolidation-map-2026-11-29.tsv`. Nenhuma linha da matriz foi rebaixada.
+
 Nenhum `projects/*/INDEX.md` foi editado **pela rodada 33** (a rodada 34 acrescentou uma seção de handoff em
 cada índice de produto, apontando para o acompanhamento). Nenhum arquivo de produto foi tocado. Nenhum
 material privado foi pedido.
