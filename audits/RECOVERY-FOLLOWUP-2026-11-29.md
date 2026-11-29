@@ -245,3 +245,86 @@ Proposta de propagação desta rodada (feita na mesma passada, registrada em §9
 | `audits/README.md` · `README.md` | linha da rodada + contagem de `.md` |
 
 Nenhum arquivo de produto foi tocado. Nenhum material restrito foi pedido ou aberto.
+
+---
+
+## 10. Releitura pela diretriz de consolidação funcional (`DR-0024`, 2026-11-29)
+
+O proprietário enviou uma diretriz transversal depois da publicação: a recuperação **não** pode resultar em
+criação indiscriminada de módulos, apps, serviços ou UIs independentes, porque a separação histórica dos
+repositórios não é arquitetura. Esta seção é o efeito dela sobre o que já foi entregue — registro, não nova
+auditoria: nada foi re-medido aqui além de uma conferência de existência (§10.3).
+
+### 10.1 O que a diretriz confirma no trabalho já publicado (medido, não opinado)
+
+| Checagem | Resultado |
+|---|---|
+| Linhas das 47 que recomendam módulo novo | **0** — os verbos da matriz são `reutilizar` 25 · `adaptar` 10 · `pendente de validação` 4 · `referência técnica` 3 · `já incorporado` 2 · `bloqueado` 2 · `obsoleto` 1 |
+| Pergunta do princípio de adoção que resolve cada linha | **1 (já existe) → 8 · 2 (evoluir) → 15 · 3 (compartilhar) → 14 · 4 (adaptador) → 7 · fora do filtro (risco/passivo) → 3 · 5 (módulo independente) → 0** |
+| Linhas reconhecidas como transversais (uma implementação, N consumidores) | **26** das 47 — exatamente as capacidades que a diretriz manda não duplicar: animação, spritesheet, texturização, exportação, proveniência, licenciamento, validação |
+| Handoffs por **repositório de origem** | **nenhum**: os 44 handoffs são por **produto destino** — o inventário nunca tratou repo como fronteira arquitetural |
+| Recomendações retiradas ou rebaixadas pela diretriz | **0** · Nenhuma linha da matriz mudou de prioridade por causa dela |
+| Fragmentação que a própria base já denunciava | `E-E5`: o `project_cli.py` existe em **5 tamanhos** (69.003 · 67.982 · 64.159 · 63.959 · 63.586 B) e `DevKit.bat` é idêntico em 4 dos 5 — a recomendação é **nomear uma canônica**, não escrever a sexta |
+
+### 10.2 Famílias funcionais — o mapa novo, e onde ele deixa buraco
+
+`data/inventory/internal-consolidation-map-2026-11-29.tsv` (47 × 12) relê cada linha por **família**, **classe da
+origem**, **alvo existente no produto** e **veredito anti-fragmentação**. Distribuição medida:
+
+| Família | Linhas | Leitura |
+|---|---|---|
+| Infraestrutura transversal de produção | **26** | metade da recuperação inteira é infraestrutura compartilhada: proveniência, licenciamento, validação, catálogo, receitas, histórico, sync, instalação, exportação |
+| Produção 3D | **5** | `F-A1` `F-A4` `F-A7` `F-A10` `F-A16` — motor de agente no Blender, cabelo, geometria procedural, projeção multiview, probe de geometria |
+| Animação e movimento | **4** | `F-A3` `S-C1` `F-A13` `D-D5` — rig, contrato de animação, text-to-motion, QA de avatar: **quatro consumidores, um vocabulário** |
+| Produção 2D | **4** | `F-A5` `F-A9` `S-C2` `F-A15` — spritesheet, máscaras/estilo, geração procedural, contrato de saída |
+| Voz e áudio | **2** | `D-D2` `D-D4` — família própria do Desktop/Model Lab, não do Forge |
+| Acervo (pesquisa · decisão · marca TEMP) | **3** | `S-C5` `E-E3` `E-E10` — documentação que se lê e se cita, não se reimplanta |
+| Fora das famílias (risco/passivo) | **3** | `R-1` `R-2` `R-3` — saneamento e licença, não capacidade |
+| **Efeitos visuais** | **0** | a família existe na taxonomia do dono e **não tem candidato recuperado**. Registrar vazio é a resposta correta; criar módulo para preencher taxonomia é exatamente o que a diretriz veda |
+
+Por frente de produto (destino, contando multi-destino): `F-A*` 18 = Infra 8 · 3D 5 · 2D 3 · animação 2 —
+com o Forge aparecendo em **23** linhas, das quais **17** transversais. Studio 16 (12 transversais) ·
+Desktop 18 (7) · Agent Hub 10 (4) · Model Lab 3 (0).
+
+### 10.3 Classificação dos repositórios — e um número que a diretriz fez mexer
+
+| Classe | Repositórios da casa (medidos em 2026-11-28/29) |
+|---|---|
+| Produto do ecossistema Lia | `Lia-Studio` · `Lia-AgentHub` · `Lia-Project` (Desktop) · `Lia-Forge` (403) |
+| Projeto de jogo | `maidcafe` · `waifus` · **`ProjectRacers`** (os três ilegíveis nesta sessão) · `SilksongREA`, usado como kit de clean room — classe a confirmar |
+| Ferramenta experimental | `3d-create` (10 linhas, com acervo de terceiros versionado) · `3d-sprite` (5) |
+| Pipeline | `ChibiCreate` (7) · `ComfyUI_Colab` (4) |
+| Biblioteca / acervo | `animations-free` (1) · `BloomStudios-Branding-Review-TEMP` (1, TEMP) |
+| Laboratório | `LiaVoiceStudio` (2) |
+| Infraestrutura experimental | `Lia-Go` (2) — classe a confirmar com o dono |
+| Ambiente de validação | `Lia-VRM-Tests` (1; `main` = 1 arquivo / 15 B) |
+| Acervo de pesquisa | `Lia-Research` (esta base) |
+
+**Aferição nova (2026-11-29).** Testando só a existência, sem ler conteúdo algum: **403**
+(`Resource not accessible by integration` = existe e é privado) em `ProjectRacers`, `projectracers`, `Waifus`,
+`waifus` e `maidcafe`; **404** (não existe para este token) em `project-racers`, `Project-Racers`,
+`MaidCat-Cafe`, `MaidCat-Cafe-Game` e `Project-Racers-Game`. As grafias oficiais dos três jogos são, portanto,
+`ProjectRacers`, `waifus` e `maidcafe` — e o quadro
+de repositórios **não legíveis** da rodada 33, que era **6**, passa a **7**, com `ProjectRacers` entrando como o
+terceiro jogo. Nada de conteúdo foi lido — é conferência de existência de ponteiro, o único tipo de medição
+que a fronteira de privacidade permite aqui, e o `404` de `MaidCat-Cafe` serve exatamente para não publicar
+uma grafia errada como se fosse um repositório novo.
+
+### 10.4 Regra sobre os jogos, escrita onde ela pega
+
+`MaidCat Café`, `Waifus` e `ProjectRacers`: **não viram módulo** do Forge, do Studio nem do Hub. Podem (a)
+**consumir** os produtos Lia e (b) servir de **ambiente real de validação** — que é, aliás, a coisa que mais
+falta nesta base: `data/testing/test-log.tsv` tem 56 registros e **0** primeiro-party, e a régua inteira está
+presa em `validação real = nenhuma`. Ferramenta genérica nascida dentro de um jogo entra na fila de reuso
+**isolada** do jogo: sem regra de gameplay, sem identidade artística, sem componente específico do título —
+aí o princípio de adoção comum se aplica, pergunta 1 a 5.
+
+### 10.5 O que a diretriz alterou nesta base, e o que não alterou
+
+| Alterado | Não alterado |
+|---|---|
+| `MISSION.md` → v2.1 com o §4.1 (as 5 perguntas, as famílias, a classificação, os jogos) | A matriz 47 × 17 — nenhuma linha rebaixada, nenhuma prioridade trocada |
+| `governance/RESEARCH-GOVERNANCE.md` → §6.1 (anti-fragmentação) + 2 proibições absolutas em §7 | A régua de 5 estados (47 × 12) — o que se mediu em 2026-11-29 continua válido |
+| `decisions/ACCEPTED/DR-0024-…` (a diretriz registrada) + índice de `decisions/` | As 6 oportunidades complementares do §5 — todas já passavam no filtro (pergunta 1–4, nenhuma 5) |
+| `data/inventory/internal-consolidation-map-2026-11-29.tsv` (47 × 12) | Os 4 handoffs de branch e os 2 P0 — continuam na fila do dono |
+| `RESEARCH-BACKLOG.md` §5 itens **31–35** · `RESEARCH-INDEX.md` §6 · linhas de guarda nos 6 índices de produto | Nenhum arquivo de produto, nenhum repositório de terceiros, nenhum acesso privado |
