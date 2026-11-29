@@ -71,8 +71,11 @@
   sentidos: os 83 IDs do catálogo estão todos em §1, `catálogo − §1` = ∅, e a diferença inversa é exatamente os 4
   sub-documentos. O cabeçalho do índice já declarava “83 objetos externos (87 linhas com sub-documentos)” — só os
   títulos não batiam. Uma linha explicando a contagem foi posta sob `## Legenda`, e nada no corpo das tabelas foi
-  movido. O portão não cobre títulos de seção (a verificação de contagens cobra as linhas do `README.md` e dos
-  índices de projeto): é caso para o item **33** do backlog, não para regra nova nesta consolidação.
+  movido. O portão não alcança título de seção de índice: `check_counts` lê **três** linhas do `README.md` (arquivos
+  `.md`, `Relatórios externos`, `Catálogo`) e mais nada; quem é comparado de fato são as licenças, por
+  `check_licence_counts`, que exige que todo ID de `data/inventory/license-matrix.tsv` apareça na tabela-mestra de
+  `LR-LIC-005` — e é por essa porta que as duas tabelas de 83 não podem divergir. Estender a verificação a títulos de
+  seção é o item **33** do backlog, não regra nova nesta consolidação.
 
 - **Portões no estado consolidado:** `tools/validate.py` **0 erros · 0 avisos · 8 notas** · `tools/test_validate.py`
   **OK** · `tools/build_catalog.py --check` `catalog.tsv em dia (83 linhas)`. Nada foi apagado: as 47 linhas da régua
