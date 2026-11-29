@@ -9,6 +9,14 @@ Tipos: `ADD` (pesquisa nova) · `FIX` (correção) · `CONSOLIDATE` (digest) · 
 ---
 ---
 
+## 2026-11-29 · Rodada 06 · ferramentas, direitos e QA de modelos
+
+`ADD` · 22 fichas canônicas (16 prioridades e seis relacionadas), LR-LIC-007 e duas notas de transferência para o Forge. Conteúdo técnico e direitos por versão/componente no catálogo, índice e matriz já existentes. Apenas documentação oficial e metadados autorizados dos modelos históricos.
+
+`ADD` · Regressão sintética identifica seis diferenças entre o relatório esperado e o probe histórico. A prova nativa de uma shape key passa no escopo descrito. Consultar `cross-project/character-creation/MODEL-PROBE-QA.md`.
+
+`CONSOLIDATE` · `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` agrupa por capacidade, repo de origem, consumidor e gate. A base de vídeos conserva 371 concluídos, 464 pendentes e a quarentena HairDeck. Nenhuma adoção decidida.
+
 ## 2026-11-29 (UTC) — fechamento operacional da recuperação + Rodada 04 da issue #1: 35 ponteiros re-conferidos, 3 se mexeram, 47 linhas com régua de 5 estados
 
 `CONSOLIDATE` · Pedido do proprietário (**R34**): concluir o encaminhamento operacional da recuperação interna,

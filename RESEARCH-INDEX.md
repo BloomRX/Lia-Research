@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 61 objetos externos (65 linhas com sub-documentos) + 5 dossiês internos + 34 digests transversais + **6 comparações** + 19 registros de governança (contados em `decisions/`: 12 `PENDING` + 2 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` tem as 19 linhas) + **8 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 83 objetos externos (87 linhas com sub-documentos) + 5 dossiês internos + 35 digests transversais + **6 comparações** + 19 registros de governança (contados em `decisions/`: 12 `PENDING` + 2 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` tem as 19 linhas) + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -120,6 +120,33 @@ tem autoridade para criar).
 | `LR-VEC-001` | `perfectvector.com` (Rastrix Inc.) — **serviço** de vetorização PNG/JPEG/WebP→SVG com API em beta (`https://api.perfectvector.com/v1`, **sem CORS**, 1 conversão live simultânea, resultado expira em 24 h) e MCP por OAuth Google cobrando o saldo do site; packs USD 0,08–0,40/conversão; **o §10 do Terms proíbe usar entrada, saída ou preview em avaliação, benchmark ou validação de concorrente** | sem licença de código: só contrato (Terms 2026-11-25 · API Terms v1.1 · MCP Terms v1.3 · API Privacy Notice v1.1) | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta em contrato, limites e preços (12 páginas oficiais lidas na fonte); **nula** em fidelidade relativa — não medido, e medir está proibido pelo fornecedor | `repositories/perfectvector/REPORT.md` |
 | `LR-FORGE-025` | `shinshin86/still2rig-psd` — uma imagem estática de personagem → PSD em camadas com QA, por See-through em Colab (L4) ou por geração de imagem do Codex: skill de 462 linhas, contrato de bundle com hash em 5 elos, 22 comandos de CLI e portões numéricos que explicam o porquê | **MIT** (1.068 B) + `NOTICE.md` com 4 terceiros + `LICENSE` de terceiro redistribuído; `ag-psd` MIT; See-through e `colab-mcp-go` Apache-2.0 (orquestrados, não redistribuídos) | TESTED | **ADAPT** | — nenhuma | Alta na suíte executada (179/180), no pipeline local rodado e nos portões medidos com sondas; **média** na metade Colab/Go (lida, nunca executada); **nula** em qualidade visual | `repositories/still2rig-psd/REPORT.md` |
 | `LR-STUDIO-013` | `mrdoob/three.js` (r187) — a biblioteca em si e, sobretudo, a **superfície para agentes**: `llms.txt` e 836 páginas de API em Markdown que são **geradas e reproduzíveis byte a byte** (medido aqui, com o `build/` idem), 443/637/819 exports pelos three specifiers, piso real de bundle (124 KB gzip para um hello-world), 17 `@deprecated since rNNN` sem política escrita, e o inventário de Skills/MCP que a base não tinha (servidor oficial de MCP Apps, `img2threejs` com 1.416 testes OK, 3 Skills de r187 já vendidas no `LR-STUDIO-006`) | MIT | TESTED | **ADAPT** | — nenhuma | Alta | `repositories/threejs/REPORT.md` |
+### Ferramentas e add-ons de produção, R06
+
+| ID | Objeto | Licença | Estado | Recomendação | Decisão | Evidência | Relatório |
+|---|---|---|---|---|---|---|---|
+| `LR-FORGE-026` | SKkeeper | GPL-3.0-or-later | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/skkeeper/REPORT.md` |
+| `LR-FORGE-027` | Wiggle Bones | GPL-3.0 | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/wiggle-bones/REPORT.md` |
+| `LR-FORGE-028` | MMD Tools (mmd_tools) | GPL-3.0-or-later | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/mmd-tools/REPORT.md` |
+| `LR-FORGE-029` | VRM Add-on for Blender | MIT OR GPL-3.0-or-later | DOCUMENTED | **DIRECT_INTEGRATION_CANDIDATE** | — nenhuma | documental | `repositories/vrm-addon-blender/REPORT.md` |
+| `LR-FORGE-030` | SquishyFX | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/squishyfx/REPORT.md` |
+| `LR-FORGE-031` | Voxel Heat Diffuse Skinning | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/voxel-heat-diffuse-skinning/REPORT.md` |
+| `LR-FORGE-032` | RetopoFlow | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/retopoflow/REPORT.md` |
+| `LR-FORGE-033` | Stylized Asset Suite | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/stylized-asset-suite/REPORT.md` |
+| `LR-FORGE-034` | SUPERTABs | NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/supertabs/REPORT.md` |
+| `LR-FORGE-035` | Jiggle Maker | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/jiggle-maker/REPORT.md` |
+| `LR-FORGE-036` | Braids Generator | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/braids-generator/REPORT.md` |
+| `LR-FORGE-037` | Hair Card Studio | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/hair-card-studio/REPORT.md` |
+| `LR-FORGE-038` | Goo Physics | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/goo-physics/REPORT.md` |
+| `LR-FORGE-039` | Animation Snapper Pro | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/animation-snapper-pro/REPORT.md` |
+| `LR-FORGE-040` | MB UE5 Rig Creator Pro | NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/mb-ue5-rig-creator-pro/REPORT.md` |
+| `LR-FORGE-041` | Motion2MixamoRig | Apache-2.0 AND NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/motion2mixamorig/REPORT.md` |
+| `LR-FORGE-042` | Wiggle 2 (original) | GPL-3.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/wiggle-2/REPORT.md` |
+| `LR-FORGE-043` | Wiggle 2 RTX Edition | GPL-3.0-or-later | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/wiggle-2-rtx/REPORT.md` |
+| `LR-FORGE-044` | Jiggle Physics | GPL-3.0 | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/jiggle-physics/REPORT.md` |
+| `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | GPL-3.0-or-later AND CC0-1.0 | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/mpfb/REPORT.md` |
+| `LR-FORGE-046` | CharMorph | GPL-3.0-or-later AND NOASSERTION | DOCUMENTED | **ADAPT** | — nenhuma | documental | `repositories/charmorph/REPORT.md` |
+| `LR-FORGE-047` | Avatar Creator / AVC Wrap | NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/avatar-creator-blender/REPORT.md` |
+
 ## 2. Projetos do ecossistema — dossiês internos (5)
 
 | ID | Projeto | Documentos | Skills | Documento |
@@ -175,9 +202,10 @@ valendo como os cinco projetos inventariados.
 | `LR-BENCH-001` | disciplina de benchmark reproduzível | `repositories/sculptforge/REPORT.md`, `repositories/manimgx/REPORT.md` |
 | `LR-SEC-003` | auditoria de segurança de STT | `cross-project/voice/VOICE-STACK-DIGEST.md` §2 |
 | `LR-LIC-003` | **auditoria das 28 skills AIRI + `alethe`** (parecer por Skill) | `projects/lia-agent-hub/skills/AIRI-AND-ALETHE-PROVENANCE.md` |
-| `LR-LIC-005` | **licenças prontas para uso** (61 objetos na tabela-mestra, obrigação em ação — a linha dizia 59; contagem direta em `data/inventory/license-matrix.tsv`, 2026-11-28) | `cross-project/licensing/READY-TO-USE-LICENSES.md` |
+| `LR-LIC-005` | **licenças prontas para uso** (83 objetos na tabela-mestra em 2026-11-29) | `cross-project/licensing/READY-TO-USE-LICENSES.md` |
 | `LR-AGENT-014` | declaração de envolvimento de IA: o gate do OpenProject (script de 129 linhas) comparado com os outros sete | `cross-project/agents/AI-INVOLVEMENT-DECLARATIONS.md` |
 | `LR-MCP-004` | `confirm: true` como JSON Schema e `tools_integrity` — o par de plugins MCP do AppFlowy (verificador executado) | `cross-project/mcp/APPFLOWY-AI-PLUGINS-GATES.md` |
+| `LR-LIC-007` | Add-ons e direitos por componente do 3d-create | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
 
 ## 3-bis. Comparações
@@ -217,6 +245,8 @@ Histórico das rodadas, em ordem cronológica (todas em 2026-11-20 UTC):
 | `LR-STUDIO-008` | silhueta, linguagem de forma e avaliação automática | `cross-project/character-creation/SILHOUETTE-FIRST-DESIGN-RESEARCH.md` | método |
 | `LR-STUDIO-009` | character sheet e consistência entre vistas | `cross-project/character-creation/CHARACTER-SHEET-CONSISTENCY.md` | técnica |
 | `LR-MODEL-007` | modelos de imagem, controle e 3D; licença de código × pesos | `cross-project/character-creation/CHARACTER-GENERATION-MODEL-CATALOG.md` | catálogo |
+| `LR-FORGE-048` | Consolidação por capacidade e critérios de adoção | `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` | recomendação e evidência |
+| `LR-FORGE-049` | Inspetor de modelos, limitações reproduzidas e QA | `cross-project/character-creation/MODEL-PROBE-QA.md` | recomendação e evidência |
 | `LR-FORGE-007` | 2D→3D: 12 critérios e "pronto para jogo" | `cross-project/character-creation/CHARACTER-2D-TO-3D-PIPELINES.md` | comparação |
 | `LR-FORGE-008` | produção: blockout a exportação | `cross-project/character-creation/CHARACTER-PRODUCTION-TOOLS-ASSESSMENT.md` | ferramentas |
 | `LR-FORGE-010` | arquitetura de referência para o Forge 2.0 | `cross-project/character-creation/CHARACTER-CREATION-ARCHITECTURE-RECOMMENDATIONS.md` | recomendação |

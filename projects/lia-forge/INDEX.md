@@ -8,6 +8,42 @@
 > está na seção `Reauditoria 2026-11-20` de cada `repositories/*/REPORT.md`;
 > resumo por objeto em `audits/REAUDIT-2026-11-20.md`.
 
+## Extensão R06 · ferramentas e direitos
+
+Consultar `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` para o gate de direitos, descoberta de ferramentas e coesão por capacidades.
+
+| ID | Tema | Relatório | Recorte |
+|---|---|---|---|
+| `LR-FORGE-026` | SKkeeper | `repositories/skkeeper/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-027` | Wiggle Bones | `repositories/wiggle-bones/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-028` | MMD Tools (mmd_tools) | `repositories/mmd-tools/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-029` | VRM Add-on for Blender | `repositories/vrm-addon-blender/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-030` | SquishyFX | `repositories/squishyfx/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-031` | Voxel Heat Diffuse Skinning | `repositories/voxel-heat-diffuse-skinning/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-032` | RetopoFlow | `repositories/retopoflow/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-033` | Stylized Asset Suite | `repositories/stylized-asset-suite/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-034` | SUPERTABs | `repositories/supertabs/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-035` | Jiggle Maker | `repositories/jiggle-maker/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-036` | Braids Generator | `repositories/braids-generator/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-037` | Hair Card Studio | `repositories/hair-card-studio/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-038` | Goo Physics | `repositories/goo-physics/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-039` | Animation Snapper Pro | `repositories/animation-snapper-pro/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-040` | MB UE5 Rig Creator Pro | `repositories/mb-ue5-rig-creator-pro/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-041` | Motion2MixamoRig | `repositories/motion2mixamorig/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-042` | Wiggle 2 (original) | `repositories/wiggle-2/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-043` | Wiggle 2 RTX Edition | `repositories/wiggle-2-rtx/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-044` | Jiggle Physics | `repositories/jiggle-physics/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | `repositories/mpfb/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-046` | CharMorph | `repositories/charmorph/REPORT.md` | origem e licença por versão |
+| `LR-FORGE-047` | Avatar Creator / AVC Wrap | `repositories/avatar-creator-blender/REPORT.md` | origem e licença por versão |
+
+### Critérios de adoção e QA
+
+| ID | Tema | Documento | Recorte |
+|---|---|---|---|
+| `LR-FORGE-048` | Consolidação por capacidade e critérios de adoção | `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` | recomendação e evidência |
+| `LR-FORGE-049` | Inspetor de modelos, limitações reproduzidas e QA | `cross-project/character-creation/MODEL-PROBE-QA.md` | recomendação e evidência |
+
 ## 1. Pesquisa consolidada no Lia-Research
 
 | ID | Tema | Relatório principal | Origem |

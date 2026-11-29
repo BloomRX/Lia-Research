@@ -39,6 +39,12 @@ falha silenciosamente.
 Todos os 14 repositórios do usuário estão com visibilidade **pública** em 2026-11-17.
 Isso é relevante para a política de segurança: ver `archive/historical/LIA-RESEARCH-FOUNDATION-REPORT.md` §2.
 
+## Consolidação funcional
+
+Produtos, projetos de jogos, laboratórios, pipelines, bibliotecas, adaptadores e infraestrutura têm papéis distintos. Repositórios históricos são origens de capacidades e evidências. Projetos de jogos consomem os produtos Lia e podem validar fluxos reais. Ferramentas genéricas vindas de jogos exigem avaliação independente, sem transportar seu gameplay ou identidade.
+
+Para a relação entre 3d-create, 3d-sprite, ChibiCreate, animations-free e ComfyUI_Colab, consultar a [matriz funcional do Forge](../cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md). A avaliação recomenda reusar as capacidades e serviços atuais antes de propor novos componentes ou fronteiras.
+
 ## 3. Fluxo de conhecimento observado
 
 ```text

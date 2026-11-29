@@ -11,9 +11,9 @@
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
 | Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28, 36 objetos; a linha de cima dizia 44/34 — contagem velha de 2026-11-26, corrigida por `uniq -c`, não por memória) |
-| Arquivos Markdown | 226 (contagem de 2026-11-29, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
-| Relatórios externos | 61 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
-| Catálogo | `catalog/catalog.tsv` — 61 linhas, gerado de `tools/build_catalog.py` |
+| Arquivos Markdown | 251 (contagem de 2026-11-29, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
+| Relatórios externos | 83 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
+| Catálogo | `catalog/catalog.tsv` — 83 linhas, gerado de `tools/build_catalog.py` |
 | Decisões (governança) | 2 aceita · 12 pendentes · 3 rejeitadas · 2 referência · 2 pastas vazias por desenho |
 
 > **Aviso de escopo.** Este repositório registra *pesquisa*, não *implementação*.

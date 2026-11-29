@@ -1,0 +1,1 @@
+{"blender": "4.3.2", "scope": "displace and one relative shape", "matched_topology": true, "midpoint": true, "rejected_topology_change": true, "vertices": 4, "max_error_m": 5.960464483090178e-09, "drivers_tested": false, "platform": "lab"}

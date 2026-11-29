@@ -5,7 +5,7 @@
 | ID | `LR-LIC-005` |
 | Categoria | licensing |
 | Projetos beneficiados | todos os cinco (camada comum de licença) |
-| Fontes | seção de evidências de cada um dos **60** relatórios em `repositories/*/REPORT.md` (licença lida no arquivo, na ref pinada); `data/inventory/license-matrix.tsv` |
+| Fontes | seção de evidências de cada um dos relatórios cobertos pela matriz em `repositories/*/REPORT.md` (licença lida no arquivo, na ref pinada); `data/inventory/license-matrix.tsv` |
 | Data | 2026-11-17 |
 | Status | CURRENT — **não é parecer jurídico**; é o que o arquivo diz, com obrigação traduzida em ação |
 | Confiança | Alta para o texto das licenças lidas; média para fronteiras de caso limite (marcadas) |
@@ -101,6 +101,31 @@ Os quatro últimos entraram em 2026-11-20 (antes o digest cobria 19 objetos, a m
 
 Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva só `SKILL.md` e
 `scripts/`; o `NOTICE` e o `LICENSE` têm de ser copiados junto, ou o reuso fica sem atribuição.
+
+| `LR-FORGE-026` | SKkeeper | sim para código coberto | condicional por licença | `repositories/skkeeper/REPORT.md` |
+| `LR-FORGE-027` | Wiggle Bones | sim para código coberto | condicional por licença | `repositories/wiggle-bones/REPORT.md` |
+| `LR-FORGE-028` | MMD Tools (mmd_tools) | sim para código coberto | condicional por licença | `repositories/mmd-tools/REPORT.md` |
+| `LR-FORGE-029` | VRM Add-on for Blender | sim para código coberto | condicional por licença | `repositories/vrm-addon-blender/REPORT.md` |
+| `LR-FORGE-030` | SquishyFX | por SKU/componente | pendente para pacote | `repositories/squishyfx/REPORT.md` |
+| `LR-FORGE-031` | Voxel Heat Diffuse Skinning | por SKU/componente | por componente, escopo completo bloqueado | `repositories/voxel-heat-diffuse-skinning/REPORT.md` |
+| `LR-FORGE-032` | RetopoFlow | por SKU/componente | pendente para pacote | `repositories/retopoflow/REPORT.md` |
+| `LR-FORGE-033` | Stylized Asset Suite | por SKU/componente | por componente, escopo completo bloqueado | `repositories/stylized-asset-suite/REPORT.md` |
+| `LR-FORGE-034` | SUPERTABs | por SKU/componente | pendente para pacote | `repositories/supertabs/REPORT.md` |
+| `LR-FORGE-035` | Jiggle Maker | por SKU/componente | pendente para pacote | `repositories/jiggle-maker/REPORT.md` |
+| `LR-FORGE-036` | Braids Generator | por SKU/componente | por componente, escopo completo bloqueado | `repositories/braids-generator/REPORT.md` |
+| `LR-FORGE-037` | Hair Card Studio | por SKU/componente | pendente para pacote | `repositories/hair-card-studio/REPORT.md` |
+| `LR-FORGE-038` | Goo Physics | por SKU/componente | pendente para pacote | `repositories/goo-physics/REPORT.md` |
+| `LR-FORGE-039` | Animation Snapper Pro | por SKU/componente | pendente para pacote | `repositories/animation-snapper-pro/REPORT.md` |
+| `LR-FORGE-040` | MB UE5 Rig Creator Pro | por SKU/componente | por componente, escopo completo bloqueado | `repositories/mb-ue5-rig-creator-pro/REPORT.md` |
+| `LR-FORGE-041` | Motion2MixamoRig | pipeline completo não comercial | por componente, escopo completo bloqueado | `repositories/motion2mixamorig/REPORT.md` |
+| `LR-FORGE-042` | Wiggle 2 (original) | sim para código coberto | condicional por licença | `repositories/wiggle-2/REPORT.md` |
+| `LR-FORGE-043` | Wiggle 2 RTX Edition | sim para código coberto | condicional por licença | `repositories/wiggle-2-rtx/REPORT.md` |
+| `LR-FORGE-044` | Jiggle Physics | sim para código coberto | condicional por licença | `repositories/jiggle-physics/REPORT.md` |
+| `LR-FORGE-045` | MPFB2 (MakeHuman Plugin for Blender) | sim para código coberto | condicional por licença | `repositories/mpfb/REPORT.md` |
+| `LR-FORGE-046` | CharMorph | sim para código coberto | pendente para pacote | `repositories/charmorph/REPORT.md` |
+| `LR-FORGE-047` | Avatar Creator / AVC Wrap | por SKU/componente | por componente, escopo completo bloqueado | `repositories/avatar-creator-blender/REPORT.md` |
+
+Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 
 ## 3. Quatro modelos prontos para colar
 
