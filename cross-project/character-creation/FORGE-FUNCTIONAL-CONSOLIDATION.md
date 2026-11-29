@@ -57,6 +57,21 @@ As fichas canônicas detalham A–H, versão histórica e atual, distribuição,
 
 [Blender Python API](https://docs.blender.org/api/current/) · [Blender Extensions CLI](https://docs.blender.org/manual/en/latest/advanced/extensions/command_line_arguments.html) · [Proveniência](../licensing/ASSET-PROVENANCE-REGISTRY.md).
 
+## 3-bis. Escopo medido da fonte fixada
+
+Para que a tabela A–H de direitos seja lida sem suposição: na árvore `9e4bc91f71` de `BloomRX/3d-create`
+(`git/trees/<sha>?recursive=1`, 282 entradas, `truncated: false`) há **11 arquivos `.zip` em `plugins/`**
+— SKkeeper 1.8.2, wiggle_bones 1.1.2, mmd_tools 4.5.14, VRM Add-on 4.10.2, SquishyFX 3.3.0, Voxel Heat 3.5.3,
+Retopoflow 4.0.2, SUPERTABs 1.3.0, Stylized Asset Suite 4.0 Pro, jigglemaker 2.2.2 e Motion2MixamoRig v0.1.8,
+109.897.978 B no total. **Não há** zip de Braids Generator, Hair Card Studio, Goo Physics, Animation Snapper Pro
+nem MB UE5 Rig Creator Pro — a presença desses nomes nos `plugins/README.md` e `asset_catalog.json` é, literalmente,
+nome em catálogo, não pacote no repositório. `plugins/asset_catalog.json` (4.244 B) declara `versao: 2` com 12
+entradas de `assets`. Nada disso é novo nesta rodada — é a contagem da recuperação das rodadas 31–34
+(`data/inventory/internal-components-2026-11-28.tsv` e `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §2/§8, linha `R-2`),
+registrada aqui para o leitor desta tabela não precisar procurá-la. Consequência prática: as cinco ferramentas sem
+pacote não têm o que homologar dentro deste repositório, e o `schemaVersion` 2 do catálogo de assets é exatamente o
+assunto da proposta `DR-0021 (proposto)` — não é pauta nova, não abre frente nova.
+
 ## 4. Evidência e recomendação para decisão
 
 | Nível | Escopo |

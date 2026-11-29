@@ -25,33 +25,36 @@ As 16 ferramentas solicitadas têm fichas canônicas, com seis registros adicion
 
 ## 2. Vias A–H
 
-A incorpora código à capacidade existente. B distribui no instalador. C instala separadamente pela origem oficial. D usa a instalação licenciada do comprador. E é somente pesquisa no escopo corrente. F indica alternativa aberta. G mostra o escopo bloqueado. H identifica evidência pendente. **cond** exige confirmação de edição, direitos e teste. “—” indica via sem recomendação para esse uso.
+A incorpora código à capacidade existente. B distribui no instalador. C instala separadamente pela origem oficial. D usa a instalação licenciada do comprador. E é somente pesquisa no escopo corrente. F indica alternativa aberta. G mostra o escopo bloqueado. H identifica evidência pendente. **cond** exige confirmação de edição, direitos e teste; “—” indica via sem indicação para esse uso. Cada célula abaixo reproduz o parecer registrado em §8 do dossiê ligado na coluna 2, com a alternativa de §9 anexada a F — a tabela não introduz juízo novo, e nenhum parecer aqui é decisão de adoção. A frase comum aos 22 dossiês («começar com trabalho local, entradas sintéticas e autorização de cada alvo; UI, suporte Windows x64 e desempenho não se deduzem do número da versão») vale para toda linha F e por isso aparece uma vez aqui, não repetida 22 vezes.
 
 | ID | Ferramenta | A | B | C | D | E | F | G | H |
 |---|---|---|---|---|---|---|---|---|---|
-| LR-FORGE-026 | [SKkeeper](../../repositories/skkeeper/REPORT.md) | Shape keys nativas, Data Transfer e bake controlado |
-| LR-FORGE-027 | [Wiggle Bones](../../repositories/wiggle-bones/REPORT.md) | Spring/constraints nativas ou Jiggle Physics |
-| LR-FORGE-028 | [MMD Tools (mmd_tools)](../../repositories/mmd-tools/REPORT.md) | Blender e formatos GLB/VRM para entradas próprias |
-| LR-FORGE-029 | [VRM Add-on for Blender](../../repositories/vrm-addon-blender/REPORT.md) | glTF nativo para GLB |  three-vrm para leitura/validação no runtime |
-| LR-FORGE-030 | [SquishyFX](../../repositories/squishyfx/REPORT.md) | Soft Body/Cloth e deformação procedural no Blender |
-| LR-FORGE-031 | [Voxel Heat Diffuse Skinning](../../repositories/voxel-heat-diffuse-skinning/REPORT.md) | Automatic Weights, Data Transfer + Corrective Smooth |
-| LR-FORGE-032 | [RetopoFlow](../../repositories/retopoflow/REPORT.md) | Retopo nativa com snapping, BMesh/Shrinkwrap e release 3 GPL quando compatível |
-| LR-FORGE-033 | [Stylized Asset Suite](../../repositories/stylized-asset-suite/REPORT.md) | Nodes toon, Grease Pencil, compositor e MToon |
-| LR-FORGE-034 | [SUPERTABs](../../repositories/supertabs/REPORT.md) | Preferências e workspaces do Blender |
-| LR-FORGE-035 | [Jiggle Maker](../../repositories/jiggle-maker/REPORT.md) | Jiggle Physics, Wiggle Bones e Cloth nativo |
-| LR-FORGE-036 | [Braids Generator](../../repositories/braids-generator/REPORT.md) | Curvas + Geometry Nodes com receita própria |
-| LR-FORGE-037 | [Hair Card Studio](../../repositories/hair-card-studio/REPORT.md) | Curvas + GN + atlas próprio |  HairDeck segue pesquisa com quarentena de vídeo |
-| LR-FORGE-038 | [Goo Physics](../../repositories/goo-physics/REPORT.md) | Wiggle Bones / Jiggle Physics e spring bones VRM quando aplicável |
-| LR-FORGE-039 | [Animation Snapper Pro](../../repositories/animation-snapper-pro/REPORT.md) | Constraints Child Of, Bake Action e offsets nativos |
-| LR-FORGE-040 | [MB UE5 Rig Creator Pro](../../repositories/mb-ue5-rig-creator-pro/REPORT.md) | Rigify ou Bloom rig + perfis + ferramentas UE5 do comprador |
-| LR-FORGE-041 | [Motion2MixamoRig](../../repositories/motion2mixamorig/REPORT.md) | Conversor/retarget de BVH próprio com movimentos autorizados |
-| LR-FORGE-042 | [Wiggle 2 (original)](../../repositories/wiggle-2/REPORT.md) | Wiggle Bones ou Wiggle 2 RTX |
-| LR-FORGE-043 | [Wiggle 2 RTX Edition](../../repositories/wiggle-2-rtx/REPORT.md) | Wiggle Bones e Jiggle Physics |
-| LR-FORGE-044 | [Jiggle Physics](../../repositories/jiggle-physics/REPORT.md) | Blender nativo, Wiggle Bones |
-| LR-FORGE-045 | [MPFB2 (MakeHuman Plugin for Blender)](../../repositories/mpfb/REPORT.md) | Base própria/Bloom e Vitruvian CC0 específico |
-| LR-FORGE-046 | [CharMorph](../../repositories/charmorph/REPORT.md) | MPFB core CC0 ou base própria |
-| LR-FORGE-047 | [Avatar Creator / AVC Wrap](../../repositories/avatar-creator-blender/REPORT.md) | Shrinkwrap, Data Transfer e base editável própria |
+| LR-FORGE-026 | [SKkeeper](../../repositories/skkeeper/REPORT.md) | cond | cond | sim | — | — | sim — Shape keys nativas, Data Transfer e bake controlado | — | Windows e conjunto exato do release |
+| LR-FORGE-027 | [Wiggle Bones](../../repositories/wiggle-bones/REPORT.md) | cond | cond | sim | — | — | sim — Spring/constraints nativas ou Jiggle Physics | — | bake headless e Windows |
+| LR-FORGE-028 | [MMD Tools (mmd_tools)](../../repositories/mmd-tools/REPORT.md) | cond | cond | sim | — | — | sim — Blender e formatos GLB/VRM para entradas próprias | G para ativos sem direitos | regressão de importação PMX/VMD |
+| LR-FORGE-029 | [VRM Add-on for Blender](../../repositories/vrm-addon-blender/REPORT.md) | cond | cond | sim | — | — | sim — glTF nativo para GLB; three-vrm para leitura/validação no runtime | — | bake Windows e BOM final |
+| LR-FORGE-030 | [SquishyFX](../../repositories/squishyfx/REPORT.md) | H | H | cond | cond | — | sim — Soft Body/Cloth e deformação procedural no Blender | ZIP histórico sem prova | licença específica e componentes |
+| LR-FORGE-031 | [Voxel Heat Diffuse Skinning](../../repositories/voxel-heat-diffuse-skinning/REPORT.md) | H | G | cond | cond | — | sim — Automatic Weights, Data Transfer + Corrective Smooth | utilitário no bundle sem licença expressa | EULA exata e teste CPU |
+| LR-FORGE-032 | [RetopoFlow](../../repositories/retopoflow/REPORT.md) | H | H | sim | cond | — | sim — Retopo nativa com snapping, BMesh/Shrinkwrap e release 3 GPL quando compatível | ZIP pago e conteúdo não autorizado | release 4.x exata e BOM |
+| LR-FORGE-033 | [Stylized Asset Suite](../../repositories/stylized-asset-suite/REPORT.md) | H | G | cond | cond | — | sim — Nodes toon, Grease Pencil, compositor e MToon | redistribuição sem autorização | termos 4.0 Pro e versão/preço corrente |
+| LR-FORGE-034 | [SUPERTABs](../../repositories/supertabs/REPORT.md) | — | H | cond | cond | — | sim — Preferências e workspaces do Blender | — | termos 1.3.0 e versão atual |
+| LR-FORGE-035 | [Jiggle Maker](../../repositories/jiggle-maker/REPORT.md) | H | H | cond | cond | — | sim — Jiggle Physics, Wiggle Bones e Cloth nativo | ZIP/presets sem prova | licença exata e bake exportável |
+| LR-FORGE-036 | [Braids Generator](../../repositories/braids-generator/REPORT.md) | — | G | cond | cond | — | sim — Curvas + Geometry Nodes com receita própria | bundle do setup sem autorização | licença exata e geometria derivada |
+| LR-FORGE-037 | [Hair Card Studio](../../repositories/hair-card-studio/REPORT.md) | H | H | cond | cond | — | sim — Curvas + GN + atlas próprio; HairDeck segue pesquisa com quarentena de vídeo | — | manifesto histórico, direitos de presets e teste AMD |
+| LR-FORGE-038 | [Goo Physics](../../repositories/goo-physics/REPORT.md) | H | H | cond | cond | — | sim — Wiggle Bones / Jiggle Physics e spring bones VRM quando aplicável | — | versão exata e testes de bake |
+| LR-FORGE-039 | [Animation Snapper Pro](../../repositories/animation-snapper-pro/REPORT.md) | H | H | cond | cond | — | sim — Constraints Child Of, Bake Action e offsets nativos | — | identificação da versão e API |
+| LR-FORGE-040 | [MB UE5 Rig Creator Pro](../../repositories/mb-ue5-rig-creator-pro/REPORT.md) | — | G | cond | cond | — | sim — Rigify ou Bloom rig + perfis + ferramentas UE5 do comprador | pacote e templates sem autorização | contrato exato e compatibilidade |
+| LR-FORGE-041 | [Motion2MixamoRig](../../repositories/motion2mixamorig/REPORT.md) | H | G | cond | H | sim | sim — Conversor/retarget de BVH próprio com movimentos autorizados | pipeline completo comercial e build Windows | perfis separados ou licenças comerciais dos pesos |
+| LR-FORGE-042 | [Wiggle 2 (original)](../../repositories/wiggle-2/REPORT.md) | — | — | sim | — | sim | sim — Wiggle Bones ou Wiggle 2 RTX | — | compatibilidade atual |
+| LR-FORGE-043 | [Wiggle 2 RTX Edition](../../repositories/wiggle-2-rtx/REPORT.md) | cond | cond | sim | — | — | sim — Wiggle Bones e Jiggle Physics | — | versão final e benchmark |
+| LR-FORGE-044 | [Jiggle Physics](../../repositories/jiggle-physics/REPORT.md) | cond | cond | sim | — | — | sim — Blender nativo, Wiggle Bones | — | headless e escape de movimento |
+| LR-FORGE-045 | [MPFB2 (MakeHuman Plugin for Blender)](../../repositories/mpfb/REPORT.md) | cond | cond | sim | — | — | sim — Base própria/Bloom e Vitruvian CC0 específico | — | direitos de packs externos e Windows |
+| LR-FORGE-046 | [CharMorph](../../repositories/charmorph/REPORT.md) | cond | H | sim | — | — | sim — MPFB core CC0 ou base própria | uso de base com termos incompatíveis | licença/hash da base e ensaio |
+| LR-FORGE-047 | [Avatar Creator / AVC Wrap](../../repositories/avatar-creator-blender/REPORT.md) | — | G | cond | cond | — | sim — Shrinkwrap, Data Transfer e base editável própria | empacotar cores e ativos sem autorização | SKU e termos da saída |
 
+**Limites desta tabela.** Fontes: os dossiês ligados na coluna 2. Data da pesquisa: 2026-11-29. A checagem corrente cobre texto, árvore fixa e metadados de manifesto ou release; versão adquirida, preço atual, direitos de cada edição, instalação na máquina do dono e homologação em Windows continuam `REPORTED`. Nada aqui cria decisão de adoção, distribuição, ativação de componente nem aprovação de produto.
+
+**Agregados medidos nas 22 linhas** (contagem no arquivo, por `cut -f` da tabela, não por memória): via A — `H` 9 · `cond` 8 · `—` 5; via B — `H` 8 · `cond` 7 · `G` 6 · `—` 1; via C — `cond` 12 · `sim` 10; via D — `cond` 12 · `—` 9 · `H` 1; via E — `—` 20 · `sim` 2; via F — `sim` 22 (as 22 alternativas registradas em §9 de cada dossiê, sem exceção); via G — `—` 11 · escopo bloqueado nomeado 11; via H — pendência nomeada em 22 de 22. **Nenhuma linha tem `sim` em A nem em B**, o que significa que nenhuma das 22 ferramentas recebeu parecer favorável a incorporar código ou distribuir no instalador no estado atual dos direitos; as portas abertas são a origem oficial (C), a instalação licenciada do comprador (D) e a alternativa aberta (F).
 ## 3. Assets, .blend e direitos
 
 | Material identificado por metadados | Estudo | Modificação, uso comercial e redistribuição |
@@ -90,3 +93,27 @@ O checkpoint por vídeo fica em **371 concluídas e 464 pendentes**, com quatro 
 ## 6. Gates em aberto
 
 Conferir versão adquirida e composição por arquivo. Confirmar outputs e ativação conforme a edição. Homologar Windows x64 com perfis, Steam e máquina alvo. Validar UI, headless, acessos e CPU/GPU isoladamente. A leitura documental não prova instalação, desempenho ou direito sobre conteúdo produzido.
+
+## 7. Conferência independente desta revisão (2026-11-29)
+
+Nada aqui reabre a pesquisa: são os números que a própria rodapé do documento alega, re-medidos contra a
+fonte fixada (`BloomRX/3d-create@9e4bc91f71`), por `gh api` de `git/trees/<sha>?recursive=1`
+(**282 entradas, `truncated: false`**) e `contents` + base64 — sem clone, sem execução e sem acesso a nada
+privado.
+
+| Alegação da rodada 06 | Re-medido | Veredicto |
+|---|---|---|
+| 11 ZIPs em `plugins/` | 11 ZIPs, 109.897.978 B | **CONFERIDO** — bate com a contagem da rodada 33/34 (`R-2`), que corrigira o valor antigo (13 / 109.905.523 B) |
+| as 16 prioridades, sendo 5 só em documentação | 11 ZIPs cobrem SKkeeper, Wiggle Bones, MMD Tools, VRM Add-on, SquishyFX, Voxel Heat, RetopoFlow, SUPERTABs, Stylized Asset Suite, Jiggle Maker e Motion2MixamoRig; busca por `braids`, `hair-card`/`haircard`, `goo`, `snapper` e `ue5` nos nomes dos ZIPs devolve **0** | **CONFERIDO** — exatamente as cinco nomeadas |
+| o script de inspeção `model_probe.py` em `tools/` do repositório de origem (não deste catálogo), no blob `cee3ca3e1d…` | blob do arquivo na árvore = `cee3ca3e1d2aebc0983b719539e1201cfd10f868`, 5.359 B | **CONFERIDO** — e é o mesmo hash gravado em `data/testing/r06-3d-create/model-probe-result.json` |
+| os cinco relatórios de inspeção preservados | `probes/model_probe_*.json` = **5** arquivos (75.092 · 68.843 · 71.865 · 34.770 · 6.553 B) | **CONFERIDO** |
+| tabela de §1 de `MODEL-PROBE-QA.md` (malhas · armaduras por objeto · materiais, e `armaduras` global vazio nos cinco) | recontado campo a campo nos 5 JSON: 133/2/59 · 151/1/44 · 52/1/53 · 135/1/2 · 9/1/4, com `armaduras: []` nos **5** e 1–2 objetos `ARMATURE` nas listas | **CONFERIDO nos cinco** — os números batem 1 a 1, inclusive a anomalia que sustenta o pedido de correção |
+| «manifesto histórico traz 12 fontes» | `plugins/asset_catalog.json` = 4.244 B, `versao: 2`, `assets` com **12** itens | **CONFERIDO** — e o `versao: 2` é exatamente o ponto que a proposta **`DR-0021 (proposto)`** (`schemaVersion: 3` de proveniência) endereça: não é assunto novo |
+| checkpoint 371 concluídas · 464 pendentes · HairDeck em quarentena | 371 + 464 + 1 = **836** | **COERENTE** com o total registrado na Rodada 04 (345 + 490 + 1 = 836); a diferença é avanço de 26 IDs, não divergência de total |
+
+**O que a conferência não cobre, e continua `REPORTED`:** versão adquirida e preço corrente por SKU, direitos
+de cada edição, presença real de instalação na máquina do dono e qualquer homologação em Windows. O
+`LOCAL_TESTS_FAIL` de `data/testing/test-log.tsv` é **resultado esperado** do confronto do script histórico
+com o oráculo — é evidência de defeito reproduzido, não regressão da base: das 7 chaves medidas no oráculo,
+**6** divergem do que o script reportou, e a sétima (`armatures_in_object_rows = 1`) é justamente a prova de
+que a armadura existe nos objetos e falta no resumo.

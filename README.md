@@ -10,7 +10,7 @@
 | Branch padrão | `main` |
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
-| Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28, 36 objetos; a linha de cima dizia 44/34 — contagem velha de 2026-11-26, corrigida por `uniq -c`, não por memória) |
+| Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **58 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-29, 37 objetos; as linhas anteriores diziam 56/36 e, antes delas, 44/34 — sempre corrigidas por `uniq -c`, nunca por memória) |
 | Arquivos Markdown | 252 (contagem de 2026-11-29, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
 | Relatórios externos | 83 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
 | Catálogo | `catalog/catalog.tsv` — 83 linhas, gerado de `tools/build_catalog.py` |
@@ -214,7 +214,7 @@ A regra aplicada: **nenhum diretório vazio** e nenhuma pasta criada para "compl
 | Criação de personagens (2026-11-20, revisada em 2026-11-20 UTC) | **10 IDs, 10 documentos Markdown e 1 matriz com 51 registros** (46 da rodada 7.0 + 3 da 7.1 + 2 da 7.2), 3 pipelines propostos; **nada executado** e nenhum peso baixado (`cross-project/character-creation/CHARACTER-CREATION-RESEARCH.md`) |
 | Reauditoria técnica (2026-11-20) | 22 objetos reavaliados · 3.576 commits no intervalo · 0 recomendações alteradas · 1 motivo alterado (`audits/TECHNICAL-REAUDIT-2026-11-20.md`) |
 | Validador próprio | `python3 tools/validate.py` (18 verificações, data dinâmica) e `python3 tools/test_validate.py` (**78 testes**) |
-| Testes de software executados | **56 linhas** em `data/testing/test-log.tsv`, cobrindo **36** objetos: **22** execuções locais com suíte completa, **12** com smoke de script, **9** parciais e **13** bloqueios com motivo (por nível: 1 × 36 · 2 × 14 · 3 × 6). Contagem de 2026-11-28, reproduzível com `tail -n +2 data/testing/test-log.tsv | cut -f7 | sort | uniq -c` |
+| Testes de software executados | **58 linhas** em `data/testing/test-log.tsv`, cobrindo **37** objetos: **22** execuções locais com suíte completa (`LOCAL_TESTS_PASS`), **13** com smoke de script (`LOCAL_SMOKE_PASS`), **9** parciais, **13** bloqueios com motivo e **1** `LOCAL_TESTS_FAIL` — a falha é intencional e é o resultado do inspetor histórico contra o oráculo de metadados (`LR-FORGE-049`), não um retrocesso da base (por nível: 1 × 38 · 2 × 14 · 3 × 6). Contagem de 2026-11-29, reproduzível com `tail -n +2 data/testing/test-log.tsv | cut -f7 | sort | uniq -c` |
 | Catálogo gerado do cabeçalho dos relatórios | PASS — `tools/build_catalog.py --check` |
 | Fase 4 (medição em hardware) | **NOT RUN** — exige execução na máquina do usuário |
 | Revisão humana da entrega | **PENDENTE** — protocolo em `agents/REVIEW-PROTOCOL.md` |

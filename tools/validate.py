@@ -318,6 +318,35 @@ class Validator:
         rel_ids = {header_block(self.text(f)).get("ID", "").strip("` ") for f in self.reports()}
         for extra in sorted(ids_tsv - rel_ids):
             self.errors.append(f"catálogo tem linha sem relatório: {extra}")
+
+        # (governança §6.1/§6.2) IDs listados em índice sem relatório em `repositories/`.
+        # As duas direções saem separadas, porque a contagem sozinha é ambígua: "índices
+        # novos que fichas alguma" e "fichas abertas que índice algum" são movimentos
+        # diferentes e exigem perguntas diferentes. Catálogo e `check_internal_refs` não
+        # alcançam `cross-project/`, então nada aqui é erro: é NOTA com as duas listas.
+        ids_idx: set[str] = set()
+        for f in [self.root / "RESEARCH-INDEX.md", *sorted(self.root.glob("projects/*/INDEX.md"))]:
+            if not f.exists():
+                continue
+            for line in self.text(f).split("\n"):
+                if line.startswith("| `LR-"):
+                    c = [x.strip() for x in line.strip().strip("|").split("|")]
+                    if c:
+                        ids_idx.add(c[0].strip("`"))
+        so_no_indice = sorted(ids_idx - rel_ids)
+        so_no_catalogo = sorted(rel_ids - ids_idx)
+        if so_no_indice or so_no_catalogo:
+            self.notes.append(
+                f"índices × fichas: {len(so_no_indice)} ID(es) em índice sem relatório em "
+                f"`repositories/` (notas de `cross-project/` e de índice de produto são o caso "
+                f"esperado — {', '.join(so_no_indice[:4])}{'…' if len(so_no_indice) > 4 else ''})"
+                + (
+                    f" · {len(so_no_catalogo)} ficha(s) fora do índice-mestre "
+                    f"({', '.join(so_no_catalogo[:4])}{'…' if len(so_no_catalogo) > 4 else ''})"
+                    if so_no_catalogo
+                    else ""
+                )
+            )
         for f in self.reports():
             if not f.with_name("REPORT.md").exists():  # pragma: no cover - glob já garante
                 self.errors.append(f"relatório ausente: {self.rel(f)}")

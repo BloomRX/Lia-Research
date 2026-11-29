@@ -329,3 +329,52 @@ aí o princípio de adoção comum se aplica, pergunta 1 a 5.
 | `decisions/ACCEPTED/DR-0024-…` (a diretriz registrada) + índice de `decisions/` | As 6 oportunidades complementares do §5 — todas já passavam no filtro (pergunta 1–4, nenhuma 5) |
 | `data/inventory/internal-consolidation-map-2026-11-29.tsv` (47 × 12) | Os 4 handoffs de branch e os 2 P0 — continuam na fila do dono |
 | `RESEARCH-BACKLOG.md` §5 itens **31–35** · `RESEARCH-INDEX.md` §6 · linhas de guarda nos 6 índices de produto | Nenhum arquivo de produto, nenhum repositório de terceiros, nenhum acesso privado |
+
+## 11. Referência consolidada para consumo pelo Codex Principal (revisão de 2026-11-29)
+
+Esta seção existe para que **uma** leitura basta a quem vai agir sobre a contribuição da rodada 06. Não é nova camada:
+são ponteiros para documentos que já estavam na base, com os números já medidos aqui — nada precisa ser recontado por
+quem consome, e nada aqui decide adoção.
+
+**O que foi integrado e de onde veio.** A contribuição `BloomRX/Lia-Research` · branch `research/r06-3d-create-catalog`
+· head **`182d5a8991e17442736ae9553d0125505e063c24`** (2 commits, 38 arquivos, +2.334/−6), partindo da ponta publicada
+**`9961935b3231bb5f8d558358cbecf7af4606205f`** e entrando por fast-forward, com `DR-0024` já contida nela. A fonte
+técnica dos 22 dossiês é `BloomRX/3d-create @ 9e4bc91f7115abb5137682e5814c170dd2f670ba`.
+
+**O que ler, em que ordem.**
+
+| # | Arquivo | O que entrega |
+|---|---|---|
+| 1 | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` (`LR-LIC-007`) | §2 = tabela A–H das 22 ferramentas, agora com as 10 colunas preenchidas a partir do §8/§9 de cada dossiê; §7 = o que esta revisão conferiu na fonte e o que ficou `REPORTED` |
+| 2 | `repositories/<slug>/REPORT.md` (22 fichas, `LR-FORGE-026`…`047`) | A evidência por trás de cada célula: §7 direitos, §8 vias, §9 alternativa e limites, §10 evidências com permalink por SHA |
+| 3 | `cross-project/character-creation/FORGE-FUNCTIONAL-CONSOLIDATION.md` (`LR-FORGE-048`) | Matriz por capacidade (14 capacidades) com o que o produto já tem, o que recuperar/corrigir/evoluir e o gate; §3-bis = escopo medido da origem |
+| 4 | `cross-project/character-creation/MODEL-PROBE-QA.md` (`LR-FORGE-049`) | Os 6 defeitos reproduzidos do inspetor histórico, o fallback de shape key e o protocolo de 3 comandos; §1-bis = conferência campo a campo dos 5 JSON |
+| 5 | `data/inventory/license-matrix.tsv` | 83 linhas × 15 colunas; as 22 novas com `usar_como` = “adaptador opcional / pesquisa, conforme dossiê” |
+| 6 | `data/testing/test-log.tsv` · `data/testing/r06-3d-create/` | 58 linhas · 37 objetos; as duas linhas de `LR-FORGE-049` e os quatro arquivos de fixture/oráculo |
+
+**Como ler as quatro camadas sem confundi-las** (é a distinção que a revisão preservou): *recomendação* = via A–H do
+item 1 e o campo `Recomendação` de cada ficha; *direitos verificados* = §7 da ficha, com `CONFIRMED` apenas para texto
+oficial recuperado, `REPORTED` para uso histórico/compatibilidade declarada e `UNVERIFIED` para requisito pendente;
+*homologação técnica* = o `Resultado de execução` (`STATIC_REVIEW_ONLY` nas 22) e o `test-log.tsv`, com Windows e
+prova visual em `NOT RUN`; *decisão de adoção* = **inexistente** — o campo `Decisão de adoção` diz “— nenhuma
+registrada” nas 22 fichas e nos dois documentos novos. Agir sobre a coluna A–H sem a camada de direitos é o erro que a
+tabela existe para impedir.
+
+**Números já medidos, para não recontar.** 22 ferramentas · 16 prioridades + 6 relacionadas · 11 com pacote `.zip` em
+`plugins/` (109.897.978 B) · **5 só em documentação** (Braids Generator, Hair Card Studio, Goo Physics, Animation
+Snapper Pro, MB UE5 Rig Creator Pro — sem pacote, portanto sem o que homologar dentro desta base) · tabela A–H:
+`sim` em F nas 22, `sim` em C em 10, **`sim` zero em A e em B**, 11 escopos bloqueados em G, pendência nomeada em H
+nas 22 · checkpoint de vídeo 371 concluídas / 464 pendentes / 1 em quarentena = 836 · portões: `validate.py`
+**0 erros · 0 avisos · 8 notas**, `test_validate.py` **OK**, `build_catalog.py --check` **`catalog.tsv em dia (83)`**,
+252 arquivos `.md`, 83 relatórios.
+
+**O que a revisão deixou em aberto, de propósito** (fica com o dono, não com quem implementa): versão adquirida e
+preço corrente por SKU; direitos de cada edição e dos arquivos não-código (presets, meshes, LUTs, texturas, vídeos de
+demonstração); instalação real na máquina; homologação em Windows x64/Steam e em headless; aceite artístico. E duas
+coisas que **não** são trabalho novo: as 5 ferramentas sem pacote entram na fila como documentação, e o
+`versao: 2` do `plugins/asset_catalog.json` já é tratado pela `DR-0021 (proposto)` — não abrir frente para nenhuma.
+
+**Limites de execução para quem consome isto.** Nada de novo módulo, app, serviço ou interface por coincidência de
+nome com repositório antigo (`DR-0024` e governança §6.1); as 5 perguntas de `MISSION.md` §4.1 vêm antes; os jogos da
+Bloom Studios são consumidores e ambientes de validação, não destinos de módulo. Esta base registra pesquisa: corrigir
+produtos, habilitar add-on, distribuir pacote ou comprar licença não se fazem a partir daqui.

@@ -1,5 +1,76 @@
 # RESEARCH-CHANGELOG
 
+## 2026-11-29 · Consolidação na base atual · revisão da contribuição da rodada 06 (`182d5a8`)
+
+- **Como entrou:** `refs/pull/2/head` baixado por `git fetch`; `merge-base` com a ponta publicada = `9961935` e
+  `merge-base --is-ancestor` confirmando que a contribuição partia da ponta e já continha a `DR-0024`; daí
+  `git merge --ff-only` — dois commits, nada reescrito, nenhum merge de conveniência, 38 arquivos, +2.334/−6. Backup
+  do estado anterior (tar + sha256) antes de mexer, como nas rodadas passadas.
+- **A tabela A–H estava ilegível e foi refeita só com material que já existia na base.** O cabeçalho declarava 10
+  colunas (`ID · Ferramenta · A…H`) e as 22 linhas `LR-FORGE-026…047` traziam **uma célula** de texto livre, sem
+  separadores para B…H (em duas delas, um espaço duplo marcava a célula quebrada). Cada célula veio do **§8 do dossiê
+  correspondente**, que já listava `A … H` via por via — 22 de 22 com as oito vias presentes, nenhuma inventada — e a
+  alternativa de **§9** foi anexada à via F. A frase que os 22 dossiês repetiam em §9 (“começar com trabalho local,
+  entradas sintéticas e autorização de cada alvo; UI, suporte Windows x64 e desempenho não se deduzem do número da
+  versão”) é comum a todos e passou a aparecer uma vez, sob a tabela, em vez de 22 vezes dentro dela.
+- **O que a tabela refeita diz** (contagem nas linhas do arquivo, não de memória): A `H` 9 · `cond` 8 · `—` 5;
+  B `H` 8 · `cond` 7 · `G` 6 · `—` 1; C `cond` 12 · `sim` 10; D `cond` 12 · `—` 9 · `H` 1; E `—` 20 · `sim` 2;
+  F `sim` 22; G escopo bloqueado nomeado 11 · `—` 11; H pendência nomeada 22. **Nenhuma linha tem `sim` em A nem em
+  B** — nenhuma das 22 recebeu parecer favorável a incorporar código ou a entrar no instalador no estado atual dos
+  direitos; as portas abertas são C (origem oficial), D (instalação licenciada do comprador) e F (alternativa aberta).
+  Isso é **recomendação**, não decisão de adoção: `Decisão de adoção` segue “— nenhuma registrada” nas 22 fichas e no
+  documento consolidado.
+- **As quatro camadas foram mantidas separadas** na revisão: recomendação por via (tabela A–H) · direitos verificados
+  (§7 de cada ficha, com `CONFIRMED` só para texto oficial recuperado, `REPORTED` para uso histórico e
+  `UNVERIFIED` para requisitos pendentes) · homologação técnica (`LOCAL_TESTS_*`/`BLOCKED` no log de testes, com
+  Windows e prova visual em `NOT RUN`) · decisão de adoção (nenhuma). Nenhuma coluna, índice ou camada nova de
+  governança foi criada. A matriz de capacidades de `LR-FORGE-048` continua lida como está: 19 dos 22 objetos
+  absorvidos por serviços e backends existentes, zero módulos novos — e a via F aberta em 22 de 22 é a confirmação
+  empírica da `DR-0024`, não um argumento contra ela.
+- **Conferência da evidência que o próprio documento alega** (sem reabrir pesquisa; `git/trees/<sha>?recursive=1` e
+  `contents` na árvore `9e4bc91f71`, 282 entradas, `truncated: false`): `plugins/` tem **11 ZIPs · 109.897.978 B**;
+  os 11 nomes cobrem 11 das 16 prioridades e **não existe** pacote de Braids Generator, Hair Card Studio, Goo
+  Physics, Animation Snapper Pro nem MB UE5 Rig Creator Pro — as cinco “só em documentação” confirmadas por exclusão;
+  o script `model_probe.py` está no blob **`cee3ca3e1d2aebc0983b719539e1201cfd10f868`** (5.359 B), o mesmo hash
+  gravado no oráculo local; `probes/` tem **5** JSON (75.092 · 68.843 · 71.865 · 34.770 · 6.553 B);
+  `plugins/asset_catalog.json` (4.244 B) declara `versao: 2` com 12 entradas, que é o assunto da
+  `DR-0021 (proposto)` e não pauta nova; o checkpoint de vídeo fecha em **371 + 464 + 1 = 836**, o total da rodada 04
+  com 26 IDs a mais concluídos. Registrado em §7 do documento de direitos e §3-bis da nota de consolidação.
+- **A tabela de relatórios históricos de `MODEL-PROBE-QA.md` foi conferida campo a campo** nos 5 JSON lidos por
+  `contents` + base64: 133·2·59 · 151·1·44 · 52·1·53 · 135·1·2 · 9·1·4 — **bateram os três números nas cinco linhas**,
+  e `armaduras: []` aparece em 5 de 5 enquanto as listas de objetos mostram 1–2 `ARMATURE`, o que confirma que a
+  divergência é comportamento do script, não ruído de coleta. Dois fatos do arquivo que a tabela não traziam ficaram
+  registrados: os cinco foram produzidos em **Blender 5.2.2 LTS** e `drivers = 0` na base modular é valor medido, não
+  omissão. Sobre o `LOCAL_TESTS_FAIL`: é **resultado esperado** do confronto do script histórico com o oráculo (6 das
+  7 chaves divergem; a sétima, `armatures_in_object_rows = 1`, é justamente a prova de que a armadura existe nos
+  objetos e falta no resumo) — não é regressão desta base.
+- **Um defeito de integração desta contribuição foi achado pelo portão e corrigido:** o documento de direitos citava
+  `model_probe.py` no diretório de scripts da origem, entre backticks, e o validador lê qualquer caminho assim
+  como interno **deste** repositório — onde ele não existe —, o que devolvia **1 ERRO** (`caminho interno citado não
+  existe`). Reescrito para nomear o arquivo e a origem, sem link falso e sem caminho inventado. Daí a cláusula §6.2 da governança (o que o catálogo cobre, medido: as três tabelas de 83 —
+  `catalog/catalog.tsv`, `data/inventory/license-matrix.tsv` e a tabela-mestra de `LR-LIC-005` — são **o mesmo
+  conjunto** de IDs, seis diferenças ordenadas todas vazias; os 43 documentos de `cross-project/` nunca entraram no
+  catálogo, nem deviam) e a nota `índices × fichas` em `tools/validate.py`, que separa as duas leituras de uma
+  contagem: hoje 62 IDs em índice sem relatório em `repositories/` (notas transversais e de produto — caso esperado)
+  e 0 fichas fora do índice-mestre. Nenhuma regra existente foi relaxada para o portão passar.
+- **Contagens do `README.md` que a base já não sustentava**, medidas e refeitas: `data/testing/test-log.tsv` passou
+  de “56 linhas · 36 objetos” para **58 linhas · 37 objetos**, com a distribuição real por resultado (22
+  `LOCAL_TESTS_PASS` · 13 `LOCAL_SMOKE_PASS` · 9 `PARTIAL` · 13 `BLOCKED` · 1 `LOCAL_TESTS_FAIL`) e por nível
+  (1 × 38 · 2 × 14 · 3 × 6) — a linha antiga dizia “12 smoke · 1 × 36”, valores de 2026-11-28 anteriores às duas
+  linhas desta contribuição. As linhas 252 `.md` / 83 relatórios / catálogo 83 vieram corretas na contribuição e
+  foram confirmadas.
+- **IDs e índices conferidos:** os 22 `LR-FORGE-026…047` estão em §1 e §3 de `RESEARCH-INDEX.md`, em
+  `projects/lia-forge/INDEX.md`, nos 22 `repositories/*/REPORT.md` e nas 22 linhas novas de
+  `data/inventory/license-matrix.tsv` (83 × 15, sem duplicata, sem linha malformada, 0 células vazias);
+  `LR-LIC-007` está em §3 do índice e nos dois documentos de licenciamento; `LR-FORGE-048`/`049` estão em §1 do
+  índice e no índice do Forge, e **não** entram no catálogo por §6.2. `DR-0024` permanece citada nos 6
+  `projects/*/INDEX.md`, na missão (§4.1) e na governança (§6.1) — nada de R35/R36 foi sobrescrito.
+- **Portões no estado consolidado:** `tools/validate.py` **0 erros · 0 avisos · 8 notas** · `tools/test_validate.py`
+  **OK** · `tools/build_catalog.py --check` `catalog.tsv em dia (83 linhas)`. Nada foi apagado: as 47 linhas da régua
+  com seus 7 `NÃO ACOMPANHÁVEL`, os itens 21–30 do backlog, os 27 rótulos `NÃO INICIADA` da régua, as tabelas de dossiê sem
+  `|` final e as 7 `NOTAS` originais do validador continuam como estavam.
+
+
 Registro append-only do que entrou na base. Ordem inversa (mais recente primeiro).
 Cada linha: data · tipo · item · efeito.
 
