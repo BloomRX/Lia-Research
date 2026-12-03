@@ -65,18 +65,19 @@
   pacote e **não** entra: removido da ficha do estudo e deste changelog, onde tinha sido escrito. Os links externos: github.com (mais o pino do SDK), docs de Unity/Godot/Unreal, NVIDIA, Tripo, Higgsfield, fal, Anthropic,
   w3.org e Khronos — todos públicos, nenhum endereço privado ou de telemetria. Os serviços citados (Tripo H3.5, Kimodo, RGB MoCap,
   Hunyuan3D, agregadores) entram **como referência documental com direitos por rota**, não como adoção; os números de faturamento,
-  prazo e redução de prompt do vídeo ficam marcados como anedóticos no próprio texto. Um nome interno de projeto de jogo aparece no pacote
-  (uma vez no próprio material do Work, e a menção foi removida das rotas canônicas e deste changelog): o projeto não entra em
-  nenhuma rota canônica, não é catalogado por esta base e o projeto
-  continua fora do escopo legível daqui — registrado como relato, com a régua `NÃO ACOMPANHÁVEL AQUI` mantida. **Nada foi retido por
+  prazo e redução de prompt do vídeo ficam marcados como anedóticos no próprio texto. O nome de um projeto de jogo da casa aparece
+  **duas vezes** no `VIDEO.md` do pacote (a engine adotada por ele e uma sequência de jogo): nenhuma das duas foi reproduzida — as
+  menções saíram da ficha do estudo e deste changelog, o `VIDEO.md` não é versionado, e `grep -ri arcane` na base devolve **0**.
+  O que entra daqui é o método, registrado com a régua `NÃO ACOMPANHÁVEL AQUI`. **Nada foi retido por
   sigilo: a peneira não achou o que reter**, e o bloqueio de publicação de material privado não foi contornado em nenhum ponto.
-- **Números que a base passou a ter, e duas imprecisões do registro anterior, medidas e não corrigidas em silêncio.** A matriz de
-  direitos está em **85** linhas, com o par na tabela-mestra do digest (`85` linhas com `LR-`) — a rodada de 2026-11-29
+- **Números que a base passou a ter, e três imprecisões do registro anterior, medidas e não corrigidas em silêncio.** A matriz de
+  direitos está em **85** linhas, com o par na tabela-mestra do digest (**85** linhas com `LR-` no §2) — a rodada de 2026-11-29
   registrou **83** na matriz quando o arquivo já tinha 84, e a peça nova desta rodada entrou para manter os dois lados do par
-  obrigatório alinhados. O `RESEARCH-INDEX.md` dizia **35 digests** com o cabeçalho de §3 em **(36)**: medido, §3 tinha 35 linhas, o
-  "36" era contagem de meia-edição; agora §3 está em **37** e o cabeçalho bate. Os registros de governança passaram de
-  "19 linhas" para **21 arquivos** (12 `PENDING` · 4 `ACCEPTED` · 3 `REJECTED` · 2 `REFERENCE-ONLY`), com
-  22 `DR-` listadas em `decisions/README.md` por causa das quatro reservadas sem arquivo. O `test-log.tsv` foi de
+  obrigatório alinhados. No `RESEARCH-INDEX.md` o atraso não era o de §3: conferido em `3b6880c`, §3 tinha **36** linhas com o
+  cabeçalho em **(36)**, e a régua de direitos já fechava em 84 ↔ 84. Atrasada estava a **linha de resumo**, que dizia "35 digests
+  transversais" e "19 registros de governança (12 `PENDING` + 2 `ACCEPTED` + …)" quando `decisions/` já tinha **21 arquivos**
+  (12 · **4** · 3 · 2) e `decisions/README.md` listava **22** `DR-` — as quatro reservas `DR-0020`–`DR-0023` existem como linha sem
+  arquivo. Resumo e §3 (agora **37**) batem; `README.md` passou a dizer 4 aceitas. O `test-log.tsv` foi de
   **62** para **68 linhas / 41 objetos**; `pinned-targets.tsv`, de **14** para **15**; §3 do índice, de 36 para **37**.
   O §1 fica em **88** porque nenhuma rota nova de objeto foi criada — a peça do acervo entra como ficha em trilha já mapeada. Não
   corrigi a linha antiga no lugar: deixo o desacerto narrado aqui, que é onde ele pode ser lido sem reescrever um registro publicado.

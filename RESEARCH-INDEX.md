@@ -43,8 +43,9 @@ outro documento e não aqui, o outro documento está errado.
 > transversal): 84 objetos e 88 linhas em §1, com o catálogo regenerado por `tools/build_catalog.py` e as contagens do
 > `README.md` refeitas. Em 2026-12-03 a retomada do Work soma uma linha a §3 (o estudo do acervo, `LR-AGENT-020`) e o
 > par de direitos na tabela-mestra (85 linhas, 85 linhas com `LR-` no `READY-TO-USE-LICENSES.md`); §3 fica em 37.
-> O "36" que este parágrafo alegava era um número de meia-edição da rodada anterior: medido agora, §3 tinha 35
-> linhas e o cabeçalho dizia 36.
+> Conferido em `3b6880c`: §3 tinha **36** linhas com o cabeçalho em **(36)** — o par estava certo; o número atrasado era o da
+> linha de resumo acima ("35 digests"), e o de governança ("19 registros", quando `decisions/` já tinha 21 arquivos).
+> Ambos foram refeitos por medição nesta rodada, não de memória.
 
 `Estado` — DISCOVERED · TRIAGED · INVESTIGATING · DOCUMENTED · TESTED · PARTIALLY_TESTED ·
 NOT_TESTED · BLOCKED · STALE · SUPERSEDED · CONFLICTING
