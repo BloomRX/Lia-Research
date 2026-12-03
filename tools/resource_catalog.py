@@ -55,6 +55,7 @@ SKIP_FILE = re.compile(
 ONLINE_ONLY = 0x1000 | 0x40000 | 0x400000
 REPARSE = getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400)
 HASH_KINDS = "'file','plugin','package'"
+SAMPLE_BYTES = 3 * 65536
 ALIASES = {
     "anime": ("anime", "manga", "vroid", "waifu", "waifus", "celshad", "toon"),
     "characters": ("character", "characters", "personagem", "personagens", "avatar", "avatars", "vrm"),
@@ -75,6 +76,8 @@ ALIASES = {
     "texture": ("texture", "textures", "textura", "texturas", "pbr", "material", "materials"),
     "sprite": ("sprite", "sprites", "spritesheet", "tileset", "pixelart"),
     "workflow": ("workflow", "workflows", "skill", "skills", "mcp", "prompt", "prompts"),
+    "horror": ("horror", "terror", "haunted", "ghost", "sobrenatural", "ufologia"),
+    "atmosphere": ("ambience", "ambient", "fog", "mist", "nevoa", "ambiencia"),
     "lora": ("lora", "loras"), "blender": ("blender", "blend"), "godot": ("godot",),
     "unreal": ("unreal", "ue4", "ue5"), "unity": ("unity",),
 }
@@ -86,6 +89,7 @@ PROJECTS = {
     "maidcafe": {"anime", "characters", "clothing", "hair", "music", "sprite"},
     "waifus": {"anime", "characters", "clothing", "hair", "humanoid", "sprite"},
     "projectracers": {"vehicles"},
+    "relatos": {"horror", "atmosphere"},
 }
 WORD = re.compile(r"[^\W_]+", re.UNICODE)
 
@@ -162,9 +166,9 @@ def open_db(path, write=False):
         db.execute("PRAGMA synchronous=NORMAL")
         db.execute("PRAGMA foreign_keys=ON")
         version = db.execute("PRAGMA user_version").fetchone()[0]
-        if version == 0:
+        if version < 2:
             db.executescript(SCHEMA.read_text(encoding="utf-8"))
-        elif version != 1:
+        elif version != 2:
             raise ValueError(f"Unsupported catalog schema version {version}")
     else:
         db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True, timeout=10)
@@ -228,15 +232,17 @@ def external_members(path, lister, metadata_limit, deadline):
             raise
         finally:
             worker.join()
-        if status or limited:
+        if limited or (status and not output):
             raise ValueError("listing unavailable or exceeded metadata limit")
-    return [(name, None, None) for name in output.decode("utf-8", errors="replace").splitlines()
-            if not name.endswith(("/", "\\"))]
+    decoded = output.decode("utf-8", errors="replace")
+    names = [(name, None, None) for name in decoded.splitlines()
+             if not name.endswith(("/", "\\")) and "\ufffd" not in name]
+    return names, bool(status) or "\ufffd" in decoded
 
 
 def archive_scan(db, args):
     run = start(db, "archive")
-    completed = failed = members = 0
+    completed = partial = failed = members = 0
     query = """SELECT id,path,name,format,category,tags,compatibility,size,mtime_ns FROM resources
           WHERE active=1 AND kind='package' AND availability='local' AND size IS NOT NULL
           AND (archive_status IS NULL OR (? AND archive_status!='listed')) ORDER BY size,id"""
@@ -249,8 +255,9 @@ def archive_scan(db, args):
             limit = args.metadata_mib * 1024**2
             if row["format"] == "zip" or zipfile.is_zipfile(path):
                 entries = zip_members(path, limit)
+                incomplete = False
             else:
-                entries = external_members(path, args.lister, limit, args.timeout)
+                entries, incomplete = external_members(path, args.lister, limit, args.timeout)
             if not unchanged(safe_source(path), row):
                 raise OSError("changed during listing")
         except (OSError, ValueError, zipfile.BadZipFile, NotImplementedError, subprocess.TimeoutExpired) as exc:
@@ -276,13 +283,16 @@ def archive_scan(db, args):
                 tags=tags, projects=projects, parent_id=row["id"],
                 details=json_text({"member": name, "crc32": crc})))
             matched += 1
-        db.execute("UPDATE resources SET archive_status='listed',details=? WHERE id=?",
-                   (json_text({"members": len(entries), "indexed_members": matched, "omitted_member_names": omitted}), row["id"]))
+        db.execute("UPDATE resources SET archive_status=?,details=? WHERE id=?",
+                   ("partial_listing" if incomplete else "listed",
+                    json_text({"members": len(entries), "indexed_members": matched, "omitted_member_names": omitted}), row["id"]))
         members += matched
-        completed += 1
-        if completed % 10 == 0:
+        partial += incomplete
+        completed += not incomplete
+        if (completed + partial) % 10 == 0:
             db.commit()
-    finish(db, run, archives_listed=completed, archives_deferred=failed, archive_members_indexed=members)
+    finish(db, run, archives_listed=completed, archives_partial=partial, archives_deferred=failed,
+           archive_members_indexed=members)
 
 
 def unchanged(info, row):
@@ -306,7 +316,7 @@ def hash_source(row, sample):
         with path.open("rb", buffering=0) as stream:
             if not unchanged(os.fstat(stream.fileno()), row):
                 raise OSError("opened file differs from scan")
-            if sample and size > 3 * 65536:
+            if sample and size > SAMPLE_BYTES:
                 for offset in (0, (size - 65536) // 2, size - 65536):
                     stream.seek(offset)
                     data = stream.read(65536)
@@ -332,20 +342,26 @@ def dedup(db, args):
     run = start(db, "dedup")
     base = f"active=1 AND kind IN ({HASH_KINDS}) AND availability='local' AND size>0 AND path IS NOT NULL"
     dup_sizes = f"SELECT size FROM resources WHERE {base} GROUP BY size HAVING count(*)>1"
-    hashed = sampled = failures = bytes_read = deferred = reused = 0
+    hashed = sampled = failures = bytes_read = deferred = reused = reused_complete_samples = 0
     budget = None if args.budget_gib is None else int(args.budget_gib * 1024**3)
+    matching_samples = f"""(size,sample_sha256) IN (
+        SELECT size,sample_sha256 FROM resources WHERE {base} AND sample_sha256 IS NOT NULL
+        GROUP BY size,sample_sha256 HAVING count(*)>1)"""
     for column, is_sample, filter_sql in (
         ("sample_sha256", True, f"size IN ({dup_sizes})"),
-        ("sha256", False, f"""(size,sample_sha256) IN (
-            SELECT size,sample_sha256 FROM resources WHERE {base} AND sample_sha256 IS NOT NULL
-            GROUP BY size,sample_sha256 HAVING count(*)>1)"""),
+        ("sha256", False, matching_samples),
     ):
         reused += db.execute(f"SELECT count(*) FROM resources WHERE {base} AND {filter_sql} AND {column} IS NOT NULL").fetchone()[0]
+        if not is_sample:
+            # Small files were read in full during sampling, so their sample is already a SHA-256.
+            reused_complete_samples = db.execute(f"""UPDATE resources SET sha256=sample_sha256 WHERE {base}
+                AND {filter_sql} AND sha256 IS NULL AND size<=?""", (SAMPLE_BYTES,)).rowcount
+            db.commit()
         candidates = db.execute(f"""SELECT id,path,size,mtime_ns FROM resources WHERE {base}
-            AND {filter_sql} AND {column} IS NULL ORDER BY size,id""")
+            AND {filter_sql} AND {column} IS NULL ORDER BY path COLLATE NOCASE,id""")
         # Separate query cursor and update cursor. Stable candidate ordering preserves resumability.
         for row in candidates:
-            projected = min(row["size"], 3 * 65536) if is_sample else row["size"]
+            projected = min(row["size"], SAMPLE_BYTES) if is_sample else row["size"]
             if budget is not None and bytes_read + projected > budget:
                 deferred += 1
                 continue
@@ -363,7 +379,8 @@ def dedup(db, args):
                 db.commit()
         db.commit()
     finish(db, run, bytes_hashed=bytes_read, samples_computed=sampled, complete_hashes=hashed,
-           hash_failures=failures, hash_budget_deferred=deferred, hashes_reused=reused)
+           hash_failures=failures, hash_budget_deferred=deferred, hashes_reused=reused,
+           whole_file_samples_reused=reused_complete_samples)
 
 
 def main():
@@ -867,7 +884,7 @@ REPORTS = {
     "inspecao-compactados": """SELECT id,name,format,size,archive_status,details,path FROM resources
         WHERE active=1 AND kind='package' AND size IS NOT NULL""",
     "hipoteses-de-vinculo": """SELECT 'archive_vs_file' AS relation,m.id AS first_id,r.id AS second_id,m.name AS clue,m.size
-        FROM resources m JOIN resources r ON r.size=m.size AND r.name=m.name COLLATE NOCASE
+        FROM resources m JOIN resources r INDEXED BY resources_name_size ON r.size=m.size AND r.name=m.name COLLATE NOCASE
         WHERE m.active=1 AND m.kind='component' AND r.active=1 AND r.kind IN ('file','plugin')
         UNION ALL SELECT 'declared_id_multiple_versions',a.id,b.id,a.name,NULL FROM resources a JOIN resources b
         ON a.id<b.id AND a.kind=b.kind AND a.kind IN ('plugin','product','tool') AND a.origin=b.origin
@@ -882,8 +899,8 @@ REPORTS = {
             json_extract(ref.details,'$.historical_size_bytes')=r.size AND ref.name=r.name COLLATE NOCASE
         WHERE ref.kind='reference' AND r.kind='package' AND ref.active=1 AND r.active=1
         UNION ALL SELECT 'observed_product_local_path',p.id,r.id,p.name,r.size
-        FROM resources p JOIN resources r ON p.path=r.path COLLATE NOCASE
-        WHERE p.kind='product' AND p.active=1 AND r.active=1 AND r.kind IN ('plugin','file','package')""",
+        FROM resources p JOIN resources r INDEXED BY resources_path ON p.path=r.path COLLATE NOCASE
+        WHERE p.kind='product' AND p.active=1 AND r.active=1 AND r.path IS NOT NULL AND r.kind IN ('plugin','file','package')""",
 }
 
 

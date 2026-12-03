@@ -42,7 +42,9 @@ class ResourceCatalogTests(unittest.TestCase):
         (self.stock / "hair two.fbx").write_bytes(b"model")
         self.scan()
         self.command("dedup")
-        summary = self.command("report")
+        reports = self.base / "reports"
+        summary = self.command("report", "--output", str(reports))
+        self.assertTrue((reports / "hipoteses-de-vinculo.tsv").is_file())
         self.assertEqual(summary["duplicate_groups_paths_bytes"], [1, 2, 5])
         original = self.query("hair one")[0]
         self.assertNotIn("path", original)

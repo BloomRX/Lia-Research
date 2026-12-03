@@ -1,4 +1,4 @@
-PRAGMA user_version = 1;
+BEGIN IMMEDIATE;
 CREATE TABLE IF NOT EXISTS runs (
     run INTEGER PRIMARY KEY, operation TEXT NOT NULL, started TEXT NOT NULL, finished TEXT
 );
@@ -31,6 +31,8 @@ CREATE TABLE IF NOT EXISTS resources (
 CREATE INDEX IF NOT EXISTS resources_scope ON resources(root, active, last_seen);
 CREATE INDEX IF NOT EXISTS resources_filters ON resources(active, kind, category, availability);
 CREATE INDEX IF NOT EXISTS resources_links ON resources(parent_id, active, kind);
+CREATE INDEX IF NOT EXISTS resources_name_size ON resources(name COLLATE NOCASE, size, kind) WHERE active=1;
+CREATE INDEX IF NOT EXISTS resources_path ON resources(path COLLATE NOCASE, kind) WHERE active=1 AND path IS NOT NULL;
 CREATE INDEX IF NOT EXISTS resources_sizes ON resources(size) WHERE kind IN ('file','plugin','package') AND active = 1;
 CREATE INDEX IF NOT EXISTS resources_hashes ON resources(size, sample_sha256, sha256)
     WHERE kind IN ('file','plugin','package') AND active = 1;
@@ -74,3 +76,5 @@ CREATE VIEW IF NOT EXISTS duplicates AS
 SELECT size, sha256, count(*) AS paths, (count(*)-1)*size AS redundant_logical_bytes
 FROM resources WHERE active=1 AND path IS NOT NULL AND sha256 IS NOT NULL AND size>0
 GROUP BY size, sha256 HAVING count(*)>1;
+PRAGMA user_version = 2;
+COMMIT;
