@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Local resource inventory for Lia Research. Python and SQLite only."""
 import argparse
+from collections import Counter, defaultdict
 from contextlib import closing, contextmanager
 import csv
 from datetime import datetime, timezone
@@ -20,7 +21,7 @@ import zipfile
 
 SCHEMA = Path(__file__).resolve().parents[1] / "catalog" / "resource-schema.sql"
 GROUPS = {
-    "3d": "blend fbx obj glb gltf vrm usd usda usdc usdz stl dae abc ply xcf3d duf dsf ztl zbrush vroid",
+    "3d": "blend fbx obj glb gltf vrm usd usda usdc usdz stl dae abc ply xcf3d duf dsf ztl zbrush vroid vroidcustomitem",
     "animation": "bvh anim mot trc",
     "2d": "png jpg jpeg webp svg gif bmp tif tiff psd psb kra ora ase aseprite ai eps clip moc3 live2d",
     "materials-vfx": "exr hdr dds ktx ktx2 tga sbs sbsar mtl shader shadergraph gdshader vfx",
@@ -52,6 +53,7 @@ SKIP_FILE = re.compile(
     r"(^\.env(?:\..*)?$|certificate|pass(word|phrase)|api[-_. ]?key|secret|credential|cookie|"
     r"login[-_. ]?data|oauth|\.pem$|\.pfx$|\.kdbx$|(^|[-_. ])token(s|store)?([-_. ]|$)|"
     r"\b(financeir[oa]s?|extratos?|cpf|rg pessoal|receipts?|invoices?|faturas?)\b)", re.I)
+TOKENIZER_METADATA = {"special_tokens_map.json"}
 ONLINE_ONLY = 0x1000 | 0x40000 | 0x400000
 REPARSE = getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400)
 HASH_KINDS = "'file','plugin','package'"
@@ -78,6 +80,16 @@ ALIASES = {
     "workflow": ("workflow", "workflows", "skill", "skills", "mcp", "prompt", "prompts"),
     "horror": ("horror", "terror", "haunted", "ghost", "sobrenatural", "ufologia"),
     "atmosphere": ("ambience", "ambient", "fog", "mist", "nevoa", "ambiencia"),
+    "creatures": ("creature", "creatures", "criatura", "criaturas", "monster", "monsters"),
+    "rigging": ("rig", "rigs", "rigging", "skeleton", "skinning", "retarget", "retargeting", "esqueleto"),
+    "architecture": ("architecture", "architectural", "building", "buildings", "construcao", "construcoes"),
+    "landscape": ("landscape", "terrain", "biome", "foliage", "paisagem", "vegetacao"),
+    "interface": ("interface", "interfaces", "ui", "hud", "widget", "widgets"),
+    "sfx": ("sfx", "sound", "footstep", "footsteps", "sonoro", "sonoros"),
+    "gameplay": ("gameplay", "traversal", "locomotion", "interaction", "interacao"),
+    "ai": ("ai", "ml", "llm", "lora", "safetensors", "gguf"),
+    "procedural": ("procedural", "pcg", "parametric", "parametrico"),
+    "development": ("sdk", "plugin", "toolset", "addon", "toolchain"),
     "lora": ("lora", "loras"), "blender": ("blender", "blend"), "godot": ("godot",),
     "unreal": ("unreal", "ue4", "ue5"), "unity": ("unity",),
 }
@@ -166,9 +178,9 @@ def open_db(path, write=False):
         db.execute("PRAGMA synchronous=NORMAL")
         db.execute("PRAGMA foreign_keys=ON")
         version = db.execute("PRAGMA user_version").fetchone()[0]
-        if version < 2:
+        if version < 3:
             db.executescript(SCHEMA.read_text(encoding="utf-8"))
-        elif version != 2:
+        elif version != 3:
             raise ValueError(f"Unsupported catalog schema version {version}")
     else:
         db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True, timeout=10)
@@ -430,6 +442,8 @@ def classify(name, relative, profile, category_hint=None):
         tokens.add("workflow")
     if ext == "bin" and re.match(r"^(pytorch_model|model-)", name, re.I):
         category = "ai"
+    if name.casefold() in TOKENIZER_METADATA | {"merges.txt"}:
+        category = "ai"
     if ext in {"gdshader", "gdextension", "godot", "gd", "tscn", "tres", "res", "pck"}:
         engine = "Godot"
     elif ext in {"uplugin", "uproject", "uasset", "umap", "uexp", "ubulk"}:
@@ -606,7 +620,8 @@ def scan_root(db, run, root, base, spec, roots):
         for entry in entries:
             name = entry.name
             key = path_key(entry.path)
-            if scope_match(key, exclusions) or SKIP_FILE.search(name) or name.lower() in SKIP_DIRS:
+            sensitive_name = SKIP_FILE.search(name) and name.casefold() not in TOKENIZER_METADATA
+            if scope_match(key, exclusions) or sensitive_name or name.lower() in SKIP_DIRS:
                 skipped += 1
                 if name.lower() in SKIP_DIRS or scope_match(key, exclusions):
                     protected.append(key)
@@ -678,12 +693,70 @@ def text_value(value):
     return value if value is None or isinstance(value, str) else json_text(value)
 
 
+def product_label(value):
+    return " ".join(unicodedata.normalize("NFKC", (value or "").casefold()).split())
+
+
+def fab_label_key(raw):
+    return product_label(raw.get("name")), product_label(raw.get("publisher"))
+
+
+def fab_match_candidates(db, source):
+    official, provisional = defaultdict(set), defaultdict(set)
+    for row in db.execute("SELECT id,name,publisher FROM resources WHERE kind='product' "
+                          "AND (id LIKE 'fab:%' OR id LIKE 'fab-ui:%')"):
+        target = provisional if row["id"].startswith("fab-ui:") else official
+        target[fab_label_key(dict(row))].add(row["id"])
+    incoming = Counter()
+    for line in source:
+        if not line.strip():
+            continue
+        raw = json.loads(line)
+        rid = raw.get("id")
+        if isinstance(rid,str) and rid.startswith("fab:"):
+            official[fab_label_key(raw)].add(rid)
+            incoming[rid] += 1
+    if any(count > 1 for count in incoming.values()):
+        raise ValueError("The Fab import contains repeated official IDs.")
+    source.seek(0)
+    return official, provisional
+
+
+def reconcile_fab_aliases(db, run, rid, raw, candidates):
+    aliases = raw.get("prior_catalog_ids", [])
+    if not aliases:
+        return 0
+    if not isinstance(aliases, list) or len(aliases) != 1 or not isinstance(aliases[0],str) or not rid.startswith("fab:") or raw.get("acquisition") != "confirmed":
+        raise ValueError("Fab reconciliation requires one provisional alias and a confirmed official listing.")
+    key = fab_label_key(raw)
+    official, provisional = candidates
+    if official[key] != {rid} or provisional[key] != {aliases[0]}:
+        raise ValueError("The proposed Fab alias is not a unique match in both inventories.")
+    for alias in dict.fromkeys(aliases):
+        historical = db.execute("SELECT kind,name,publisher FROM resources WHERE id=?", (alias,)).fetchone()
+        if not (isinstance(alias, str) and alias.startswith("fab-ui:") and historical and historical["kind"] == "product"
+                and product_label(historical["name"]) == product_label(raw["name"])
+                and product_label(historical["publisher"]) == product_label(raw.get("publisher"))
+                and product_label(raw.get("publisher"))):
+            raise ValueError("The proposed Fab alias lacks an exact title and publisher match.")
+        existing = db.execute("SELECT canonical_id FROM resource_aliases WHERE alias_id=?", (alias,)).fetchone()
+        if existing and existing[0] != rid:
+            raise ValueError("The provisional ID already belongs to a different listing.")
+        db.execute("INSERT OR IGNORE INTO resource_aliases VALUES (?,?,?,?)",
+                   (alias,rid,"exact_title_and_publisher",run))
+        db.execute("UPDATE resources SET active=0 WHERE id=?", (alias,))
+        if not existing:
+            event(db, run, alias, "alias_linked", alias, rid)
+    return len(set(aliases))
+
+
 def import_rows(db, args):
     run = start(db, "import:" + args.source)
-    count = 0
+    count = aliases = skipped_aliases = 0
     permitted = {"3d", "2d", "animation", "materials-vfx", "audio", "ai", "software",
                  "code-project", "package", "typography", "video", "uncategorized", "reference"}
     with args.input.open(encoding="utf-8-sig") as source:
+        candidates = fab_match_candidates(db, source) if args.reconcile_fab else None
         for line in source:
             if not line.strip():
                 continue
@@ -714,6 +787,9 @@ def import_rows(db, args):
                 rid = identity(kind, args.source + ":" + str(supplied or ext_id or name).casefold() + ":" +
                                (local_key or str(raw.get("version") or "")) if kind != "reference"
                                else args.source + ":" + str(supplied or name) + ":" + str(raw.get("kind")))
+            if db.execute("SELECT 1 FROM resource_aliases WHERE alias_id=?", (rid,)).fetchone():
+                skipped_aliases += 1
+                continue
             availability = raw.get("availability") or raw.get("local_availability") or (
                 "installed_evidence" if kind in {"tool", "plugin"} else "unknown")
             if availability in {"unverified", "not_verified"}:
@@ -754,6 +830,8 @@ def import_rows(db, args):
                         fields[key] = previous[key]
                 fields["details"] = json_text({**json.loads(previous["details"] or "{}"), **raw})
             record(db, run, fields)
+            if args.reconcile_fab:
+                aliases += reconcile_fab_aliases(db, run, rid, raw, candidates)
             rights = raw.get("rights", [])
             if raw.get("declared_license") and not rights:
                 rights = [{"layer": "code", "license": raw["declared_license"], "status": "declared",
@@ -769,10 +847,36 @@ def import_rows(db, args):
                 db.execute(f"INSERT OR REPLACE INTO rights({','.join(values)}) VALUES ({','.join('?' for _ in values)})",
                            tuple(values.values()))
             count += 1
-    finish(db, run, imported=count, input_bytes=args.input.stat().st_size)
+    finish(db, run, imported=count, input_bytes=args.input.stat().st_size,
+           fab_alias_matches=aliases, skipped_historical_aliases=skipped_aliases)
+
+
+def retag(db, _args):
+    run = start(db, "metadata_tags")
+    targets = db.execute("""SELECT id,name,category,tags,projects FROM resources
+                           WHERE active=1 AND kind IN ('file','component','package','project','tool','plugin')""")
+    changed = inspected = 0
+    for item in targets:
+        inspected += 1
+        combined = set(item["tags"].split())
+        name_parts = set(words(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", item["name"])))
+        combined.update(tag for tag, terms in ALIASES.items() if name_parts.intersection(terms))
+        target_projects = set(item["projects"].split())
+        category_tags = combined | {item["category"]}
+        target_projects.update(project for project, tags in PROJECTS.items() if tags.intersection(category_tags))
+        tags, projects = " ".join(sorted(combined)), " ".join(sorted(target_projects))
+        if (tags, projects) != (item["tags"], item["projects"]):
+            db.execute("UPDATE resources SET tags=?,projects=? WHERE id=?", (tags, projects, item["id"]))
+            changed += 1
+    finish(db, run, classified_metadata_rows=inspected, updated_purpose_tags=changed)
 
 
 def query(db, args):
+    resolved_from = None
+    if args.id and not args.all_states and db.execute("PRAGMA user_version").fetchone()[0] >= 3:
+        alias = db.execute("SELECT canonical_id FROM resource_aliases WHERE alias_id=?", (args.id,)).fetchone()
+        if alias:
+            resolved_from, args.id = args.id, alias[0]
     fields = "r.id,r.name,r.kind,r.category,r.subcategory,r.availability,r.installation,r.acquisition,r.format,r.compatibility,r.parent_id"
     if args.id:
         fields = "r.id,r.name,r.kind,r.category,r.subcategory,r.description,r.publisher,r.version,r.origin,r.url," \
@@ -781,6 +885,8 @@ def query(db, args):
                  "r.projects,r.verified,r.parent_id,r.archive_status"
     if args.private:
         fields += ",r.path,r.sha256,r.details,r.evidence"
+    if args.license and not args.id:
+        fields += ",r.license"
     where, params = ([] if args.all_states else ["r.active=1"]), []
     tokens = words(args.text or "")
     token_aliases = {term: group for group, terms in ALIASES.items() for term in terms}
@@ -801,6 +907,28 @@ def query(db, args):
     if args.source_id:
         where.append("(json_extract(r.details,'$.product_id')=? OR json_extract(r.details,'$.id')=?)")
         params.extend((args.source_id, args.source_id))
+    if args.engine:
+        where.append("instr(lower(coalesce(r.compatibility,'')),lower(?))>0")
+        params.append(args.engine)
+    if args.license and args.license_status:
+        predicate = ("EXISTS (SELECT 1 FROM rights t WHERE t.id=r.id AND t.status=? "
+                     "AND instr(lower(coalesce(t.license,'')),lower(?))>0)")
+        params.extend((args.license_status,args.license))
+        if args.license_status == "pending":
+            predicate = ("(" + predicate + " OR (NOT EXISTS (SELECT 1 FROM rights t WHERE t.id=r.id) "
+                         "AND instr(lower(coalesce(r.license,'')),lower(?))>0))")
+            params.append(args.license)
+        where.append(predicate)
+    elif args.license:
+        where.append("(instr(lower(coalesce(r.license,'')),lower(?))>0 OR EXISTS "
+                     "(SELECT 1 FROM rights t WHERE t.id=r.id AND instr(lower(coalesce(t.license,'')),lower(?))>0))")
+        params.extend((args.license,args.license))
+    elif args.license_status == "pending":
+        where.append("(NOT EXISTS (SELECT 1 FROM rights t WHERE t.id=r.id) OR "
+                     "EXISTS (SELECT 1 FROM rights t WHERE t.id=r.id AND t.status='pending'))")
+    elif args.license_status:
+        where.append("EXISTS (SELECT 1 FROM rights t WHERE t.id=r.id AND t.status=?)")
+        params.append(args.license_status)
     for key in ("projects", "tags"):
         value = getattr(args, key)
         if value:
@@ -828,7 +956,10 @@ def query(db, args):
     if args.id and results:
         columns = "*" if args.private else "layer,license,status,commercial,modify,incorporate,redistribute,engine_limit,ai_training,sharing,restrictions,terms_url,checked"
         results[0]["rights"] = [dict(row) for row in db.execute(f"SELECT {columns} FROM rights WHERE id=?", (args.id,))]
-    print(json_text({"results": results, "next_offset": args.offset+args.limit if len(rows)>args.limit else None}))
+    envelope = {"results": results, "next_offset": args.offset+args.limit if len(rows)>args.limit else None}
+    if resolved_from:
+        envelope["resolved_from"] = resolved_from
+    print(json_text(envelope))
 
 
 def tsv_cell(value):
@@ -858,7 +989,11 @@ REPORTS = {
         compatibility,parent_id,path,sha256,verified FROM resources WHERE active=1 AND
         availability IN ('local','installed_evidence','cloud_metadata','in_archive')""",
     "fab": """SELECT id,name,publisher,description,origin,url,acquisition,availability,installation,license,
-        format,compatibility,dependencies,size,path,evidence,projects,details FROM resources WHERE active=1 AND kind='product'""",
+        format,compatibility,dependencies,size,path,evidence,projects,details FROM resources WHERE active=1 AND kind='product'
+        AND (id LIKE 'fab:%' OR id LIKE 'fab-ui:%' OR origin='Fab')""",
+    "outras-plataformas": """SELECT id,name,origin,url,acquisition,availability,installation,license,format,evidence
+        FROM resources WHERE active=1 AND kind='product'
+        AND id NOT LIKE 'fab:%' AND id NOT LIKE 'fab-ui:%' AND origin!='Fab'""",
     "categorias": "SELECT category,subcategory,kind,count(*) AS records FROM resources WHERE active=1 GROUP BY 1,2,3",
     "disponibilidade": "SELECT kind,availability,installation,acquisition,count(*) AS records FROM resources WHERE active=1 GROUP BY 1,2,3,4",
     "licenciamento": """SELECT r.id,r.name,r.kind,coalesce(t.layer,CASE
@@ -945,11 +1080,15 @@ def register_commands(sub):
     importing.add_argument("--source", required=True)
     importing.add_argument("--kind", choices=("tool","plugin","product","reference"))
     importing.add_argument("--input", type=Path, required=True)
+    importing.add_argument("--reconcile-fab", action="store_true")
     importing.set_defaults(handler=import_rows, write=True)
+    classification = sub.add_parser("retag", help="Enrich existing purpose tags from indexed metadata.")
+    classification.set_defaults(handler=retag, write=True)
     searching = sub.add_parser("query")
     searching.add_argument("text", nargs="?")
-    for name in ("id","kind","category","availability","acquisition","origin","tags","projects","parent-id","source-id"):
+    for name in ("id","kind","category","availability","acquisition","origin","tags","projects","parent-id","source-id","engine","license"):
         searching.add_argument("--" + name)
+    searching.add_argument("--license-status", choices=("pending","declared","verified","stale"))
     for name in ("private","all-states","collapsed","commercial-outside-unreal"):
         searching.add_argument("--" + name, action="store_true")
     searching.add_argument("--offset", type=int, choices=range(0, 2147483647), metavar="NONNEGATIVE", default=0)

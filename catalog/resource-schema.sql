@@ -43,6 +43,14 @@ CREATE TABLE IF NOT EXISTS rights (
     sharing TEXT, restrictions TEXT, terms_url TEXT, evidence TEXT, checked TEXT,
     PRIMARY KEY(id, layer)
 );
+CREATE TABLE IF NOT EXISTS resource_aliases (
+    alias_id TEXT PRIMARY KEY REFERENCES resources(id),
+    canonical_id TEXT NOT NULL REFERENCES resources(id),
+    match_method TEXT NOT NULL,
+    recorded_run INTEGER NOT NULL REFERENCES runs,
+    CHECK(alias_id<>canonical_id)
+);
+CREATE INDEX IF NOT EXISTS resource_alias_target ON resource_aliases(canonical_id);
 CREATE TABLE IF NOT EXISTS changes (
     run INTEGER NOT NULL REFERENCES runs, id TEXT NOT NULL REFERENCES resources(id),
     event TEXT NOT NULL, at TEXT NOT NULL, previous TEXT, current TEXT,
@@ -76,5 +84,5 @@ CREATE VIEW IF NOT EXISTS duplicates AS
 SELECT size, sha256, count(*) AS paths, (count(*)-1)*size AS redundant_logical_bytes
 FROM resources WHERE active=1 AND path IS NOT NULL AND sha256 IS NOT NULL AND size>0
 GROUP BY size, sha256 HAVING count(*)>1;
-PRAGMA user_version = 2;
+PRAGMA user_version = 3;
 COMMIT;

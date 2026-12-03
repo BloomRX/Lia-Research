@@ -36,6 +36,80 @@ class ResourceCatalogTests(unittest.TestCase):
     def scan(self):
         self.command("scan", "--roots", str(self.roots))
 
+    def import_products(self, rows, *options):
+        source = self.base / "fixture-products.jsonl"
+        source.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+        self.command("import", "--source", "fixture", "--kind", "product", "--input", str(source), *options)
+
+    def test_fab_alias_resolution_and_source_reimport(self):
+        prior = {"id":"fab-ui:old", "name":"Test motion", "publisher":"Fixture", "acquisition":"confirmed"}
+        canonical = {"id":"fab:official", "name":"Test motion", "publisher":"Fixture", "acquisition":"confirmed",
+                     "prior_catalog_ids":["fab-ui:old"]}
+        self.import_products([prior])
+        self.import_products([canonical], "--reconcile-fab")
+        self.import_products([prior])
+        result = self.command("query", "--id", prior["id"])
+        self.assertEqual(result["resolved_from"], prior["id"])
+        self.assertEqual(result["results"][0]["id"], canonical["id"])
+        self.assertEqual(self.query("--all-states", "--id", prior["id"])[0]["id"], prior["id"])
+        self.assertEqual(len(self.query("--kind", "product")), 1)
+
+    def test_fab_import_failure_rolls_back_and_can_resume(self):
+        prior = {"id":"fab-ui:old", "name":"Original", "publisher":"Fixture", "acquisition":"confirmed"}
+        good = {"id":"fab:next", "name":"Additional", "publisher":"Fixture", "acquisition":"confirmed"}
+        wrong = {"id":"fab:wrong", "name":"Different", "publisher":"Fixture", "acquisition":"confirmed",
+                 "prior_catalog_ids":["fab-ui:old"]}
+        self.import_products([prior])
+        with self.assertRaises(ValueError):
+            self.import_products([good, wrong], "--reconcile-fab")
+        self.assertEqual([row["id"] for row in self.query("--kind","product")], [prior["id"]])
+        self.import_products([good], "--reconcile-fab")
+        self.assertEqual(len(self.query("--kind","product")), 2)
+
+    def test_engine_and_license_filters_and_pagination(self):
+        common = {"publisher":"Fixture", "acquisition":"confirmed", "category":"animation"}
+        rows = [dict(common,id=f"demo:{i}",name=f"Clip {i}",compatibility="Unreal 5.9" if i<3 else "Unity",
+                     license="Fixture license", tags="movement") for i in range(4)]
+        self.import_products(rows)
+        flags = ("--engine", "Unreal", "--license", "fixture", "--license-status", "pending",
+                 "--category", "animation", "--tags", "movement", "--limit", "2")
+        first = self.command("query", *flags)
+        second = self.command("query", *flags, "--offset", str(first["next_offset"]))
+        self.assertEqual([r["id"] for p in (first,second) for r in p["results"]], ["demo:0","demo:1","demo:2"])
+        self.assertIsNone(second["next_offset"])
+
+    def test_license_and_status_must_match_the_same_layer(self):
+        self.import_products([{"id":"fixture:mixed","name":"Mixed assets","rights":[
+            {"layer":"content","license":"CC0","status":"pending"},
+            {"layer":"code","license":"MIT","status":"verified","terms_url":"https://example.invalid/mit",
+             "evidence":"Synthetic fixture"}]}])
+        self.assertEqual(self.query("--license","CC0","--license-status","verified"), [])
+        self.assertEqual(len(self.query("--license","CC0","--license-status","pending")), 1)
+        self.assertEqual(len(self.query("--license","MIT","--license-status","verified")), 1)
+
+    def test_fab_alias_rejects_competing_official_listing(self):
+        name = {"name":"Shared title","publisher":"Fixture","acquisition":"confirmed"}
+        self.import_products([dict(name,id="fab-ui:old")])
+        with self.assertRaises(ValueError):
+            self.import_products([dict(name,id="fab:one",prior_catalog_ids=["fab-ui:old"]),
+                                  dict(name,id="fab:another")], "--reconcile-fab")
+        self.assertEqual([r["id"] for r in self.query("--kind","product")], ["fab-ui:old"])
+
+    def test_retag_uses_existing_metadata_after_source_goes_offline(self):
+        model = self.stock / "WoodenBuilding.fbx"
+        model.write_bytes(b"fixture")
+        self.scan()
+        rid = self.query("--tags", "architecture")[0]["id"]
+        model.unlink()
+        with contextlib.closing(catalog.open_db(self.db, True)) as db:
+            db.execute("UPDATE resources SET tags='fixture' WHERE id=?", (rid,))
+            db.commit()
+        self.command("retag")
+        self.command("retag")
+        row = self.query("--id", rid)[0]
+        self.assertIn("fixture", row["tags"])
+        self.assertIn("architecture", row["tags"])
+
     def test_incremental_identity_and_duplicates(self):
         hair = self.stock / "hair one.fbx"
         hair.write_bytes(b"model")
