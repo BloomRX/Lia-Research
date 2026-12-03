@@ -390,3 +390,15 @@ ponta `3b6880c15c85bb2a6be3851dc7d08b355e88e7cc` e acrescenta três leituras a q
 Continua valendo o limite da seção: nada aqui decide adoção. Stack, bibliotecas, piloto e homologação Windows seguem
 pendentes do proprietário (`DR-0025`) e os estados de implementação dentro dos produtos não são acompanháveis desta base.
 
+### 11-bis. Aditamento de 2026-12-03 — PR #3 (Resource Catalog)
+
+- **O que entrou:** método, schema v3, utilitário de consulta seletiva e reconciliação de identidades Fab
+  (`catalog/RESOURCE-INVENTORY.md`, `catalog/resource-schema.sql`, `tools/resource_catalog.py`,
+  `tools/test_resource_catalog.py`), com os 10 testes sintéticos reproduzidos nesta base e a peneira de exposição
+  registrada no `data/testing/test-log.tsv`. O banco, as raízes, os relatórios e o mapa de projetos continuam fora.
+- **O que o Research corrigiu ao consolidar:** três nomes de projeto e as tags que os descreviam saíram do código
+  versionado para `LIA_RESOURCE_PROJECTS`; e o `check_orphans` do validador, que gerava órfão falso sob separador de
+  Windows (a causa das cinco falhas legadas da suíte, preexistentes à contribuição), foi normalizado com teste portável.
+- **O que continua com o dono:** a diretriz de consulta por projeto (fila #44), a homologação em Windows (#45), a
+  decisão sobre o mapa de projetos (#47) e a autoria dos commits (#48). `DR-0024` e `DR-0025` não mudaram.
+

@@ -205,3 +205,4 @@ com falha automática.
 | Publicar `provenance-index.json` com 0 assets | Forge | nenhum (é vazio por definição) |
 | Exigir P3/P4 no primeiro asset real | Forge | primeiro asset |
 | Pesquisar C2PA antes de inventar campo proprietário | Research | `RESEARCH-ROADMAP.md` L-5 |
+| Usar o inventário de recursos como **insumo opcional** antes de propor aquisição (`catalog/RESOURCE-INVENTORY.md`) | Research + dono | decisão de adoção pendente (`RESEARCH-BACKLOG.md` #44) |

@@ -44,7 +44,7 @@ Regra: item só sai daqui quando existe documento com evidência, não quando "j
 
 | # | Item | Status | Evidência |
 |---|---|---|---|
-| C-1 | Validador com data injetável e testes próprios | **feito** | `tools/validate.py` (18 verificações), `tools/test_validate.py` (78 testes) |
+| C-1 | Validador com data injetável e testes próprios | **feito** | `tools/validate.py` (18 verificações), `tools/test_validate.py` (79 testes, desde a correção de 2026-12-03) |
 | C-2 | Proveniência de SHA por objeto | **feito** | `audits/PROVENANCE-2026-11-20.md`; 21/23 com SHA de 40 caracteres, 2 organizações incompletas por desenho |
 | C-3 | Reauditoria de upstream (existência + movimento) | **feito** | `audits/REAUDIT-2026-11-20.md`; 10 de 22 com commit novo |
 | C-4 | Reauditoria **técnica** (conteúdo) | **feito, com lacunas declaradas** | `audits/TECHNICAL-REAUDIT-2026-11-20.md`; 22 relatórios com seção `Reauditoria` |
@@ -52,6 +52,7 @@ Regra: item só sai daqui quando existe documento com evidência, não quando "j
 | C-6 | Fila de pesquisa com decisão escrita | **feito** | `RESEARCH-BACKLOG.md` §7 (17 triados + 6 candidatos) |
 | C-7 | Teste de Skill com entrada sintética (fecha "0 Skills medidas") | **pendente** | depende de `promptfoo`/`deepeval` (fila §7.1 #12 e #13) |
 | C-8 | Rodar as suítes Rust/C++/.NET num ambiente com toolchain | **pendente** | bloqueio de ambiente, não de pesquisa |
+| C-9 | Homologar as suítes da casa **em Windows** (validador + Resource Catalog) | **aberto, com causa fechada** | as cinco falhas legadas de normalização de caminho vinham de `check_orphans` comparar chave POSIX com chave do SO; corrigido e coberto por teste portável, mas o runtime de Windows (`msvcrt.locking`, `CREATE_NO_WINDOW`, caixa de letra NTFS) segue `NOT RUN` — ver `RESEARCH-BACKLOG.md` #45 |
 
 > C-4 é "feito" no sentido de que **cada** objeto tem seção com evidência nova; não significa
 > que todo objeto foi executado. A diferença está escrita na seção 5 do documento de
@@ -109,6 +110,7 @@ Regra: item só sai daqui quando existe documento com evidência, não quando "j
 | L-5 | Pipeline de citação com teste de identidade (hoje: citação manual) | `LR-SEC-006` R7 | `NOT RUN` — desenho existe em repo externo |
 | L-6 | **Licenças prontas por objeto** (o projeto não precisa reabrir o relatório) | `LR-LIC-005` | **PASS** — matriz + fichas + 4 modelos de NOTICE |
 | L-7 | Rodar o passo 3 do §6 em cada projeto (NOTICE no payload + registro em `docs/licenses/`) | L-6 | `NOT RUN` — depende dos projetos |
+| L-8 | **Resource Catalog**: método, schema v3 e utilitário de consulta seletiva com reconciliação Fab | `DR-0024` (consolidação) | **PASS (infraestrutura sanitizada)** — `catalog/RESOURCE-INVENTORY.md` + `catalog/resource-schema.sql` + `tools/resource_catalog.py` (PR #3, 10/10 testes sintéticos); adoção por projeto e leitura da base privada: **fora do escopo desta base** |
 
 ## Trilha A — Agente e automação
 

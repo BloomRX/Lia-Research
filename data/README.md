@@ -39,6 +39,7 @@ menos.
    `archive/scripts/fetch3.py` (corpus), `archive/scripts/collect.py` (metadados externos)
    — scripts de sessão, arquivados com a explicação em `archive/scripts/README.md`. Rodar de novo em outro dia dá números
    diferentes — é o esperado.
+5. O **Resource Catalog** fica fora daqui por construção: o banco (`LIA_RESOURCE_DB`), as raízes varridas (`LIA_RESOURCE_ROOTS`), os relatórios com caminho/hash e o mapa de projetos (`LIA_RESOURCE_PROJECTS`) vivem no diretório privado — o próprio utilitário recusa escrever dentro de um worktree Git (`private_location`). Aqui só o método, o schema e as fixtures sintéticas: ver `catalog/RESOURCE-INVENTORY.md`.
 
 ## 4. Data de coleta
 

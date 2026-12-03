@@ -448,6 +448,17 @@ class Validator:
         if sobrando := ids_digest - ids_matrix:
             self.errors.append(f"digest de licenças cita objeto inexistente na matriz: {sorted(sobrando)}")
 
+    @staticmethod
+    def _ref_key(target: str) -> str:
+        r"""Chave de comparação independente de sistema operacional.
+
+        `rel()` devolve caminhos com `/` (`.replace(os.sep, "/")`), mas `os.path.normpath` no
+        Windows devolve `a\b.md`. Comparados crus, os dois nunca casam e todo documento
+        referenciado por caminho vira órfão falso na homologação em Windows — a causa das cinco
+        falhas legadas da suíte. Normalizar para a forma POSIX fecha o caso sem mudar Linux.
+        """
+        return os.path.normpath(target).replace(os.sep, "/")
+
     def check_orphans(self, files: list[Path]) -> None:
         corpus = {self.rel(f): self.text(f) for f in files}
         allowed = {"README.md", "RESEARCH-INDEX.md", "RESEARCH-CHANGELOG.md",
@@ -456,12 +467,12 @@ class Validator:
         for r, text in corpus.items():
             for m in re.finditer(r"`([A-Za-z0-9_./-]+\.md)`", text):
                 t = m.group(1)
-                referenced.add(os.path.normpath(t))
-                referenced.add(os.path.normpath(os.path.join(os.path.dirname(r), t)))
+                referenced.add(self._ref_key(t))
+                referenced.add(self._ref_key(os.path.join(os.path.dirname(r), t)))
             for m in re.finditer(r"\]\(([^)#]+\.md)", text):
                 t = m.group(1)
-                referenced.add(os.path.normpath(t))
-                referenced.add(os.path.normpath(os.path.join(os.path.dirname(r), t)))
+                referenced.add(self._ref_key(t))
+                referenced.add(self._ref_key(os.path.join(os.path.dirname(r), t)))
         for r in corpus:
             if r in allowed:
                 continue

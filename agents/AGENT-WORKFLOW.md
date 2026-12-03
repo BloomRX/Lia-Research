@@ -90,6 +90,9 @@ Responder explicitamente:
 | execução de código de terceiro | não (sem autorização) | rodar instalador, MCP server, skill |
 | download de pesos de modelo | não | baixar GB "para testar" |
 | edição | só neste repositório | qualquer `BloomRX/*` |
+| Resource Catalog (`tools/resource_catalog.py`, PR #3) | consulta seletiva quando `LIA_RESOURCE_DB` aponta para a base privada autorizada, com `--collapsed`/`--limit` | publicar banco, caminhos, hashes ou inventário pessoal aqui; tratar `availability=local` como direito de uso |
+
+> A **diretriz operacional** que a contribuição propõe para os agentes dos produtos — consultar o inventário antes de adquirir, baixar, recomendar ou desenvolver — está redigida em `catalog/RESOURCE-INVENTORY.md` e fica **PENDENTE do proprietário** por projeto (`RESEARCH-BACKLOG.md` #44). Registro aqui o limite de ferramenta, que é o que a base pode fixar sozinha: nenhuma linha disto decide adoção, e `DR-0024`/`DR-0025` não foram tocadas.
 
 ## Memória entre sessões
 

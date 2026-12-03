@@ -1,4 +1,58 @@
 # RESEARCH-CHANGELOG
+
+## 2026-12-03 · PR #3 (Resource Catalog): revisão, merge e duas correções próprias
+
+- **O que entrou e de onde.** `research/resource-catalog` (3 commits, ponta `48393c9`, 6 arquivos, +1.485/−1) foi mesclada na
+  branch canônica com `gh pr merge --merge` → `accff502314905865b90a542641f710815442666`, com base em `a0f414e` (merge-base
+  conferido antes de mesclar, sem nada posterior a ser rebobinado). Traz `catalog/RESOURCE-INVENTORY.md` (método),
+  `catalog/resource-schema.sql` (v3), `tools/resource_catalog.py` (1.103 linhas) e `tools/test_resource_catalog.py` (10 testes),
+  mais o ponteiro em `catalog/README.md` e a contagem de `.md` no `README.md` (275 → 276, confere com `find`).
+- **O que é isto, na régua da casa.** *Infraestrutura sanitizada*: consulta seletiva paginada por FTS5, reconciliação auditável de
+  ID provisório ↔ listagem oficial, contrato somente leitura para observar a biblioteca Fab pelo Unreal MCP em loopback e
+  importador que **preserva** o registro anterior quando uma página ou sessão falha. O banco, as raízes varridas, os relatórios com
+  caminho/hash e o mapa de projetos ficam fora do repositório por construção — `open_db` abre `?mode=ro` fora da escrita, o lock
+  recusa symlink/reparse point e `private_location` **recusa escrever dentro de qualquer worktree Git**. Nada aqui é homologação de
+  produto nem decisão de adoção: `DR-0024` e `DR-0025` seguem intactas e a diretriz de consulta que a contribuição propõe para os
+  agentes dos produtos entra como PENDENTE do dono (`RESEARCH-BACKLOG.md` #44).
+- **Testes sintéticos reproduzidos, não aceitos por confiança.** Os 10 testes da contribuição rodam 10/10 (0,248 s) na árvore
+  mesclada, cobrindo paginação, camadas de licença, aliases Fab, import interrompido com rollback, retag com a origem offline,
+  proteção de escopo e recusa de zip-slip (`../escape.fbx` nunca sai do diretório). A suíte legada roda 78/78. `validate.py` fecha
+  com 0 erros · 0 avisos · 8 notas e o catálogo segue em dia (84). `erros: 0 · avisos: 0 · notas: 8 · data de referência: 2026-12-03`
+- **As cinco falhas legadas de caminho, investigadas com sonda e não por relato.** Emulei a única primitiva que diverge entre
+  sistemas (`os.path.normpath` com `ntpath`, e `normcase`) e rodei as duas suítes na árvore da PR **e** na base canônica `a0f414e`:
+  **5 falhas idênticas nas duas árvores** ⇒ preexistentes, **zero regressão** da contribuição; a suíte nova passou **0/10 falhas**
+  sob a mesma emulação, porque o código já normaliza separador (`replace("\\", "/")` em `archive_member` e no contexto de
+  classificação) e resolve o schema com `Path(__file__).resolve().parents[1]`. Causa isolada: `check_orphans` comparava a chave
+  POSIX do `rel()` com uma chave no separador do SO, o que tornava **todo** documento referenciado por caminho um órfão falso no
+  Windows. Corrigido com `Validator._ref_key`, com teste portável que reproduz a semântica do Windows em qualquer SO
+  (`tools/test_validate.py` → **79 testes**; o README e o roadmap C-1 refletem a contagem medida). O runtime de Windows em si
+  (`msvcrt.locking`, `CREATE_NO_WINDOW` do lister, caixa de letra e caminhos longos em NTFS) continua **NÃO EXECUTADO** — Trilha C,
+  item C-9, fila #45.
+- **Privacidade: o que a peneira achou e o que foi retirado.** Nos 6 arquivos: 0 e-mail em conteúdo, 0 segredo ou token, 0 caminho
+  de máquina, 0 identificador de arquivo em nuvem, 0 chamada de rede (`subprocess.Popen` do `--lister` sem shell, com timeout,
+  `stderr` suprimido e limite de saída), 0 linha real de inventário (fixtures com `example.invalid` e bytes sintéticos), e o
+  `report` só imprime agregados — inclusive `substr(root,1,2)` como volume, sem caminho. Uma coisa, porém, **nomeava o que esta
+  base nunca nomeou**: o mapa `PROJECTS` trazia, além dos `lia-*` e dos três projetos de jogo que a `DR-0024` já nomeia,
+  **dois identificadores que não existem em nenhuma rota canônica desta base**, cada um com as tags que caracterizam o conteúdo do
+  projeto; e o `RESOURCE-INVENTORY.md` tinha um exemplo de consulta apontando para um deles. Os cinco nomes privados e suas tags
+  saíram do código e do documento e passaram a vir de `LIA_RESOURCE_PROJECTS` (JSON privado, lido com a mesma guarda
+  `private_location`); o exemplo virou `<id-do-projeto>`. Registro exato do que muda e do que não muda: os três jogos **já eram**
+  nomes públicos aqui (`DR-0024`, `MISSION.md`, `audits/`, `data/inventory/internal-access-2026-11-28.tsv`) — o que a contribuição
+  acrescentava eram as **tags de conteúdo** de cada um; e os dois identificadores restantes seguem ausentes da base, inclusive
+  desta frase, que é onde uma redação descuidada os teria republicado. Repor no arquivo versionado o que já é público é decisão do
+  dono, com caminho na fila #47. **Nenhum acesso ao banco privado foi pedido nem feito**, e nada do inventário pessoal
+  foi lido, listado ou publicado nesta rodada.
+- **Duas coisas que registro e não corrijo.** (1) Os três commits da PR trazem um e-mail pessoal na autoria, enquanto o histórico
+  publicado da base tem 117/117 com a identidade de noreply — o e-mail já estava público no branch da PR e **nenhuma** estratégia de
+  merge (`--merge`, `--squash`, `--rebase`) evita publicá-lo na canônica; a correção só pode vir do dono, no branch dele (fila #48).
+  (2) `zip_members` usa `zipfile._EndRecData`, API privada da stdlib, e o `except` ao redor não cobre `AttributeError`: se a stdlib
+  renomear a função, a varredura aborta em vez de marcar o pacote como pendente (fila #46). Nenhum dos dois é bloqueante; nenhum
+  dos dois foi escondido do dono.
+- **Contagens desta rodada, medidas no arquivo:** 276 `.md` · 84 relatórios · catálogo 84 · matriz de direitos 85 ↔ digest 85 ·
+  `test-log.tsv` **73 linhas / 42 objetos** (25 `LOCAL_TESTS_PASS` · 22 `LOCAL_SMOKE_PASS` · 13 `BLOCKED` · 10 `PARTIAL` · 2
+  `NOT_RUN` · 1 `LOCAL_TESTS_FAIL`) · 79 testes do validador · 10 testes do catálogo. Portões reexecutados depois de cada edição.
+
+
 ## 2026-12-03 · Integração do pacote `LIA-RESEARCH-RETOMADA-ARENA` (`LR-AGENT-020`, cinco oráculos, uma correção da rodada anterior)
 
 - **Checkpoint e ponta, conferidos antes de escrever.** A base declarada pelo pacote, `3b6880c15c85bb2a6be3851dc7d08b355e88e7cc`,

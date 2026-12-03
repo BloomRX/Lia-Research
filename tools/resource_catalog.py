@@ -93,16 +93,34 @@ ALIASES = {
     "lora": ("lora", "loras"), "blender": ("blender", "blend"), "godot": ("godot",),
     "unreal": ("unreal", "ue4", "ue5"), "unity": ("unity",),
 }
+# Só os projetos já públicos nesta base. Nomes de projeto privado, com as tags de conteúdo que
+# os descrevem, não entram no repositório: a base privada fornece o mapa por
+# `LIA_RESOURCE_PROJECTS` — um JSON `{"id-do-projeto": ["tag", ...]}` lido na inicialização do
+# comando e mantido fora de qualquer worktree, como o banco e os relatórios.
 PROJECTS = {
     "lia-desktop": {"audio", "2d", "software", "video"}, "lia-forge": {"3d", "2d", "animation", "materials-vfx", "code-project"},
     "lia-studio": {"3d", "2d", "animation", "materials-vfx", "audio", "ai", "video"},
     "lia-agent-hub": {"ai", "software", "code-project"}, "lia-go": {"ai", "audio", "software"},
-    "lia-research": {"ai", "software", "code-project"}, "project-arcane": {"magic", "medieval", "combat", "vfx", "inventory"},
-    "maidcafe": {"anime", "characters", "clothing", "hair", "music", "sprite"},
-    "waifus": {"anime", "characters", "clothing", "hair", "humanoid", "sprite"},
-    "projectracers": {"vehicles"},
-    "relatos": {"horror", "atmosphere"},
+    "lia-research": {"ai", "software", "code-project"},
 }
+
+
+def load_private_projects():
+    """Mescla em `PROJECTS` o mapa privado de projetos, se `LIA_RESOURCE_PROJECTS` estiver definido."""
+    raw = os.environ.get("LIA_RESOURCE_PROJECTS")
+    if not raw:
+        return 0
+    path = Path(raw).expanduser().resolve()
+    private_location(path.parent)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("LIA_RESOURCE_PROJECTS deve apontar para um objeto JSON {projeto: [tags]}")
+    merged = 0
+    for name, tags in data.items():
+        if isinstance(tags, list) and tags and all(isinstance(tag, str) and tag.strip() for tag in tags):
+            PROJECTS[str(name)] = {tag.casefold() for tag in tags}
+            merged += 1
+    return merged
 WORD = re.compile(r"[^\W_]+", re.UNICODE)
 
 
@@ -413,6 +431,7 @@ def main():
     dedup_cli.set_defaults(handler=dedup, write=True)
     register_commands(sub)
     args = parser.parse_args()
+    load_private_projects()
     if args.write:
         with writer_lock(args.db), closing(open_db(args.db, True)) as db:
             return args.handler(db, args)

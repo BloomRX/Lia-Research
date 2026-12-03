@@ -599,6 +599,28 @@ class TestOrfaos(Base):
         (self.root / "governance/ORFAO.md").write_text("# Órfão\n\ntexto\n", encoding="utf-8")
         self.assertWarning("documento órfão")
 
+    def test_referencia_posix_continua_ok_na_semantica_do_windows(self) -> None:
+        """Regressão das cinco falhas legadas: comparar órfãos não pode depender do separador.
+
+        Emula a única primitiva que diverge entre sistemas (`os.path.normpath` do Windows) sobre um
+        fixture que passa limpo. Sem o `_ref_key` do validador o documento volta a ser reportado como
+        órfão — é exatamente o comportamento que derrubava a suíte na homologação em Windows.
+        """
+        import ntpath
+
+        (self.root / "governance").mkdir(exist_ok=True)
+        (self.root / "governance/LIGADO2.md").write_text("# Ligado 2\n\ntexto\n", encoding="utf-8")
+        (self.root / "MISSION.md").write_text("# MISSION\n\nver `governance/LIGADO2.md`\n", encoding="utf-8")
+        real = os.path.normpath
+        try:
+            os.path.normpath = ntpath.normpath
+            val = self.run_val()
+        finally:
+            os.path.normpath = real
+        self.assertFalse(any("LIGADO2" in w for w in val.warnings),
+                         f"órfão falso sob semântica de Windows: {val.warnings}")
+        self.assertEqual(v.Validator._ref_key("a/b.md"), "a/b.md")
+
     def test_documento_referenciado_nao_e_orfao(self):
         (self.root / "governance").mkdir(exist_ok=True)
         (self.root / "governance/LIGADO.md").write_text("# Ligado\n\ntexto\n", encoding="utf-8")

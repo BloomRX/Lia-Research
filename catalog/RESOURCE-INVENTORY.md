@@ -35,7 +35,7 @@ Defina a variável local `LIA_RESOURCE_DB` com o caminho autorizado da base priv
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "anime personagens" --collapsed --limit 8
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "hair" --limit 8
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "magia" --category materials-vfx --limit 8
-python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "medieval" --projects project-arcane --collapsed
+python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "medieval" --projects <id-do-projeto> --collapsed
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "animações humanoides" --limit 8
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "retopologia" --kind plugin
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "Blender roupas" --kind plugin
@@ -45,7 +45,7 @@ python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query "combate" --
 python -B tools/resource_catalog.py --db $env:LIA_RESOURCE_DB query --kind product --acquisition confirmed --availability not_downloaded
 ```
 
-Use `--id` para aprofundar um registro, `--parent-id` para paginar itens internos, `--tags` para filtrar uma tag e `--offset` com o valor de `next_offset`. Use `--private` quando precisar dos caminhos e houver autorização para vê-los. A consulta padrão devolve uma projeção compacta, por página, por meio de FTS5. Use `--collapsed` para agrupar ocorrências pelo pacote contêiner. O Agent Hub já aplica recuperação seletiva a skills. O catálogo adota a mesma disciplina de projeção pequena, disponível a todos os consumidores por SQLite e uma operação de leitura opcional.
+O mapa de projetos usado na inferência de tags fica em `LIA_RESOURCE_PROJECTS` (JSON privado `{projeto: [tags]}`), fora do repositório: a base pública nomeia apenas os projetos já publicados aqui, e nenhum nome de projeto privado entra no diff. Use `--id` para aprofundar um registro, `--parent-id` para paginar itens internos, `--tags` para filtrar uma tag e `--offset` com o valor de `next_offset`. Use `--private` quando precisar dos caminhos e houver autorização para vê-los. A consulta padrão devolve uma projeção compacta, por página, por meio de FTS5. Use `--collapsed` para agrupar ocorrências pelo pacote contêiner. O Agent Hub já aplica recuperação seletiva a skills. O catálogo adota a mesma disciplina de projeção pequena, disponível a todos os consumidores por SQLite e uma operação de leitura opcional.
 
 `--engine` e `--license` procuram texto em metadados declarados. `--license-status verified` filtra direitos verificados. `--license-status pending` inclui registros sem afirmação de direitos e os explicitamente pendentes. `--commercial-outside-unreal` exige evidência de direitos compatíveis em todas as camadas registradas e pelo menos uma camada de conteúdo verificada. O resultado de um filtro técnico requer confirmação da versão e do uso pretendido.
 
