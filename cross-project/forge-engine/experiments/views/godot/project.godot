@@ -1,0 +1,6 @@
+; Apenas leitura de PNG sintético por Image, sem cena.
+config_version=5
+[application]
+config/name="Lia Research UV/Sprite PNG probe"
+[rendering]
+renderer/rendering_method="gl_compatibility"

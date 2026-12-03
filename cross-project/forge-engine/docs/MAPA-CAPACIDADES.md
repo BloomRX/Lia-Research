@@ -88,3 +88,11 @@ Os formatos glTF e VRM/VRMA servem ao teste de transferência. Playback e polít
 | Pacote de entrega | Artefatos, manifesto de versões, direitos, dependências e validação | Consumidor sem aplicativos de autoria abre o pacote offline. Perturbar um byte, retirar dependência ou incluir formato inesperado deve gerar diagnósticos distintos. Preservar o pacote aprovado durante nova geração. | Primeira produção |
 
 A API Web Audio fornece referências para tempo em samples e render offline. O backend escolhido deve manter os mesmos critérios de teste. [Web Audio API](https://www.w3.org/TR/webaudio/#OfflineAudioContext).
+
+
+**Nota de 2026-12-03 (integrada com o mapa intacto).** Cinco linhas deste mapa passaram a ter prova reproduzível anexa ao
+estudo: *Sprites, atlas e flipbooks*, *Câmeras, lentes, enquadramento e luz*, *Pintura e projeção 3D*,
+*3D para sprites, LOD e colisores* e *Perfis por plataforma* — ver `../experiments/views/CONSOLIDACAO.md` e
+`../../agents/experiments/level-blocking/README.md`. Critério de aceite nenhum foi rebaixado nem promovido: uma
+linha com prova sintética continua **não homologada** para o primeiro piloto, que depende de render real, mips,
+edição manual, UV no produto, Windows e GPU — todos `NOT RUN` nesta base.

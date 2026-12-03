@@ -1,0 +1,57 @@
+{
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "results": {
+    "budget_bytes_fixture": 4600,
+    "input_records": 246,
+    "measurements": {
+      "full": {
+        "bytes_utf8": 136659,
+        "required_records": 10,
+        "valid_required": 10,
+        "critical_preserved": 6,
+        "parseable": true,
+        "within_fixture_budget": false
+      },
+      "prefix": {
+        "bytes_utf8": 4600,
+        "required_records": 10,
+        "valid_required": 0,
+        "critical_preserved": 0,
+        "parseable": false,
+        "within_fixture_budget": true
+      },
+      "selective": {
+        "bytes_utf8": 2343,
+        "required_records": 10,
+        "valid_required": 10,
+        "critical_preserved": 6,
+        "parseable": true,
+        "within_fixture_budget": true
+      }
+    },
+    "oversized_critical_rejected": true,
+    "cache": {
+      "exact_repeat_hit": true,
+      "unrelated_note_hit": true,
+      "related_warning_miss": true,
+      "change_policy_miss": true,
+      "initial_key": "921e24d1ec32d29cd59c7d4ad9e8f0602fc607f09ac0cf921c70300939a4fb3e",
+      "new_evidence_key": "6d3418f1d9b552fbbd945e67de63fc5bd379e9ceb8c1aa01f9c970fb64ac96bd",
+      "new_policy_key": "4c819ad1d29513d706d22236cb9a891f41d95888ebb64a130cbce81f9b583a1a"
+    }
+  },
+  "result_digest": "9e165513a7d53431645f7d727b8fbbf7bbefda114575bfa4922712653b2c32b1",
+  "ms_per_test_suite": {
+    "runs": [
+      5.853168,
+      4.739134,
+      4.719455,
+      4.600489,
+      4.807615,
+      4.802328,
+      4.794226
+    ],
+    "median": 4.794226
+  }
+}

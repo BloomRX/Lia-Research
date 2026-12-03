@@ -115,3 +115,21 @@ tocado; as quatro camadas continuam separadas — direção aprovada (`DR-0025`)
 de `LR-LIC-007`), direitos verificados (`docs/DIREITOS.md`, por rota e por componente) e homologação técnica (o
 `test-log.tsv`, com Windows e GPU em `NOT RUN`). A aprovação registrada é de **direção**; a prova acima sustenta que
 o caminho é exequível em escopo sintético, não que o produto deva ser reescrito.
+
+
+## 7. Anexos recebidos na retomada de 2026-12-03
+
+Duas provas do pacote `LIA-RESEARCH-RETOMADA-ARENA` pertencem a este estudo e entraram como anexos seus, no mesmo
+formato das três anteriores (script + entradas + evidência + README), sem linha própria no índice:
+
+| Anexo | O que mede | Estado |
+|---|---|---|
+| [`experiments/views/`](experiments/views/CONSOLIDACAO.md) | cobertura real de atlas contra cobertura medida, vistas reservadas, isolamento de camada de pintura e alfa de borda de sprite | `LOCAL_SMOKE_PASS` reproduzido: 8/8 artefatos com SHA-256 idêntico ao declarado e ao embarcado |
+| [`../agents/experiments/level-blocking/`](../agents/experiments/level-blocking/README.md) | gargalo físico vs conectividade topológica a partir da mesma planta 2D, em colisores 3D | `NOT_RUN` em Godot nesta sandbox; conferência analítica em Python fecha 3/3 fixtures e o log do fracasso inicial |
+
+As linhas de [`docs/MAPA-CAPACIDADES.md`](docs/MAPA-CAPACIDADES.md) que essas provas tocam
+(*Sprites, atlas e flipbooks* · *Câmeras, lentes, enquadramento e luz* · *Pintura e projeção 3D* ·
+*3D para sprites, LOD e colisores* · *Perfis por plataforma*) ganham evidência anexa, não mudança de critério:
+os gates de render, mips, edição e UV continuam abertos e a escolha de stack, bibliotecas e piloto continua
+pendente do proprietário (`DR-0025`). O log geral registra as duas execuções
+(`data/testing/test-log.tsv`, linhas de 2026-12-03).

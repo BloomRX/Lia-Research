@@ -378,3 +378,15 @@ coisas que **não** são trabalho novo: as 5 ferramentas sem pacote entram na fi
 nome com repositório antigo (`DR-0024` e governança §6.1); as 5 perguntas de `MISSION.md` §4.1 vêm antes; os jogos da
 Bloom Studios são consumidores e ambientes de validação, não destinos de módulo. Esta base registra pesquisa: corrigir
 produtos, habilitar add-on, distribuir pacote ou comprar licença não se fazem a partir daqui.
+**Aditamento de 2026-12-03, sem mover nada do que está acima.** O pacote `LIA-RESEARCH-RETOMADA-ARENA` entrou sobre a
+ponta `3b6880c15c85bb2a6be3851dc7d08b355e88e7cc` e acrescenta três leituras a quem vai agir:
+
+| # | Arquivo | O que entrega |
+|---|---|---|
+| A | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` (`LR-AGENT-020`) | exame integral de um vídeo público com mapa por capítulo, handoff por componente existente e a prova de planta 2D → colisores |
+| B | `cross-project/character-creation/experiments/hair-anchors/` e `cross-project/forge-engine/experiments/views/` | os dois oráculos reproduzidos byte a byte nesta revisão: detecção de regressão de orientação de mechas e cobertura real de atlas com vistas reservadas |
+| C | `data/testing/r08-work-resume/reproduction-2026-12-03.json` e `data/inventory/retomada-package-manifest-2026-12-03.tsv` | o que foi reexecutado, com quê, e o hash de cada arquivo recebido — para ninguém refazer verificação alheia |
+
+Continua valendo o limite da seção: nada aqui decide adoção. Stack, bibliotecas, piloto e homologação Windows seguem
+pendentes do proprietário (`DR-0025`) e os estados de implementação dentro dos produtos não são acompanháveis desta base.
+

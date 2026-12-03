@@ -1,4 +1,93 @@
 # RESEARCH-CHANGELOG
+## 2026-12-03 · Integração do pacote `LIA-RESEARCH-RETOMADA-ARENA` (`LR-AGENT-020`, cinco oráculos, uma correção da rodada anterior)
+
+- **Checkpoint e ponta, conferidos antes de escrever.** A base declarada pelo pacote, `3b6880c15c85bb2a6be3851dc7d08b355e88e7cc`,
+  **é** a ponta publicada da branch nesta data (`git ls-remote`), sem nada posterior a ela: nada de trabalho alheio foi rebobinado. A
+  branch `main` contém só o `README.md` de ponteiro (`c9e6e973`, caso já descrito em `governance/PUBLIC-EXPOSURE-REVIEW-2026-11-17.md`)
+  e **não** é ancestral da branch de pesquisa — não há o que reconciliar de lá. O `.git` deste sandbox voltou a ser recriado pela
+  infra (índice com 1 arquivo sobre uma árvore completa); reconciliado com `git fetch` + `git read-tree` na mesma sessão, **sem**
+  `reset` destrutivo e **sem** `force`.
+- **Como o pacote chegou, do jeito que chegou.** O link citado na mensagem não resolvia para arquivo algum — nem no sandbox (recriado
+  limpo) nem no Drive, no primeiro exame. Registrado como está: **nenhum outro sítio foi consultado**. O ZIP foi publicado na pasta
+  `Arena` durante a rodada (129.513 B, modificado 2026-12-03T02:39Z) e baixado de lá. O contêiner não entra no repositório (seria
+  duplicar as 33 peças): fica fora com SHA-256 `a0a49ec971c6b9228d92be050f00fd92d2643fcaa31fc31378bad1ba38982e13`.
+- **Integridade, proveniência e inventário.** **34** entradas · **33** hashes em `SHA256SUMS` → **33/33 OK, 0 falhas, 0 arquivos sem
+  hash** · 224.490 B descompactados. Cada peça recebeu uma linha em `data/inventory/retomada-package-manifest-2026-12-03.tsv` com
+  `sha256 · bytes · caminho_no_pacote · caminho_na_base · tipo · estado_conferencia`, para a verificação continuar reexecutável depois
+  do remanejamento de rotas. O `ARENA.md` **não** é versionado: é instrução de integração, não achado — só o hash fica registrado.
+- **Para onde foi cada peça — reuso, não camada nova.** Cabelo → `cross-project/character-creation/experiments/hair-anchors/`;
+  projeção e alfa → `cross-project/forge-engine/experiments/views/` (anexo de `LR-FORGE-051`, no formato das três provas anteriores);
+  planta 2D → `cross-project/agents/experiments/level-blocking/`; contexto e recibos → `cross-project/agents/experiments/{context-projection,log-redaction}/`;
+  Stitch → `cross-project/interfaces/experiments/stitch-handoff/`. **Nenhum índice novo, nenhuma matriz nova, nenhuma família nova**: as
+  matrizes de destino já existiam (`data/testing/test-log.tsv`, `data/external/pinned-targets.tsv`) e os achados foram escritos dentro
+  de fichas vivas — `LR-FORGE-048` §5, `LR-FORGE-051` §7, `LR-UI-005` §8 e a ficha `LR-STUDIO-012` §9.
+- **Um ID novo, e só um.** `LR-AGENT-020` (`cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md`): não havia objeto equivalente para acervo
+  editorial de canal. O acervo foi deduplicado por ID em `data/inventory/video-acervo-2026-12-03.tsv` — 9 linhas: `DdIe9pIyoy0`
+  examinado por inteiro, `NKSPxaMpQ4c` já registrado em `LR-STUDIO-012` (não refeito), 7 referenciados sem exame. Stitch, cabelo,
+  projeção, contexto e recibos **não** ganharam ID: cada um tem trilha dona (`DR-0024`).
+- **Oráculos reexecutados, não aceitos por confiança.** Quatro dos cinco rodam só com a biblioteca padrão e saíram **idênticos**:
+  cabelo (13/13 gates; JSON igual ignorando o bloco de ambiente), vistas (**8/8 artefatos com o mesmo SHA-256** declarado, medido e
+  embarcado; `result.json` idêntico nos seis blocos), contexto (`result_digest` `9e165513…` igual; 136.659 B completos → 4.600 B de
+  prefixo ilegível → 2.343 B seletivo com 10/10 registros e 6/6 sinais críticos) e recibos (2 vazamentos no controle linha a linha,
+  0 na variante com estado, 5/5 diagnósticos preservados) — tudo sob **Python 3.11.2** contra 3.12.16 do estudo, o que torna a
+  paridade mais forte do que a alegada. O Stitch reproduz a fixture (12 pranchas, 9.752 → 5.402 B, seis contraprovas) **e** o
+  manifesto público foi conferido na fonte: `packages/sdk/generated/tools-manifest.json` no pin `f6aa86cde1…` com **608.736 B** e
+  **SHA-256 `88ec3dfa066c…`** exatamente como declarado, 15 ferramentas, 5 de leitura, −99,18% (árvore de 185 arquivos, `LICENSE`
+  **Apache-2.0** no pino, ★1.868). Evidência consolidada em `data/testing/r08-work-resume/reproduction-2026-12-03.json`;
+  `test-log.tsv` foi de 62 a **68 linhas / 41 objetos** (**22** `LOCAL_SMOKE_PASS` · **22** `LOCAL_TESTS_PASS` · **13** `BLOCKED` · **9** `PARTIAL` · **1** `LOCAL_TESTS_FAIL` · **1** `NOT_RUN`; por nível: 48 × nível 1 · 14 × nível 2 · 6 × nível 3).
+- **O que não pude verificar, declarado como não verificado.** O oráculo de Godot **não rodou** — não há binário no sandbox e não há
+  rota de download permitida. No lugar dele reimplementei em Python a BFS e a folga geométrica do próprio `prova.gd` (célula 1,0 m,
+  meia-caixa 0,5 m, raio 0,58 m): reproduz **3/3 fixtures** do resultado final (5/5, 5/0 com falta em `4,2`, 0/0) **e** o
+  `falha-fixture-inicial.log` (7 células, faltas em `1,2` e `7,2`) — a matemática confere; o runtime, não. Os 13 gates são alegados
+  também sob Python 3.13.5 (aqui só há 3.11.2). O `godot-image.json` (48×48 · 334 opacos · 48 parciais · 1.922 zeros) não foi
+  regenerado. E nada do que o pacote relata como **já implementado nos aplicativos** foi confirmado: os repositórios de produto não
+  são legíveis desta base, então `Cabelos`, `UV`, `Texturização`, `Animação` e `Validação` ganharam estado de **evidência**, não de
+  produto — a linha por linha em `LR-FORGE-048` §5 diz exatamente isso. Experimento não virou funcionalidade aprovada: `Recomendação`
+  e `Decisão de adoção` não mudaram em nenhuma ficha, e as 47 linhas de `data/inventory/internal-consolidation-map-2026-11-29.tsv`
+  seguem `novo_modulo_recomendado = NÃO`.
+- **Correção de uma alegação da rodada anterior, medida e não de memória.** O `RESEARCH-CHANGELOG.md` de 2026-11-29 afirmava que o
+  roadmap "ganhou a trilha G"; `git show 3b6880c:RESEARCH-ROADMAP.md | grep -c 'Trilha G'` devolve **0** — a edição do roadmap da
+  rodada passada nunca chegou ao arquivo (o script falhou antes daquela etapa e a versão corrigida não a incluía). A trilha **G** foi
+  escrita agora, com os mesmos seis itens e os mesmos estados, e o registro antigo continua descrevendo o que a `DR-0025` decidiu.
+  Nada mais do que ficou publicado em `3b6880c` precisou de correção: conferi também o item 37 do backlog (existe) e o par de direitos matriz ↔ digest fechava em
+  84 = 84 (a matriz é comparada ao digest, não ao catálogo; é o `check_licence_counts` que cobra isso).
+- **Estados, pendências e handoffs.** Roadmap ganhou **G** (6) e **G-bis** (7 itens, todos `NOT RUN`, `PENDENTE` ou `NÃO INICIADO`);
+  backlog, os itens **38–43**. `DR-0024` e `DR-0025` ficaram **intactas**. O handoff ao Codex Principal ganhou um aditamento de três
+  ponteiros em `audits/RECOVERY-FOLLOWUP-2026-11-29.md` §11, sem mover as linhas anteriores, e a seção de handoff do
+  `FORGE-ENGINE-DIGEST.md` não foi tocada. A issue #1 recebeu o registro do que efetivamente entrou.
+- **Peneira de exposição — aqui o material é de natureza diversa.** Envolve vídeo de terceiro e marcas comerciais, então a checagem foi
+  além da de rotas anteriores. Nos arquivos que entraram (34 peças do pacote + as rotas canônicas editadas): **0** transcrição integral, **0** caminho local
+  absoluto, **0** e-mail, **0** segredo ou token, **0** identificador de arquivo do Drive, **0** script de fornecedor, **0** log de
+  checkout privado, **0** copyright de terceiro no código. A única mídia anexada são **8 PNGs sintéticos** gerados pelos próprios
+  scripts do pacote (atlas 144×120 · sprites reservados 288×192 · amostras de borda 48×48 · 1.235 a 26.315 B), medidos no `IHDR`.
+  O que um grep ingênuo leria como "segredo" são os marcadores falsos das fixtures de mascaramento (`FAKE_ALPHA_01`,
+  `FAKE_KEY_BODY_03`, `example.invalid`) e as expressões regulares que os detectam. O nome de um projeto de jogo da casa aparece no
+  pacote e **não** entra: removido da ficha do estudo e deste changelog, onde tinha sido escrito. Os links externos: github.com (mais o pino do SDK), docs de Unity/Godot/Unreal, NVIDIA, Tripo, Higgsfield, fal, Anthropic,
+  w3.org e Khronos — todos públicos, nenhum endereço privado ou de telemetria. Os serviços citados (Tripo H3.5, Kimodo, RGB MoCap,
+  Hunyuan3D, agregadores) entram **como referência documental com direitos por rota**, não como adoção; os números de faturamento,
+  prazo e redução de prompt do vídeo ficam marcados como anedóticos no próprio texto. Um nome interno de projeto de jogo aparece no pacote
+  (uma vez no próprio material do Work, e a menção foi removida das rotas canônicas e deste changelog): o projeto não entra em
+  nenhuma rota canônica, não é catalogado por esta base e o projeto
+  continua fora do escopo legível daqui — registrado como relato, com a régua `NÃO ACOMPANHÁVEL AQUI` mantida. **Nada foi retido por
+  sigilo: a peneira não achou o que reter**, e o bloqueio de publicação de material privado não foi contornado em nenhum ponto.
+- **Números que a base passou a ter, e duas imprecisões do registro anterior, medidas e não corrigidas em silêncio.** A matriz de
+  direitos está em **85** linhas, com o par na tabela-mestra do digest (`85` linhas com `LR-`) — a rodada de 2026-11-29
+  registrou **83** na matriz quando o arquivo já tinha 84, e a peça nova desta rodada entrou para manter os dois lados do par
+  obrigatório alinhados. O `RESEARCH-INDEX.md` dizia **35 digests** com o cabeçalho de §3 em **(36)**: medido, §3 tinha 35 linhas, o
+  "36" era contagem de meia-edição; agora §3 está em **37** e o cabeçalho bate. Os registros de governança passaram de
+  "19 linhas" para **21 arquivos** (12 `PENDING` · 4 `ACCEPTED` · 3 `REJECTED` · 2 `REFERENCE-ONLY`), com
+  22 `DR-` listadas em `decisions/README.md` por causa das quatro reservadas sem arquivo. O `test-log.tsv` foi de
+  **62** para **68 linhas / 41 objetos**; `pinned-targets.tsv`, de **14** para **15**; §3 do índice, de 36 para **37**.
+  O §1 fica em **88** porque nenhuma rota nova de objeto foi criada — a peça do acervo entra como ficha em trilha já mapeada. Não
+  corrigi a linha antiga no lugar: deixo o desacerto narrado aqui, que é onde ele pode ser lido sem reescrever um registro publicado.
+- **Contagens medidas no arquivo** (`README.md` atualizado por `find`/`wc`): 275 `.md` · 84 relatórios · catálogo 84 · matriz de direitos 85 e digest 85 · 15 pins externos · §1 88 linhas · §3 37 · 61 arquivos sob `cross-project/forge-engine/` ·
+  34 arquivos novos nesta rodada. Gate `python3 tools/validate.py --today 2026-12-03`: **0 erros · 0 avisos · 8 notas** — as oito notas são as mesmas que a base já
+  trazia em `3b6880c` (sete IDs de índice sem cabeçalho próprio: `LR-BENCH-001`, `LR-PROJ-001…005`, `LR-SEC-003`; e a nota
+  "índices × fichas" dos 64 IDs que vivem em `cross-project/`, caso esperado). As duas peças copiadas que ficaram órfãs no caminho
+  (`CONSOLIDACAO.md` do cabelo e `STITCH-SINTESE.md`) e um link do digest do Forge apontando para a planta 2D dentro de
+  `forge-engine/` em vez de `agents/` foram corrigidas antes do commit, e o gate foi reexecutado depois de cada correção.
+
+
 ## 2026-11-29 · Integração da trilha do Forge Engine (`LR-FORGE-050`, `LR-FORGE-051`, `DR-0025`)
 
 - **O que entrou:** o pacote `LIA-FORGE-ENGINE-PACOTE-PARA-INTEGRACAO.zip` (170.504 B, SHA-256 `622f116e77537e164a439f8e3536110279d775d0fa51d74b8666c25eabb8c4c6`,

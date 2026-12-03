@@ -1,0 +1,1 @@
+{"agent_diameter_m":1.16,"godot":"4.7.2-stable (official)","pass":true,"results":[{"grid_route_cells":5,"id":"open-3m","overlaps_on_grid_route":[],"physics_route_cells":5},{"grid_route_cells":5,"id":"choke-1m","overlaps_on_grid_route":["4,2"],"physics_route_cells":0},{"grid_route_cells":0,"id":"blocked","overlaps_on_grid_route":[],"physics_route_cells":0}],"tile_m":1.0}

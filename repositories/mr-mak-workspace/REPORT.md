@@ -244,6 +244,12 @@ O que o devlog registra, e por que é o padrão que falta ao Lia:
 | contabilidade | 674 registros no ledger, 12/11 06:04 UTC → 15/11 17:35 UTC, "each written right after the batch, job or session it counts" | escrever **logo depois**, não reconstruir depois |
 | dinheiro | **US$ 22,97 efetivamente pagos** (fal.ai); valor de tabela estimado US$ 2.927,42; dos tokens Claude, "US$ 2.586,19 (estimate)… **nobody paid these sums as such, as the agents ran on subscriptions**"; Codex "no public per-token rate here, so it has no value" | é o vocabulário de custo que a `LR-BENCH`/`comparisons` desta base precisa: **pago ≠ de tabela ≠ não aplicável** |
 | falhas | 45 marcos com campos "o que deu errado / como foi consertado", linkados | inclui o do próprio fluxo de equipe: *"Stefan's Unreal folder stood a day behind Max. Fixed: tools/sync.py no longer pulls `game/` while the editor runs and says how many commits are waiting"* |
+**Segundo vídeo do mesmo canal, registrado sem duplicar esta ficha (2026-12-03).** `DdIe9pIyoy0` (2026-12-02, 30 min
+36 s) foi examinado por inteiro em estudo próprio — `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md`
+(`LR-AGENT-020`) — e o acervo do canal está deduplicado por ID em `data/inventory/video-acervo-2026-12-03.tsv`
+(9 IDs: 1 examinado por inteiro, este `NKSPxaMpQ4c` já registrado acima, 7 referenciados sem exame). Nada do §9
+mudou: os números ali continuam sendo auto-relato do devlog do jam, não medida desta casa.
+
 
 Contrapesos, registrados para não virar fé:
 

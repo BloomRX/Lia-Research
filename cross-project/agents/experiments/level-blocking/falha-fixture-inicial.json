@@ -1,0 +1,9 @@
+{
+ "origem": "provas-video/falha-fixture-inicial.log do pacote LIA-RESEARCH-RETOMADA-ARENA (2026-12-03)",
+ "motivo": "o .gitignore desta base ignora *.log; o texto vai inteiro aqui para a evidência do primeiro fracasso ficar pública e conferível",
+ "sha256_do_texto": "68ccec03db930ed84f590ddd4db93a5b4dd1e4b84be671c7ec29866f86ebec24",
+ "bytes": 470,
+ "execucao_local": "NÃO RUN — não há binário do Godot 4.7.2 neste sandbox; o arquivo é o registro do motor na máquina de origem",
+ "o_que_mostra": "spawn e meta a 0,5 m das paredes externas: a cápsula de 1,16 m intersecta nas duas pontas, 7 células na rota lógica, status 1",
+ "conteudo": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n{\"agent_diameter_m\":1.16,\"godot\":\"4.7.2-stable (official)\",\"pass\":false,\"results\":[{\"grid_route_cells\":7,\"id\":\"open-3m\",\"overlaps_on_grid_route\":[\"1,2\",\"7,2\"],\"physics_route_cells\":0},{\"grid_route_cells\":7,\"id\":\"choke-1m\",\"overlaps_on_grid_route\":[\"1,2\",\"4,2\",\"7,2\"],\"physics_route_cells\":0},{\"grid_route_cells\":0,\"id\":\"blocked\",\"overlaps_on_grid_route\":[],\"physics_route_cells\":0}],\"tile_m\":1.0}\n"
+}

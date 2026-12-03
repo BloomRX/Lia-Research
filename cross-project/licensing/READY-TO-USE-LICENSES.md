@@ -125,6 +125,7 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-046` | CharMorph | sim para código coberto | pendente para pacote | `repositories/charmorph/REPORT.md` |
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | por SKU/componente | por componente, escopo completo bloqueado | `repositories/avatar-creator-blender/REPORT.md` |
 | `LR-FORGE-050` | open-3d-skills | **consumir como skill/padrão** | sim (MIT) | copyright + MIT ao vendorizar; nada de jogo nem arte de terceiro |
+| `LR-AGENT-020` | vídeo de terceiro no YouTube + docs públicas do Stitch | **citar com link** — nada do vídeo é incorporado | não | crédito ao autor + link; as marcas citadas seguem dos donos |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

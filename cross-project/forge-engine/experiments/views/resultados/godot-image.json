@@ -1,0 +1,24 @@
+{
+  "straight": {
+    "alfa": {
+      "opaco": 334,
+      "parcial": 48,
+      "zero": 1922
+    },
+    "h": 48,
+    "rgba8_sha256": "db2bdf14e5f5d04a62ff68452299ac9d05caa75706dfd1ce7154f88d5dc0f86c",
+    "versao": "4.7.2-stable (official)",
+    "w": 48
+  },
+  "premultiplied": {
+    "alfa": {
+      "opaco": 334,
+      "parcial": 48,
+      "zero": 1922
+    },
+    "h": 48,
+    "rgba8_sha256": "57852e42ddc1a59c6c59e22d1b84affe9b3099f5801e77ee8df065097fa0a8ce",
+    "versao": "4.7.2-stable (official)",
+    "w": 48
+  }
+}

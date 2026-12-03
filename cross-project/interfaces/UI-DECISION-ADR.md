@@ -121,6 +121,23 @@ approved/<tela>.md            → QUAL versão foi implementada
 
 Nenhum ADR copia o HTML exportado. Se a decisão só existe no prompt, ela não existe:
 prompt é entrada, não registro.
+```text
+manifesto público fixado → packages/sdk/generated/tools-manifest.json
+  pin f6aa86cde10c3f490acf09a63cc044582a50821d · 608.736 B · SHA-256 88ec3dfa066c…  (conferidos nesta base)
+  15 ferramentas · 5 de leitura selecionadas · 333.075 → 2.734 B serializados (−99,18%)
+```
+
+**O que foi conferido em 2026-12-03 e o que não foi.** O pino acima foi baixado de `google-labs-code/stitch-sdk` e é o HEAD
+da branch padrão na data; a árvore tem 185 arquivos e o `LICENSE` no pino é **Apache-2.0** (estrelas: 1.868). O
+ensaio sintético de handoff — 12 pranchas, 9.752 → 5.402 bytes (−44,61%) e seis contraprovas recusando seleção
+pendente, revisão ou perfil divergentes, ID desconhecido, artefato ausente ou adulterado — foi **reexecutado** nesta
+base com resultado idêntico (`cross-project/interfaces/experiments/stitch-handoff/STITCH-SINTESE.md`, linha de 2026-12-03 no
+`data/testing/test-log.tsv`). A redução é de bytes de JSON sintético, não de custo: **tráfego de MCP, tempo de
+execução e uso efetivo de modelo não foram medidos**, e falta a etapa que só existe no consumidor — validar uma tela
+recuperada com teclado. Direitos do SDK e direitos sobre uma captura ou tela continuam sendo duas avaliações
+separadas; nada aqui promove adoção. O pacote de origem (16 KB de estudo + scripts) foi recebido sanitizado: nenhuma
+transcrição, mídia, tela exportada ou log de produto entrou na base.
+
 
 ## 9. Ciclo de vida
 

@@ -84,3 +84,24 @@ assunto da proposta `DR-0021 (proposto)` — não é pauta nova, não abre frent
 | Qualidade artística | A avaliação requer revisão humana em referência e uso reais. A validade estrutural e as demonstrações da R06 não estabelecem aceite artístico. |
 
 **Primeiro corrigir e recuperar QA.** Depois, homologar no Windows os gates do nativo, as rotas de formatos e add-ons abertos candidatos. Habilitar ferramentas adquiridas conforme lacunas concretas e termos. Projetos de jogos podem validar o fluxo como consumidores. As decisões de adoção, distribuição e aceite artístico seguem para revisão humana. [QA do inspetor](MODEL-PROBE-QA.md).
+
+## 5. Estados após a retomada do Work (2026-12-03)
+
+Linhas da matriz de §2 que ganharam **evidência reproduzida** nesta data, com o estado de cada uma separado por
+camada. Nada aqui altera `Recomendação` nem `Decisão de adoção` de linha alguma: evidência sintética não é
+funcionalidade aprovada, e o estado de implementação dentro dos aplicativos **não é acompanhável desta base** (os
+cinco repositórios de produto não são legíveis aqui — o que o pacote relata como implementado entra como `REPORTED`).
+
+| Capacidade de §2 | O que a retomada acrescentou | Estado da evidência | O que continua aberto |
+|---|---|---|---|
+| **Cabelos** · curvas/cartas editáveis e animáveis | prova sintética de 24 âncoras sob duas tesselações (16 → 296 faces) com três métodos de correspondência; **a regressão de orientação das mechas é o caso que a prova detecta**: eixo derivado por aresta erra até 94,17°, o mesmo eixo pelo domínio paramétrico da carta erra 1,95° | `LOCAL_SMOKE_PASS` — reproduzida byte a byte nesta revisão em Python 3.11.2, 13/13 gates (`experiments/hair-anchors/CONSOLIDACAO.md`) (`cross-project/character-creation/experiments/hair-anchors/`) | retopologia com correspondência real; regressão de exportação no produto; rig de produção; Windows; aceite artístico |
+| **UV** · ilhas com margem, cobertura e lado | máscara de observação do atlas: a média das 6 vistas "cobre" 12.000 texels, mas só 6.910 são observados; na vista reservada por baixo, 541 de 1.169 pixels sem observação | `LOCAL_SMOKE_PASS` — 8/8 artefatos com o mesmo SHA-256 (`cross-project/forge-engine/experiments/views/`) | mips, costuras, canais PBR, interpolação e render real |
+| **Texturização e materiais** · atlas e camadas | camada sintética de 32 texels aplicada à parte: os outros 11.968 conservaram valor exato — isolamento de edição medido, não prometido | `LOCAL_SMOKE_PASS`, mesma prova | edição manual em GUI, oclusão no avatar real |
+| **Animação** · variantes e sprites | alfa de borda: média RGBA direta dá erro composto de 27,98 a 28,25 nas 48 bordas parciais; integração em cor pré-multiplicada dá 0,19 a 0,21 | `LOCAL_SMOKE_PASS`, mesma prova; a **decodificação** pelo `Image` do Godot 4.7.2 segue `NOT_RUN` aqui (sem binário no sandbox) | importador de texturas do editor, GPU, Windows |
+| **Validação** · relatório reprodutível e critérios por consumidor | prova de planta 2D → colisores: mesma BFS e mesma folga geométrica reproduzidas em Python fecham 3/3 fixtures **e** o log do fracasso inicial | `NOT_RUN` no runtime alegado (Godot ausente); conferência analítica `PASS` | executar no motor, importar, playtest, navmesh, rampas, movimento real |
+| **Retargeting** e **MoCap** | nada nesta retomada toca as duas linhas | sem mudança | como em §2 |
+
+**Leitura honesta do que "implementado no aplicativo" quer dizer aqui.** O pacote afirma que partes disso já rodam
+nos produtos. Esta base não tem como confirmar nem desfazer essa afirmação: registra o método, os números e os gates
+abertos, e mantém a coluna de decisão intacta. Quem age sobre o produto confirma no produto; a régua de
+`data/inventory/internal-recovery-tracking-2026-11-29.tsv` não muda por evidência sintética.

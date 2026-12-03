@@ -1,0 +1,33 @@
+{
+  "fixture": "synthetic, reconstruction available in script",
+  "unit": "UTF-8 bytes of serialized JSON, excludes images",
+  "screen_count": 12,
+  "baseline_assets": 25,
+  "selected_assets": 3,
+  "baseline_bytes": 9752,
+  "selected_bytes": 5402,
+  "reduction_percent": 44.61,
+  "remaining_manual_gate": {
+    "status": "manual_evidence_required",
+    "dependency": "keyboard walkthrough"
+  },
+  "negative_cases_observed": [
+    "screen_needs_review",
+    "revision_mismatch",
+    "profile_hash_mismatch",
+    "screen_unknown",
+    "artifact_hash_mismatch",
+    "artifact_missing"
+  ],
+  "public_catalog": {
+    "scope": "static manifest reduced to five allowed reads and output field names",
+    "version": "stitch-sdk f6aa86cde10c3f490acf09a63cc044582a50821d",
+    "sha256": "88ec3dfa066ce5060be236b0a5c0b5fb51671a7dd60d05556c028e6c4c8f0e1c",
+    "source_bytes": 608736,
+    "baseline_compact_bytes": 333075,
+    "selected_compact_bytes": 2734,
+    "baseline_tools": 15,
+    "selected_tools": 5,
+    "reduction_percent": 99.18
+  }
+}

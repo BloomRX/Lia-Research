@@ -1,0 +1,9 @@
+# Cabelo, costuras e frame de âncora · prova pública independente
+
+Modelo sintético de 24 raízes e âncoras sob duas teselações, 16 e 296 faces, com superfícies assimétricas e reempacotamento UV. Avaliar o domínio paramétrico da região de origem. Reusar índice e peso da face antiga preservou 4/24 cartas e atingiu desvio de 280,94 mm. O ponto mais próximo preservou 20/24, com quatro trocas de lado e 51,56 mm de desvio máximo. A carta semântica preservou 24/24, com 0,08418 mm de erro máximo em repouso e 0,40322 mm sob quatro poses de morph e skinning linear. O cálculo do eixo pelo domínio reduziu desvio máximo de 94,17° para 1,95°. O modelo detecta carta incompatível, ausência de suporte e ambiguidade.
+
+A prova de segmentos achou duas penetrações que o controle por extremos perdeu. Um cruzamento entre mechas e um evento entre amostras de tempo também aparecem no resultado. A inspeção mede distância e tempo. Uma simulação de tecido ou de groom requer método separado.
+
+Execute `python3 -B ensaio.py --saida resultado-local.json`. Compare com [resultado.json](resultado.json), ignorando somente o objeto de ambiente. Os 13 gates foram executados em Linux, com versões 3.12.16 e 3.13.5 de Python. O teste usa biblioteca padrão. Dados são gerados no próprio código autoral. Limites de certificação de consumidor, Windows, rig de produção, escopo de licença e arte não foram avaliados.
+
+Para adoção futura, separar continuidade da direção na operação de subdivisão já conhecida e remapeamento por carta semântica em topologias novas. Quando a carta desaparecer, registrar diagnóstico e conservar a última geometria válida. Usar parâmetros autorais e casos negativos de lado, repacking e interpenetração. [Referência pública de guias e perfis](https://dev.epicgames.com/documentation/metahuman/styling-tools) · [OpenRigLogic](https://epicgames.github.io/OpenRigLogic/)

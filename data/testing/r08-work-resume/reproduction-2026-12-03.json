@@ -1,0 +1,213 @@
+{
+ "what": "reexecução dos oráculos do pacote LIA-RESEARCH-RETOMADA-ARENA pela revisão de integração",
+ "date": "2026-12-03",
+ "base_checkpoint": "3b6880c15c85bb2a6be3851dc7d08b355e88e7cc",
+ "package": {
+  "name": "LIA-RESEARCH-RETOMADA-ARENA.zip",
+  "bytes": 129513,
+  "sha256": "a0a49ec971c6b9228d92be050f00fd92d2643fcaa31fc31378bad1ba38982e13",
+  "arquivos": 34,
+  "entrada_esclarecimento": "o anexo não resolveu no chat nem no momento da primeira varredura do Drive; o ZIP foi publicado na pasta Arena depois e baixado de lá (identificador do arquivo no Drive não é publicado; modificado 2026-12-03T02:39:01Z). Não foi lido nenhum outro sítio."
+ },
+ "integridade": {
+  "entradas_no_SHA256SUMS": 33,
+  "arquivos_no_pacote_fora_o_Sums": 33,
+  "sha256sum_c_OK": 33,
+  "sha256sum_c_FALHA": 0,
+  "arquivos_sem_hash": 0
+ },
+ "ambiente_reexecucao": {
+  "system": "Linux 6.1.158+",
+  "python": "Python 3.11.2",
+  "godot": "AUSENTE no sandbox — nenhum binário de Godot, e nenhuma rota de download fora da lista de hosts permitidos",
+  "rede": "nenhuma chamada de rede nos oráculos; o pino público do SDK foi obtido por git fetch de github.com"
+ },
+ "oraculos": {
+  "cabelo (âncoras semânticas, orientação, segmentos)": {
+   "comando": "python3 -B provas/cabelo/ensaio.py --saida resultado-local.json",
+   "nota": "13 gates true; comparação ignorando só o objeto `ambiente`",
+   "identico_ignorando_ambiente_e_tempos": true,
+   "chaves_divergentes": "nenhuma",
+   "ambiente_meu": {
+    "python": "3.11.2",
+    "plataforma": "Linux",
+    "machine": "x86_64"
+   },
+   "ambiente_do_pacote": {
+    "python": "3.12.16",
+    "plataforma": "Linux",
+    "machine": "x86_64"
+   }
+  },
+  "vistas (cobertura de atlas, vistas reservadas, alfa)": {
+   "comando": "python3 -B provas/vistas/prova.py --out saida",
+   "nota": "6 blocos comparados; 8 artefatos por sha256 declarado, medido e embarcado",
+   "identico_ignorando_ambiente_e_tempos": true,
+   "chaves_divergentes": "nenhuma",
+   "ambiente_meu": {
+    "python": "3.11.2",
+    "plataforma": "Linux"
+   },
+   "ambiente_do_pacote": {},
+   "artefatos": {
+    "atlas-coverage.png": {
+     "declarado": "439d973468caab88c3dd9c85cf11a0b75f6028a198e740ee362ce4f5b86c0137",
+     "reproduzido": "439d973468caab88c3dd9c85cf11a0b75f6028a198e740ee362ce4f5b86c0137",
+     "embarcado_no_pacote": "439d973468caab88c3dd9c85cf11a0b75f6028a198e740ee362ce4f5b86c0137",
+     "identicos": true
+    },
+    "atlas-mean.png": {
+     "declarado": "7b2a73495013bf3ace6801efe136ad217c8152fc15fa02a1bf5e6f70aff4c79d",
+     "reproduzido": "7b2a73495013bf3ace6801efe136ad217c8152fc15fa02a1bf5e6f70aff4c79d",
+     "embarcado_no_pacote": "7b2a73495013bf3ace6801efe136ad217c8152fc15fa02a1bf5e6f70aff4c79d",
+     "identicos": true
+    },
+    "atlas-truth.png": {
+     "declarado": "d5306971bb63ff3645f376e3f8f71a975c14528bb32f642f10a90efd6d03171e",
+     "reproduzido": "d5306971bb63ff3645f376e3f8f71a975c14528bb32f642f10a90efd6d03171e",
+     "embarcado_no_pacote": "d5306971bb63ff3645f376e3f8f71a975c14528bb32f642f10a90efd6d03171e",
+     "identicos": true
+    },
+    "atlas-weighted.png": {
+     "declarado": "6fb7fc7ed0295be62f42d60e9a8957c37ed6ceb7b5d1d96d4f9c7abcf5764568",
+     "reproduzido": "6fb7fc7ed0295be62f42d60e9a8957c37ed6ceb7b5d1d96d4f9c7abcf5764568",
+     "embarcado_no_pacote": "6fb7fc7ed0295be62f42d60e9a8957c37ed6ceb7b5d1d96d4f9c7abcf5764568",
+     "identicos": true
+    },
+    "atlas-with-paint.png": {
+     "declarado": "6c31c5e638ede141bfa11d1e6acced0bab14c7af7c1242852f0d1ba3560f8106",
+     "reproduzido": "6c31c5e638ede141bfa11d1e6acced0bab14c7af7c1242852f0d1ba3560f8106",
+     "embarcado_no_pacote": "6c31c5e638ede141bfa11d1e6acced0bab14c7af7c1242852f0d1ba3560f8106",
+     "identicos": true
+    },
+    "sprite-edge-premultiplied.png": {
+     "declarado": "db49561f0244094da8e28de471c468c14f510a37a59f21856c5a2942c3b072c4",
+     "reproduzido": "db49561f0244094da8e28de471c468c14f510a37a59f21856c5a2942c3b072c4",
+     "embarcado_no_pacote": "db49561f0244094da8e28de471c468c14f510a37a59f21856c5a2942c3b072c4",
+     "identicos": true
+    },
+    "sprite-edge-straight.png": {
+     "declarado": "1e0ca212d29c3b4f1781ad21af976321bf860e861e3005010043d678501d2db5",
+     "reproduzido": "1e0ca212d29c3b4f1781ad21af976321bf860e861e3005010043d678501d2db5",
+     "embarcado_no_pacote": "1e0ca212d29c3b4f1781ad21af976321bf860e861e3005010043d678501d2db5",
+     "identicos": true
+    },
+    "sprites-reserved.png": {
+     "declarado": "707b075b404376de5590745a55591e214518150c24978ff8bf99636fc8288c53",
+     "reproduzido": "707b075b404376de5590745a55591e214518150c24978ff8bf99636fc8288c53",
+     "embarcado_no_pacote": "707b075b404376de5590745a55591e214518150c24978ff8bf99636fc8288c53",
+     "identicos": true
+    }
+   }
+  },
+  "contexto (projeção seletiva, orçamento e cache)": {
+   "comando": "python3 -B provas/contexto/context_lab.py --out resultados.json --repeat 7",
+   "nota": "results e result_digest idênticos; host/python/tempos diferentes por definição",
+   "identico_ignorando_ambiente_e_tempos": true,
+   "chaves_divergentes": "nenhuma",
+   "ambiente_meu": {
+    "python": "3.11.2",
+    "plataforma": "Linux"
+   },
+   "ambiente_do_pacote": {}
+  },
+  "recibos (mascaramento por bloco antes de persistir)": {
+   "comando": "python3 -B provas/recibos/recibos_sinteticos.py",
+   "identico_ignorando_ambiente_e_tempos": true,
+   "controles": {
+    "vazamentos_controle_linha": 2,
+    "vazamentos_variante_com_estado": 0,
+    "casos": 5
+   }
+  },
+  "stitch (handoff seletivo + catálogo público fixado)": {
+   "comando": "python3 -B stitch_handoff_probe.py [--upstream-manifest packages/sdk/generated/tools-manifest.json]",
+   "identico_ignorando_ambiente_e_tempos": true,
+   "fixture": {
+    "telas": 12,
+    "ativos_baseline": 25,
+    "ativos_selecionados": 3,
+    "bytes_baseline": 9752,
+    "bytes_seletivo": 5402,
+    "reducao_pct": 44.61,
+    "negativos": 6
+   },
+   "verificacao_externa": {
+    "repo": "google-labs-code/stitch-sdk",
+    "pin": "f6aa86cde10c3f490acf09a63cc044582a50821d",
+    "pin_igual_ao_HEAD_remoto": true,
+    "arquivos_na_arvore": 185,
+    "arquivo_conferido": "packages/sdk/generated/tools-manifest.json",
+    "bytes_declarados": 608736,
+    "bytes_medidos": 608736,
+    "sha256_declarado": "88ec3dfa066ce5060be236b0a5c0b5fb51671a7dd60d05556c028e6c4c8f0e1c",
+    "sha256_medido": "88ec3dfa066ce5060be236b0a5c0b5fb51671a7dd60d05556c028e6c4c8f0e1c",
+    "ferramentas_no_manifesto": 15,
+    "ferramentas_de_leitura_selecionadas": 5,
+    "reducao_pct_reproduzida": 99.18,
+    "licenca_no_pin": "Apache-2.0",
+    "estrelas_na_data": 1868
+   }
+  },
+  "level-blocking (planta 2D → colisores em Godot)": {
+   "comando_no_pacote": "godot --headless --path provas-video --script prova.gd",
+   "estado_nesta_sandbox": "NOT RUN — sem binário de Godot e sem rota de download permitida",
+   "alternativa_executada": "reimplementação em Python da BFS e da folga geométrica de prova.gd (TILE 1,0 · raio 0,58 · meia-caixa 0,5)",
+   "fixtures": {
+    "open-3m": {
+     "logica": 5,
+     "fisica": 5,
+     "esperado_pacote": [
+      5,
+      5,
+      []
+     ],
+     "igual": true
+    },
+    "choke-1m": {
+     "logica": 5,
+     "fisica": 0,
+     "esperado_pacote": [
+      5,
+      0,
+      [
+       "4,2"
+      ]
+     ],
+     "igual": true
+    },
+    "blocked": {
+     "logica": 0,
+     "fisica": 0,
+     "esperado_pacote": [
+      0,
+      0,
+      []
+     ],
+     "igual": true
+    }
+   },
+   "log_de_falha_inicial_reproduzido": {
+    "open-3m": [
+     7,
+     0,
+     [
+      "1,2",
+      "7,2"
+     ]
+    ],
+    "choke-1m": [
+     7,
+     0,
+     [
+      "1,2",
+      "4,2",
+      "7,2"
+     ]
+    ],
+    "compativel_com_o_log_embarcado": true
+   },
+   "godot_image_decoder": "NOT RUN — o `resultados/godot-image.json` (48×48, 334 opacos, 48 parciais, 1.922 zeros) depende de Image.load_from_file do Godot; os hashes RGBA8 que ele declara são os mesmos do result.json e batem com os PNGs embarcados"
+  }
+ }
+}

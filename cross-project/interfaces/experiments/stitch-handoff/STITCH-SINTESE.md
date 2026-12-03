@@ -1,0 +1,9 @@
+# Stitch · transferência baseada em artefatos
+
+Stitch Agent e o canvas fornecem superfícies de design e revisão. O SDK/MCP publica contratos de leitura de projetos, instâncias e telas. CLI, Skills e DESIGN.md têm ciclos de versão próprios. No manifesto público fixado, a leitura de telas descreve campos de HTML e captura. O grafo interativo e um manifesto completo de transferência ainda exigem verificação no host consumidor. Stitch Loop é uma oferta experimental separada da skill homônima.
+
+A proposta mantém um índice de telas, a revisão da tela escolhida, os hashes do perfil e dos artefatos, as condições de teclado e a origem de cada elemento. O ensaio local de 12 pranchas serializou 9.752 bytes no modo integral e 5.402 no seletivo. Seis contraprovas recusaram seleção pendente, divergência de revisão ou perfil, ID desconhecido, artefato ausente ou adulterado. O grafo interativo preserva a exigência de validação manual. A redução refere-se a bytes do JSON sintético. Tráfego de MCP, tempo de execução e uso efetivo de modelo não foram medidos.
+
+Execute `python3 -B stitch_handoff_probe.py` nesta pasta (era a raiz do pacote). A opção `--upstream-manifest` permite testar o catálogo público fixado, obtido separadamente. Faça lint de DESIGN.md independentemente do resultado de exportação. Compare artefatos e tokens com a revisão adotada e valide uma tela no consumidor antes de promover o fluxo. Os direitos do SDK e os direitos sobre uma captura ou tela são avaliações separadas.
+
+[SDK fixado](https://github.com/google-labs-code/stitch-sdk/tree/f6aa86cde10c3f490acf09a63cc044582a50821d) · [DESIGN.md](https://github.com/google-labs-code/design.md) · [Stitch Skills](https://github.com/google-labs-code/stitch-skills) · [Stitch Loop](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/)

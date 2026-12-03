@@ -169,6 +169,29 @@ criar pasta para "marcar presença" é o oposto de pesquisa honesta.
 
 ---
 
+## Trilha G — Forge Engine: piloto e homologação (aberta em 2026-11-29 pela `DR-0025`; escrita na base em 2026-12-03)
+
+| # | Item | Estado | O que bloqueia / o que destrava |
+|---|---|---|---|
+| G-1 | Baseline M0 do produto real (contratos, hashes de fixture, portas de entrada, direitos do Forge atual) | **NÃO INICIADO por esta base** | exige leitura do estado do Forge por quem tem acesso; sem baseline não se desenha migração |
+| G-2 | Escolha de stack entre as cinco alternativas medidas (A TS+workers · B Rust · C C++20 · D TS/WebGPU · E Python) | **PENDENTE DO PROPRIETÁRIO** | painel em `cross-project/forge-engine/docs/PLANO-E-DECISOES.md`; o estudo mantém A como referência de integração e B/C como backends comparáveis |
+| G-3 | Seleção de bibliotecas (booleana, UV, otimização, codecs, solver, cor) com versão, plataforma, SBOM e direitos por pacote | **PENDENTE DO PROPRIETÁRIO** | nenhuma entrou em `data/inventory/license-matrix.tsv`; a base traz só a referência pública `LR-FORGE-050` |
+| G-4 | Primeiro piloto: Kit Sinalizador (farol cinético) no fluxo existente, com edição manual real | **PENDENTE DO PROPRIETÁRIO** | a prova atual é numérica e sintética; aceite artístico exige revisão humana |
+| G-5 | Homologação em Windows 11 / Ryzen 5 5500 / RX 580 2048SP / 16 GB nos três perfis do protocolo | **NOT RUN** | `cross-project/forge-engine/docs/WINDOWS.md`; sem isto nenhuma stack é escolhida com evidência |
+| G-6 | Reprodução das provas de geometria/UV e de física/áudio fora da máquina do estudo | **parcial** | a integrada foi reproduzida byte a byte na rodada de 2026-11-29; as outras duas exigem os wheels cp312 pinados e os pacotes npm dos solvers |
+
+## Trilha G-bis — Retomada do Work: evidência anexa (aberta em 2026-12-03)
+
+| # | Item | Estado | O que bloqueia / o que destrava |
+|---|---|---|---|
+| G2-1 | Executar o oráculo de planta 2D no **Godot 4.7.2 real** (headless e depois com importador) e o decodificador `verificar.gd` nos dois PNGs de borda | **NOT RUN** | não há binário de Godot neste sandbox nem rota de download permitida; a conferência analítica fecha 3/3 fixtures e o log do fracasso inicial, mas não substitui o motor |
+| G2-2 | Gate de perfil físico no Studio: registrar ID do perfil, diâmetro, células e causa de rejeição quando a rota lógica passa e a física não | **CANDIDATO — exige decisão do dono do Studio** | destrava checar a planta antes de gerar volume; a prova mede colisores, não jogador |
+| G2-3 | Confirmar a **regressão de orientação das mechas** no produto e o remapeamento por carta semântica em topologia nova | **`REPORTED` pelo Work · NÃO ACOMPANHÁVEL AQUI** | exige leitura do estado do Forge; o método de detecção já está provado em fixture sintética (94,17° → 1,95°) |
+| G2-4 | A/B do Hub com mesmo lote, modelo e permissões, variando só a projeção seletiva, com juízo humano cego e contagem de chamadas | **NÃO INICIADO** | os números atuais (136.659 → 2.343 B; cache 2 acertos e 2 faltas) são de fixture sintética em memória, sem tokens reais |
+| G2-5 | Levar o mascaramento **com estado de bloco** ao recebimento de log do executor (URLs codificadas, chunks, falha fechada, exit code e IDs no recibo) | **NÃO INICIADO** | 5 fixtures sintéticas: controle linha a linha vaza 2, a variante não vaza nenhuma; nenhum log real foi testado |
+| G2-6 | Validar uma tela do Stitch **recuperada no consumidor, com teclado**, e linter de `DESIGN.md` independente da exportação | **PENDENTE** | falta o caminho humano; tráfego de MCP, tempo de execução e uso efetivo de modelo continuam sem medida |
+| G2-7 | Avaliar as rotas de terceiros nomeadas pelo estudo (Tripo H3.5, Kimodo, RGB MoCap, Hunyuan3D) por direitos por componente e suporte de hardware | **FORA DESTA RODADA** — fica o registro como fonte editorial | o estudo as cita; nenhuma instalação, download ou medição de VRAM foi feito, e a RX 580 segue sem homologação |
+
 ## Ordem recomendada dos próximos 5 trabalhos
 
 As cinco primeiras desta lista estão **feitas** na 2ª rodada de 2026-11-17:

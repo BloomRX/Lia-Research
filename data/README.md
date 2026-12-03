@@ -12,7 +12,10 @@ repositório onde cabe material bruto — e mesmo aqui com regras.
 | `inventory/lia-docs-names.tsv.gz` | lista de nomes de documento + volumes | 1,6 KB |
 | `inventory/lia-doc-versions.tsv.gz` | 644 documentos próprios da Lia com tamanho por branch | 11 KB |
 | `inventory/corpus-manifest.tsv` | 236 documentos lidos, com tamanho e SHA-256 curto | 30 KB |
-| `external/pinned-targets.tsv` | 14 repositórios externos: SHA pinado, licença, estrelas, datas | 2 KB |
+| `inventory/retomada-package-manifest-2026-12-03.tsv` | os 33 arquivos do pacote recebido, com SHA-256, caminho original e rota na base | 6 KB |
+| `inventory/video-acervo-2026-12-03.tsv` | acervo de vídeo citado, deduplicado por ID, com o que foi examinado e onde está | 3 KB |
+| `testing/r08-work-resume/` | reexecução dos oráculos do pacote de {DAY} e comparação byte a byte | 8 KB |
+| `external/pinned-targets.tsv` | 15 repositórios externos: SHA pinado, licença, estrelas, datas | 2 KB |
 | `snapshots/lia-corpus-2026-11-17.tar.gz` | cópia compactada pontual do corpus lido | 1,7 MB |
 
 ## 2. Por que um snapshot existe

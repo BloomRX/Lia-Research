@@ -13,3 +13,4 @@ sculptforge	islandmed/SculptForge	main	363e2b86cf8da3834206a9465a31560a8ea7e583	
 trading-skills	tradermonty/claude-trading-skills	main	a627d17dd1d8fde1c8fa73b3cc69ffe83b33cb71	MIT	6772	2026-11-17	2025-10-19	Python	false
 unslop	theclaymethod/unslop	main	0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a	NONE	1132	2026-11-14	2026-02-08	Python	false
 vercel-ui	vercel-labs/ui	main	10b3b6c0eccfd176a6d60ce4efaccf0d1584da08	Apache-2.0	5468	2026-11-17	2026-10-26	TypeScript	false
+stitch-sdk	google-labs-code/stitch-sdk	main	f6aa86cde10c3f490acf09a63cc044582a50821d	Apache-2.0	1868	2026-11-05	2025-12-03	TypeScript	false

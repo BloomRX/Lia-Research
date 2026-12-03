@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+config/name="Lia Research — Level blockage fixture"
+
+[display]
+window/size/viewport_width=320
+window/size/viewport_height=200
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+
+[physics]
+3d/physics_engine="GodotPhysics3D"

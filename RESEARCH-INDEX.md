@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 84 objetos externos (88 linhas com sub-documentos) + 5 dossiês internos + 35 digests transversais + **6 comparações** + 19 registros de governança (contados em `decisions/`: 12 `PENDING` + 2 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` tem as 19 linhas) + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 84 objetos externos (88 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **6 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -40,7 +40,11 @@ outro documento e não aqui, o outro documento está errado.
 > sentidos é zero além dos 4 sub-documentos (`catálogo − §1` = ∅). É o mesmo número que a linha “Itens” deste
 > cabeçalho já declarava — o título de §1 e o de §3 é que estavam atrasados. Em 2026-11-29 a trilha do
 > Forge Engine soma uma linha a §1 (`LR-FORGE-050`, ficha de repositório) e uma a §3 (`LR-FORGE-051`, digest
-> transversal): 84 objetos e 88 linhas em §1, 36 em §3, com o catálogo regenerado por `tools/build_catalog.py` e as contagens do `README.md` refeitas.
+> transversal): 84 objetos e 88 linhas em §1, com o catálogo regenerado por `tools/build_catalog.py` e as contagens do
+> `README.md` refeitas. Em 2026-12-03 a retomada do Work soma uma linha a §3 (o estudo do acervo, `LR-AGENT-020`) e o
+> par de direitos na tabela-mestra (85 linhas, 85 linhas com `LR-` no `READY-TO-USE-LICENSES.md`); §3 fica em 37.
+> O "36" que este parágrafo alegava era um número de meia-edição da rodada anterior: medido agora, §3 tinha 35
+> linhas e o cabeçalho dizia 36.
 
 `Estado` — DISCOVERED · TRIAGED · INVESTIGATING · DOCUMENTED · TESTED · PARTIALLY_TESTED ·
 NOT_TESTED · BLOCKED · STALE · SUPERSEDED · CONFLICTING
@@ -177,7 +181,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (36)
+## 3. Digests transversais (37)
 
 | ID | Tema | Documento |
 |---|---|---|
@@ -211,12 +215,13 @@ valendo como os cinco projetos inventariados.
 | `LR-BENCH-001` | disciplina de benchmark reproduzível | `repositories/sculptforge/REPORT.md`, `repositories/manimgx/REPORT.md` |
 | `LR-SEC-003` | auditoria de segurança de STT | `cross-project/voice/VOICE-STACK-DIGEST.md` §2 |
 | `LR-LIC-003` | **auditoria das 28 skills AIRI + `alethe`** (parecer por Skill) | `projects/lia-agent-hub/skills/AIRI-AND-ALETHE-PROVENANCE.md` |
-| `LR-LIC-005` | **licenças prontas para uso** (83 objetos na tabela-mestra em 2026-11-29) | `cross-project/licensing/READY-TO-USE-LICENSES.md` |
+| `LR-LIC-005` | **licenças prontas para uso** (85 fontes na tabela-mestra, medida em 2026-12-03; 84 na rodada de 2026-11-29) | `cross-project/licensing/READY-TO-USE-LICENSES.md` |
 | `LR-AGENT-014` | declaração de envolvimento de IA: o gate do OpenProject (script de 129 linhas) comparado com os outros sete | `cross-project/agents/AI-INVOLVEMENT-DECLARATIONS.md` |
 | `LR-MCP-004` | `confirm: true` como JSON Schema e `tools_integrity` — o par de plugins MCP do AppFlowy (verificador executado) | `cross-project/mcp/APPFLOWY-AI-PLUGINS-GATES.md` |
 | `LR-LIC-007` | Add-ons e direitos por componente do 3d-create | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` |
 | `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
+| `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` |
 
 ## 3-bis. Comparações
 
@@ -302,7 +307,7 @@ fila para fechar as quatro — item **36** de `RESEARCH-BACKLOG.md` §5.
 
 ## 5. Fontes externas pinadas
 
-`data/external/pinned-targets.tsv` tem **14 linhas**, todas com SHA de 40 caracteres (colunas
+`data/external/pinned-targets.tsv` tem **15 linhas**, todas com SHA de 40 caracteres (colunas
 `slug · repo · default_branch · pinned_sha · license · stars · pushed · created · language · archived`).
 A frase que estava aqui dizia "17 repositórios com SHA no cabeçalho" e **não há como reconciliar 17 com
 o arquivo**: contado hoje, 31 relatórios trazem `SHA completo` de 40 caracteres no próprio cabeçalho
