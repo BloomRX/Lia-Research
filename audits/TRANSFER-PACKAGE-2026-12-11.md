@@ -91,6 +91,19 @@ No contrato publicado (Hub `docs/architecture/SUPERVISED-EXECUTION-V1.md` e `doc
 | Separação de identidades de sessão e agente; retenção de anotações na limpeza | Parallel Code v6.0.1 (`LR-FORGE-022`, MIT) | coordenação de workers | MIT | Limpeza com anotação ilegível preserva o arquivo |
 | Aprovação de gasto vinculada à ação e à estimativa exibidas; credencial no cofre, fora do renderer | `useapi/google-flow-api` (`LR-FORGE-052`, REFERENCE_ONLY) | fluxo de aprovação | MIT nos exemplos; serviço pago fora de escopo | Aprovação de uma ação não autoriza outra com estimativa diferente |
 
+## Complemento MotionScript
+
+As duas fichas são novas no catálogo. O ponto de encaixe é a animação/exportação do Forge já em desenvolvimento. Forge Engine integra o Lia Forge. Priorize semântica em clipes próprios após os gates de interoperabilidade. [Vídeo programático](../repositories/egoist-motionscript/REPORT.md) · [Semântica de animação](../repositories/pjyazdian-motionscript/REPORT.md).
+
+| Destino | Componente e mudança candidata | Critério de aceite |
+|---|---|---|
+| Forge M1 · clipes | Computar juntas com FK do rig alvo sobre `shared/animation/pipeline.mjs`, usando o spec validado e adaptadores atuais. Salvar eventos no manifesto derivado do mesmo asset. Indexar localmente e abrir no Comparison Lab/timeline | Dois rigs e três formatos. Preservar intervalo, lado, tag autoral, hora de origem e alerta. Fazer controle negativo para offset de frame, joints ausentes e contato incerto. Propor corte por revisão e hash. Validar VRMA e Unreal nos consumidores |
+| Forge · vídeo | Acrescentar metadados de render/encode a receitas de composição e revisão já previstas. Inspecionar frames-chave de cada intervalo antes de exportação | FPS, PTS, modo CFR/VFR, duração, cor/alfa, dimensões, áudio e falha de backend no recibo. Executar provas no Windows/RX 580 com assets próprios pelo caminho de export vigente |
+| Studio | Reusar execução supervisionada e workspace para conferir importação/frames/cancelamento e comparar eventos antes e depois do retarget em projeto sintético | Mesmo clip hash e perfil. Anular resultado parcial após cancelamento. Nenhum consumo pago. Um adapter externo fica condicionado a licença e aceite |
+| Agent Hub M3 | Consultar somente sinais relevantes e diagnósticos por hash, política, rig, versão da regra e locale. Usar leitura seletiva e recibos existentes como fronteiras de permissão | Recuperação repetível, alerta crítico presente, cache invalida com revisão ou perfil. Medir bytes separadamente de tokens efetivos. Nenhum script externo na fase de descoberta |
+
+A incorporação de mos fica condicionada à licença. O caminho de sinais semânticos segue com regras próprias sobre poses autorizadas. As provas publicadas usam fixtures independentes. Lia Go e Lia Model Lab permanecem pausados.
+
 ## 4. O que não transferir
 
 Cubism Core ou SDK dentro de qualquer produto (licença proprietária; Expandable Application exige aprovação). Código, Skill ou arte do LangCore v1.1.0 (AGPL e CC BY-NC-ND). Pesos SMPL-X/GVHMR. Charakuru v2.0.0 (redistribuição e incorporação proibidas). Qualquer serviço que cobre (UseAPI, Google Flow).
