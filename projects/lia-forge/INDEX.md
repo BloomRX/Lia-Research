@@ -263,3 +263,5 @@ O roadmap do produto inclui o motor próprio. A main registra modelagem, animaç
 ## Free Game Assets · 2026-12-11
 
 Consulta sob demanda e ingestão verificada no Asset Bank, com o GLB, FBX, UVs, materiais e decalques observados na prova. Candidatos de autoria ficam nas operações de imagem e materiais do Forge. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1](../../repositories/free-game-assets/REPORT.md#51-avaliação-para-os-editores-do-forge--2026-12-11)). O normal map, o ruído periódico, a conversão de imagem, os padrões SVG e os ícones de tecla serão reimplementados em `src/MeshEditor.jsx`, `src/RasterEditor.jsx` e `shared/imaging/core.mjs`. O Pixel Art Converter é ADAPT do `spritefusion-pixel-snapper` (MIT). O Normal Map 3D e o SVG Editor ficam como referência.

@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-11 · Ferramentas Free Game Assets para os editores do Forge
+
+- `LR-FORGE-058` §5.1 avalia oito ferramentas web (normal map UI e 3D, ruído, padrão SVG, ícones de tecla, SVG Editor, conversor de imagem e pixel art). Para cada uma registra licença, terceiros, sinais de execução offline, editor existente do Forge e caminho (REFERENCE_ONLY, ADAPT ou REIMPLEMENTAR), com aceite mínimo por fixture própria.
+- A matriz de licenças ganha `spritefusion-pixel-snapper` (MIT, ADAPT_ALLOWED). O `heic2any` embute `libheif` (LGPL) e fica adiado.
+- PR [#10](https://github.com/BloomRX/Lia-Research/pull/10) integrada após os gates documentais, o gate de licença nas fontes primárias e a revisão independente do agy, que aprovou.
+
 ## 2026-12-11 · Free Game Assets
 
 - `LR-FORGE-058` registra os [catálogos 3D e UI](repositories/free-game-assets/REPORT.md), os termos de acesso e as licenças dos assets e do código nas versões conferidas.
