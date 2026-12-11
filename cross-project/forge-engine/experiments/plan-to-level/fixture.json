@@ -1,0 +1,195 @@
+{
+  "plan": {
+    "revision": 1,
+    "rooms": {
+      "left": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "right": [
+        5,
+        0,
+        10,
+        5
+      ]
+    },
+    "walls": {
+      "north": {
+        "edge": [
+          0,
+          0,
+          10,
+          0
+        ],
+        "height": 2.7,
+        "thickness": 0.2,
+        "material": "concrete",
+        "openings": [
+          {
+            "id": "window",
+            "span": [
+              7,
+              9
+            ],
+            "heights": [
+              0.95,
+              2.15
+            ]
+          }
+        ]
+      },
+      "south": {
+        "edge": [
+          0,
+          5,
+          10,
+          5
+        ],
+        "height": 2.7,
+        "thickness": 0.2,
+        "material": "concrete",
+        "openings": []
+      },
+      "west": {
+        "edge": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "height": 2.7,
+        "thickness": 0.2,
+        "material": "concrete",
+        "openings": []
+      },
+      "east": {
+        "edge": [
+          10,
+          0,
+          10,
+          5
+        ],
+        "height": 2.7,
+        "thickness": 0.2,
+        "material": "concrete",
+        "openings": []
+      },
+      "divider": {
+        "edge": [
+          5,
+          0,
+          5,
+          5
+        ],
+        "height": 2.7,
+        "thickness": 0.2,
+        "material": "concrete",
+        "openings": [
+          {
+            "id": "door",
+            "span": [
+              2,
+              3.2
+            ],
+            "heights": [
+              0,
+              2.12
+            ],
+            "locked": false
+          }
+        ]
+      }
+    },
+    "assets": {
+      "desk": {
+        "room": "left",
+        "local": [
+          1.2,
+          1.6
+        ],
+        "size": [
+          0.85,
+          0.82,
+          0.5
+        ],
+        "material": "wood"
+      },
+      "shelf": {
+        "room": "right",
+        "local": [
+          1.3,
+          4.2
+        ],
+        "size": [
+          1.15,
+          1.6,
+          0.42
+        ],
+        "material": "metal"
+      }
+    },
+    "start": [
+      2,
+      2.6
+    ],
+    "goal": [
+      8,
+      2.6
+    ],
+    "light": [
+      6.8,
+      2.45,
+      2.1
+    ],
+    "cameras": [
+      {
+        "id": "review_overview",
+        "position": [
+          12,
+          9,
+          10
+        ],
+        "look": [
+          5,
+          0.8,
+          2.5
+        ]
+      },
+      {
+        "id": "review_door",
+        "position": [
+          3,
+          1.65,
+          2.6
+        ],
+        "look": [
+          7,
+          1.35,
+          2.6
+        ]
+      }
+    ]
+  },
+  "edits": {
+    "assets": {
+      "desk": {
+        "local": [
+          1.95,
+          1.35
+        ],
+        "material": "metal"
+      },
+      "shelf": {
+        "local": [
+          1.6,
+          4.15
+        ]
+      }
+    },
+    "walls": {
+      "divider": "paint"
+    }
+  }
+}

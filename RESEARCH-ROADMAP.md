@@ -186,7 +186,7 @@ criar pasta para "marcar presença" é o oposto de pesquisa honesta.
 
 | # | Item | Estado | O que bloqueia / o que destrava |
 |---|---|---|---|
-| G2-1 | Executar o oráculo de planta 2D no **Godot 4.7.2 real** (headless e depois com importador) e o decodificador `verificar.gd` nos dois PNGs de borda | **NOT RUN** | não há binário de Godot neste sandbox nem rota de download permitida; a conferência analítica fecha 3/3 fixtures e o log do fracasso inicial, mas não substitui o motor |
+| G2-1 | Executar o oráculo de planta 2D no **Godot 4.7.2 real** (headless e depois com importador) e o decodificador `verificar.gd` nos dois PNGs de borda | **PARCIAL** | Godot 4.7.2 Linux headless confirmou 3 cenários de colisão e dois hashes RGBA8. Importador editorial e Windows/RX 580 pendentes. [Recibo](cross-project/forge-engine/experiments/plan-to-level/resultados.json) |
 | G2-2 | Gate de perfil físico no Studio: registrar ID do perfil, diâmetro, células e causa de rejeição quando a rota lógica passa e a física não | **CANDIDATO — exige decisão do dono do Studio** | destrava checar a planta antes de gerar volume; a prova mede colisores, não jogador |
 | G2-3 | Confirmar a **regressão de orientação das mechas** no produto e o remapeamento por carta semântica em topologia nova | **`REPORTED` pelo Work · NÃO ACOMPANHÁVEL AQUI** | exige leitura do estado do Forge; o método de detecção já está provado em fixture sintética (94,17° → 1,95°) |
 | G2-4 | A/B do Hub com mesmo lote, modelo e permissões, variando só a projeção seletiva, com juízo humano cego e contagem de chamadas | **NÃO INICIADO** | os números atuais (136.659 → 2.343 B; cache 2 acertos e 2 faltas) são de fixture sintética em memória, sem tokens reais |

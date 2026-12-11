@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-11 · Autoria espacial e ecossistema Meng To
+
+- `LR-FORGE-055` registra [a auditoria](repositories/mengto-skills/REPORT.md), 289 skills e 29 repositórios públicos. O pin permite retomar a consulta individual por família, evidência, scripts, dependências e direitos.
+- [A prova de planta](cross-project/forge-engine/experiments/plan-to-level/README.md) manteve overrides e âncoras entre revisões, reproduziu dois bloqueios físicos e reabriu glTF em Godot 4.7.2 e Blender 4.3.2 headless no Linux. Bellwater passou 9 testes. O gate G2-1 ganhou execução dos controles anteriores.
+- [Complemento M1/M3 e Studio](audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes), [matriz](ecosystem/CROSS-PROJECT-CAPABILITIES.md#6-autoria-espacial-e-revisão) e critérios de promoção. Homologação Windows/AMD e decisões de adoção continuam pendentes.
+
 ## 2026-12-11 · Pacote de transferência e LangCore v1.1.0
 
 - PRs #4 e #5 revisadas e mergeadas após o validador local (0 erros).

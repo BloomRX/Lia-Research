@@ -199,3 +199,7 @@ dois lados não se substituem.
 ## Pacote de transferência · 2026-12-11
 
 [Seção Studio do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#3-studio): contrato de condução de avatar por agente (desenho do LangCore, sem código AGPL), brief de worker do `langcore-vts-kit` e restrição Live2D para runtime Cubism.
+
+## Transferência Meng To · 2026-12-11
+
+Gate de perfil físico, importação e percurso no mesmo snapshot. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
