@@ -192,3 +192,7 @@ Os itens 23, 26 e 32 preservam o checkpoint histórico. O estado atual de AgentT
 |---|---|---|
 | Licença de `egoist/motionscript` | [Issue #2](https://github.com/egoist/motionscript/issues/2) aberta em 11/12/2026. A rechecagem encontrou [um comentário de terceiro](https://github.com/egoist/motionscript/issues/2#issuecomment-7623328472) pedindo licença. `main` e `v0.1.2` seguem sem licença explícita | Reconsultar na reauditoria de 11/01/2027 ou quando houver licença publicada. Verificar cobertura de código, releases, skill, exemplos e regras de distribuição antes de reclassificar. [Ficha](repositories/egoist-motionscript/REPORT.md) |
 | Semântica de clipes | [Fixture BVH/GLB/FBX](cross-project/forge-engine/experiments/motion-signals/README.md) passou no Linux com base de tempo explícita | Depois dos gates atuais de M1, testar bind, perfil humanoide, dois rigs, VRMA e Unreal em clipes próprios. Registrar tempo, falsos positivos e qualidade da recuperação no consumidor |
+
+### Free Game Assets
+
+`LR-FORGE-058` fica como candidato a uma entrada pontual no Asset Bank e à consulta sob demanda pelo Resource Catalog existente. Após os gates em curso, incluir em fixture autorizada um GLB, um FBX e um material do recorte com os controles de tangentes, pivô, cor e proveniência. Relatos segue a rota supervisionada já planejada para o Studio. [Ficha e critérios](repositories/free-game-assets/REPORT.md#7-studio-e-unreal-engine).

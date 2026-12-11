@@ -164,3 +164,7 @@ Leitura seletiva com preservação de sinais críticos, proveniência e licença
 ## Transferência MotionScript · 2026-12-11
 
 Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e perfil. Tokens offline ficam `not_reported`. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Free Game Assets · 2026-12-11
+
+Curadoria candidata dos contratos e referências das APIs, com recuperação seletiva e permissões distintas para consulta, aquisição e importação. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).

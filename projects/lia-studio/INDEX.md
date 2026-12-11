@@ -211,3 +211,7 @@ Orquestrar o teste de importação e a conferência de eventos no consumidor pel
 ## Estado operacional · 2026-12-11
 
 A candidata de contas e supervisão contém Conversa por turnos, retomada, execução supervisionada e integração Unreal. A prioridade é a rodada M2 do Relatos pela rota normal do Studio, condicionada à autorização de desenvolvimento no host. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+## Free Game Assets · 2026-12-11
+
+Rota candidata para importar uma fixture autorizada no Unreal pelo adapter supervisionado, com recibos de escala, pivô, texturas, versão e licença. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).

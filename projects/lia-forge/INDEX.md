@@ -259,3 +259,7 @@ Regras independentes e manifesto de eventos nos clipes próprios, após os gates
 ## Estado operacional · 2026-12-11
 
 O roadmap do produto inclui o motor próprio. A main registra modelagem, animação, GLB estrutural, BVH com dialeto e VRMA. Os gates Khronos e de deformação têm candidatas em revisão. Acompanhar os aceites M1 por revisão e consumidor. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+## Free Game Assets · 2026-12-11
+
+Consulta sob demanda e ingestão verificada no Asset Bank, com o GLB, FBX, UVs, materiais e decalques observados na prova. Candidatos de autoria ficam nas operações de imagem e materiais do Forge. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
