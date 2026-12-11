@@ -166,8 +166,8 @@ tem autoridade para criar).
 | `LR-FORGE-052` | `useapi/google-flow-api` — clientes e fluxos de geração remota | MIT nos exemplos. Serviço com termos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática | `repositories/useapi-google-flow-api/REPORT.md` |
 | `LR-FORGE-053` | LangCore Live2D Studio v1.1.0 — exportação PSD/VTS, Agent Driver MCP, lip sync | AGPL-3.0-only no código da v1.1.0 (MIT até v1.0.0). Arte CC BY-NC-ND 4.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática na tag | `repositories/langcore-live2d-studio/REPORT.md` |
 | `LR-FORGE-054` | `BEIzzI-awa/langcore-vts-kit` v0.1.0 — conversão PSD2Live para VTube Studio | MIT nos scripts. PSD2Live GPL-3.0 e Cubism Core proprietário baixados à parte | DOCUMENTED | **ADAPT** | — nenhuma | Alta para leitura estática; conversão não executada | `repositories/langcore-vts-kit/REPORT.md` |
-| `LR-FORGE-056` | `egoist/motionscript` · vídeo programático e GPU | NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para fonte e licença ausente na revisão | `repositories/egoist-motionscript/REPORT.md` |
-| `LR-FORGE-057` | `pjyazdian/MotionScript` · semântica de animação esquelética | MIT declarada para código autoral. Dados e dependências restritos | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para fonte e prova sintética Linux | `repositories/pjyazdian-motionscript/REPORT.md` |
+| `LR-FORGE-056` | `egoist/motionscript` · vídeo programático | NOASSERTION. Incorporação bloqueada | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para fonte e licença ausente na revisão | `repositories/egoist-motionscript/REPORT.md` |
+| `LR-FORGE-057` | `pjyazdian/MotionScript` · semântica de animação esquelética | README declara MIT, com LICENSE ausente e incorporação bloqueada. Dados e código derivado têm direitos próprios | PARTIALLY_TESTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para fonte e prova sintética Linux | `repositories/pjyazdian-motionscript/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 

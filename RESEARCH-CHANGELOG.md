@@ -6,6 +6,8 @@
 - [Provas próprias](cross-project/forge-engine/experiments/motion-signals/README.md) de PTS em CFR/VFR, timebase FBX e busca por intervalos. O FBX padrão da fixture atrasou eventos um frame após importar em Blender 4.3.2 Linux. O mesmo arquivo com origem explícita recuperou os intervalos.
 - [Handoff](audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript) no pipeline e catálogo existentes. Issue #2 de licença aberta e sem comentários na consulta de 11/12/2026, com acompanhamento no backlog.
 
+- A revisão da PR #8 confirmou a pendência de licença do mos após um novo comentário de terceiro. `LR-FORGE-057` explicita o bloqueio de incorporação e a recomendação de implementação independente. As fontes primárias e os limites entram na [matriz de licença](data/inventory/license-matrix.tsv).
+
 ## 2026-12-11 · Pacote de transferência e LangCore v1.1.0
 
 - PRs #4 e #5 revisadas e mergeadas após o validador local (0 erros).

@@ -126,8 +126,8 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | por SKU/componente | por componente, escopo completo bloqueado | `repositories/avatar-creator-blender/REPORT.md` |
 | `LR-FORGE-050` | open-3d-skills | **consumir como skill/padrão** | sim (MIT) | copyright + MIT ao vendorizar; nada de jogo nem arte de terceiro |
 | `LR-AGENT-020` | vídeo de terceiro no YouTube + docs públicas do Stitch | **citar com link** — nada do vídeo é incorporado | não | crédito ao autor + link; as marcas citadas seguem dos donos |
-| `LR-FORGE-056` | egoist/motionscript | referência com licença ausente, issue #2 aberta | pendente | confirmar artefato por artefato antes de distribuir |
-| `LR-FORGE-057` | pjyazdian/MotionScript | reimplementar método com fixtures próprias | por componente | MIT declarado para código autoral. Dependências, modelos e dados com direitos próprios |
+| `LR-FORGE-056` | egoist/motionscript | referência técnica | bloqueado para CLI, skill, binários e exemplos | Licença ausente em main/v0.1.2. Issue #2 aberta |
+| `LR-FORGE-057` | pjyazdian/MotionScript | reimplementar método com fixtures próprias | bloqueado para incorporação do upstream | README aponta para LICENSE ausente. PoseScript/text2pose CC BY-NC-SA 4.0. Modelos, dados e galerias têm direitos próprios |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

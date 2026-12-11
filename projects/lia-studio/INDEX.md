@@ -199,3 +199,7 @@ dois lados não se substituem.
 ## Pacote de transferência · 2026-12-11
 
 [Seção Studio do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#3-studio): contrato de condução de avatar por agente (desenho do LangCore, sem código AGPL), brief de worker do `langcore-vts-kit` e restrição Live2D para runtime Cubism.
+
+## Transferência MotionScript · 2026-12-11
+
+Orquestrar o teste de importação e a conferência de eventos no consumidor pelo mesmo hash e perfil, com recibo de cancelamento. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript).

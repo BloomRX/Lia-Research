@@ -156,3 +156,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 ## Pacote de transferência · 2026-12-11
 
 [Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): 8 × 65.536 = 524.288 bytes deixa o lote cheio sem folga no envelope; seleção de contexto por requisitos, nunca por prefixo.
+
+## Transferência MotionScript · 2026-12-11
+
+Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e perfil. Tokens offline ficam `not_reported`. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript).

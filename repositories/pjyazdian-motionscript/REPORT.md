@@ -10,12 +10,13 @@
 | Projetos beneficiados | Forge, Studio, Agent Hub |
 | Versão analisada | main@69689d1 |
 | SHA completo | `69689d135ce042c93a3e0112ee4cdd0f1a3dcc7d` |
-| Proveniência do SHA | INFORMADO_NO_RELATORIO |
+| Proveniência do SHA | **INFORMADO_NO_RELATORIO** |
 | HEAD atual | `69689d135ce042c93a3e0112ee4cdd0f1a3dcc7d` |
-| Licença | MIT declarada no README para código autoral. Pipeline completo com dependências e dados restritos |
+| Upstream conferido | 2026-12-11 · HEAD igual ao pin. O README indica um LICENSE ausente da árvore |
+| Licença | MIT declarada no README, com LICENSE ausente. Incorporação bloqueada. Dados e código derivado têm direitos próprios |
 | Estado da pesquisa | PARTIALLY_TESTED |
 | Resultado de execução | LOCAL_TESTS_PASS |
-| Recomendação | **ADAPT** por implementação independente sobre joints próprios |
+| Recomendação | **INDEPENDENT_REIMPLEMENTATION** de regras sobre juntas e fixtures próprias ou autorizadas |
 | Decisão de adoção | — nenhuma registrada |
 | Data | 2026-12-11 |
 | Última verificação | 2026-12-11 |
@@ -34,11 +35,11 @@
 
 | Recurso | Estado e destino |
 |---|---|
-| Código autoral do MotionScript | README declara MIT. O pin não tem arquivo LICENSE próprio. Para copiar código, confirmar titularidade, avisos e fronteiras dos trechos derivados. Nesta entrega foi escrita uma sonda de regras própria |
-| PoseScript/text2pose | Código e dataset do upstream sob CC BY-NC-SA 4.0, com avisos por arquivo. Imports e variantes derivadas pedem avaliação própria. Fora da proposta comercial. [Licença](https://github.com/naver/posescript/blob/main/LICENSE) |
-| HumanML3D | LICENSE de software MIT. Seus movimentos combinam AMASS e HumanAct12, com dados, subsets e anotações de outra origem. Direitos verificados por componente antes de qualquer reuso ou distribuição. [Projeto](https://github.com/EricGuo5513/HumanML3D) |
+| Código autoral do MotionScript | O README aponta para um LICENSE inexistente no pin. Cópia, adaptação e redistribuição de código ficam bloqueadas até confirmação da licença, titularidade e escopo. A sonda de regras da Lia é independente. [Declaração](https://github.com/pjyazdian/MotionScript/blob/69689d135ce042c93a3e0112ee4cdd0f1a3dcc7d/README.md#license) |
+| PoseScript/text2pose | O código `text2pose` e o dataset upstream estão sob CC BY-NC-SA 4.0. O cotejo estático encontrou blocos coincidentes de `posecodes.py` além dos imports. As restrições e avisos do PoseScript continuam aplicáveis ao material derivado. [Licença](https://github.com/naver/posescript/blob/15c8958a7130e6fda225710249324d3b6f5a75de/LICENSE) · [Trecho MotionScript](https://github.com/pjyazdian/MotionScript/blob/69689d135ce042c93a3e0112ee4cdd0f1a3dcc7d/src/posecodes.py#L81) · [Trecho PoseScript](https://github.com/naver/posescript/blob/15c8958a7130e6fda225710249324d3b6f5a75de/src/text2pose/posescript/posecodes.py#L120) |
+| HumanML3D | LICENSE de software MIT. Seus movimentos combinam AMASS e HumanAct12, com dados, subsets e anotações de outra origem. Direitos verificados por componente antes de qualquer reuso ou distribuição. [Licença de software](https://github.com/EricGuo5513/HumanML3D/blob/9176e8fb446b71c7d2a725eb5cf6fec1ae3b3c23/LICENSE) |
 | AMASS e BABEL | Termos oficiais para fins não comerciais, com restrições de redistribuição. Fora da biblioteca comercial, SaaS, treinamento ou fixtures publicadas sem autorização separada. [AMASS](https://amass.is.tue.mpg.de/license.html) · [BABEL](https://babel.is.tue.mpg.de/license.html) |
-| SMPL+H e human_body_prior | Pesos/modelos e biblioteca separados. A biblioteca upstream publica licença não comercial. Não presumir direito comercial sobre os modelos corporais do pipeline. [human_body_prior](https://github.com/nghorbani/human_body_prior/blob/master/LICENSE) · [Modelo](https://mano.is.tue.mpg.de/) |
+| SMPL+H e human_body_prior | Pesos/modelos e biblioteca separados. A biblioteca upstream publica licença não comercial. Não presumir direito comercial sobre os modelos corporais do pipeline. [human_body_prior](https://github.com/nghorbani/human_body_prior/blob/6b883ecc3000697409a8caa2744523afe041e48a/LICENSE) · [Termos de SMPL+H](https://mano.is.tue.mpg.de/license.html) |
 | Anotações, GIFs, checkpoints e exemplos | README MIT diz respeito ao código. Legendas derivadas de BABEL/HumanML3D, galerias e gerações experimentais precisam de cadeia de direitos própria. Nenhum integrou a prova |
 | Bibliotecas gerais | PyTorch, NumPy, NLTK, Pillow, tqdm e matplotlib exigem verificar versões e avisos num eventual SBOM. Dados NLTK e modelos têm fichas próprias. O ensaio independente usa Python stdlib, SQLite e Blender externo |
 
@@ -66,7 +67,7 @@ Edição assistida propõe corte por intervalo ou ajuste de retargeting em revis
 
 ## 8. Transferência para Studio e Hub
 
-Studio consome recibos e executa comparação em UE/Godot. Agent Hub recebe somente eventos relevantes e alertas vinculados ao hash, com expansão seletiva para medidas e quadros.
+Forge mantém a geração de eventos, o manifesto derivado e os adaptadores. Studio usa seu workspace e execução supervisionada para orquestrar a comparação em Unreal ou Godot e conferir o mesmo clipe e perfil. Agent Hub seleciona eventos e alertas vinculados ao hash, com expansão para medidas e quadros autorizados. A trilha offline registra tokens como `not_reported`.
 
 ## 9. Evidências da prova
 

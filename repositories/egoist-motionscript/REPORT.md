@@ -8,11 +8,12 @@
 | Fonte oficial | https://github.com/egoist/motionscript |
 | Categoria | composição temporal, vídeo, shaders e automação de exportação |
 | Projetos beneficiados | Forge, Studio, Agent Hub |
-| Versão analisada | main@5b57b79, release v0.1.2@05cf16c |
+| Versão analisada | `main@5b57b79` e `v0.1.2@05cf16c33a5bcc0cea5e72949a7f7403f1583b93` |
 | SHA completo | `5b57b790cb43a221b0ace1eb576f5797badbd123` |
-| Proveniência do SHA | INFORMADO_NO_RELATORIO |
+| Proveniência do SHA | **INFORMADO_NO_RELATORIO** |
 | HEAD atual | `5b57b790cb43a221b0ace1eb576f5797badbd123` |
-| Licença | NOASSERTION para mos, skill e exemplos |
+| Upstream conferido | 2026-12-11 · HEAD igual ao pin e issue #2 aberta com uma manifestação de terceiro |
+| Licença | NOASSERTION. Incorporação de código, skill, releases e exemplos bloqueada |
 | Estado da pesquisa | DOCUMENTED |
 | Resultado de execução | PARTIAL · sonda própria executada. mos NOT_RUN |
 | Recomendação | **REFERENCE_ONLY** |
@@ -28,7 +29,7 @@ A CLI Go carrega entrada JS/TS/JSX/TSX, transforma JSX em chamadas de uma árvor
 
 ## 2. Dependências
 
-O binário agrega runtime, parser e tipos. O termo “zero-dependency” descreve o uso sem instalar Node/navegador por projeto. A cadeia de build inclui Go 1.27.3, moejs 0.1.1 (Apache-2.0), MyGo 1.0.0-beta.9 (MIT), moego 0.1.0-alpha.3 (MIT), x/image e transitivas de layout, imagem e áudio. Codecs e fontes disponíveis variam com o SO. Os três textos de licença foram conferidos nas tags. Uma futura distribuição requer SBOM, validação dos transitivos, fontes, meios de decodificação e detalhes dos codecs. [moejs](https://github.com/MoeForge/moejs/blob/v0.1.1/LICENSE) · [MyGo](https://github.com/egoist/mygo/blob/v1.0.0-beta.9/LICENSE) · [moego](https://github.com/MoeForge/moego/blob/v0.1.0-alpha.3/LICENSE)
+O binário agrega runtime, parser e tipos. O termo “zero-dependency” descreve o uso sem instalar Node/navegador por projeto. A cadeia de build inclui Go 1.27.3, moejs 0.1.1 (Apache-2.0), MyGo 1.0.0-beta.9 (MIT), moego 0.1.0-alpha.3 (MIT), x/image e transitivas de layout, imagem e áudio. Codecs e fontes disponíveis variam com o SO. Os três textos de licença foram conferidos nas tags. Uma futura distribuição requer SBOM, validação dos transitivos, fontes, meios de decodificação e detalhes dos codecs. [moejs](https://github.com/MoeForge/moejs/blob/b7f49c1f7e502a593d65d4cd9ae3a0b2c3bda070/LICENSE) · [MyGo](https://github.com/egoist/mygo/blob/a2ee2441a52726bc53281b41c80d349265b121e2/LICENSE) · [moego](https://github.com/MoeForge/moego/blob/4df47dc624748f466410cb824134f3bd6195bc19/LICENSE)
 
 ## 3. Comparação funcional
 
@@ -37,7 +38,7 @@ O binário agrega runtime, parser e tipos. O termo “zero-dependency” descrev
 | Autoria | TSX/JS limitado aos componentes, módulos locais e contexto expostos por mos | React, ecossistema web, componentes, player e templates. Render server-side via Chrome Headless Shell e encoders | Documento autoral, revisão, animação e receita existentes/planejados. A exportação de vídeo pode derivar da revisão e preservar trilhas editáveis |
 | Preview, lote | `inspect --json`, `still`, `frames`, `preview`, `render`. Hot reload. Frame range e resolução/FPS sobrescrevíveis | Player/Studio e APIs de render de frame, mídia, múltiplos frames. Condições do Chromium, aceleração e fontes importam | Reutilizar fila supervisionada, receptor de diagnóstico e Comparison Lab. Começar com frames chave e manifesto |
 | Shaders e composição | Kage, estilos nativos, áudio e motion blur. Render e encoding têm caminhos separados | CSS, Canvas, WebGL/WebGPU conforme configuração e navegador. Render em GPU e encoder também são capacidades diferentes | Uptime de preview, orçamento VRAM/RAM, ordem de composição, alfa e cor fazem parte do aceite. Não há equivalência presumida |
-| Direitos e custo | Licença da CLI/skill/exemplos pendente | Termos de uso próprios, elegibilidade por usuário/organização e condições de distribuição. FFmpeg distribuído com GPLv2+ | Zero gasto nesta rodada. Padrão candidato é independente de ambos |
+| Direitos e custo | Licença da CLI/skill/exemplos pendente | Termos próprios por usuário/organização e condições de distribuição. Conferir a edição e os encoders exatos em qualquer avaliação | Zero gasto nesta rodada. Padrão candidato é independente de ambos |
 
 [Remotion](https://www.remotion.dev/docs/) · [GPU](https://www.remotion.dev/docs/gpu) · [Termos](https://www.remotion.dev/docs/terms) · [Dependências](https://www.remotion.dev/docs/acknowledgements) · [Plano do Forge Engine](https://github.com/BloomRX/Lia-Forge/blob/3d6f8a3/docs/FORGE-ENGINE-PLAN.md)
 
@@ -59,11 +60,11 @@ Condicionado à licença e autorização. Usar Ryzen 5 5500, RX 580 8 GB e 16 GB
 
 ## 8. Direitos e licenças
 
-Em 11/12/2026 a árvore `main` e a tag `v0.1.2` não continham LICENSE/COPYING; README e manifesto não concediam licença explícita para o projeto.
+As árvores fixadas `main@5b57b79` e `v0.1.2@05cf16c` não contêm LICENSE/COPYING. O README e os manifestos não concedem licença explícita para o projeto. A classificação é referência técnica. Código, skill, demos e binários ficam bloqueados para cópia, adaptação, incorporação e redistribuição até uma licença compatível cobrindo o artefato pretendido. Permissões das dependências não se estendem a mos. [Árvore principal](https://github.com/egoist/motionscript/tree/5b57b790cb43a221b0ace1eb576f5797badbd123) · [Árvore da release](https://github.com/egoist/motionscript/tree/05cf16c33a5bcc0cea5e72949a7f7403f1583b93)
 
 ## 9. Acompanhamento upstream
 
-A issue #2 estava **aberta, sem comentários**, consultada pela API do GitHub. Permissões das dependências não autorizam distribuir a CLI, skill ou exemplos. A discussão de direitos sobre saída segue em aberto na issue, separada dos direitos dos assets de entrada. Esta rodada fez leitura estática e prova independente.
+A consulta original de 11/12 encontrou a issue #2 aberta e sem comentários. Na rechecagem de 11/12, continuava **aberta**, com um comentário de terceiro publicado às 14:18 UTC pedindo MIT ou Apache-2.0. O mantenedor ainda não respondeu nem publicou licença nas revisões verificadas. A dúvida sobre o direito de distribuição das saídas permanece aberta. Os direitos dos assets de entrada dependem da respectiva origem. [Comentário](https://github.com/egoist/motionscript/issues/2#issuecomment-7623328472)
 
 ## 10. Critério de promoção
 

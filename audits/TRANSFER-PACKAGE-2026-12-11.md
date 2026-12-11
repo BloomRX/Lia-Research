@@ -93,16 +93,16 @@ No contrato publicado (Hub `docs/architecture/SUPERVISED-EXECUTION-V1.md` e `doc
 
 ## Complemento MotionScript
 
-As duas fichas são novas no catálogo. O ponto de encaixe é a animação/exportação do Forge já em desenvolvimento. Forge Engine integra o Lia Forge. Priorize semântica em clipes próprios após os gates de interoperabilidade. [Vídeo programático](../repositories/egoist-motionscript/REPORT.md) · [Semântica de animação](../repositories/pjyazdian-motionscript/REPORT.md).
+As fichas registram dois candidatos para o Forge existente. O contrato de vídeo programático segue como referência técnica. As regras de semântica podem ser implementadas de forma independente em clipes próprios após os gates de interoperabilidade. [Vídeo programático](../repositories/egoist-motionscript/REPORT.md) · [Semântica de animação](../repositories/pjyazdian-motionscript/REPORT.md).
 
-| Destino | Componente e mudança candidata | Critério de aceite |
-|---|---|---|
-| Forge M1 · clipes | Computar juntas com FK do rig alvo sobre `shared/animation/pipeline.mjs`, usando o spec validado e adaptadores atuais. Salvar eventos no manifesto derivado do mesmo asset. Indexar localmente e abrir no Comparison Lab/timeline | Dois rigs e três formatos. Preservar intervalo, lado, tag autoral, hora de origem e alerta. Fazer controle negativo para offset de frame, joints ausentes e contato incerto. Propor corte por revisão e hash. Validar VRMA e Unreal nos consumidores |
-| Forge · vídeo | Acrescentar metadados de render/encode a receitas de composição e revisão já previstas. Inspecionar frames-chave de cada intervalo antes de exportação | FPS, PTS, modo CFR/VFR, duração, cor/alfa, dimensões, áudio e falha de backend no recibo. Executar provas no Windows/RX 580 com assets próprios pelo caminho de export vigente |
-| Studio | Reusar execução supervisionada e workspace para conferir importação/frames/cancelamento e comparar eventos antes e depois do retarget em projeto sintético | Mesmo clip hash e perfil. Anular resultado parcial após cancelamento. Nenhum consumo pago. Um adapter externo fica condicionado a licença e aceite |
-| Agent Hub M3 | Consultar somente sinais relevantes e diagnósticos por hash, política, rig, versão da regra e locale. Usar leitura seletiva e recibos existentes como fronteiras de permissão | Recuperação repetível, alerta crítico presente, cache invalida com revisão ou perfil. Medir bytes separadamente de tokens efetivos. Nenhum script externo na fase de descoberta |
+| Destino | Componente e mudança candidata | Licença | Risco | Teste de aceite |
+|---|---|---|---|---|
+| Forge M1 · clipes | Usar FK do rig alvo em `shared/animation/pipeline.mjs` com o spec validado e os adaptadores do Forge. Manter eventos no manifesto derivado do asset e reutilizar catálogo e timeline | Regras originais sobre juntas e mídia próprias ou autorizadas. Cópia do upstream e de dados acadêmicos bloqueada | Fixar origem dos frames, unidades, rig e limiares. Um contato heurístico pode gerar falso positivo | Dois rigs e três formatos. Preservar intervalo, lado, tag autoral, origem temporal e alerta. Ensaiar controles de offset, junta ausente e contato incerto. Validar VRMA e Unreal nos consumidores |
+| Forge · vídeo | Registrar metadados de render/encode na composição e revisão existentes. Inspecionar quadros-chave antes da exportação | mos como referência, com incorporação bloqueada. Usar fixtures próprias | VFR requer consumidor que preserve timestamps. Desempenho em GPU/Windows segue em aberto | Confirmar FPS, PTS, CFR/VFR, duração, áudio, dimensões, cor/alfa e diagnóstico do backend na rota normal em Windows/RX 580 |
+| Studio | Reusar execução supervisionada e workspace para orquestrar importação, amostragem e comparação antes/depois do retarget no consumidor | Fixture própria. Adoção de ferramenta externa exige licença compatível e aceite | Vincular ao hash e perfil. Cancelamento preserva diagnóstico e impede promover o resultado parcial | Conferir o mesmo clipe e perfil no recibo, resultado observável do cancelamento e comparação no consumidor |
+| Agent Hub M3 | Reusar seleção e recibos para consultar sinais e diagnósticos por hash, versão da regra, rig, locale e política | Selecionar metadados de assets autorizados | Preservar alerta crítico. Qualquer mudança relevante de revisão, perfil ou política invalida o cache | Recuperação repetível e alerta presente. Registrar bytes e chamadas. Tokens na trilha offline ficam `not_reported` |
 
-A incorporação de mos fica condicionada à licença. O caminho de sinais semânticos segue com regras próprias sobre poses autorizadas. As provas publicadas usam fixtures independentes. Lia Go e Lia Model Lab permanecem pausados.
+Os ensaios Linux usam fixtures próprias. Reproduzem propriedades do relógio de render e do intercâmbio esquelético. As licenças de ambos os upstreams e a homologação por produto continuam como gates de incorporação.
 
 ## 4. O que não transferir
 

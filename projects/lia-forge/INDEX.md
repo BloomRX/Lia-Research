@@ -247,3 +247,7 @@ Voltar: `README.md` · o handoff completo por linha está no TSV de acompanhamen
 ## Pacote de transferência · 2026-12-11
 
 [Seção Forge do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#1-forge-m1): GLB como rota primária com glTF-Validator, ufbx só para FBX exigido por consumidor, VRM/VRMA com add-on e three-vrm, BVH com dialeto explícito, física, materiais e 2D/2.5D. Novas fichas `LR-FORGE-053` (LangCore v1.1.0, REFERENCE_ONLY) e `LR-FORGE-054` (langcore-vts-kit, ADAPT).
+
+## Transferência MotionScript · 2026-12-11
+
+Regras independentes e manifesto de eventos nos clipes próprios, após os gates de interoperabilidade. Vídeo programático como referência para PTS, CFR/VFR e revisão de quadros. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript).
