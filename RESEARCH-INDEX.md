@@ -166,7 +166,7 @@ tem autoridade para criar).
 | `LR-FORGE-052` | `useapi/google-flow-api` — clientes e fluxos de geração remota | MIT nos exemplos. Serviço com termos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática | `repositories/useapi-google-flow-api/REPORT.md` |
 | `LR-FORGE-053` | LangCore Live2D Studio v1.1.0 — exportação PSD/VTS, Agent Driver MCP, lip sync | AGPL-3.0-only no código da v1.1.0 (MIT até v1.0.0). Arte CC BY-NC-ND 4.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática na tag | `repositories/langcore-live2d-studio/REPORT.md` |
 | `LR-FORGE-054` | `BEIzzI-awa/langcore-vts-kit` v0.1.0 — conversão PSD2Live para VTube Studio | MIT nos scripts. PSD2Live GPL-3.0 e Cubism Core proprietário baixados à parte | DOCUMENTED | **ADAPT** | — nenhuma | Alta para leitura estática; conversão não executada | `repositories/langcore-vts-kit/REPORT.md` |
-| `LR-FORGE-055` | `MengTo/Skills` e repositórios públicos — autoria espacial, assets e QA | MIT no pin de Skills. Direitos de demos, mídia e dependências por origem | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para código e fixtures executadas no Linux | `repositories/mengto-skills/REPORT.md` |
+| `LR-FORGE-055` | `MengTo/Skills` e repositórios públicos — autoria espacial, assets e QA | MIT só para código autoral das skills no pin. Demos, mídias, fontes e JS vendorizado têm escopo separado. 21 repositórios são referência | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para código e fixtures executadas no Linux | `repositories/mengto-skills/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 

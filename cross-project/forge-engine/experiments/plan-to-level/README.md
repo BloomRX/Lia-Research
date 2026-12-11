@@ -16,6 +16,8 @@ blender --background --factory-startup --python blender_probe.py -- /tmp/lia-pla
 
 A parte editável é a malha composta de nós com nomes e transformações. Uma cena de consumidor ainda precisa reconstruir colisores e navegação a partir do contrato. A prova usa paredes ortogonais, salas retangulares, um único piso, volumes AABB e agente cápsula de 0,60 m de diâmetro. A grade é um oráculo limitado de conectividade e suas arestas passam por teste físico no Godot. NavMesh nativo, portas animadas, subida de escadas, percurso real comandado por personagem, iluminação final, Unreal, Unity e desempenho na RX 580 permanecem gates próprios.
 
+A reabertura acima comprova a leitura dos `.gltf` da fixture. O [gate do produto](../../../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) exige o mesmo GLB aprovado pelo Khronos glTF-Validator e reaberto no consumidor.
+
 ## Reprodução complementar
 
 Na raiz do Lia Research, informe o checkout público fixado como `mto_checkout` e use o mesmo ambiente da validação. O gerador lê dados e código como texto. A sonda Ink carrega somente o extrator revisado, com placas sintéticas e Pillow 13.0.0. Os testes Bellwater em Node 24.24.0 usam apenas os três scripts de teste e suas funções puras.

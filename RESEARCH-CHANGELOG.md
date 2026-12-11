@@ -6,6 +6,8 @@
 - [A prova de planta](cross-project/forge-engine/experiments/plan-to-level/README.md) manteve overrides e âncoras entre revisões, reproduziu dois bloqueios físicos e reabriu glTF em Godot 4.7.2 e Blender 4.3.2 headless no Linux. Bellwater passou 9 testes. O gate G2-1 ganhou execução dos controles anteriores.
 - [Complemento M1/M3 e Studio](audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes), [matriz](ecosystem/CROSS-PROJECT-CAPABILITIES.md#6-autoria-espacial-e-revisão) e critérios de promoção. Homologação Windows/AMD e decisões de adoção continuam pendentes.
 
+- A revisão da PR #7 delimitou o MIT de `LR-FORGE-055`, marcou os 21 repositórios sem licença confirmada como referência e fixou as fontes primárias de meshoptimizer, Rapier, Jolt e Diorama na [matriz](data/inventory/license-matrix.tsv). O handoff registrou a checagem de conformidade GLB, a autoridade de cada produto e `not_reported` na trilha offline.
+
 ## 2026-12-11 · Pacote de transferência e LangCore v1.1.0
 
 - PRs #4 e #5 revisadas e mergeadas após o validador local (0 erros).

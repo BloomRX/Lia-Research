@@ -250,4 +250,4 @@ Voltar: `README.md` · o handoff completo por linha está no TSV de acompanhamen
 
 ## Transferência Meng To · 2026-12-11
 
-Contrato de planta editável, revisões, overrides e reabertura GLB. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
+Contrato de planta editável, revisões, overrides, adaptadores e política de NavMesh com o consumidor. Aceite por Khronos glTF-Validator e reabertura do mesmo GLB. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).

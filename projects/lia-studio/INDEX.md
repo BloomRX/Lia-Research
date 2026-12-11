@@ -202,4 +202,4 @@ dois lados não se substituem.
 
 ## Transferência Meng To · 2026-12-11
 
-Gate de perfil físico, importação e percurso no mesmo snapshot. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
+Orquestrar importação e conferir perfil físico e percurso no motor consumidor, vinculados ao mesmo snapshot e ao contrato do Forge. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).

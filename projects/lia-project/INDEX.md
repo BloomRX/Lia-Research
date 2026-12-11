@@ -146,4 +146,4 @@ justamente Electron com teclado e leitor de tela.
 
 ## Transferência Meng To · 2026-12-11
 
-Visualização sob demanda, teclado e movimento reduzido como referências P1. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
+Visualização sob demanda, teclado e movimento reduzido como referências P1. [Ficha LR-FORGE-055](../../repositories/mengto-skills/REPORT.md#6-ux-seleção-e-eficiência).
