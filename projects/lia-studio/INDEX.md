@@ -195,3 +195,7 @@ dois lados não se substituem.
 ## Atualização de transferência · 2026-12-10
 
 [Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.
+
+## Pacote de transferência · 2026-12-11
+
+[Seção Studio do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#3-studio): contrato de condução de avatar por agente (desenho do LangCore, sem código AGPL), brief de worker do `langcore-vts-kit` e restrição Live2D para runtime Cubism.

@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 85 objetos externos (89 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **6 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 87 objetos externos (91 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **6 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -33,6 +33,7 @@ outro documento e não aqui, o outro documento está errado.
 - **Conferência de upstream (2026-11-28):** os **61** objetos do catálogo foram conferidos por `tools/check_upstream.py` — 54 existem, 2 devolvem 404 (`blender-ai-mcp-addon`, `routerhubSI/litellm`), 2 estão arquivados (`daytona`, `AppFlowy-Cloud`), 22 têm ≥30 commits desde a última verificação, 1 tem o commit analisado fora da história do branch — e **0 recomendações mudaram**. Digest: `audits/REAUDIT-2026-11-28.md`; bruto: `data/inventory/upstream-reaudit-2026-11-28.tsv`.
 
 - **Transferência de 2026-12-10.** [Plano por produto](audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz de capacidades](ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). Os IDs e resultados dos pinos históricos são preservados.
+- **Pacote de transferência de 2026-12-11.** [Forge, Studio e Agent Hub](audits/TRANSFER-PACKAGE-2026-12-11.md): o que adotar, onde no código, licença, risco e teste de aceite, para os executores de M1 e M3.
 
 ## Legenda
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
@@ -61,7 +62,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (85 objetos · 89 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (87 objetos · 91 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -163,6 +164,8 @@ tem autoridade para criar).
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | NOASSERTION | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | documental | `repositories/avatar-creator-blender/REPORT.md` |
 | `LR-FORGE-050` | `moh4696/open-3d-skills` | MIT | DOCUMENTED | **ADAPT** | — nenhuma | alta para estática (19/19 hashes conferidos), pendente para execução | `repositories/open-3d-skills/REPORT.md` |
 | `LR-FORGE-052` | `useapi/google-flow-api` — clientes e fluxos de geração remota | MIT nos exemplos. Serviço com termos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática | `repositories/useapi-google-flow-api/REPORT.md` |
+| `LR-FORGE-053` | LangCore Live2D Studio v1.1.0 — exportação PSD/VTS, Agent Driver MCP, lip sync | AGPL-3.0-only no código da v1.1.0 (MIT até v1.0.0). Arte CC BY-NC-ND 4.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática na tag | `repositories/langcore-live2d-studio/REPORT.md` |
+| `LR-FORGE-054` | `BEIzzI-awa/langcore-vts-kit` v0.1.0 — conversão PSD2Live para VTube Studio | MIT nos scripts. PSD2Live GPL-3.0 e Cubism Core proprietário baixados à parte | DOCUMENTED | **ADAPT** | — nenhuma | Alta para leitura estática; conversão não executada | `repositories/langcore-vts-kit/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 
