@@ -96,3 +96,12 @@ estudo: *Sprites, atlas e flipbooks*, *Câmeras, lentes, enquadramento e luz*, *
 `../../agents/experiments/level-blocking/README.md`. Critério de aceite nenhum foi rebaixado nem promovido: uma
 linha com prova sintética continua **não homologada** para o primeiro piloto, que depende de render real, mips,
 edição manual, UV no produto, Windows e GPU — todos `NOT RUN` nesta base.
+
+## Atualização de transferência · 2026-12-10
+
+Os [gates do corte atual](../../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) precedem expansão de formato ou backend.
+
+- **CSG.** Contato por face, aresta e vértice, sólido versus coleção, topologia, rollback e reabertura GLB. O teste Forma permanece associado ao pin histórico. O [upstream atual é Sculta](https://github.com/wrong-nebula/sculta).
+- **Atlas.** RGBA, offset, pivô, âncora, página, extrusão, sampler e continuidade no consumidor. A reconstrução byte a byte do Diorama pertence à fixture de quatro quadros.
+- **Personagens.** T11 usa camada revisada, com origem, papel, visibilidade, alfa, máscaras e derivações por espelho. Para 3D, testar colisão por segmento e poses extremas, skin+morph e round-trip. Aceite no consumidor e revisão artística permanecem separados.
+- **Adoção.** O fluxo existente de autoria, QA, catálogo e exportação absorve os critérios. Qualquer escolha de formato ou tecnologia externa precisa de hipótese, teste, direitos e decisão rastreável.

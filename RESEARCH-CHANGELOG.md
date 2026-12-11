@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-10 · Consolidação tecnológica para implementação
+
+- Conciliação da Issue #1 e dos seus 11 comentários, incluindo os seis registros recentes.
+- Adendos no [plano por produto](audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10), na [matriz](ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10), nas fichas e nos índices existentes.
+- Fixação dos deltas Charakuru, LangCore, Iki, Still2Rig e outros upstreams. As decisões e os estados dos ensaios históricos permanecem vinculados às fontes originais.
+
 ## 2026-12-03 · PR #3 (Resource Catalog): revisão, merge e duas correções próprias
 
 - **O que entrou e de onde.** `research/resource-catalog` (3 commits, ponta `48393c9`, 6 arquivos, +1.485/−1) foi mesclada na

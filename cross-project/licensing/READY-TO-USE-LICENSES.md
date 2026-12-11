@@ -319,3 +319,7 @@ conteúdo curto**, e — o mais importante — **declarar a licença dentro de c
   (Vercel Beta Terms, HackerOne, provedores de modelo) nem jurisdição.
 - **Não substitui** leitura do arquivo quando o caso for fronteira (GPL × programa
   separado, CC-BY-SA × conteúdo proprietário).
+
+## Revisão de direitos · 2026-12-10
+
+Os pinos históricos da matriz conservam seus escopos. O [Charakuru 2.0.0](../../repositories/charakuru/REPORT.md#16-revisão-de-upstream--2026-12-10) proíbe republicação e integração do kit. [LangCore](../character-creation/LIVE2D-MOTION-AUTHORING-RESEARCH.md#atualização--2026-12-10) é MIT no pin ensaiado e na tag histórica v1.0.0, AGPL-3.0-only no HEAD avaliado e tem regras separadas para arte e rig.

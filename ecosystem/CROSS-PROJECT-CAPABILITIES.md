@@ -55,3 +55,19 @@ Dependência compartilhada → não
 
 Um relatório pode dizer "os dois projetos precisam disto". Não pode dizer "os dois
 projetos vão usar o mesmo módulo".
+
+## 5. Reconciliação de 2026-12-10
+
+A [transferência atualizada](../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) usa esta matriz para preservar donos e consumidores. As provas históricas mantêm seus pinos e ambientes.
+
+| Capacidade | Dono e consumidores | Evidência e próximo gate |
+|---|---|---|
+| Registro de capacidades, licenças e proveniência | Hub governa catálogo. Hosts leem entradas aprovadas. Research mantém evidência | MVP, empacotamento e leitura seletiva publicados. Distribuição e licença da aplicação aguardam revisão |
+| Biblioteca e armazenamento híbrido | Resource Catalog indexa e consulta. Forge, Studio e jogos usam a seleção autorizada | FTS5, Fab e rollback em fixtures. Testar NTFS, consulta autenticada, indisponibilidade de origem e hidratação seletiva |
+| Contexto, lote, recibos e recuperação | Alethe e lia-agent-orchestration nos hosts. Hub expõe a operação e o Studio mantém os jobs | Lote e retomada limitados à operação certificada. Validar orçamento, perda de avisos, idempotência e custo observado |
+| Sessões e cancelamento | Studio controla worker/build. Desktop controla os próprios processos. Hub controla as concessões da tarefa | Gates precisam reencontrar o mesmo snapshot e delimitar árvore de processos e saída |
+| CSG, malha, rigs e atlas | Forge autor, Studio, Stage e jogos importam | Provas de contato por aresta e atlas RGBA valem nas fixtures medidas. Homologar pivôs, múltiplas páginas, skin+morph, rollback e round-trip no alvo |
+| 2.5D | Forge autor, Stage e jogos consumidores opcionais | Recorte verificável de Lia e Robô Farol. Migração, rig completo, desempenho e Cubism seguem condicionados |
+| Voz e memória | Desktop produto, VoiceStudio e Model Lab laboratórios | Voz em fixtures e bench separado. Falta escuta física, licença e duração sustentada no hardware |
+| Design | Foundation mantém identidade, apps verificam interação e devolvem diffs | V1.2.0-FROZEN e prova de transferência. Atestar revisão, tokens e status por superfície |
+| CI/CD | Cada produto mantém gate. Hub propõe política comum | Conferir a mesma revisão com teste focado, build/execução de consumidor e retenção mínima |
