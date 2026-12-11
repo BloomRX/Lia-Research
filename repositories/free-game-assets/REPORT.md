@@ -39,7 +39,7 @@ O acervo é candidato para protótipos e aquisição pontual. A prova verificou 
 
 Nos dois tarballs npm `1.0.0`, o SHA-512 do registro conferiu e o pacote executou `--version` e `get --json` no Node 24.22.3. Ambos declaram Node ≥18.18 e têm zero dependências npm de runtime. Os dois `SKILL.md` orientam pesquisa e seleção antes do download; o 3D também documenta unidades, PBR e engines. Convém revisar o texto antes de materializar a skill e fixar versão/SRI quando houver automação. Os atuais atalhos `@1` das skills não fixam o patch. Os testes aqui usaram as CLIs em uma pasta temporária, de modo separado da aquisição dos sete arquivos pelo REST. [Skill 3D](https://github.com/Yu-Rin-Chi2/free-game-3dassets-plugin/tree/b4003c377b59fd38c7b7a2a69832a257c4f2e012/game-3d-assets/skills/find-game-3d-assets) · [Skill UI](https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin/blob/f4f090a41a604780e3adeddc80f3af91f406ab22/game-ui-assets/skills/find-game-ui-assets/SKILL.md) · [Documentação da API 3D](https://3d.freegameui.net/en/ai) · [REST UI no código](https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin/blob/9313c9e0867734be36bf090ac4c7e5a205a9c7fb/cli/src/api.ts).
 
-As facetas 3D oferecem tanto os rótulos quanto IDs como `buildings` e `building-exterior`; compare filtros e rótulos com a taxonomia do corpo em vez de assumir que a CLI aceita ambos. O `/meta/types` de UI retornou oito tipos, somando 2.533 registros nessa leitura. É uma observação de metadados, feita sem percorrer resultados paginados. O número aproximado de ~2.100 na documentação dos plugins é um recorte diferente. [Facetas 3D](https://3d-api.freegameui.net/v1/meta/facets?kind=model) · [Tipos UI](https://api.freegameui.net/meta/types).
+As facetas 3D oferecem rótulos e IDs como `buildings` e `building-exterior`. Use os rótulos documentados ao filtrar pela CLI e conserve os IDs de origem nos registros. O `/meta/types` de UI retornou oito tipos, somando 2.533 registros nessa leitura. É uma observação de metadados, feita sem percorrer resultados paginados. O número aproximado de ~2.100 na documentação dos plugins é um recorte diferente. As respostas 3D amostradas trouxeram CORS `*`, cache de 60 s, janela de revalidação de 600 s e ETag `r7028`. A busca UI amostrada anunciou CORS para `https://freegameui.net` e cache compartilhado de 1.800 s. Uma integração web do Forge precisa considerar essa diferença. [Facetas 3D](https://3d-api.freegameui.net/v1/meta/facets?kind=model) · [Tipos UI](https://api.freegameui.net/meta/types).
 
 ## 3. Acesso, licença e proveniência
 
@@ -99,9 +99,11 @@ O Studio pode orquestrar a importação pela **rota supervisionada que já mant�
 
 Vincular cada `.uasset` e versão ao recibo aprovado com hash do original, opções de importação, engine/plugin, autor/origem, licença, evidência e dependências de textura. Um manifesto versionado do pacote no projeto preserva os registros na reimportação. Cada importação deve reabrir os assets no consumidor, validar slots, cores, dimensões e relatório de erros, e permitir repetir sem criar cópias ou promover importação incompleta. O ensaio desta pesquisa ocorreu em Linux. O gate do Studio fica na rota normal do Unreal 5.9 em Windows x64/Ryzen 5 5500/16 GB/RX 580 8 GB 2048SP, com fixture autorizada antes dos jogos.
 
-## 8. Agent Hub e transferência aos jogos
+## 8. Agent Hub
 
 O Hub pode publicar os metadados da capacidade e fazer recuperação seletiva das referências de consulta, com os recibos e a autorização já existentes. O Forge mantém ingestão, Asset Bank e decisões de materiais. O Studio mantém orquestração e verificação no consumidor. Reutilizar uma implementação de consulta por provedor, acionada pelo contrato em uso, com permissões distintas para ler metadados, gravar arquivo e importar no projeto. Usar IDs, licenças, opções e bytes no recibo compacto. Pinar pacote ou código revisado, linkar a origem da skill e reavaliar por versão. O inventário de capacidades do Hub admite registros de procedência sem instalação automática. [Governança do Hub](https://github.com/BloomRX/Lia-AgentHub/blob/0c9dd3ab92e8aee0d31cc30a162bbdddcad79217/docs/architecture/CENTRAL-CAPABILITY-GOVERNANCE.md) · [Execução supervisionada](https://github.com/BloomRX/Lia-AgentHub/blob/0c9dd3ab92e8aee0d31cc30a162bbdddcad79217/docs/architecture/SUPERVISED-EXECUTION-V1.md).
+
+## 9. Relatos e Project Arcane
 
 | Consumidor | Teste candidato pequeno |
 |---|---|
@@ -110,7 +112,7 @@ O Hub pode publicar os metadados da capacidade e fazer recuperação seletiva da
 
 Os jogos são consumidores dos componentes do ecossistema. A aprovação artística, a entrada no repositório de um jogo, o uso de distribuições e os gates de runtime ficam com os responsáveis. [Estado operacional dos produtos](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
 
-## 9. Reprodução limitada
+## 10. Reprodução limitada
 
 Use uma pasta temporária fora do repositório, `curl`, Python 3 com Pillow/NumPy e Blender 4.3.2. O recibo fixado limita a reexecução aos mesmos arquivos. A aquisição faz cinco consultas de detalhe, contém uma lista fixa de papéis, limita arquivos a 12 MiB e o total a 32 MiB e interrompe a execução em erro HTTP. O download conserva os arquivos somente na pasta temporária. Para as CLIs, a verificação foi por tarballs npm 1.0.0 (SRI no recibo). Para Khronos, use o pacote oficial 2.0.0-dev.3.10 extraído localmente com SRI confrontado com o registro npm. [Tarball 3D](https://registry.npmjs.org/freegame3d/-/freegame3d-1.0.0.tgz) · [Tarball UI](https://registry.npmjs.org/freegameui/-/freegameui-1.0.0.tgz) · [Tarball Khronos](https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz).
 
