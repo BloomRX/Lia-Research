@@ -104,6 +104,8 @@ O `EXTERNAL-REPOSITORY-RESEARCH.md` cobre (nomes extraídos do corpus):
 **Regra de dedup:** antes de pesquisar qualquer um destes, consultar o documento do
 Forge. Nenhum deles foi re-pesquisado nesta fundação — e não deve ser, sem motivo novo.
 
+- `LR-FORGE-052` · [UseAPI Google Flow](../../repositories/useapi-google-flow-api/REPORT.md) · referência de lote, retomada e aprovação de créditos para geração remota.
+
 ## 4. Skills do projeto (1)
 
 | Skill | Função | Licença | Observação |
