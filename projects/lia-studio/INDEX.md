@@ -203,3 +203,7 @@ dois lados não se substituem.
 ## Transferência Meng To · 2026-12-11
 
 Orquestrar importação e conferir perfil físico e percurso no motor consumidor, vinculados ao mesmo snapshot e ao contrato do Forge. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
+
+## Transferência MotionScript · 2026-12-11
+
+Orquestrar o teste de importação e a conferência de eventos no consumidor pelo mesmo hash e perfil, com recibo de cancelamento. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).

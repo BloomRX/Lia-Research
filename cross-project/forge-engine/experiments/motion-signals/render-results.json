@@ -1,0 +1,36 @@
+{
+  "dimensions": [
+    320,
+    180
+  ],
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "fps": 30,
+  "input_rgb_sha256": "2e55a541be23f7d6e07b4f67dbf9543b77e4dc5d402497c3382066d918b8e944",
+  "output": {
+    "cfr": {
+      "bytes": 4244,
+      "duration_s": 3.0,
+      "frames": 90,
+      "max_pts_gap_s": 0.033334,
+      "median_encode_wall_s": 0.123885,
+      "pts_samples": [
+        0.0,
+        2.966667
+      ],
+      "time_base": "1/15360"
+    },
+    "vfr": {
+      "bytes": 1861,
+      "duration_s": 3.0,
+      "frames": 4,
+      "max_pts_gap_s": 1.0,
+      "median_encode_wall_s": 0.079749,
+      "pts_samples": [
+        0.0,
+        2.966667
+      ],
+      "time_base": "1/15360"
+    }
+  },
+  "still_raw_sha256": "716b9714c5fdb61e7b666b6c1ab7d9b768b6f6310c4b1bd0ba1f978ec4f2ef85"
+}

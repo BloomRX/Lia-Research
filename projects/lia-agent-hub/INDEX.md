@@ -160,3 +160,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 ## Transferência Meng To · 2026-12-11
 
 Leitura seletiva com preservação de sinais críticos, proveniência e licença. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
+
+## Transferência MotionScript · 2026-12-11
+
+Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e perfil. Tokens offline ficam `not_reported`. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
