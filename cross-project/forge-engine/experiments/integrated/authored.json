@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "projectId": "lab.signal-beacon",
+  "style": {
+    "background": "#15213C",
+    "primary": "#4E86CF",
+    "accent": "#FFBF62",
+    "ink": "#E8EFFA",
+    "soundHz": 420
+  },
+  "document3d": {
+    "assetId": "lab.signal-beacon.geometry",
+    "method": "authored",
+    "sides": 8,
+    "radius": 0.58,
+    "height": 0.72,
+    "controlRing": [[0.65, 0.0], [0.46, 0.29], [0.03, 0.58], [-0.30, 0.41], [-0.57, 0.02], [-0.38, -0.34], [-0.09, -0.51], [0.46, -0.41]]
+  },
+  "timeline": {
+    "fpsNumerator": 24,
+    "fpsDenominator": 1,
+    "frames": 24,
+    "event": {"id": "beacon.signal", "frame": 6},
+    "springRate": 11,
+    "damping": 5
+  }
+}

@@ -1,0 +1,1490 @@
+{
+  "unidades": "metros internamente e milímetros nas métricas",
+  "ambiente": {
+    "python": "3.12.16",
+    "plataforma": "Linux",
+    "machine": "x86_64"
+  },
+  "malha": {
+    "faces_rev0": 16,
+    "faces_rev1": 296,
+    "ordem_rev1_muda_com_seed": 528,
+    "permutacao_preserva_saida": true,
+    "amostras_temporais_morph_LBS": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "ancoras": 24,
+  "metodos": {
+    "A_indice": {
+      "chart_certo": 4,
+      "erro_maximo_mm": 280.941904,
+      "erro_medio_mm": 179.5686966
+    },
+    "A_proximidade": {
+      "chart_certo": 20,
+      "erro_maximo_mm": 51.5640457,
+      "erro_medio_mm": 18.51072,
+      "lado_errado": 4
+    },
+    "B_chart": {
+      "chart_certo": 24,
+      "erro_maximo_mm": 0.0841789,
+      "erro_medio_mm": 0.0285653,
+      "erro_maximo_poses_mm": 0.403224
+    }
+  },
+  "orientacao": {
+    "max_aresta_erro_graus": 94.1668642,
+    "max_chart_erro_graus": 1.9479737,
+    "max_aresta_desvio_em_12mm": 17.5763047,
+    "max_chart_desvio_em_12mm": 0.407963
+  },
+  "casos_negativos": {
+    "chart_removido": "chart-ausente",
+    "dominio_reduzido": "fora-do-dominio",
+    "face_colapsada": "face-colapsada",
+    "versao_incompativel": "revisao-de-chart-incompativel",
+    "charts_sobrepostos": "chart-sobreposto",
+    "borda_descontinua": "borda-de-chart-descontinua"
+  },
+  "colisoes": {
+    "raio_capsula_mm": 28.0,
+    "estatico": [
+      {
+        "caso": "limpo",
+        "clearance_endpoints_mm": 58.5390085,
+        "clearance_segmentos_mm": 5.0,
+        "parametros_mais_proximos": [
+          0.5,
+          0.5
+        ],
+        "penetra_endpoints": false,
+        "penetra_segmentos": false
+      },
+      {
+        "caso": "corte-da-capsula",
+        "clearance_endpoints_mm": 52.399005,
+        "clearance_segmentos_mm": -20.0,
+        "parametros_mais_proximos": [
+          0.5,
+          0.5
+        ],
+        "penetra_endpoints": false,
+        "penetra_segmentos": true
+      },
+      {
+        "caso": "paralelo-interno",
+        "clearance_endpoints_mm": 30.1893461,
+        "clearance_segmentos_mm": -9.0,
+        "parametros_mais_proximos": [
+          0.25,
+          0.0
+        ],
+        "penetra_endpoints": false,
+        "penetra_segmentos": true
+      },
+      {
+        "caso": "contato-tangente",
+        "clearance_endpoints_mm": 56.7584804,
+        "clearance_segmentos_mm": 0.0,
+        "parametros_mais_proximos": [
+          0.5,
+          0.5
+        ],
+        "penetra_endpoints": false,
+        "penetra_segmentos": false
+      },
+      {
+        "caso": "ponto-degenerado",
+        "clearance_endpoints_mm": -11.0,
+        "clearance_segmentos_mm": -11.0,
+        "parametros_mais_proximos": [
+          0.0,
+          0.5454545
+        ],
+        "penetra_endpoints": true,
+        "penetra_segmentos": true
+      }
+    ],
+    "frames_0_05_1_clearance_mm": [
+      37.0,
+      -28.0,
+      37.0
+    ],
+    "tunelamento_em_0_1": true,
+    "mecha_mecha": {
+      "clearance_segmentos_mm": -2.0,
+      "clearance_endpoints_mm": 51.1489282,
+      "parametros_mais_proximos": [
+        0.5,
+        0.5
+      ],
+      "raios_somados_mm": 6
+    }
+  },
+  "gates": {
+    "24_ancoras_sem_troca_de_chart": true,
+    "baselines_detectam_regressao": true,
+    "erro_repouso_abaixo_025mm": true,
+    "erro_poses_abaixo_08mm": true,
+    "barycentrica_finitas_consistentes": true,
+    "pesos_finitos_normalizados": true,
+    "atlas_reempacotado_nos_24": true,
+    "seis_falhas_explicitas": true,
+    "orientacao_derivada_dentro_de_3_graus": true,
+    "orientacao_aresta_revela_desvio_maior_que_20_graus": true,
+    "capsula_detecta_duas_penetracoes_entre_nos": true,
+    "tunelamento_temporal_caracterizado": true,
+    "mechas_intersectam_sem_endpoints_dentro": true
+  },
+  "evidencia_por_ancora": [
+    {
+      "id": "couro.E.franja.01",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        0.18,
+        0.21
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.0496,
+        0.22849999999999998
+      ],
+      "uv_atlas_revisao_nova": [
+        0.8062,
+        0.7470000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 173.751209
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 28.0770901
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0552424,
+        "erro_poses_mm": [
+          0.0797634,
+          0.133925,
+          0.1943994,
+          0.256205
+        ],
+        "face": "0:0:0:0",
+        "barycentrica": [
+          0.1,
+          0.06,
+          0.84
+        ],
+        "pesos_interpolados": [
+          0.2489,
+          0.7511
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 1.9479737,
+        "chart_erro_graus": 1.9479737,
+        "aresta_desvio_em_12mm": 0.407963,
+        "chart_desvio_em_12mm": 0.407963
+      }
+    },
+    {
+      "id": "couro.E.franja.02",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        0.43,
+        0.37
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.1046,
+        0.3645
+      ],
+      "uv_atlas_revisao_nova": [
+        0.8414,
+        0.5345000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 155.7216523
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 29.242792
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0473506,
+        "erro_poses_mm": [
+          0.0562471,
+          0.0967608,
+          0.1434912,
+          0.1906472
+        ],
+        "face": "0:2:1:0",
+        "barycentrica": [
+          0.37,
+          0.15,
+          0.48
+        ],
+        "pesos_interpolados": [
+          0.4247,
+          0.5753
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 1.1080293,
+        "chart_erro_graus": 1.1080293,
+        "aresta_desvio_em_12mm": 0.2320615,
+        "chart_desvio_em_12mm": 0.2320615
+      }
+    },
+    {
+      "id": "couro.E.franja.03",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        0.64,
+        0.79
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.15080000000000002,
+        0.7215
+      ],
+      "uv_atlas_revisao_nova": [
+        0.9338,
+        0.356
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 115.1607596
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 30.2570508
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0841789,
+        "erro_poses_mm": [
+          0.125454,
+          0.2116498,
+          0.3066725,
+          0.403224
+        ],
+        "face": "0:3:3:0",
+        "barycentrica": [
+          0.8,
+          0.04,
+          0.16
+        ],
+        "pesos_interpolados": [
+          0.6095,
+          0.3905
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.3626698,
+        "chart_erro_graus": 0.3626698,
+        "aresta_desvio_em_12mm": 0.0759573,
+        "chart_desvio_em_12mm": 0.0759573
+      }
+    },
+    {
+      "id": "couro.E.franja.04",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        0.83,
+        0.3
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.1926,
+        0.305
+      ],
+      "uv_atlas_revisao_nova": [
+        0.8260000000000001,
+        0.1945
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 236.3073439
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 14.5135296
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0197294,
+        "erro_poses_mm": [
+          0.0517902,
+          0.1023604,
+          0.1532679,
+          0.2029426
+        ],
+        "face": "0:4:1:0",
+        "barycentrica": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "pesos_interpolados": [
+          0.6636,
+          0.3364
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.4621289,
+        "chart_erro_graus": 0.4621289,
+        "aresta_desvio_em_12mm": 0.0967878,
+        "chart_desvio_em_12mm": 0.0967878
+      }
+    },
+    {
+      "id": "couro.E.franja.05",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        0.95,
+        0.74
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.219,
+        0.679
+      ],
+      "uv_atlas_revisao_nova": [
+        0.9228000000000001,
+        0.09250000000000004
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 263.8056462
+      },
+      "A_proximidade": {
+        "chart_certo": false,
+        "lado_certo": false,
+        "erro_mm": 51.5640457
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0197294,
+        "erro_poses_mm": [
+          0.0869978,
+          0.1696168,
+          0.2528893,
+          0.3353555
+        ],
+        "face": "0:4:2:1",
+        "barycentrica": [
+          0.04,
+          0.75,
+          0.21
+        ],
+        "pesos_interpolados": [
+          0.7952,
+          0.2048
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 49.1859899,
+        "chart_erro_graus": 0.0907824,
+        "aresta_desvio_em_12mm": 9.988071,
+        "chart_desvio_em_12mm": 0.0190134
+      }
+    },
+    {
+      "id": "couro.E.franja.06",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "E",
+        "franja"
+      ],
+      "chart_uv": [
+        1.0,
+        0.51
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.23,
+        0.4835
+      ],
+      "uv_atlas_revisao_nova": [
+        0.8722,
+        0.05
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 246.1338328
+      },
+      "A_proximidade": {
+        "chart_certo": false,
+        "lado_certo": false,
+        "erro_mm": 45.9866125
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0,
+        "erro_poses_mm": [
+          0.0046521,
+          0.0092405,
+          0.0137164,
+          0.0180324
+        ],
+        "face": "0:4:2:0",
+        "barycentrica": [
+          0.0,
+          0.96,
+          0.04
+        ],
+        "pesos_interpolados": [
+          0.7963,
+          0.2037
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.0917459,
+        "chart_erro_graus": 0.0917459,
+        "aresta_desvio_em_12mm": 0.0192152,
+        "chart_desvio_em_12mm": 0.0192152
+      }
+    },
+    {
+      "id": "couro.D.franja.01",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        0.18,
+        0.21
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.2996,
+        0.22849999999999998
+      ],
+      "uv_atlas_revisao_nova": [
+        0.5562,
+        0.7470000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 239.7884259
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.1083662
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.060253,
+        "erro_poses_mm": [
+          0.0751688,
+          0.1176457,
+          0.1679905,
+          0.2206117
+        ],
+        "face": "1:1:1:0",
+        "barycentrica": [
+          0.74,
+          0.0,
+          0.26
+        ],
+        "pesos_interpolados": [
+          0.2189,
+          0.7811
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.4013452,
+        "chart_erro_graus": 0.4013452,
+        "aresta_desvio_em_12mm": 0.0840574,
+        "chart_desvio_em_12mm": 0.0840574
+      }
+    },
+    {
+      "id": "couro.D.franja.02",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        0.43,
+        0.37
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.3546,
+        0.3645
+      ],
+      "uv_atlas_revisao_nova": [
+        0.5914,
+        0.5345000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 230.2701544
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.5359896
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.000689,
+        "erro_poses_mm": [
+          0.0063585,
+          0.0127319,
+          0.0191093,
+          0.0254452
+        ],
+        "face": "1:3:2:0",
+        "barycentrica": [
+          0.77,
+          0.01,
+          0.22
+        ],
+        "pesos_interpolados": [
+          0.3947,
+          0.6053
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.3381636,
+        "chart_erro_graus": 0.3381636,
+        "aresta_desvio_em_12mm": 0.0708247,
+        "chart_desvio_em_12mm": 0.0708247
+      }
+    },
+    {
+      "id": "couro.D.franja.03",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        0.64,
+        0.79
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.40080000000000005,
+        0.7215
+      ],
+      "uv_atlas_revisao_nova": [
+        0.6838,
+        0.356
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 264.5899086
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 5.744335
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.039083,
+        "erro_poses_mm": [
+          0.0629163,
+          0.1062118,
+          0.1512685,
+          0.1951497
+        ],
+        "face": "1:4:4:1",
+        "barycentrica": [
+          0.26,
+          0.48,
+          0.26
+        ],
+        "pesos_interpolados": [
+          0.5795,
+          0.4205
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 43.2615735,
+        "chart_erro_graus": 0.392039,
+        "aresta_desvio_em_12mm": 8.8469783,
+        "chart_desvio_em_12mm": 0.0821083
+      }
+    },
+    {
+      "id": "couro.D.franja.04",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        0.83,
+        0.3
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.4426,
+        0.305
+      ],
+      "uv_atlas_revisao_nova": [
+        0.5760000000000001,
+        0.1945
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 239.5140585
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.5683935
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0476011,
+        "erro_poses_mm": [
+          0.0597238,
+          0.0925587,
+          0.1302042,
+          0.1683654
+        ],
+        "face": "1:5:1:0",
+        "barycentrica": [
+          0.19,
+          0.01,
+          0.8
+        ],
+        "pesos_interpolados": [
+          0.6336,
+          0.3664
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 1.233595,
+        "chart_erro_graus": 1.233595,
+        "aresta_desvio_em_12mm": 0.2583585,
+        "chart_desvio_em_12mm": 0.2583585
+      }
+    },
+    {
+      "id": "couro.D.franja.05",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        0.95,
+        0.74
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.469,
+        0.679
+      ],
+      "uv_atlas_revisao_nova": [
+        0.6728000000000001,
+        0.09250000000000004
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 267.6849221
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 6.0042938
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0482275,
+        "erro_poses_mm": [
+          0.0690668,
+          0.1121285,
+          0.1578633,
+          0.2023546
+        ],
+        "face": "1:6:4:0",
+        "barycentrica": [
+          0.35,
+          0.21,
+          0.44
+        ],
+        "pesos_interpolados": [
+          0.7652,
+          0.2348
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.6670886,
+        "chart_erro_graus": 0.6670886,
+        "aresta_desvio_em_12mm": 0.1397139,
+        "chart_desvio_em_12mm": 0.1397139
+      }
+    },
+    {
+      "id": "couro.D.franja.06",
+      "tipo": "hair",
+      "chart": [
+        "couro",
+        "D",
+        "franja"
+      ],
+      "chart_uv": [
+        1.0,
+        0.51
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.48,
+        0.4835
+      ],
+      "uv_atlas_revisao_nova": [
+        0.6222,
+        0.05
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 250.3884229
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 5.3921284
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0,
+        "erro_poses_mm": [
+          0.002172,
+          0.0043318,
+          0.0064681,
+          0.0085697
+        ],
+        "face": "1:6:3:1",
+        "barycentrica": [
+          0.94,
+          0.06,
+          0.0
+        ],
+        "pesos_interpolados": [
+          0.7663,
+          0.2337
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 87.3585316,
+        "chart_erro_graus": 1.432489,
+        "aresta_desvio_em_12mm": 16.5748977,
+        "chart_desvio_em_12mm": 0.300012
+      }
+    },
+    {
+      "id": "roupa.E.costura.01",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        0.18,
+        0.21
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.5496,
+        0.22849999999999998
+      ],
+      "uv_atlas_revisao_nova": [
+        0.3062,
+        0.7470000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 280.941904
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 28.0315189
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0171432,
+        "erro_poses_mm": [
+          0.0277137,
+          0.0485167,
+          0.0710021,
+          0.0936964
+        ],
+        "face": "2:1:1:0",
+        "barycentrica": [
+          0.92,
+          0.03,
+          0.05
+        ],
+        "pesos_interpolados": [
+          0.2489,
+          0.7511
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.1196877,
+        "chart_erro_graus": 0.1196877,
+        "aresta_desvio_em_12mm": 0.0250673,
+        "chart_desvio_em_12mm": 0.0250673
+      }
+    },
+    {
+      "id": "roupa.E.costura.02",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        0.43,
+        0.37
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.6046,
+        0.3645
+      ],
+      "uv_atlas_revisao_nova": [
+        0.34140000000000004,
+        0.5345000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 262.9413184
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 29.1974322
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0234787,
+        "erro_poses_mm": [
+          0.0472234,
+          0.0931966,
+          0.1407543,
+          0.1878208
+        ],
+        "face": "2:2:1:1",
+        "barycentrica": [
+          0.15,
+          0.43,
+          0.42
+        ],
+        "pesos_interpolados": [
+          0.4247,
+          0.5753
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 94.1668642,
+        "chart_erro_graus": 0.3559061,
+        "aresta_desvio_em_12mm": 17.5763047,
+        "chart_desvio_em_12mm": 0.0745407
+      }
+    },
+    {
+      "id": "roupa.E.costura.03",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        0.64,
+        0.79
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.6508,
+        0.7215
+      ],
+      "uv_atlas_revisao_nova": [
+        0.4338,
+        0.356
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 114.9898356
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 20.5282439
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0156525,
+        "erro_poses_mm": [
+          0.0353826,
+          0.0654095,
+          0.096487,
+          0.1275005
+        ],
+        "face": "2:3:3:1",
+        "barycentrica": [
+          0.05,
+          0.84,
+          0.11
+        ],
+        "pesos_interpolados": [
+          0.6095,
+          0.3905
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 62.9351982,
+        "chart_erro_graus": 0.1151148,
+        "aresta_desvio_em_12mm": 12.5283915,
+        "chart_desvio_em_12mm": 0.0241096
+      }
+    },
+    {
+      "id": "roupa.E.costura.04",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        0.83,
+        0.3
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.6926,
+        0.305
+      ],
+      "uv_atlas_revisao_nova": [
+        0.326,
+        0.1945
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 104.8274853
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 9.9632704
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0037268,
+        "erro_poses_mm": [
+          0.0193295,
+          0.0382481,
+          0.0569411,
+          0.0751023
+        ],
+        "face": "2:4:1:1",
+        "barycentrica": [
+          0.5,
+          0.48,
+          0.02
+        ],
+        "pesos_interpolados": [
+          0.6636,
+          0.3364
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 94.0009633,
+        "chart_erro_graus": 1.1886118,
+        "aresta_desvio_em_12mm": 17.5526264,
+        "chart_desvio_em_12mm": 0.2489378
+      }
+    },
+    {
+      "id": "roupa.E.costura.05",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        0.95,
+        0.74
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.719,
+        0.679
+      ],
+      "uv_atlas_revisao_nova": [
+        0.4228,
+        0.09250000000000004
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 110.4933519
+      },
+      "A_proximidade": {
+        "chart_certo": false,
+        "lado_certo": false,
+        "erro_mm": 50.1627796
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0782624,
+        "erro_poses_mm": [
+          0.1158104,
+          0.1984086,
+          0.2881218,
+          0.3780288
+        ],
+        "face": "2:5:3:0",
+        "barycentrica": [
+          0.3,
+          0.0,
+          0.7
+        ],
+        "pesos_interpolados": [
+          0.7952,
+          0.2048
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 1.6287079,
+        "chart_erro_graus": 1.6287079,
+        "aresta_desvio_em_12mm": 0.3411043,
+        "chart_desvio_em_12mm": 0.3411043
+      }
+    },
+    {
+      "id": "roupa.E.costura.06",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "E",
+        "costura"
+      ],
+      "chart_uv": [
+        1.0,
+        0.51
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.73,
+        0.4835
+      ],
+      "uv_atlas_revisao_nova": [
+        0.37220000000000003,
+        0.05
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 99.2707877
+      },
+      "A_proximidade": {
+        "chart_certo": false,
+        "lado_certo": false,
+        "erro_mm": 45.9784924
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0,
+        "erro_poses_mm": [
+          0.0221815,
+          0.0440728,
+          0.0654377,
+          0.0860457
+        ],
+        "face": "2:5:2:1",
+        "barycentrica": [
+          0.45,
+          0.55,
+          0.0
+        ],
+        "pesos_interpolados": [
+          0.7963,
+          0.2037
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 93.0822609,
+        "chart_erro_graus": 1.0561818,
+        "aresta_desvio_em_12mm": 17.4208399,
+        "chart_desvio_em_12mm": 0.2212031
+      }
+    },
+    {
+      "id": "roupa.D.costura.01",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        0.18,
+        0.21
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.7996,
+        0.22849999999999998
+      ],
+      "uv_atlas_revisao_nova": [
+        0.0562,
+        0.7470000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 248.1653395
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.0954368
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0465581,
+        "erro_poses_mm": [
+          0.0618136,
+          0.1024992,
+          0.1492985,
+          0.1977777
+        ],
+        "face": "3:1:1:1",
+        "barycentrica": [
+          0.53,
+          0.44,
+          0.03
+        ],
+        "pesos_interpolados": [
+          0.2189,
+          0.7811
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 58.6574117,
+        "chart_erro_graus": 0.9045135,
+        "aresta_desvio_em_12mm": 11.7556634,
+        "chart_desvio_em_12mm": 0.1894389
+      }
+    },
+    {
+      "id": "roupa.D.costura.02",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        0.43,
+        0.37
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.8546,
+        0.3645
+      ],
+      "uv_atlas_revisao_nova": [
+        0.0914,
+        0.5345000000000001
+      ],
+      "A_indice": {
+        "chart_certo": false,
+        "erro_mm": 236.5676497
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.5377986
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0458394,
+        "erro_poses_mm": [
+          0.0438945,
+          0.0653814,
+          0.0956524,
+          0.1283949
+        ],
+        "face": "3:3:2:1",
+        "barycentrica": [
+          0.41,
+          0.03,
+          0.56
+        ],
+        "pesos_interpolados": [
+          0.3947,
+          0.6053
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 88.096531,
+        "chart_erro_graus": 0.69429,
+        "aresta_desvio_em_12mm": 16.6863382,
+        "chart_desvio_em_12mm": 0.1454109
+      }
+    },
+    {
+      "id": "roupa.D.costura.03",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        0.64,
+        0.79
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.9008,
+        0.7215
+      ],
+      "uv_atlas_revisao_nova": [
+        0.18380000000000002,
+        0.356
+      ],
+      "A_indice": {
+        "chart_certo": true,
+        "erro_mm": 31.996556
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 5.7482773
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0112602,
+        "erro_poses_mm": [
+          0.0213891,
+          0.0384083,
+          0.0557744,
+          0.0726896
+        ],
+        "face": "3:5:5:1",
+        "barycentrica": [
+          0.47,
+          0.12,
+          0.41
+        ],
+        "pesos_interpolados": [
+          0.5795,
+          0.4205
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 57.061627,
+        "chart_erro_graus": 0.7709004,
+        "aresta_desvio_em_12mm": 11.4631516,
+        "chart_desvio_em_12mm": 0.1614558
+      }
+    },
+    {
+      "id": "roupa.D.costura.04",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        0.83,
+        0.3
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.9426,
+        0.305
+      ],
+      "uv_atlas_revisao_nova": [
+        0.076,
+        0.1945
+      ],
+      "A_indice": {
+        "chart_certo": true,
+        "erro_mm": 54.0556411
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 4.5720516
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0071874,
+        "erro_poses_mm": [
+          0.0217019,
+          0.0405607,
+          0.0591296,
+          0.0770336
+        ],
+        "face": "3:6:2:0",
+        "barycentrica": [
+          0.36,
+          0.54,
+          0.1
+        ],
+        "pesos_interpolados": [
+          0.6336,
+          0.3664
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.170306,
+        "chart_erro_graus": 0.170306,
+        "aresta_desvio_em_12mm": 0.0356688,
+        "chart_desvio_em_12mm": 0.0356688
+      }
+    },
+    {
+      "id": "roupa.D.costura.05",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        0.95,
+        0.74
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.969,
+        0.679
+      ],
+      "uv_atlas_revisao_nova": [
+        0.1728,
+        0.09250000000000004
+      ],
+      "A_indice": {
+        "chart_certo": true,
+        "erro_mm": 35.7353783
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 6.0233907
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0143747,
+        "erro_poses_mm": [
+          0.0285636,
+          0.0503561,
+          0.0718465,
+          0.0921055
+        ],
+        "face": "3:7:5:0",
+        "barycentrica": [
+          0.4,
+          0.42,
+          0.18
+        ],
+        "pesos_interpolados": [
+          0.7652,
+          0.2348
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.2977646,
+        "chart_erro_graus": 0.2977646,
+        "aresta_desvio_em_12mm": 0.0623636,
+        "chart_desvio_em_12mm": 0.0623636
+      }
+    },
+    {
+      "id": "roupa.D.costura.06",
+      "tipo": "cloth",
+      "chart": [
+        "roupa",
+        "D",
+        "costura"
+      ],
+      "chart_uv": [
+        1.0,
+        0.51
+      ],
+      "uv_atlas_revisao_antiga": [
+        0.98,
+        0.4835
+      ],
+      "uv_atlas_revisao_nova": [
+        0.1222,
+        0.05
+      ],
+      "A_indice": {
+        "chart_certo": true,
+        "erro_mm": 46.5471347
+      },
+      "A_proximidade": {
+        "chart_certo": true,
+        "lado_certo": true,
+        "erro_mm": 5.4239596
+      },
+      "B_chart": {
+        "chart_certo": true,
+        "erro_mm": 0.0,
+        "erro_poses_mm": [
+          0.0080246,
+          0.0160036,
+          0.0238942,
+          0.031654
+        ],
+        "face": "3:7:3:0",
+        "barycentrica": [
+          -0.0,
+          0.43,
+          0.57
+        ],
+        "pesos_interpolados": [
+          0.7663,
+          0.2337
+        ]
+      },
+      "orientacao": {
+        "aresta_erro_graus": 0.961122,
+        "chart_erro_graus": 0.961122,
+        "aresta_desvio_em_12mm": 0.2012946,
+        "chart_desvio_em_12mm": 0.2012946
+      }
+    }
+  ]
+}

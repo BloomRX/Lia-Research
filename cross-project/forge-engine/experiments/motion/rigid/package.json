@@ -1,0 +1,13 @@
+{
+  "name": "forge-engine-motion-rigid-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "experiment": "node probe.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "0.21.0",
+    "jolt-physics": "1.1.2"
+  }
+}

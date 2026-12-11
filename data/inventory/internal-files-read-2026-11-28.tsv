@@ -1,0 +1,45 @@
+# rodada 33 · arquivos próprios lidos um a um via `gh api repos/<repo>/contents/<caminho>?ref=<branch>` em 2026-11-28 · 43 caminhos (42 leram conteúdo, 1 retornaram 404 e ficaram registrados como inexistentes no ref) · marcas procuradas: rollback, autosave, identidade, mascara, proveniencia, lote, checkpoint · nenhuma execução, nenhum material de terceiros aberto
+repo	ref	caminho	linhas_arquivo	bytes	marcas_encontradas	cobertura	primeira_linha_nao_vazia	obs
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/agent_core.py	292	14694	"{""autosave"": 5}"	porção de 120 linhas + marcas	"""""""Núcleo do agent: histórico, loop de ferramentas e prompt de sistema."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/llm.py	692	30166	"{""mascara"": 17}"	porção de 120 linhas + marcas	"""""""Cliente Gemini (REST, sem dependências externas) com rotação de chaves."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/keys.py	182	6304	"{""mascara"": 1}"	porção de 120 linhas + marcas	"""""""Armazenamento e rotação de chaves de API (Gemini) — 100% local, fora do git."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/tools_registry.py	334	14746	nenhuma	porção de 120 linhas + marcas	"""""""Registro de tools: schemas (p/ o Gemini) + despacho (roda o handler)."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/rig_profiles.py	234	10248	nenhuma	porção de 120 linhas + marcas	"""""""Perfis de esqueleto do Bloom Agent (M1+)."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/bl.py	301	11370	nenhuma	porção de 120 linhas + marcas	"""""""Camada fina sobre bpy — o ÚNICO módulo do core que importa Blender."	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/bloom_agent/blender_manifest.toml	14	438	"{""proveniencia"": 1}"	lido na íntegra	"schema_version = ""1.0.0"""	
+BloomRX/3d-create	arena/01a0d27a-3d-create	agent/tools/model_probe.py	0	0	—	caminho não existe no ref consultado (404)		registrado como inexistente
+BloomRX/3d-create	arena/01a0d27a-3d-create	tools/model_probe.py	140	5359	nenhuma	porção de 120 linhas + marcas	# -*- coding: utf-8 -*-	
+BloomRX/3d-create	arena/01a0d27a-3d-create	plugins/README.md	45	3301	"{""proveniencia"": 1}"	lido na íntegra	# plugins/ — zips dos plugins (instalados pelo BLOOM.bat)	
+BloomRX/3d-create	arena/01a0d27a-3d-create	docs/PIPELINE.md	120	7487	"{""rollback"": 2, ""autosave"": 2}"	porção de 120 linhas + marcas	# PIPELINE — Bloom Agent (especificação de engenharia)	
+BloomRX/3d-create	arena/01a0d27a-3d-create	docs/ANIME_RECIPES.md	390	26250	"{""proveniencia"": 7, ""checkpoint"": 1}"	porção de 120 linhas + marcas	# Receituário estilo anime 3D (padrão estúdio — WuWa/Hsin)	
+BloomRX/3d-create	arena/01a0d27a-3d-create	ASSET_BANK.md	42	2552	"{""proveniencia"": 5}"	lido na íntegra	# Asset Bank do Bloom — como alimentar (free e comprado)	
+BloomRX/3d-create	arena/01a0d27a-3d-create	colab/hairdeck_bloom.ipynb	166	6769	"{""proveniencia"": 2}"	porção de 120 linhas + marcas	{	
+BloomRX/3d-sprite	arena/01a098db-3d-sprite	tools/README.md	95	4630	"{""checkpoint"": 1}"	porção de 95 linhas + marcas	# DevKit universal	
+BloomRX/3d-sprite	arena/01a098db-3d-sprite	tools/project_cli.py	1193	64159	"{""proveniencia"": 4, ""checkpoint"": 16}"	porção de 120 linhas + marcas	#!/usr/bin/env python3	
+BloomRX/3d-sprite	arena/01a098db-3d-sprite	DevKit.bat	45	1040	nenhuma	lido na íntegra	@echo off	
+BloomRX/3d-sprite	arena/01a098db-3d-sprite	devkit.json	29	591	nenhuma	lido na íntegra	{	
+BloomRX/3d-sprite	arena/01a098db-3d-sprite	spriteforge/app/index.html	640	34764	nenhuma	porção de 120 linhas + marcas	<!DOCTYPE html>	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	custom_nodes/ComfyUI-Lia-TextureProjection/README.md	69	4104	"{""mascara"": 2, ""proveniencia"": 1}"	lido na íntegra	# ComfyUI-Lia-TextureProjection	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	custom_nodes/ComfyUI-Lia-TextureProjection/nodes.py	479	26905	"{""mascara"": 32, ""lote"": 3}"	porção de 120 linhas + marcas	# -*- coding: utf-8 -*-	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	custom_nodes/ComfyUI-Lia-TextureProjection/projection.py	537	26563	"{""mascara"": 17, ""proveniencia"": 2}"	porção de 120 linhas + marcas	# -*- coding: utf-8 -*-	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	custom_nodes/ComfyUI-Lia-TextureProjection/LICENSE	21	1088	"{""proveniencia"": 2}"	lido na íntegra	MIT License	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	Workflows/Lia_Texturizar.json	16298	277374	"{""mascara"": 165}"	porção de 120 linhas + marcas	{	
+BloomRX/ComfyUI_Colab	arena/01a0906c-comfyui-colab	licencas/INDICE.md	45	3863	"{""proveniencia"": 8}"	lido na íntegra	# Índice de licenças	
+BloomRX/ChibiCreate	arena/01a07ece-chibicreate	scripts/chibi/recipe.py	195	6065	"{""proveniencia"": 16, ""lote"": 4}"	porção de 120 linhas + marcas	"""""""Sistema de recipes (spec §7)."	
+BloomRX/ChibiCreate	arena/01a07ece-chibicreate	config/quality_gates.yaml	84	2366	"{""proveniencia"": 2}"	porção de 84 linhas + marcas	# ChibiCreate — quality gates	
+BloomRX/ChibiCreate	arena/01a07ece-chibicreate	LICENSES.md	206	10796	"{""identidade"": 1, ""proveniencia"": 50, ""checkpoint"": 5}"	porção de 120 linhas + marcas	# LICENÇAS — registro de conformidade	
+BloomRX/ChibiCreate	arena/01a07ece-chibicreate	characters/waifu_001/STATUS.md	21	373	nenhuma	lido na íntegra	# STATUS — waifu_001	
+BloomRX/LiaVoiceStudio	arena/e6163ffc-liavoicestudio	run-lab.bat	2173	97446	"{""proveniencia"": 21, ""lote"": 2}"	porção de 120 linhas + marcas	@echo off	
+BloomRX/LiaVoiceStudio	arena/e6163ffc-liavoicestudio	README.md	113	4672	"{""rollback"": 1, ""proveniencia"": 4}"	porção de 113 linhas + marcas	# LiaVoiceStudio — laboratório de avaliação do VoiceStudio	
+BloomRX/Lia-Project	codex/forge-humanoid-stage	docs/reports/LIA-DESKTOP-FORGE-HUMANOID-WINDOWS.md	64	9062	"{""proveniencia"": 2, ""checkpoint"": 2}"	lido na íntegra	# Lia Desktop · animação humanoide do Forge no Windows	
+BloomRX/Lia-Project	main	docs/project/CURRENT-STATE.md	2054	159326	"{""rollback"": 2, ""identidade"": 14, ""proveniencia"": 8, ""lote"": 1, ""checkpoint"": 12}"	porção de 120 linhas + marcas	# LIA — Estado operacional atual (living state)	
+BloomRX/Lia-Project	main	lia/core/src/memory/contracts.ts	30	1634	nenhuma	lido na íntegra	export const LIA_MEMORY_LIMITS = { entries: 100, text: 500, query: 4000, context: 2000, retrieved: 4 } as cons	
+BloomRX/Lia-Project	main	.agents/skills/alethe/SKILL.md	311	21461	nenhuma	porção de 120 linhas + marcas	---	
+BloomRX/Lia-AgentHub	main	docs/architecture/DATA-STORAGE-AND-PORTABILITY.md	428	25275	"{""proveniencia"": 12}"	porção de 120 linhas + marcas	# Dados, armazenamento e portabilidade	
+BloomRX/Lia-AgentHub	feat/file-provenance-pilot-20261126	src/lia_agenthub/adapters/packager.py	426	18644	"{""proveniencia"": 71}"	porção de 120 linhas + marcas	"""""""Empacotamento e exportação — formato .lia-capability (M7)."	
+BloomRX/Lia-Studio	feat/forge-v1-json-workspace-20261126	docs/ANIMATION-AUTHORING-V1.md	167	10656	"{""identidade"": 1, ""proveniencia"": 6}"	porção de 120 linhas + marcas	# Lia Studio — Animation Authoring V1 (fundação local)	
+BloomRX/Lia-Studio	feat/forge-v1-json-workspace-20261126	tools/verify_forge_v1_electron.cjs	312	14246	"{""proveniencia"": 13}"	porção de 120 linhas + marcas	"""use strict"";"	
+BloomRX/SilksongREA	arena/caee944a-silksongrea	.claude/skills/clean-room-orchestrator/SKILL.md	128	4210	nenhuma	porção de 120 linhas + marcas	---	
+BloomRX/animations-free	arena/01a0d265-animations-free	README.md	111	5513	"{""mascara"": 1, ""proveniencia"": 3}"	porção de 111 linhas + marcas	# animations-free	
+BloomRX/Lia-VRM-Tests	main	README.md	1	15	nenhuma	lido na íntegra	# Lia-VRM-Tests	
+BloomRX/Lia-Go	arena/f1ac5ed6-lia-go	docs/ARCHITECTURE.md	260	24881	"{""identidade"": 1}"	porção de 120 linhas + marcas	# Arquitetura e análise de viabilidade — Lia Go	

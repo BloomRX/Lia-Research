@@ -1,0 +1,23 @@
+# Física, animação e áudio no mesmo relógio
+
+A timeline mantém posições e durações racionais. Física avança em passos fixos, com ordem estável de operações. O mixer amostra clips e eventos no domínio de amostras. O viewport pode omitir frames durante playback. O bake de produção registra versão do solver, seed, passo, subpassos, parâmetros, revisão da entrada e eventos, com execução independente do FPS da tela.
+
+| Domínio | Candidato | Condição de integração |
+|---|---|---|
+| Rígidos, picking e colisores | Rapier (Rust, Apache-2.0 no projeto) e Jolt (C++, MIT). Ambos têm opções WASM observadas no laboratório. | Fixar build, precisão e configuração. Comparar contatos ordenados, tolerância de penetração, estabilidade e custo em cena com pilhas, túnel, movimento rápido e volumes representativos. [Rapier](https://rapier.rs/) · [Jolt](https://github.com/jrouwe/JoltPhysics) |
+| Animação esquelética | Ozz Animation (MIT) para amostragem e blending de runtime. | Testar retargeting e conversão separadamente, com escala, pose de descanso, retarget de comprimento, raiz, rotação e todos os pesos. Validar licença de cada ferramenta de importação, incluindo SDK FBX. [Ozz](https://github.com/guillaumeblanc/ozz-animation) |
+| Roupa, cabelo e acessórios | Verlet e spring chains para acessórios simples. PBD/XPBD por restrições para comprimento, flexão, volume, contatos e tecido. Spring bones interoperáveis quando exigido pelo consumidor VRM. | Testar após saltos de timeline e retomada, escala, limite de penetração, deformação máxima, continuidade e “pose de descanso”. Cadeias, tecido e soft bodies exigem fixtures próprias. [XPBD](https://doi.org/10.1145/2994258.2994272) · [VRM SpringBone](https://github.com/vrm-c/vrm-specification/tree/master/specification/VRMC_springBone-1.0) |
+| Pele e deformação orgânica | Linear blend como piso de intercâmbio glTF. Dual quaternion, corrective shapes e deformações musculares como opções de produção. | Comparar perda de volume e articulações extremas e publicar bake compatível com consumidor. Verificar todos os vértices deformáveis e regiões protegidas. |
+| VFX | Família de partículas, trajectories, trails, máscaras, curvas de vida e sprites animados. Effekseer como laboratório externo. | Declarar ordem de update, seed e semântica de blend. Guardar opções CPU/GPU e comparar frame e limites de tolerância. [Effekseer](https://github.com/Effekseer/Effekseer) |
+| Síntese SFX | FunDSP (MIT OR Apache-2.0) por nós para osciladores, envelopes, filtros, modulação e mix. jfxr e Bfxr como referências de parâmetros e presets. | Fixar taxa, semente e limites de nível de áudio e recursos por instância. Auditar dependências, presets e arte separadamente. [FunDSP](https://github.com/SamiPerttu/fundsp) · [jfxr](https://github.com/ttencate/jfxr) |
+| I/O e análise | miniaudio como candidato C de I/O. Audacity para inspeção e edição de referência. | Separar render offline PCM, monitoramento realtime, codecs e drivers. Sem alocar, bloquear ou fazer I/O de arquivos no callback crítico. [miniaudio](https://miniaud.io/docs/manual/index.html) · [Audacity](https://github.com/audacity/audacity) |
+
+## Evidência de sinergia
+
+A fixture própria de faixa sintética XPBD (80 pontos, 392 restrições) teve o primeiro contato no tick 148.000 em ambas as configurações. O evento alimentou uma síntese PCM com ataque detectado uma amostra após o índice 29.600 e um VFX que aparece no quadro 19 a 30000/1001 FPS, com quantização visual de 17,30 ms. De 1 para 8 iterações, o erro máximo relativo das arestas caiu de 5,88% para 3,93%. O p95 de um passo no host aumentou de 0,795 ms para 3,002 ms. O replay repetiu os hashes na mesma máquina em cada configuração. O colisor simples e o protótipo sem autocontato oferecem cobertura sintética limitada. [Prova de movimento](../experiments/motion/README.md)
+
+Rapier e Jolt detectaram contato no mesmo passo 61 em uma única esfera. As trajetórias tiveram hashes diferentes entre motores e repetiram no mesmo host após quantização a sete casas. Os tempos por passo dependem da versão WASM, implementação, aquecimento e geometria. Nenhum deles foi escolhido para distribuição. [Resultados rígidos](../experiments/motion/results/rigid-results.json)
+
+## Escopo sugerido
+
+Primeiro, eventos tipados e bake repetível de animação de partes, folhas e efeitos curtos. Em seguida, clips esqueléticos e física secundária leve com oráculos. Deixar tecido volumétrico, cabelos com autocontato, fluidos e músculos para gates com uma cena de referência aprovada. Edição de música, voz, vídeo e composição cinematográfica dependem de caso de produção, qualidade, orçamento de latência e direitos de modelos, gravações, samples e codecs.

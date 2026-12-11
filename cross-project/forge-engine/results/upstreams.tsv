@@ -1,0 +1,67 @@
+repository	ref	sha	archived	spdx_metadata	status
+AcademySoftwareFoundation/MaterialX	main	8e36e88674888dabd9e8bda2cbe52554331f85d4	false	Apache-2.0	PINNED
+AcademySoftwareFoundation/OpenColorIO	main	22dd9c4faa0d1b7cfb3d64d1a6e9cb454acc6cfd	false	BSD-3-Clause	PINNED
+AcademySoftwareFoundation/OpenTimelineIO	main	363d71e8a98626df89dc2762c3768666dc3f7c2f	false	Apache-2.0	PINNED
+armory3d/armorpaint	main	a79e092b5a033a5e7b744e0c6599b882c93a2068	false	NOASSERTION	PINNED
+aseprite/aseprite	main	e593180ee7cb0349f40c4e057f357830ebb0fa10	false		PINNED
+audacity/audacity	master	cfc1f6a514998159109e844b11486d27e3cdd339	false	NOASSERTION	PINNED
+bevyengine/bevy	main	5c485c424a0834de2a701c85af364ec72367bb22	false	Apache-2.0	PINNED
+blender/blender	main	bad613fc4c0956156bbbf44d406b576859bc228c	false	NOASSERTION	PINNED
+dimforge/rapier	master	475caa3ff4646fd9a796b67d14116256f4962bc7	false	Apache-2.0	PINNED
+Effekseer/Effekseer	master	b5700082b49bc5f919610880dafddc90211a9a4e	false	MIT	PINNED
+elalish/manifold	master	8b54948c7bb71cff20cdaf12c92898a33d183b0c	false	Apache-2.0	PINNED
+gfx-rs/wgpu	trunk	bfa9aff16046e7e248e58129369d4bffeeb33d8d	false	Apache-2.0	PINNED
+google/filament	main	863e7d72420e99f4efbed8cafa6a343f3407018d	false	Apache-2.0	PINNED
+gpuweb/gpuweb	main	8cd78d6b361c10ba3f4011a71e49d8682961b5cf			PINNED
+GraphiteEditor/Graphite	master	d8b9f67adb89283677de7c36b6945eba63befbf6	false	Apache-2.0	PINNED
+guillaumeblanc/ozz-animation	master	744eb9d99f606eda849acb0b1204f7a3dc20bca1	false	NOASSERTION	PINNED
+huxingyi/dust3d	master	02a0fc749453a389d12bdbce866fa19dde6e77e5	false	MIT	PINNED
+img2threejs/img2threejs	main	0c0c49bc168e648dbaf9c8c080474de0b3a941b6			PINNED
+increpare/bfxr	master	cbc77c3210738f8f427c45d6c121567d5c8e4adc			PINNED
+increpare/bfxr2	master	90adc72618d38a2e7ffc8a84f689653cb2191632			PINNED
+Inochi2D/inochi2d	main	08aa172c65b2f908aa8393301ce6fa85415da4d7	false	BSD-2-Clause	PINNED
+JannisX11/blockbench	master	0602f263ae3b9b0377b2614e7d86a29dbe0e8ee6	false	GPL-3.0	PINNED
+jpcy/xatlas	master	f700c7790aaa030e794b52ba7791a05c085faf0c	false	MIT	PINNED
+jrouwe/JoltPhysics	master	7c06cfc25903844e2b9e1618bb7b107969f9b607	false	MIT	PINNED
+KDE/krita	master	3e7cdd7984792229873dc0c81a27a3e367c8fa1b	false	GPL-3.0	PINNED
+libigl/libigl	main	f6ba2fab979df8904e86810c2a490b31fb6c37c6	false	GPL-3.0	PINNED
+linebender/resvg	main	664c8dc19fd94b61ba8cea619744a4309c6b6e09	false	Apache-2.0	PINNED
+linebender/vello	main	570f0c4dfa22b2fde082356ab69ee3ff2b93a12d	false	Apache-2.0	PINNED
+moh4696/open-3d-skills	main	53beb899e77f65d50160a3765f36f5ddb8b3c19b			PINNED
+mrdoob/three.js	dev	2d80cc8ae094aa1f397ca25b8f4cd1cc048c5051	false	MIT	PINNED
+Orama-Interactive/Pixelorama	master	efa7baef2b2029b993cf9df28f32211cb5309e04	false	MIT	PINNED
+PixarAnimationStudios/OpenUSD	dev	72d7fe3b8e67828e8d8f1d7c80ffe22b1536a16c	false	NOASSERTION	PINNED
+rodzill4/material-maker	master	842d7e17cdf1060793b4ae57d70d98f1b7b972a6	false	MIT	PINNED
+SamiPerttu/fundsp	master	559584043aa3369e92d5aad12a5e3b003cfacfd5	false	Apache-2.0	PINNED
+storytold/anicraft	main	ea2b059a5774d4a9f59f8b5d95ff6dea05a501b8	false	Apache-2.0	PINNED
+storytold/artcraft	main	17ae36bca601a3617dfabb6f54bd7d7806955a15	false	Apache-2.0	PINNED
+storytold/artcraft-services	main	80ca159c2521f3e0c4ffe4f348c9bacbee92c956	false	NOASSERTION	PINNED
+storytold/cadcraft	main	32ad922df5aded3c98bcf87ed2a4937200a3a5b5	false	Apache-2.0	PINNED
+storytold/craft-ai-integrations	main	a822ad5b4db2c0dcd7a43bb62d6d75251fd3f8b5	false	Apache-2.0	PINNED
+storytold/craft-anything	main	294d63e927f937dbb37f5f21b5a5dd29d20a7d38	false	Apache-2.0	PINNED
+storytold/craft-contrib	main	0f2dcc3308931aaeaf4869521ffaed69f1a2a051	false		PINNED
+storytold/craft-extensions	main	7c9c70be34e13d9c14508b7bc746feee00eecd9f	false	Apache-2.0	PINNED
+storytold/craft-fonts	main	baf0f2ccd1745893aa6337a35141ec12a23d4fc1	false	Apache-2.0	PINNED
+storytold/craft-i18n	main	09660588f481dfd15ff312d01427a18d35de11fb	false	Apache-2.0	PINNED
+storytold/craft-launcher	main	063340a7da404ffb911483b3b2c2fa6ef3b7f7b9	false	Apache-2.0	PINNED
+storytold/craft-libs	main	57c8c8d48819e98d483e65a623c1a1b77a7091d3	false	Apache-2.0	PINNED
+storytold/craft-skills	main	1412c556d298f52069b4ae8e5e017a680b0c991d	false		PINNED
+storytold/craft-wiki	main	72f68ac139563fea7b034d145c2b1319ff387cb8	false		PINNED
+storytold/crafthub	main	72366b743bcab3bc83f7b3d062e2909f17850182	false		PINNED
+storytold/deckcraft	main	b6dd921b46498082f4f451673ff694ee83413c08	false	Apache-2.0	PINNED
+storytold/designcraft	main	336b668377512e57d52362d8c0ed37ec3920e61e	false	Apache-2.0	PINNED
+storytold/effectcraft	main	0e0d7120bf50a3b62dcda77be6e0f55c4a7afac9	false	Apache-2.0	PINNED
+storytold/figcraft	main	33d4cb3cda6ff69bc802a7236c30118c89c001a2	false	Apache-2.0	PINNED
+storytold/filmcraft	main	99073f6e407140f9da3850a7d376de7d44d14a18	false	Apache-2.0	PINNED
+storytold/gridcraft	main	684d86b78dafe27618ec77122f89ef12ca98c5c9	false	Apache-2.0	PINNED
+storytold/lightcraft	main	e4b673581877f4e9492424025b1f6f2d68f91c50	false	Apache-2.0	PINNED
+storytold/materialcraft	main	fa31387362af2543e0e127697d41176dfba7b41b	false	Apache-2.0	PINNED
+storytold/pdfcraft	main	d3c6bce44700d8dfd49a92c16b7c4e4f91c5aa33	false	Apache-2.0	PINNED
+storytold/photocraft	main	a3288779f11087243c85c9edbb83a687b953583a	false	Apache-2.0	PINNED
+storytold/soundcraft	main	35dcf1d412b9d33ab8b79b57d24275281dd2265a	false	Apache-2.0	PINNED
+storytold/texturecraft	main	b65ef83c632a4610ebf0ad6fb298ed9743a969e5	false	Apache-2.0	PINNED
+storytold/vectorcraft	main	5f92d8987f4a65ae7b71c475f64622f5916eb3fd	false	Apache-2.0	PINNED
+storytold/wordcraft	main	54f6709a97589998b3c05548e5d3810809c11ba0	false	Apache-2.0	PINNED
+ttencate/jfxr	master	e971e4c183beddaff3abcebb77f2eaae17a2b83b	false		PINNED
+witnesstodark/mr-mak-workspace	main	f096373fd0a7d02ce97d18ec5ce68c6bfcb98b54	false	MIT	PINNED
+zeux/meshoptimizer	master	2111560a8f647c51d0707b5e677019753e6ea080	false	MIT	PINNED

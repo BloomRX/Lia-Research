@@ -1,0 +1,41 @@
+{
+  "fixtures": [
+    {
+      "fixture": "assignment",
+      "line_only_leak": false,
+      "block_aware_leak": false,
+      "incomplete_block": false,
+      "required_diagnostics_preserved": true
+    },
+    {
+      "fixture": "signed_url",
+      "line_only_leak": false,
+      "block_aware_leak": false,
+      "incomplete_block": false,
+      "required_diagnostics_preserved": true
+    },
+    {
+      "fixture": "key",
+      "line_only_leak": true,
+      "block_aware_leak": false,
+      "incomplete_block": false,
+      "required_diagnostics_preserved": true
+    },
+    {
+      "fixture": "truncated",
+      "line_only_leak": true,
+      "block_aware_leak": false,
+      "incomplete_block": true,
+      "required_diagnostics_preserved": true
+    },
+    {
+      "fixture": "utf8",
+      "line_only_leak": false,
+      "block_aware_leak": false,
+      "incomplete_block": false,
+      "required_diagnostics_preserved": true
+    }
+  ],
+  "control_leaks": 2,
+  "block_aware_leaks": 0
+}

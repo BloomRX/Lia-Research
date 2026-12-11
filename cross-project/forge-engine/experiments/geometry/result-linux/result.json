@@ -1,0 +1,119 @@
+{
+  "fixture": "solid-csg-and-uv-v1",
+  "runtime": {
+    "python": "3.12.14",
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "backend": "CPU"
+  },
+  "dependencies": {
+    "manifold3d": "3.5.5",
+    "xatlas": "0.0.11",
+    "numpy": "2.3.5"
+  },
+  "warm_measured_repeats": 31,
+  "analytic_boolean": {
+    "overlap_union": {
+      "expected_volume": 13.75,
+      "measured_volume": 13.75,
+      "vertices": 20,
+      "triangles": 36,
+      "timing_with_oracle": {
+        "median_ms": 0.386972,
+        "min_ms": 0.348355,
+        "max_ms": 0.560659
+      }
+    },
+    "overlap_intersection": {
+      "expected_volume": 2.25,
+      "measured_volume": 2.25,
+      "vertices": 8,
+      "triangles": 12,
+      "timing_with_oracle": {
+        "median_ms": 0.232434,
+        "min_ms": 0.215568,
+        "max_ms": 0.319121
+      }
+    },
+    "overlap_difference": {
+      "expected_volume": 5.75,
+      "measured_volume": 5.75,
+      "vertices": 14,
+      "triangles": 24,
+      "timing_with_oracle": {
+        "median_ms": 0.306313,
+        "min_ms": 0.27789,
+        "max_ms": 0.35923
+      }
+    },
+    "internal_cavity": {
+      "expected_volume": 7.0,
+      "measured_volume": 7.0,
+      "vertices": 16,
+      "triangles": 24,
+      "timing_with_oracle": {
+        "median_ms": 0.20303,
+        "min_ms": 0.186025,
+        "max_ms": 0.282647
+      }
+    },
+    "face_touching_union": {
+      "expected_volume": 16.0,
+      "measured_volume": 16.0,
+      "vertices": 12,
+      "triangles": 20,
+      "timing_with_oracle": {
+        "median_ms": 0.307965,
+        "min_ms": 0.275847,
+        "max_ms": 0.359211
+      }
+    },
+    "near_coplanar_intersection": {
+      "expected_volume": 0.0004,
+      "measured_volume": 0.0004000663757324219,
+      "vertices": 8,
+      "triangles": 12,
+      "timing_with_oracle": {
+        "median_ms": 0.231381,
+        "min_ms": 0.21714,
+        "max_ms": 0.293343
+      }
+    },
+    "face_touching_intersection": {
+      "expected_volume": 0.0,
+      "measured_volume": 0.0,
+      "vertices": 0,
+      "triangles": 0,
+      "timing_with_oracle": {
+        "median_ms": 0.144674,
+        "min_ms": 0.136893,
+        "max_ms": 0.212604
+      }
+    }
+  },
+  "rejected_inputs": {
+    "one_missing_triangle": "Error.NotManifold",
+    "nan_position": "Error.NonFiniteVertex"
+  },
+  "difference_uv_atlas": {
+    "source_vertices": 14,
+    "atlas_vertices": 42,
+    "triangles": 24,
+    "chart_count": 9,
+    "atlas_count": 1,
+    "extent": [
+      537,
+      543
+    ],
+    "requested_resolution": 512,
+    "requested_padding_texels": 4,
+    "covered_area_normalized": 0.6966470614512463,
+    "max_pair_overlap_normalized": 0.0,
+    "chart_map_sha256": "6cb003dd164c205057daca0c6f359417d555e4351e8094af2cd7790f79f180c1",
+    "second_run_same_uv_index_hash": true,
+    "timing_generate_and_read": {
+      "median_ms": 11.467281,
+      "min_ms": 11.004879,
+      "max_ms": 11.869845
+    }
+  }
+}

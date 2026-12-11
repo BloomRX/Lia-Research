@@ -1,0 +1,87 @@
+repository	default_branch	archived	spdx_metadata	classification
+storytold/.github	main	false		ORG_METADATA_ONLY
+storytold/ActorSpawningPlugin	master	false		ORG_METADATA_ONLY
+storytold/anicraft	main	false	Apache-2.0	PINNED
+storytold/AnimationTest	main	false		ORG_METADATA_ONLY
+storytold/artcraft	main	false	Apache-2.0	PINNED
+storytold/artcraft-services	main	false	NOASSERTION	PINNED
+storytold/artcraftx	main	false		ORG_METADATA_ONLY
+storytold/autocraft	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/Azure-Kinect-Sample-for-Unity	master	false	MIT	ORG_METADATA_ONLY
+storytold/bevy-mocap	main	false		ORG_METADATA_ONLY
+storytold/cadcraft	main	false	Apache-2.0	PINNED
+storytold/cadcraft-corpus	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/cloud-worker	main	false		ORG_METADATA_ONLY
+storytold/cloudcam	master	false		ORG_METADATA_ONLY
+storytold/CloudCamPlugin	main	false		ORG_METADATA_ONLY
+storytold/craft-ai-integrations	main	false	Apache-2.0	PINNED
+storytold/craft-anything	main	false	Apache-2.0	PINNED
+storytold/craft-arc-runner	main	false		ORG_METADATA_ONLY
+storytold/craft-common-actions	main	false		ORG_METADATA_ONLY
+storytold/craft-contrib	main	false		PINNED
+storytold/craft-extensions	main	false	Apache-2.0	PINNED
+storytold/craft-fonts	main	false	Apache-2.0	PINNED
+storytold/craft-i18n	main	false	Apache-2.0	PINNED
+storytold/craft-launcher	main	false	Apache-2.0	PINNED
+storytold/craft-launcher-assets	main	false		ORG_METADATA_ONLY
+storytold/craft-libs	main	false	Apache-2.0	PINNED
+storytold/craft-pr-review-tool	main	false		ORG_METADATA_ONLY
+storytold/craft-repo-status-app	main	false		ORG_METADATA_ONLY
+storytold/craft-skills	main	false		PINNED
+storytold/craft-wiki	main	false		PINNED
+storytold/crafthub	main	false		PINNED
+storytold/deckcraft	main	false	Apache-2.0	PINNED
+storytold/designcraft	main	false	Apache-2.0	PINNED
+storytold/discord-github-ticket-relay	main	false	MIT	ORG_METADATA_ONLY
+storytold/discord-vocodes	master	false		ORG_METADATA_ONLY
+storytold/effectcraft	main	false	Apache-2.0	PINNED
+storytold/effectcraft-corpus	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/egui	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/EventCenterPlugin	master	false		ORG_METADATA_ONLY
+storytold/fakeyou-recast	master	false		ORG_METADATA_ONLY
+storytold/figcraft	main	false	Apache-2.0	PINNED
+storytold/filmcraft	main	false	Apache-2.0	PINNED
+storytold/FineTrainers-Conditioning	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/font-preview-service	main	false		ORG_METADATA_ONLY
+storytold/github-media	main	false		ORG_METADATA_ONLY
+storytold/gridcraft	main	false	Apache-2.0	PINNED
+storytold/hanashi-graphics-demo	main	false		ORG_METADATA_ONLY
+storytold/harfbuzz	main	false	NOASSERTION	ORG_METADATA_ONLY
+storytold/html_test	master	true		ORG_METADATA_ONLY
+storytold/HyperJail	main	false		ORG_METADATA_ONLY
+storytold/indd-utils	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/irsa-manager	main	false	MIT	ORG_METADATA_ONLY
+storytold/k4a-sys-temp	master	false	MIT	ORG_METADATA_ONLY
+storytold/lightcraft	main	false	Apache-2.0	PINNED
+storytold/LiveScan3D	master	false	MIT	ORG_METADATA_ONLY
+storytold/materialcraft	main	false	Apache-2.0	PINNED
+storytold/motion-capture-data	master	false		ORG_METADATA_ONLY
+storytold/pdfcraft	main	false	Apache-2.0	PINNED
+storytold/photocraft	main	false	Apache-2.0	PINNED
+storytold/photocraft-corpus	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/placeholder-artcraft	main	true		ORG_METADATA_ONLY
+storytold/point-generator	master	false		ORG_METADATA_ONLY
+storytold/realtime-voice-conversion	master	true		ORG_METADATA_ONLY
+storytold/redirect-vocodes	master	false		ORG_METADATA_ONLY
+storytold/RuntimeAudioImporter	main	false	MIT	ORG_METADATA_ONLY
+storytold/RuntimeFilesDownloader	main	false	MIT	ORG_METADATA_ONLY
+storytold/soundcraft	main	false	Apache-2.0	PINNED
+storytold/spark	main	false	MIT	ORG_METADATA_ONLY
+storytold/stencilcraft	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/storyteller-bevy	main	false		ORG_METADATA_ONLY
+storytold/storyteller-ml	master	false		ORG_METADATA_ONLY
+storytold/StreamTwo	master	false		ORG_METADATA_ONLY
+storytold/terraform-aws-observability-accelerator	main	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/texturecraft	main	false	Apache-2.0	PINNED
+storytold/tokencraft	main	false	AGPL-3.0	ORG_METADATA_ONLY
+storytold/torchscript-models	master	false		ORG_METADATA_ONLY
+storytold/UE4-OSC	master	true	MIT	ORG_METADATA_ONLY
+storytold/UnrealZeroMQ	master	false		ORG_METADATA_ONLY
+storytold/vectorcraft	main	false	Apache-2.0	PINNED
+storytold/vits-finetuning	main	false	MIT	ORG_METADATA_ONLY
+storytold/voder-proxy	master	true		ORG_METADATA_ONLY
+storytold/wgpu	trunk	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/winit	master	false	Apache-2.0	ORG_METADATA_ONLY
+storytold/winprint.rs	main	false	BSD-3-Clause	ORG_METADATA_ONLY
+storytold/wordcraft	main	false	Apache-2.0	PINNED
+storytold/xsens-packet-send	master	false		ORG_METADATA_ONLY

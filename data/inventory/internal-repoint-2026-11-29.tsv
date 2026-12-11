@@ -1,0 +1,37 @@
+# 2026-11-29 · conferência de ponteiros pós-Rodada 33 · método: `gh api repos/<r>/branches?per_page=100` comparado a `data/inventory/internal-repos-2026-11-28.tsv` (head a head, sem clone)						
+repo	branch	head_inventario	head_agora	delta	data_agora
+3d-create	arena/01a0d27a-3d-create	9e4bc91f7115abb5137682e5814c170dd2f670ba	9e4bc91f71	igual	
+3d-create	main	c66bc397ded0e0d0291c356c491d49d419bec824	c66bc397de	igual	
+3d-sprite	arena/01a098db-3d-sprite	a69e6cec01ac69c40faeeb82857528be526bb9eb	a69e6cec01	igual	
+3d-sprite	main	9b60cd83136ba3621e4220078b3e55ccd8996e8a	9b60cd8313	igual	
+BloomStudios-Branding-Review-TEMP	main	350891e0b8e2d7611ccd3bd0e556c8be2996254b	350891e0b8	igual	
+ChibiCreate	arena/01a07ece-chibicreate	312fe67a4892b7cfe5d0941d47deb948cf5269b6	312fe67a48	igual	
+ChibiCreate	main	65b4bb745c0e5aae7d34598de58d389be4b06457	65b4bb745c	igual	
+ComfyUI_Colab	arena/01a0906c-comfyui-colab	b1308148c3ac80bf707dc04ba5202ec3ba59c82f	b1308148c3	igual	
+ComfyUI_Colab	main	1968bd1d2ea845ca7cdda75e89f514ba21c418c9	1968bd1d2e	igual	
+Lia-AgentHub	docs/readme-product-first-20261127	67408b8bc66573cbc25c7eabc1b3584392c96e12	67408b8bc6	igual	
+Lia-AgentHub	feat/file-provenance-pilot-20261126	a4bbb4749cce4936e0aaa75db9bdea5c9c0baf38	a4bbb4749c	igual	
+Lia-AgentHub	main	8c14ec85a7f5ff350bd09651de63f45894487874	8c14ec85a7	igual	
+Lia-Go	arena/f1ac5ed6-lia-go	be218893a5da3094417fe162675f013302500e41	be218893a5	igual	
+Lia-Go	docs/readme-product-first-20261127	39ac2312cacbad5be099944fb5cfbde5ef8c1288	39ac2312ca	igual	
+Lia-Go	main	b2fbe96e228a3166fc2e37198084cdee987ac1a4	b2fbe96e22	igual	
+Lia-Project	codex/desktop-home-v2-r04	77ff5885d5ebdd35f652e9410d8b1b7bfdf8a159	77ff5885d5	igual	
+Lia-Project	codex/forge-humanoid-stage	14bfa81ef4a115d9e96799ba60d5ce8d052157de	e42ac87a74	moveu (+? commits)	
+Lia-Project	docs/readme-product-first-20261127	22c1c4f975e304084aea6d568c592939a81f0ab3	22c1c4f975	igual	
+Lia-Project	main	bae77237ecc65b39a0c6c326f9728e848e75c75c	bae77237ec	igual	
+Lia-Research	arena/7cf9c65e-lia-research	05c89fd0b5d1723b8c77559e28f164bb9dab42d6	05c89fd0b5	igual	
+Lia-Research	main	c9e6e9737544bd155a3c68cd6c0dd51edda3f54b	c9e6e97375	igual	
+Lia-Studio	docs/readme-product-first-20261127	8856a9b11d7a84da9124085662eb2561bf93e87d	8856a9b11d	igual	
+Lia-Studio	feat/forge-v1-json-workspace-20261126	f1fe046fa8d478a558209c0f4b19b2f887f48133	dec11b2638	moveu (+? commits)	
+Lia-Studio	main	0e7b9949196a50be26df16ed869d1ef72bc04acc	6ef8f4cb1c	moveu (+? commits)	
+Lia-VRM-Tests	docs/readme-product-first-20261127	1da707b206aad3181919bf1e7f1ad87c65378547	1da707b206	igual	
+Lia-VRM-Tests	main	00e577d4f197399f85dd6ece40011af98bea92f5	00e577d4f1	igual	
+LiaVoiceStudio	arena/e6163ffc-liavoicestudio	01c97330f05aa063f0e4237995327b3d0a8025bc	01c97330f0	igual	
+LiaVoiceStudio	docs/readme-product-first-20261127	54ea30c14277f9eeb2f29f5de6256779ec0118ad	54ea30c142	igual	
+LiaVoiceStudio	main	354fd61677937415282f90cb5c0915130240511f	354fd61677	igual	
+SilksongREA	arena/caee944a-silksongrea	83c376667d4c211ad544395e74ec33ba85d46116	83c376667d	igual	
+SilksongREA	arena/d5686468-silksongrea	86e0bc214b9dfb87dc684155b03394af460eeff1	86e0bc214b	igual	
+SilksongREA	main	ec50a13ee163104fcee7907e4b9dda6c6063bfa3	ec50a13ee1	igual	
+animations-free	arena/01a0c750-animations-free	1698d4eb4479332577e99c43fa2f5b62ec070b54	1698d4eb44	igual	
+animations-free	arena/01a0d265-animations-free	13e3a4174fe42a12537d4034d5cb3a2560634e7a	13e3a4174f	igual	
+animations-free	main	84d71263bc52a3dbb420d3ebd26ed5c398b7c74a	84d71263bc	igual	

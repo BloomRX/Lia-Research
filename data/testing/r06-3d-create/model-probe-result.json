@@ -1,0 +1,27 @@
+{
+  "blender": "4.3.2",
+  "source_commit": "9e4bc91f7115abb5137682e5814c170dd2f670ba",
+  "source_blob": "cee3ca3e1d2aebc0983b719539e1201cfd10f868",
+  "truth": {
+    "active_scene_mesh_polygons": 1,
+    "active_scene_mesh_triangles": 2,
+    "active_scene_armatures": 1,
+    "owned_weighted_vertices": 3,
+    "deformable_vertices": 4,
+    "driver_owners": [
+      "scene",
+      "object",
+      "shape keys"
+    ],
+    "nested_image_count": 1
+  },
+  "reported": {
+    "triangles_reported": 1,
+    "armature_summary_count": 0,
+    "armatures_in_object_rows": 1,
+    "driver_count_reported": 1,
+    "vertex_groups_reported": false,
+    "other_scene_present": true,
+    "nested_image_count_reported": 0
+  }
+}

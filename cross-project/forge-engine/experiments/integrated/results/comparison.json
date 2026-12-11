@@ -1,0 +1,305 @@
+{
+  "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "gpu": "unused CPU-only",
+  "trialsPerVariant": 7,
+  "cases": {
+    "procedural": {
+      "evidence": {
+        "revision": "ccfdd93eb766fc0b126ead3fe05745547f303da81ada946caec3855c27bfb81f",
+        "glb": {
+          "meshParts": 3,
+          "triangles": 104,
+          "animationKeys": 24,
+          "positionSha256": "36d854e0b977bd1030d012b0fc7b8cc9e5be8f7c2bdb41b083f58834a13257d0",
+          "maxTimesErrorSeconds": 1.9868214962137642e-08,
+          "bidirectionalEdges": true,
+          "bytes": 5236
+        },
+        "artifactHashes": {
+          "atlas.png": {
+            "bytes": 4646,
+            "sha256": "a32af3958a5bb17fbcbcc3a0709ae7b37679361e5e47761927cfa65de3a92a5e"
+          },
+          "beacon.glb": {
+            "bytes": 5236,
+            "sha256": "4ed672e90a282f013c3172992a890b75770f2764efe6de6bbc67b14850ec103c"
+          },
+          "poster.png": {
+            "bytes": 929,
+            "sha256": "ec9e8e78646660fe58a7ac162a5cf51175a0a1961bd0b38c8f62a8c60730702e"
+          },
+          "signal.wav": {
+            "bytes": 96044,
+            "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019"
+          },
+          "timeline.json": {
+            "bytes": 343,
+            "sha256": "b333cf46ee88fd2d10d9209f4ae682b296b8381b93f554277f53384a111fede9"
+          }
+        },
+        "spriteCells": 20,
+        "distinctSpriteCells": 20,
+        "atlasPixels": [
+          480,
+          384
+        ],
+        "posterPixels": [
+          192,
+          144
+        ],
+        "eventFrame": 6,
+        "audioOnsetSample": 12000,
+        "audioRate": 48000,
+        "audioPeakPcm": 19779,
+        "vfxAccentPixelsAtEvent": 90,
+        "springPeakRad": 0.35048883608047465
+      },
+      "cpuInternalMs": [
+        162.30523199999425,
+        167.80640199999652,
+        157.02068300004157,
+        154.82193399998323,
+        153.01458199996887,
+        161.8579010000758,
+        160.11085999991792
+      ],
+      "p50": 160.11085999991792,
+      "p95NearestRank": 167.80640199999652,
+      "sameBytesPerPlatform": true,
+      "peakProcessRssKiB": [
+        18064,
+        18088,
+        18088,
+        18088,
+        18080,
+        18088,
+        18088
+      ]
+    },
+    "authoredContour": {
+      "evidence": {
+        "revision": "83020e8393777cfe57598ca8ab76e9a1ff50111bb2da4c1163fbb11118552791",
+        "glb": {
+          "meshParts": 3,
+          "triangles": 72,
+          "animationKeys": 24,
+          "positionSha256": "5f91cdb70e468a60d5624333171f65ac7b07a4cac9f184053bc5567fc6863e79",
+          "maxTimesErrorSeconds": 1.9868214962137642e-08,
+          "bidirectionalEdges": true,
+          "bytes": 4656
+        },
+        "artifactHashes": {
+          "atlas.png": {
+            "bytes": 4567,
+            "sha256": "a1349c0a3aa6903a09b07b8a3d87a405dfa7bd0681376d55cca5c64dee2a3989"
+          },
+          "beacon.glb": {
+            "bytes": 4656,
+            "sha256": "7b445d97504b61f4089957dedbf433c37ba372f94d95051f73182dd3ac8dc266"
+          },
+          "poster.png": {
+            "bytes": 904,
+            "sha256": "5b7795314b763fb7d56d6d4283c03c15e1da171b9ccc26074be9976ea4069a91"
+          },
+          "signal.wav": {
+            "bytes": 96044,
+            "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019"
+          },
+          "timeline.json": {
+            "bytes": 340,
+            "sha256": "dc3947d1a4976b75b6e68326a8206165893e277e0427c58719b8885c6e79152f"
+          }
+        },
+        "spriteCells": 20,
+        "distinctSpriteCells": 20,
+        "atlasPixels": [
+          480,
+          384
+        ],
+        "posterPixels": [
+          192,
+          144
+        ],
+        "eventFrame": 6,
+        "audioOnsetSample": 12000,
+        "audioRate": 48000,
+        "audioPeakPcm": 19779,
+        "vfxAccentPixelsAtEvent": 90,
+        "springPeakRad": 0.35048883608047465
+      },
+      "cpuInternalMs": [
+        140.02460699998664,
+        143.94162600001437,
+        140.2427699999862,
+        144.030937000025,
+        136.77329300003294,
+        138.06813600001533,
+        141.45798499998818
+      ],
+      "p50": 140.2427699999862,
+      "p95NearestRank": 144.030937000025,
+      "sameBytesPerPlatform": true,
+      "peakProcessRssKiB": [
+        18088,
+        18084,
+        18084,
+        18080,
+        18076,
+        18084,
+        18084
+      ]
+    },
+    "styleVariant": {
+      "evidence": {
+        "revision": "9b74fa0c6c7ec5b7fc1dc0f95ae42a88664740d4e1eb6cfaa32862d923987209",
+        "glb": {
+          "meshParts": 3,
+          "triangles": 104,
+          "animationKeys": 24,
+          "positionSha256": "36d854e0b977bd1030d012b0fc7b8cc9e5be8f7c2bdb41b083f58834a13257d0",
+          "maxTimesErrorSeconds": 1.9868214962137642e-08,
+          "bidirectionalEdges": true,
+          "bytes": 5268
+        },
+        "artifactHashes": {
+          "atlas.png": {
+            "bytes": 4499,
+            "sha256": "ec55f08e548853efdc7c833d108857b0d0f9bebd67de46cd06ae4283b37f37c0"
+          },
+          "beacon.glb": {
+            "bytes": 5268,
+            "sha256": "b2cc7f0eaf63b3ab307e4c7c56346a7f26527cfc5eaa793eec5364abc5a22870"
+          },
+          "poster.png": {
+            "bytes": 909,
+            "sha256": "8e99a733bc60a3e87b541986a1bd0915a78e43f958e6029f1fb1999917e88891"
+          },
+          "signal.wav": {
+            "bytes": 96044,
+            "sha256": "c471968fa385740ec7a54d86b18456d11f75a975ff34bc52c5725d0df8946927"
+          },
+          "timeline.json": {
+            "bytes": 343,
+            "sha256": "20719fd7cabf8ed57de8e3bddf29be04ac8de4eece0497ee31d6cef101663a8e"
+          }
+        },
+        "spriteCells": 20,
+        "distinctSpriteCells": 20,
+        "atlasPixels": [
+          480,
+          384
+        ],
+        "posterPixels": [
+          192,
+          144
+        ],
+        "eventFrame": 6,
+        "audioOnsetSample": 12000,
+        "audioRate": 48000,
+        "audioPeakPcm": 19286,
+        "vfxAccentPixelsAtEvent": 90,
+        "springPeakRad": 0.35048883608047465
+      },
+      "cpuInternalMs": [
+        157.85184099991056,
+        155.15125000001717,
+        154.21522700000878,
+        174.5586889999231,
+        152.51391300000705,
+        156.7014409999956,
+        153.07682399998157
+      ],
+      "p50": 155.15125000001717,
+      "p95NearestRank": 174.5586889999231,
+      "sameBytesPerPlatform": true,
+      "peakProcessRssKiB": [
+        18080,
+        18084,
+        18068,
+        18080,
+        18076,
+        18080,
+        18080
+      ]
+    },
+    "dense": {
+      "evidence": {
+        "revision": "24e64c7646de0a0e0625683e2ee21111db2ea1b32d587e683a2e0f81bb331eed",
+        "glb": {
+          "meshParts": 3,
+          "triangles": 392,
+          "animationKeys": 24,
+          "positionSha256": "368e58b81813084c9cbdca7a11fb92db8361f68a26e8f6f1c52ca61a3267c004",
+          "maxTimesErrorSeconds": 1.9868214962137642e-08,
+          "bidirectionalEdges": true,
+          "bytes": 10428
+        },
+        "artifactHashes": {
+          "atlas.png": {
+            "bytes": 4551,
+            "sha256": "f7e95c90e3c4d584913118ba470074a5a6c468eee5e90d2de8bd82ae825d3a1a"
+          },
+          "beacon.glb": {
+            "bytes": 10428,
+            "sha256": "eb77aa5cbc845aa80d9cfe72f5d0959f98d29fb689f1e41f58befc0a2686197a"
+          },
+          "poster.png": {
+            "bytes": 925,
+            "sha256": "2d639a3a5f199e3b447a1072a7d3b6f8e0c371144d8f24df695a3290bc84929d"
+          },
+          "signal.wav": {
+            "bytes": 96044,
+            "sha256": "d611d8da39cc01517e6144b20daa4d62e591fe18dde511a43160b7cac02be019"
+          },
+          "timeline.json": {
+            "bytes": 343,
+            "sha256": "7547bdd763e37cd56bfdada8b5376ef2a05483f3b549a8a5d12b2e8298da90a8"
+          }
+        },
+        "spriteCells": 20,
+        "distinctSpriteCells": 20,
+        "atlasPixels": [
+          480,
+          384
+        ],
+        "posterPixels": [
+          192,
+          144
+        ],
+        "eventFrame": 6,
+        "audioOnsetSample": 12000,
+        "audioRate": 48000,
+        "audioPeakPcm": 19779,
+        "vfxAccentPixelsAtEvent": 90,
+        "springPeakRad": 0.35048883608047465
+      },
+      "cpuInternalMs": [
+        280.15861599999425,
+        287.3532080000132,
+        306.2577929999861,
+        284.8715180000454,
+        310.62387400004354,
+        282.7966349999542,
+        281.06937300003665
+      ],
+      "p50": 284.8715180000454,
+      "p95NearestRank": 310.62387400004354,
+      "sameBytesPerPlatform": true,
+      "peakProcessRssKiB": [
+        18128,
+        18128,
+        18132,
+        18128,
+        18124,
+        18128,
+        18132
+      ]
+    }
+  },
+  "invalidTimelineRejectedBeforePublishing": true,
+  "stylePreservesGeometry": true,
+  "contourPreservesAudio": true,
+  "apiCalls": 0,
+  "externalApplicationCalls": 0
+}
