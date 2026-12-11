@@ -139,3 +139,7 @@ Lacuna que a régua expôs e ninguém tinha nomeado: a árvore de 686 blobs da `
 justamente Electron com teclado e leitor de tela.
 
 **Guarda `DR-0024` — consolidação funcional, não fragmentação.** Esta seção tem **18** linhas com o `Desktop (Lia-Project)` como destino (7 delas marcadas transversais: uma implementação, vários consumidores), distribuídas por família em: Infraestrutura transversal 11 · Animação e movimento 3 · Voz e áudio 2 · acervo 2. O gate de avatar nativo do Desktop e o `rig_profiles.py` do Forge convergem para **um** vocabulário de rig, em vez de dois esqueletos privados. Nenhum item proposto aqui cria módulo, app, serviço ou UI novo — os repositórios de origem (`3d-create`, `3d-sprite`, `ChibiCreate`, `animations-free`, `ComfyUI_Colab`) são **origem tecnológica, não fronteira arquitetural**, e projeto de jogo (`ProjectRacers`, `waifus`, `maidcafe`) é consumidor e ambiente de validação, nunca módulo. Releitura linha a linha em `data/inventory/internal-consolidation-map-2026-11-29.tsv` · política em `MISSION.md` §4.1 · decisão em `decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`.
+
+## Atualização de transferência · 2026-12-10
+
+[Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.

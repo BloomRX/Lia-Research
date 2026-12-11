@@ -93,3 +93,7 @@ o WCAG 2.2 que a issue pede é o primeiro critério que ela pode escrever sem de
 proprietária.
 
 **Guarda `DR-0024` — consolidação funcional, não fragmentação.** Esta seção tem **0** linhas com o `Design Foundation` como destino (0 delas marcadas transversais: uma implementação, vários consumidores), distribuídas por família em: nenhuma linha da matriz de recuperação tem a Foundation como destino. A diretriz aqui é não criar: WCAG 2.2 e padrão visual entram como **critério escrito**, não como módulo nem como dependência nova. Nenhum item proposto aqui cria módulo, app, serviço ou UI novo — os repositórios de origem (`3d-create`, `3d-sprite`, `ChibiCreate`, `animations-free`, `ComfyUI_Colab`) são **origem tecnológica, não fronteira arquitetural**, e projeto de jogo (`ProjectRacers`, `waifus`, `maidcafe`) é consumidor e ambiente de validação, nunca módulo. Releitura linha a linha em `data/inventory/internal-consolidation-map-2026-11-29.tsv` · política em `MISSION.md` §4.1 · decisão em `decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`.
+
+## Atualização de transferência · 2026-12-10
+
+[Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.

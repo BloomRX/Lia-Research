@@ -306,3 +306,9 @@ entradas, medido no tarball) — porque o campo `files` é `[build, examples/jsm
 package.json, README.md, src]`. Ou seja: copiar *da biblioteca instalada* é um espaço de licença
 menor que copiar *do repositório*. É a mesma distinção que o título deste dossiê faz —
 "o repositório é só documentação: o kit está num ZIP".
+
+## 16. Revisão de upstream · 2026-12-10
+
+A revisão histórica estudou a v1.1.1 e a licença v1.2. A release observada é **v2.0.0**, HEAD `a031cf8c5f4ff8823d84e3df6e768ed25d2fcf36`. As notas apontam escolha Codex/Claude, um candidato com Tripo MCP, anotação de imagem e olhar ponderado. O formato de save mudou. Migração de 1.1.x sem validação oficial. A estimativa antiga e o tempo relatado na nova versão têm escopos distintos. A economia de tokens ficou sem número publicado. [Release](https://github.com/nanocle/Charakuru/releases/tag/v2.0.0)
+
+A v1.2 admitia redistribuição com autorização escrita no escopo concedido. A v2.0 proíbe redistribuição ou incorporação do kit e das suas partes e informa que pedidos de permissão não são aceitos no momento. O limiar de ¥100 milhões permanece para receita ou financiamento, avaliados separadamente. Direitos de outputs próprios não cobrem código, skills ou assets do kit embutidos e a origem da arte continua relevante. Revisão estática, sem inspeção do ZIP. Classificação mantida em `REFERENCE_ONLY`. [Licença 1.2](https://github.com/nanocle/Charakuru/blob/8eb22f6c6700dcc310896336596682594928024c/LICENSE) · [Licença 2.0](https://github.com/nanocle/Charakuru/blob/v2.0.0/LICENSE)

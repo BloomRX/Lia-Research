@@ -32,6 +32,8 @@ outro documento e não aqui, o outro documento está errado.
   exige Chromium (`test-unit`). Não foi executada nenhuma renderização — ver `LR-STUDIO-013` §14.
 - **Conferência de upstream (2026-11-28):** os **61** objetos do catálogo foram conferidos por `tools/check_upstream.py` — 54 existem, 2 devolvem 404 (`blender-ai-mcp-addon`, `routerhubSI/litellm`), 2 estão arquivados (`daytona`, `AppFlowy-Cloud`), 22 têm ≥30 commits desde a última verificação, 1 tem o commit analisado fora da história do branch — e **0 recomendações mudaram**. Digest: `audits/REAUDIT-2026-11-28.md`; bruto: `data/inventory/upstream-reaudit-2026-11-28.tsv`.
 
+- **Transferência de 2026-12-10.** [Plano por produto](audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz de capacidades](ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). Os IDs e resultados dos pinos históricos são preservados.
+
 ## Legenda
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
 > anteriores à contribuição da rodada 06: §1 passou a 87 linhas (65 + as 22 fichas novas; 83 objetos e

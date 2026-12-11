@@ -248,3 +248,7 @@ aponta, documento manda") deixar de ser preferência e virar escolha com custo c
 | E17 | `motion-qa`, preview `webui`, QA de navegador, rota Colab, GPU L4, modelo MediaPipe baixado | **NOT RUN** | exige Chromium do Playwright (host fora da allowlist do sandbox), `go` 1.25 ausente (o `doctor` marca `colabMcpGo: ok:false`), e conta Google — decisão de conta é do dono, não desta base |
 | E18 | tamanho/SHA-256 do modelo de face-landmark (3.758.596 B / `64184e22…`) | **REPORTED** | está em `docs/security.md` e `NOTICE.md`; `storage.googleapis.com` não é alcançável daqui, então **não conferido** por download |
 | E19 | custo de `finalize` (16,77 s) como dimensão de pipeline | **OBSERVED** | um job, um sandbox, material sintético de 34 camadas; não é benchmark, não comparar com serviço nenhum |
+
+## Revisão de upstream · 2026-12-10
+
+`60aecc28d422` corrige buracos na máscara facial e perda de braços durante reparo por camada. `898a93a3cf5f` acrescenta demo interativa do runtime e preservação de braços no enquadramento. O runtime 0.1.0 possui texto MIT próprio. O gate adicional reabre apenas casos de máscara, oclusão e braço. Direitos do backend, ativos e distribuição permanecem verificação por componente. O resultado histórico continua vinculado ao commit ensaiado. [Diff](https://github.com/shinshin86/still2rig-psd/compare/60aecc28d422...898a93a3cf5f) · [Runtime](https://github.com/shinshin86/still2rig-psd/tree/898a93a3cf5f/runtime)

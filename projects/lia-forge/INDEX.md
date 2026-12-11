@@ -237,3 +237,7 @@ glTF Validator e testar rig esquelético" (`REPORTED`, ensaio em Linux). O compl
 Voltar: `README.md` · o handoff completo por linha está no TSV de acompanhamento.
 
 **Guarda `DR-0024` — consolidação funcional, não fragmentação.** Esta seção tem **23** linhas com o `Forge` como destino (17 delas marcadas transversais: uma implementação, vários consumidores), distribuídas por família em: Infraestrutura transversal 9 · Produção 3D 5 · Animação e movimento 4 · Produção 2D 4 · fora das famílias (risco) 1. A família **Efeitos visuais fica com 0 candidatos** e assim permanece registrada: família vazia não é motivo de módulo. Nenhum item proposto aqui cria módulo, app, serviço ou UI novo — os repositórios de origem (`3d-create`, `3d-sprite`, `ChibiCreate`, `animations-free`, `ComfyUI_Colab`) são **origem tecnológica, não fronteira arquitetural**, e projeto de jogo (`ProjectRacers`, `waifus`, `maidcafe`) é consumidor e ambiente de validação, nunca módulo. Releitura linha a linha em `data/inventory/internal-consolidation-map-2026-11-29.tsv` · política em `MISSION.md` §4.1 · decisão em `decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`.
+
+## Atualização de transferência · 2026-12-10
+
+[Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.

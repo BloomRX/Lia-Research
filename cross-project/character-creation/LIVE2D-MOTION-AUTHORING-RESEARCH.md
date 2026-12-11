@@ -180,3 +180,11 @@ animação funciona ou fica boa.
 | Se `pixi-live2d-display` 0.4.0 é a versão adequada a longo prazo | `UNVALIDATED` |
 
 Voltar: `CHARACTER-CREATION-RESEARCH.md` · `CHARACTER-CREATION-SKILLS-ANALYSIS.md` · `CHARACTER-PRODUCTION-TOOLS-ASSESSMENT.md`
+
+## Atualização · 2026-12-10
+
+O recorte auditado de Lia e Robô Farol usou camadas alinhadas e revisadas, com espelho seletivo. PSD, ORA e família Cubism têm verificação estrutural. Abertura no Cubism oficial, rig corporal completo do robô, outro desenho independente, arte e runtime do Stage seguem como gates próprios. T11 deve preservar ordem, papéis, pivôs, alfa, máscaras, origem e perdas declaradas. [Auditoria](https://github.com/BloomRX/Lia-Research/issues/1#issuecomment-7572765325) · [Mapa](../forge-engine/docs/MAPA-CAPACIDADES.md)
+
+**LangCore.** Software MIT no [pin ensaiado](https://github.com/Misakago/langcore-live2d-studio/blob/5ea6521652015f29146110d086e4366d7b9bbce7/LICENSE) e na [tag histórica v1.0.0](https://github.com/Misakago/langcore-live2d-studio/blob/b36f71fe19f37d86ff9bd2e2c776b18bbf5d8c85/LICENSE). [Árvore atual](https://github.com/Misakago/langcore-live2d-studio/blob/ec1bff5f851ddcb194d3d09a230516acc41e8ac0/package.json) em AGPL-3.0-only. [Arte e rig](https://github.com/Misakago/langcore-live2d-studio/blob/ec1bff5f851ddcb194d3d09a230516acc41e8ac0/docs/ASSETS_LICENSE.md) têm termos separados, em geral CC BY-NC-ND 4.0. Revalidar por revisão e arquivo.
+
+**Iki.** MCP 0.41.0 e engine 0.15.0 acrescentam loops. O leitor mudou o tratamento do `motions.Idle` antigo. Conferir migração e manter o controle negativo de tronco do rig anterior. Rev2D tem evidência de pose neutra no pin ensaiado. PSD2Live exige direitos e teste no consumidor Cubism para homologar round-trip. [Iki](https://github.com/zeikar/iki/releases)

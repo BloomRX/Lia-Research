@@ -165,4 +165,14 @@ existe relatório e não existe ID — dizer "avaliado" aqui seria mentira.
 
 `LR-STUDIO-013` §4 e §7: o `package.json` do three.js declara em `exports` o subpath `./examples/fonts/*`, mas o campo `files` é `[build, examples/jsm, LICENSE, package.json, README.md, src]` — no tarball publicado (`three-0.187.0.tgz`, 1.277 entradas) **não há `examples/fonts/` nem `docs/`**, logo as 836 páginas de API em Markdown (`docs/pages/*.html.md`) e os dois `llms*.txt` só existem no repositório e no site. Consequência prática: quem monta um agente contra o pacote npm **não** recebe o corpus de docs por tabela, e a "fonte de verdade para o modelo" precisa ser uma decisão explícita (baixar docs no build, apontar para a URL, ou gerar do JSDoc como o three.js faz). Vale para a Lia antes de qualquer Skill que cite API de terceiro com número dentro.
 
+### Retomada da transferência · 2026-12-10
+
+| Ordem | Verificação | Evidência de saída |
+|---|---|---|
+| 49 | Hub/Studio · contrato de lote, avisos e recuperação, reaproveitando a validação operacional existente | Fixture, avisos preservados, chamadas, latência e tokens observados |
+| 50 | Forge/Stage · T11, migração Iki e round-trip no consumidor com entradas já ensaiadas | Versão, perdas, controle negativo e aceite artístico separado |
+| 51 | Forge/Studio · CSG e atlas após delta relevante | Oráculos de contato, páginas, pivôs e continuidade no consumidor |
+| 52 | Desktop/Foundation · ida e volta Stitch e teste físico | ID, revisão, hash, captura, interações e teste de rollback |
+| 53 | Direitos antes de adoção | Charakuru e LangCore por versão e arquivo, custo adicional zero, licença e aprovação |
+
 ## 6. Limites desta triagem
