@@ -27,7 +27,7 @@ Se o repositório **não tem arquivo de licença**, a resposta a (1) e (2) é **
 `storytold/photocraft` (pasta `artcraft`) ela diz `Apache-2.0`, mas o repositório oferece
 `LICENSE-MIT` **e** `LICENSE-APACHE` — o consumidor escolhe. Quem lê o selo perde uma
 opção de uso. Conferido em 2026-11-20 (`audits/REAUDIT-2026-11-20.md`). Está tabulado em `data/inventory/license-matrix.tsv`
-(42 linhas, uma por objeto, com colunas `usar_como`, `fork`, `modificar`, `comercial`,
+(90 registros, um por objeto ou recorte, com colunas `usar_como`, `fork`, `modificar`, `comercial`,
 `redistribuir`, `atribuicao`, `copyleft`, `patente`, `notice_obrigatorio`).
 
 ## 2. Tabela-mestra (o resumo que evita a pesquisa)
@@ -126,6 +126,8 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-047` | Avatar Creator / AVC Wrap | por SKU/componente | por componente, escopo completo bloqueado | `repositories/avatar-creator-blender/REPORT.md` |
 | `LR-FORGE-050` | open-3d-skills | **consumir como skill/padrão** | sim (MIT) | copyright + MIT ao vendorizar; nada de jogo nem arte de terceiro |
 | `LR-AGENT-020` | vídeo de terceiro no YouTube + docs públicas do Stitch | **citar com link** — nada do vídeo é incorporado | não | crédito ao autor + link; as marcas citadas seguem dos donos |
+| `LR-FORGE-055` | MengTo/Skills no pin `7064d61` | adaptar apenas código autoral das skills coberto pelo MIT | sim apenas nesse recorte | Manter copyright e MIT. Demos, mídias, fontes e JS vendorizado exigem checagem própria. Os 21 repositórios sem licença raiz confirmada ficam como referência |
+| `LR-FORGE-051` | meshoptimizer, Rapier compat, Jolt Physics.js e Diorama | Potenciais derivados de malha, ensaio WASM e oráculos de atlas com fixtures próprias | Conforme licença do artefato exato | MIT para meshoptimizer 1.3.0, Jolt 1.1.2 e código próprio do Diorama no pin `cd15f70`. Apache-2.0 para Rapier compat 0.21.0. As fontes primárias e os avisos estão na [matriz](../../data/inventory/license-matrix.tsv) |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

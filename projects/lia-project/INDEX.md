@@ -143,3 +143,7 @@ justamente Electron com teclado e leitor de tela.
 ## Atualização de transferência · 2026-12-10
 
 [Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.
+
+## Transferência Meng To · 2026-12-11
+
+Visualização sob demanda, teclado e movimento reduzido como referências P1. [Ficha LR-FORGE-055](../../repositories/mengto-skills/REPORT.md#6-ux-seleção-e-eficiência).

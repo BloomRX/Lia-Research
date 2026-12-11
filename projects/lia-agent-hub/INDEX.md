@@ -156,3 +156,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 ## Pacote de transferência · 2026-12-11
 
 [Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): 8 × 65.536 = 524.288 bytes deixa o lote cheio sem folga no envelope; seleção de contexto por requisitos, nunca por prefixo.
+
+## Transferência Meng To · 2026-12-11
+
+Leitura seletiva com preservação de sinais críticos, proveniência e licença. [Complemento aos mantenedores](../../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Auditoria LR-FORGE-055](../../repositories/mengto-skills/REPORT.md).
