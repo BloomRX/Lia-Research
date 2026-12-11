@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-11 · Pacote de transferência e LangCore v1.1.0
+
+- PRs #4 e #5 revisadas e mergeadas após o validador local (0 erros).
+- [Pacote de transferência](audits/TRANSFER-PACKAGE-2026-12-11.md) para Forge (M1), Studio e Agent Hub (M3).
+- Fichas `LR-FORGE-053` (LangCore Live2D Studio v1.1.0) e `LR-FORGE-054` (langcore-vts-kit v0.1.0), com licença por versão e por componente e leitura primária do contrato Live2D.
+
 ## 2026-12-10 · Consolidação tecnológica para implementação
 
 - Conciliação da Issue #1 e dos seus 11 comentários, incluindo os seis registros recentes.

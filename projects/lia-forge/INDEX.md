@@ -243,3 +243,7 @@ Voltar: `README.md` · o handoff completo por linha está no TSV de acompanhamen
 ## Atualização de transferência · 2026-12-10
 
 [Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.
+
+## Pacote de transferência · 2026-12-11
+
+[Seção Forge do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#1-forge-m1): GLB como rota primária com glTF-Validator, ufbx só para FBX exigido por consumidor, VRM/VRMA com add-on e three-vrm, BVH com dialeto explícito, física, materiais e 2D/2.5D. Novas fichas `LR-FORGE-053` (LangCore v1.1.0, REFERENCE_ONLY) e `LR-FORGE-054` (langcore-vts-kit, ADAPT).

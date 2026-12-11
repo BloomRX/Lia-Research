@@ -188,3 +188,7 @@ O recorte auditado de Lia e Robô Farol usou camadas alinhadas e revisadas, com 
 **LangCore.** Software MIT no [pin ensaiado](https://github.com/Misakago/langcore-live2d-studio/blob/5ea6521652015f29146110d086e4366d7b9bbce7/LICENSE) e na [tag histórica v1.0.0](https://github.com/Misakago/langcore-live2d-studio/blob/b36f71fe19f37d86ff9bd2e2c776b18bbf5d8c85/LICENSE). [Árvore atual](https://github.com/Misakago/langcore-live2d-studio/blob/ec1bff5f851ddcb194d3d09a230516acc41e8ac0/package.json) em AGPL-3.0-only. [Arte e rig](https://github.com/Misakago/langcore-live2d-studio/blob/ec1bff5f851ddcb194d3d09a230516acc41e8ac0/docs/ASSETS_LICENSE.md) têm termos separados, em geral CC BY-NC-ND 4.0. Revalidar por revisão e arquivo.
 
 **Iki.** MCP 0.41.0 e engine 0.15.0 acrescentam loops. O leitor mudou o tratamento do `motions.Idle` antigo. Conferir migração e manter o controle negativo de tronco do rig anterior. Rev2D tem evidência de pose neutra no pin ensaiado. PSD2Live exige direitos e teste no consumidor Cubism para homologar round-trip. [Iki](https://github.com/zeikar/iki/releases)
+
+## Atualização · 2026-12-11
+
+LangCore v1.1.0 e o kit de conversão para VTube Studio ganharam fichas próprias: [`LR-FORGE-053`](../../repositories/langcore-live2d-studio/REPORT.md) e [`LR-FORGE-054`](../../repositories/langcore-vts-kit/REPORT.md). A ficha do kit registra as restrições do contrato proprietário Live2D v2.1 (Publication License, isenção abaixo de 10 milhões de ienes, Expandable Application fora da isenção).

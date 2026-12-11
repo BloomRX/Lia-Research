@@ -152,3 +152,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 ## Atualização de transferência · 2026-12-10
 
 [Plano por produto](../../audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz](../../ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). O gate se aplica às condições, revisão e ambiente da sua evidência.
+
+## Pacote de transferência · 2026-12-11
+
+[Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): 8 × 65.536 = 524.288 bytes deixa o lote cheio sem folga no envelope; seleção de contexto por requisitos, nunca por prefixo.
