@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-11 · Consolidação das pesquisas e reconciliação dos produtos
+
+- Revisão independente de `LR-FORGE-055`, `LR-FORGE-056` e `LR-FORGE-057` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-11. Pareceres registrados nas PRs [#7](https://github.com/BloomRX/Lia-Research/pull/7) e [#8](https://github.com/BloomRX/Lia-Research/pull/8). A [PR #9](https://github.com/BloomRX/Lia-Research/pull/9) reúne o histórico da arena e da main.
+- Reexecutadas as provas próprias de planta e de movimento em Godot e Blender e o controle de PTS em FFmpeg. Os [recibos históricos](data/testing/test-log.tsv) foram mantidos, com as reexecuções acrescentadas ao final.
+- A [reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) atualiza o Hub M3, documenta a prioridade Studio → Relatos e registra o estado das candidatas do Forge e do Desktop. O [roadmap](RESEARCH-ROADMAP.md) acompanha o motor próprio dentro do Forge e os reaproveitamentos de experimentos arquivados.
+
 ## 2026-12-11 · Autoria espacial e ecossistema Meng To
 
 - `LR-FORGE-055` registra [a auditoria](repositories/mengto-skills/REPORT.md), 289 skills e 29 repositórios públicos. O pin permite retomar a consulta individual por família, evidência, scripts, dependências e direitos.

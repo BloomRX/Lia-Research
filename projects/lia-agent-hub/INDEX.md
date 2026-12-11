@@ -155,7 +155,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 
 ## Pacote de transferência · 2026-12-11
 
-[Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): 8 × 65.536 = 524.288 bytes deixa o lote cheio sem folga no envelope; seleção de contexto por requisitos, nunca por prefixo.
+[Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): O problema histórico de folga foi resolvido na PR #13. `discoverBatch` publica limites para a leitura de clientes. A M3 integrou também o envelope com sinais críticos, a seleção em lote e as sondas de diagnóstico. [Medição](https://github.com/BloomRX/Lia-AgentHub/blob/0c9dd3ab92e8aee0d31cc30a162bbdddcad79217/docs/operations/M3-OTIMIZACOES-MEDICAO.md).
 
 ## Transferência Meng To · 2026-12-11
 

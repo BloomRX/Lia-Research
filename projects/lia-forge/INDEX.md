@@ -255,3 +255,7 @@ Contrato de planta editável, revisões, overrides, adaptadores e política de N
 ## Transferência MotionScript · 2026-12-11
 
 Regras independentes e manifesto de eventos nos clipes próprios, após os gates de interoperabilidade. Vídeo programático como referência para PTS, CFR/VFR e revisão de quadros. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Estado operacional · 2026-12-11
+
+O roadmap do produto inclui o motor próprio. A main registra modelagem, animação, GLB estrutural, BVH com dialeto e VRMA. Os gates Khronos e de deformação têm candidatas em revisão. Acompanhar os aceites M1 por revisão e consumidor. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).

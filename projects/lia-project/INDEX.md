@@ -147,3 +147,7 @@ justamente Electron com teclado e leitor de tela.
 ## Transferência Meng To · 2026-12-11
 
 Visualização sob demanda, teclado e movimento reduzido como referências P1. [Ficha LR-FORGE-055](../../repositories/mengto-skills/REPORT.md#6-ux-seleção-e-eficiência).
+
+## Estado operacional · 2026-12-11
+
+A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanhar primeiro uso, integração de capacidades e aceite visual no Desktop. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).

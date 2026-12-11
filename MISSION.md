@@ -68,8 +68,7 @@ Os três vivem em **campos separados** e nunca se convertem automaticamente:
 - O catálogo registra **conhecimento**, não permissões.
 
 **O Research não aprova nada.** Nem integração, nem fork, nem dependência, nem mudança em
-nenhum dos cinco projetos Lia (Lia-Project, Lia Forge, Lia Studio, Lia Agent Hub, Lia Model
-Lab) ou qualquer outro repositório do proprietário.
+nenhum produto Lia ou outro repositório do proprietário.
 
 ### 3.1. Exemplo canônico
 
@@ -142,7 +141,7 @@ medição e painel de decisão: `cross-project/forge-engine/FORGE-ENGINE-DIGEST.
 | Proibido | Motivo |
 |---|---|
 | Aprovar adoção, integração, fork ou dependência | autoridade é do proprietário/projeto |
-| Alterar os repositórios dos cinco projetos | escopo é pesquisa, não implementação |
+| Alterar repositórios de produto | escopo de implementação pertence aos responsáveis dos produtos |
 | Transformar recomendação em requisito | pesquisa informa; produto decide |
 | Declarar "testado" o que só foi lido | §`governance/TESTING-PROTOCOL.md` |
 | Copiar payload de terceiro para dentro da base | proveniência: citar, apontar, pinar |
@@ -153,8 +152,8 @@ medição e painel de decisão: `cross-project/forge-engine/FORGE-ENGINE-DIGEST.
 
 ## 6. Relação com os projetos
 
-- O Research **serve** os cinco projetos; nenhum deles **depende** dele para compilar ou rodar.
-- Consumo é **read-only** e por ponteiro (ID `LR-*`), nunca por submodule ou dependência de build.
+- O Research atende Lia Desktop, Lia Studio, Lia Forge e Lia Agent Hub e trabalha com a Lia Design Foundation. A [organização vigente](ecosystem/ECOSYSTEM-MAP.md#organização-vigente--2026-12-11) indica também os projetos pausados, experimentos arquivados e consumidores de validação.
+- Os produtos consultam a base em modo de leitura por ID `LR-*`. O Research publica os registros da própria base.
 - Agente de produto é **consumidor**: lê, cita, não publica nem edita a base.
 - Publicação e revisão de alto impacto são governadas por `agents/PUBLISHING-PROTOCOL.md`.
 

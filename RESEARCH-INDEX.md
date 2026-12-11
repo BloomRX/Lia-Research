@@ -33,7 +33,7 @@ outro documento e não aqui, o outro documento está errado.
 - **Conferência de upstream (2026-11-28):** os **61** objetos do catálogo foram conferidos por `tools/check_upstream.py` — 54 existem, 2 devolvem 404 (`blender-ai-mcp-addon`, `routerhubSI/litellm`), 2 estão arquivados (`daytona`, `AppFlowy-Cloud`), 22 têm ≥30 commits desde a última verificação, 1 tem o commit analisado fora da história do branch — e **0 recomendações mudaram**. Digest: `audits/REAUDIT-2026-11-28.md`; bruto: `data/inventory/upstream-reaudit-2026-11-28.tsv`.
 
 - **Transferência de 2026-12-10.** [Plano por produto](audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz de capacidades](ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). Os IDs e resultados dos pinos históricos são preservados.
-- **Pacote de transferência de 2026-12-11.** [Forge, Studio e Agent Hub](audits/TRANSFER-PACKAGE-2026-12-11.md): o que adotar, onde no código, licença, risco e teste de aceite, para os executores de M1 e M3.
+- **Consolidação de 2026-12-11.** As três fichas `LR-FORGE-055` a `057` têm fontes primárias, gates de produto e provas próprias no [pacote de transferência](audits/TRANSFER-PACKAGE-2026-12-11.md). A [reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) orienta a retomada.
 
 ## Legenda
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores

@@ -207,3 +207,7 @@ Orquestrar importação e conferir perfil físico e percurso no motor consumidor
 ## Transferência MotionScript · 2026-12-11
 
 Orquestrar o teste de importação e a conferência de eventos no consumidor pelo mesmo hash e perfil, com recibo de cancelamento. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Estado operacional · 2026-12-11
+
+A candidata de contas e supervisão contém Conversa por turnos, retomada, execução supervisionada e integração Unreal. A prioridade é a rodada M2 do Relatos pela rota normal do Studio, condicionada à autorização de desenvolvimento no host. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).

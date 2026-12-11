@@ -23,6 +23,12 @@
 > Radeon RX 580, e **não esperou** por ele. O hardware continua bloqueando V-1, V-7, A-9 e A-19, com
 > rótulo `NOT RUN`.
 
+## Prioridade operacional · 2026-12-11
+
+Acompanhar o Studio no desenvolvimento real do Relatos pela candidata e pelas missões em curso. O marco é concluir e verificar uma tarefa autorizada do Relatos no Studio, com conta, turno, retomada, build e Automation ligados ao mesmo snapshot. O [checkpoint dos produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) identifica o aceite M2 ainda pendente na rota do Studio.
+
+Forge, Agent Hub, Desktop e Design Foundation continuam suas missões em paralelo. Forge Engine integra o roteiro do Lia Forge. Lia Go e Lia Model Lab permanecem pausados. AgentToLia e LiaVoiceStudio estão arquivados. Acompanhar somente os reaproveitamentos registrados no [backlog](RESEARCH-BACKLOG.md#retomada-operacional--2026-12-11). Relatos e Project Arcane validam capacidades como consumidores.
+
 ## Parte A — o que falta pesquisar
 
 O que falta pesquisar, na ordem em que faz diferença. Cada item tem dono sugerido,
@@ -171,13 +177,13 @@ criar pasta para "marcar presença" é o oposto de pesquisa honesta.
 
 ---
 
-## Trilha G — Forge Engine: piloto e homologação (aberta em 2026-11-29 pela `DR-0025`; escrita na base em 2026-12-03)
+## Trilha G — Lia Forge, motor próprio, piloto e homologação
 
 | # | Item | Estado | O que bloqueia / o que destrava |
 |---|---|---|---|
-| G-1 | Baseline M0 do produto real (contratos, hashes de fixture, portas de entrada, direitos do Forge atual) | **NÃO INICIADO por esta base** | exige leitura do estado do Forge por quem tem acesso; sem baseline não se desenha migração |
+| G-1 | Baseline M0 do produto real (contratos, hashes de fixture, portas de entrada, direitos do Forge atual) | **PARCIAL DOCUMENTAL** | A [revisão de 11/12](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) aponta a main e as candidatas M1. Baseline executado pela rota normal em Windows segue pendente |
 | G-2 | Escolha de stack entre as cinco alternativas medidas (A TS+workers · B Rust · C C++20 · D TS/WebGPU · E Python) | **PENDENTE DO PROPRIETÁRIO** | painel em `cross-project/forge-engine/docs/PLANO-E-DECISOES.md`; o estudo mantém A como referência de integração e B/C como backends comparáveis |
-| G-3 | Seleção de bibliotecas (booleana, UV, otimização, codecs, solver, cor) com versão, plataforma, SBOM e direitos por pacote | **PENDENTE DO PROPRIETÁRIO** | nenhuma entrou em `data/inventory/license-matrix.tsv`; a base traz só a referência pública `LR-FORGE-050` |
+| G-3 | Seleção de bibliotecas (booleana, UV, otimização, codecs, solver, cor) com versão, plataforma, SBOM e direitos por pacote | **PENDENTE DO PROPRIETÁRIO** | A [matriz](data/inventory/license-matrix.tsv) registra as licenças dos pins de meshoptimizer, Rapier, Jolt e Diorama. A seleção e a revisão de distribuição do build real ficam abertas |
 | G-4 | Primeiro piloto: Kit Sinalizador (farol cinético) no fluxo existente, com edição manual real | **PENDENTE DO PROPRIETÁRIO** | a prova atual é numérica e sintética; aceite artístico exige revisão humana |
 | G-5 | Homologação em Windows 11 / Ryzen 5 5500 / RX 580 2048SP / 16 GB nos três perfis do protocolo | **NOT RUN** | `cross-project/forge-engine/docs/WINDOWS.md`; sem isto nenhuma stack é escolhida com evidência |
 | G-6 | Reprodução das provas de geometria/UV e de física/áudio fora da máquina do estudo | **parcial** | a integrada foi reproduzida byte a byte na rodada de 2026-11-29; as outras duas exigem os wheels cp312 pinados e os pacotes npm dos solvers |
@@ -193,8 +199,9 @@ criar pasta para "marcar presença" é o oposto de pesquisa honesta.
 | G2-5 | Levar o mascaramento **com estado de bloco** ao recebimento de log do executor (URLs codificadas, chunks, falha fechada, exit code e IDs no recibo) | **NÃO INICIADO** | 5 fixtures sintéticas: controle linha a linha vaza 2, a variante não vaza nenhuma; nenhum log real foi testado |
 | G2-6 | Validar uma tela do Stitch **recuperada no consumidor, com teclado**, e linter de `DESIGN.md` independente da exportação | **PENDENTE** | falta o caminho humano; tráfego de MCP, tempo de execução e uso efetivo de modelo continuam sem medida |
 | G2-7 | Avaliar as rotas de terceiros nomeadas pelo estudo (Tripo H3.5, Kimodo, RGB MoCap, Hunyuan3D) por direitos por componente e suporte de hardware | **FORA DESTA RODADA** — fica o registro como fonte editorial | o estudo as cita; nenhuma instalação, download ou medição de VRAM foi feito, e a RX 580 segue sem homologação |
+| G2-8 | Verificar sinais semânticos de animação no fluxo existente do Forge e do consumidor | **CANDIDATO** | Depois dos gates de interoperabilidade, usar dois rigs autorizados e os controles de offset, contato e frames. [Handoff MotionScript](audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript) |
 
-## Ordem recomendada dos próximos 5 trabalhos
+## Ordem registrada na rodada de 2026-11-17
 
 As cinco primeiras desta lista estão **feitas** na 2ª rodada de 2026-11-17:
 `LR-MODEL-005` (M-3), `LR-LIC-003` (L-4), `LR-AGENT-009` (A-3), `LR-UI-005` (U-3),
