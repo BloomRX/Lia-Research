@@ -10,10 +10,10 @@
 | Branch padrão | `main` |
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
-| Status | Base reorganizada em 2026-11-20 (missão, catálogo, validador). Medição em hardware: `NOT RUN`; testes de software registrados: **73 linhas** em `data/testing/test-log.tsv` (contagem de 2026-12-03, 42 objetos; as linhas anteriores diziam 68/41, depois 62/38, 56/36 e, antes delas, 44/34 — sempre corrigidas por `uniq -c`, nunca por memória) |
-| Arquivos Markdown | 280 (contagem de 2026-12-11, `find -name '*.md' -not -path './.git/*'`), validados por `tools/validate.py` |
-| Relatórios externos | 87 objetos, 1 relatório cada (`repositories/*/REPORT.md`) — desde 2026-11-26 um deles é um **serviço**, não um repositório (`LR-VEC-001`) |
-| Catálogo | `catalog/catalog.tsv` — 87 linhas, gerado de `tools/build_catalog.py` |
+| Status | Base consolidada em 2026-12-11. Homologação no hardware Windows/AMD alvo pendente. Testes de software registrados em `data/testing/test-log.tsv`, **80 linhas** para 45 objetos |
+| Arquivos Markdown | 285 (contagem de 2026-12-11), validados por `tools/validate.py` |
+| Relatórios externos | 90 objetos, 1 relatório cada (`repositories/*/REPORT.md`) |
+| Catálogo | `catalog/catalog.tsv` — 90 linhas, gerado de `tools/build_catalog.py` |
 | Decisões (governança) | 4 aceitas · 12 pendentes · 3 rejeitadas · 2 referência · 1 pasta vazia por desenho (`ADAPTED/`) · mais DRs tomadas em documento sem mover arquivo (DR-0014, DR-0021) |
 
 > **Aviso de escopo.** Este repositório registra *pesquisa*, não *implementação*.
@@ -214,7 +214,7 @@ A regra aplicada: **nenhum diretório vazio** e nenhuma pasta criada para "compl
 | Criação de personagens (2026-11-20, revisada em 2026-11-20 UTC) | **10 IDs, 10 documentos Markdown e 1 matriz com 51 registros** (46 da rodada 7.0 + 3 da 7.1 + 2 da 7.2), 3 pipelines propostos; **nada executado** e nenhum peso baixado (`cross-project/character-creation/CHARACTER-CREATION-RESEARCH.md`) |
 | Reauditoria técnica (2026-11-20) | 22 objetos reavaliados · 3.576 commits no intervalo · 0 recomendações alteradas · 1 motivo alterado (`audits/TECHNICAL-REAUDIT-2026-11-20.md`) |
 | Validador próprio | `python3 tools/validate.py` (18 verificações, data dinâmica) e `python3 tools/test_validate.py` (**78 testes**) |
-| Testes de software executados | **73 linhas** em `data/testing/test-log.tsv`, cobrindo **42** objetos: **25** `LOCAL_TESTS_PASS` · **22** `LOCAL_SMOKE_PASS` · **13** `BLOCKED` · **10** `PARTIAL` · **2** `NOT_RUN` · **1** `LOCAL_TESTS_FAIL` (por nível: 53 × nível 1 · 14 × nível 2 · 6 × nível 3; para conferir: `tail -n +2 data/testing/test-log.tsv | cut -f7 | sort | uniq -c`) |
+| Registro de testes de software | **80 linhas** em `data/testing/test-log.tsv`, com **45** objetos. **32** `LOCAL_TESTS_PASS` · **22** `LOCAL_SMOKE_PASS` · **13** `BLOCKED` · **10** `PARTIAL` · **2** `NOT_RUN` · **1** `LOCAL_TESTS_FAIL`. Por nível, 57 × nível 1 · 17 × nível 2 · 6 × nível 3 |
 | Catálogo gerado do cabeçalho dos relatórios | PASS — `tools/build_catalog.py --check` |
 | Fase 4 (medição em hardware) | **NOT RUN** — exige execução na máquina do usuário |
 | Revisão humana da entrega | **PENDENTE** — protocolo em `agents/REVIEW-PROTOCOL.md` |

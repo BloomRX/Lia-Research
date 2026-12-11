@@ -1,0 +1,131 @@
+{
+  "blender": "4.3.2",
+  "extract_median_ms_51_repeats": 0.1659,
+  "fps": 30,
+  "max_joint_distance_m": {
+    "bvh": 0.0,
+    "fbx_aligned": 0.0,
+    "fbx_default": 0.539942,
+    "glb": 0.0
+  },
+  "payload_bytes_full_joint_series": 20290,
+  "payload_bytes_selected_with_warning": 211,
+  "query_expected_hits_5_of_5": {
+    "contato p\u00e9 deslizamento": "slide_warning",
+    "m\u00e3o direita acima": "right_high",
+    "pulso esquerdo elevado": "left_high",
+    "raiz deslocamento": "root_travel",
+    "salto": null
+  },
+  "samples_per_input": 120,
+  "scale_and_translation_control": "PASS",
+  "seconds_interchange": {
+    "bvh_import_and_sample_s": 0.02235,
+    "fbx_aligned_import_and_sample_s": 0.02866,
+    "fbx_default_import_and_sample_s": 0.05458,
+    "glb_import_and_sample_s": 0.05604,
+    "two_exports_s": 0.30962
+  },
+  "segments": {
+    "bvh": [
+      {
+        "code": "right_high",
+        "end": 39,
+        "start": 15
+      },
+      {
+        "code": "left_high",
+        "end": 75,
+        "start": 51
+      },
+      {
+        "code": "root_travel",
+        "end": 109,
+        "start": 85
+      },
+      {
+        "code": "slide_warning",
+        "end": 109,
+        "start": 85
+      }
+    ],
+    "fbx_aligned": [
+      {
+        "code": "right_high",
+        "end": 39,
+        "start": 15
+      },
+      {
+        "code": "left_high",
+        "end": 75,
+        "start": 51
+      },
+      {
+        "code": "root_travel",
+        "end": 109,
+        "start": 85
+      },
+      {
+        "code": "slide_warning",
+        "end": 109,
+        "start": 85
+      }
+    ],
+    "fbx_default": [
+      {
+        "code": "right_high",
+        "end": 40,
+        "start": 16
+      },
+      {
+        "code": "left_high",
+        "end": 76,
+        "start": 52
+      },
+      {
+        "code": "root_travel",
+        "end": 110,
+        "start": 86
+      },
+      {
+        "code": "slide_warning",
+        "end": 110,
+        "start": 86
+      }
+    ],
+    "glb": [
+      {
+        "code": "right_high",
+        "end": 39,
+        "start": 15
+      },
+      {
+        "code": "left_high",
+        "end": 75,
+        "start": 51
+      },
+      {
+        "code": "root_travel",
+        "end": 109,
+        "start": 85
+      },
+      {
+        "code": "slide_warning",
+        "end": 109,
+        "start": 85
+      }
+    ]
+  },
+  "source_sha256": "89c8c0c106081a5405f51984b991e5164b42eb00a21d0a4ee169802101a81098",
+  "sqlite": "3.53.1",
+  "suggested_cut": {
+    "duration_s": 0.8,
+    "end_exclusive": true,
+    "frame_range": [
+      15,
+      39
+    ],
+    "source_fps": 30,
+    "source_sha256": "89c8c0c106081a5405f51984b991e5164b42eb00a21d0a4ee169802101a81098"
+  }
+}
