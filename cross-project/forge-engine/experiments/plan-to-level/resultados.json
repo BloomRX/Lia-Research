@@ -1,0 +1,285 @@
+{
+  "bellwater": {
+    "failed": 0,
+    "passed": 9,
+    "scopes": [
+      "fishing",
+      "farming",
+      "cooking"
+    ]
+  },
+  "blender": {
+    "blender": "4.3.2",
+    "cameras": [
+      "review_door",
+      "review_overview"
+    ],
+    "lights": [
+      "key_light"
+    ],
+    "meshes": 14,
+    "named_material_matches": 14,
+    "pass": true
+  },
+  "compiler": {
+    "base": {
+      "asset_positions": {
+        "asset_desk": [
+          1.95,
+          0.41,
+          1.35
+        ],
+        "asset_shelf": [
+          6.6,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 14,
+      "diagnostics": [],
+      "gltf_sha256": "3194d0b79e3ecf7b93b616203e9f2aa2596cab596ed493f94e53ed5e8f40c74c",
+      "route_nodes": 31,
+      "wall_materials": [
+        "paint"
+      ]
+    },
+    "conflict": {
+      "asset_positions": {
+        "asset_desk": [
+          4.95,
+          0.41,
+          1
+        ],
+        "asset_shelf": [
+          6.6,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 14,
+      "diagnostics": [
+        {
+          "code": "ASSET_WALL_OVERLAP",
+          "id": "desk"
+        }
+      ],
+      "gltf_sha256": null,
+      "route_nodes": 31,
+      "wall_materials": [
+        "paint"
+      ]
+    },
+    "locked": {
+      "asset_positions": {
+        "asset_desk": [
+          1.95,
+          0.41,
+          1.35
+        ],
+        "asset_shelf": [
+          6.6,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 15,
+      "diagnostics": [],
+      "gltf_sha256": "cb989a0e80adcae3b0b0f3ff9eab867bee9d07b6ab439e9a54ce24b7c8968d6c",
+      "route_nodes": 0,
+      "wall_materials": [
+        "paint",
+        "wood"
+      ]
+    },
+    "narrow": {
+      "asset_positions": {
+        "asset_desk": [
+          1.95,
+          0.41,
+          1.35
+        ],
+        "asset_shelf": [
+          6.6,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 14,
+      "diagnostics": [],
+      "gltf_sha256": "e8fa2d6d8ee7c866ef808936cdfa2dc5d858dbe83991c427642c4bc7c91d6d04",
+      "route_nodes": 0,
+      "wall_materials": [
+        "paint"
+      ]
+    },
+    "orphan": {
+      "asset_positions": {
+        "asset_shelf": [
+          6.6,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 13,
+      "diagnostics": [
+        {
+          "code": "ORPHAN_OVERRIDE",
+          "id": "desk",
+          "kind": "assets"
+        }
+      ],
+      "gltf_sha256": null,
+      "route_nodes": 31,
+      "wall_materials": [
+        "paint"
+      ]
+    },
+    "revised": {
+      "asset_positions": {
+        "asset_desk": [
+          1.95,
+          0.41,
+          1.35
+        ],
+        "asset_shelf": [
+          7.1,
+          0.8,
+          4.15
+        ]
+      },
+      "boxes": 14,
+      "diagnostics": [],
+      "gltf_sha256": "0e8322e859b74583cf0499df6ad5a3896f7500cacba05c577ad48edfd7214639",
+      "route_nodes": 31,
+      "wall_materials": [
+        "paint"
+      ]
+    }
+  },
+  "environment": "Linux x86_64",
+  "godot": {
+    "cases": {
+      "base": {
+        "cameras": 2,
+        "expected_clear": true,
+        "grid_route_verified_in_physics": true,
+        "lights": 1,
+        "node_transforms_matched": 14,
+        "pass": true,
+        "sweep_clear": true
+      },
+      "locked": {
+        "cameras": 2,
+        "expected_clear": false,
+        "grid_route_verified_in_physics": false,
+        "lights": 1,
+        "node_transforms_matched": 15,
+        "pass": true,
+        "sweep_clear": false
+      },
+      "narrow": {
+        "cameras": 2,
+        "expected_clear": false,
+        "grid_route_verified_in_physics": false,
+        "lights": 1,
+        "node_transforms_matched": 14,
+        "pass": true,
+        "sweep_clear": false
+      },
+      "revised": {
+        "cameras": 2,
+        "expected_clear": true,
+        "grid_route_verified_in_physics": true,
+        "lights": 1,
+        "node_transforms_matched": 14,
+        "pass": true,
+        "sweep_clear": true
+      }
+    },
+    "godot": "4.7.2-stable (official)",
+    "pass": true
+  },
+  "ink": {
+    "blank_rejected": true,
+    "cases": {
+      "dark-on-light": {
+        "opaque": 495,
+        "semi": 208,
+        "size": [
+          45,
+          27
+        ],
+        "transparent": 512
+      },
+      "light-on-dark": {
+        "opaque": 495,
+        "semi": 208,
+        "size": [
+          45,
+          27
+        ],
+        "transparent": 512
+      }
+    },
+    "pillow": "13.0.0"
+  },
+  "node": "24.24.0",
+  "prior_level_blocking": {
+    "agent_diameter_m": 1.16,
+    "godot": "4.7.2-stable (official)",
+    "pass": true,
+    "results": [
+      {
+        "grid_route_cells": 5,
+        "id": "open-3m",
+        "overlaps_on_grid_route": [],
+        "physics_route_cells": 5
+      },
+      {
+        "grid_route_cells": 5,
+        "id": "choke-1m",
+        "overlaps_on_grid_route": [
+          "4,2"
+        ],
+        "physics_route_cells": 0
+      },
+      {
+        "grid_route_cells": 0,
+        "id": "blocked",
+        "overlaps_on_grid_route": [],
+        "physics_route_cells": 0
+      }
+    ],
+    "tile_m": 1
+  },
+  "prior_rgba_decode": {
+    "fixtures": {
+      "premultiplied": {
+        "alfa": {
+          "opaco": 334,
+          "parcial": 48,
+          "zero": 1922
+        },
+        "h": 48,
+        "rgba8_sha256": "57852e42ddc1a59c6c59e22d1b84affe9b3099f5801e77ee8df065097fa0a8ce",
+        "versao": "4.7.2-stable (official)",
+        "w": 48
+      },
+      "straight": {
+        "alfa": {
+          "opaco": 334,
+          "parcial": 48,
+          "zero": 1922
+        },
+        "h": 48,
+        "rgba8_sha256": "db2bdf14e5f5d04a62ff68452299ac9d05caa75706dfd1ce7154f88d5dc0f86c",
+        "versao": "4.7.2-stable (official)",
+        "w": 48
+      }
+    },
+    "matched_recorded_sha256": true
+  },
+  "python": "3.12.16",
+  "repeat_diff_empty": true,
+  "source": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86"
+}

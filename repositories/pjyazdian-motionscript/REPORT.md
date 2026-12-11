@@ -75,4 +75,4 @@ A [prova própria](../../cross-project/forge-engine/experiments/motion-signals/R
 
 ## 10. Critério de promoção
 
-Próximo gate após o trabalho atual do Forge: clipes próprios com 2+ rigs, mão direita/esquerda, contato e ação sem evento, refs aprovadas, falso positivo e tempo em ms/frames com margem declarada. Executar GLB/BVH/FBX nos adaptadores existentes, e VRMA/Unreal nos consumidores. Só então ligar o resultado ao catálogo. [Matriz e aceite](../../audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript)
+Próximo gate após o trabalho atual do Forge: clipes próprios com 2+ rigs, mão direita/esquerda, contato e ação sem evento, refs aprovadas, falso positivo e tempo em ms/frames com margem declarada. Executar GLB/BVH/FBX nos adaptadores existentes, e VRMA/Unreal nos consumidores. Só então ligar o resultado ao catálogo. [Matriz e aceite](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript)

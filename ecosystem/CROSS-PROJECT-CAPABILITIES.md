@@ -71,3 +71,14 @@ A [transferência atualizada](../audits/TECH-TRANSFER-2026-11-28.md#atualizaçã
 | Voz e memória | Desktop produto, VoiceStudio e Model Lab laboratórios | Voz em fixtures e bench separado. Falta escuta física, licença e duração sustentada no hardware |
 | Design | Foundation mantém identidade, apps verificam interação e devolvem diffs | V1.2.0-FROZEN e prova de transferência. Atestar revisão, tokens e status por superfície |
 | CI/CD | Cada produto mantém gate. Hub propõe política comum | Conferir a mesma revisão com teste focado, build/execução de consumidor e retenção mínima |
+
+## 6. Autoria espacial e revisão
+
+| Capacidade | Dono e consumidores | Aceite de transferência |
+|---|---|---|
+| Planta, relações espaciais, overrides e malha editável | Forge mantém documento, revisões, materiais e adaptadores de intercâmbio. Studio e motores consomem um snapshot | Mesmos IDs, eixos e unidades entre versões. O diff preserva edição manual e âncora. A promoção exige zero erros no Khronos glTF-Validator e reabertura do mesmo GLB no consumidor |
+| Blockout, passagem, portas e spawn | Forge mantém o contrato físico e define o gate de NavMesh com o consumidor. O motor consumidor executa colisão e navegação. Studio orquestra o ensaio e confere os resultados | Rota lógica e física no mesmo snapshot. Abertura estreita e estado fechado reprovam fisicamente. NavMesh, movimento, query de porta e retorno ao controle continuam gates próprios |
+| Revisão por câmera, referência, alfa e acessibilidade | Forge/Studio mantêm seus visualizadores. Foundation mantém V1.2.0-FROZEN. Desktop pode consumir um snapshot autorizado | Capturas por revisão, preset e viewport. Legibilidade, redução de movimento, zoom/teclado e fallback. Alfa reto e premultiplicado identificados no manifesto |
+| Seleção de instruções e dependências | Agent Hub aplica a política de seleção, licença e concessões. Studio executa as tarefas do usuário | Zero execução na indexação. Recuperar avisos e diagnósticos. Medir bytes, chamadas e qualidade. Tokens offline ficam `not_reported` |
+
+[Auditoria e limites](../repositories/mengto-skills/REPORT.md) · [Complemento aos mantenedores](../audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [Prova](../cross-project/forge-engine/experiments/plan-to-level/README.md).

@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 89 objetos externos (93 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **6 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 90 objetos externos (94 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **6 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -62,7 +62,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (89 objetos · 93 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (90 objetos · 94 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -166,6 +166,7 @@ tem autoridade para criar).
 | `LR-FORGE-052` | `useapi/google-flow-api` — clientes e fluxos de geração remota | MIT nos exemplos. Serviço com termos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática | `repositories/useapi-google-flow-api/REPORT.md` |
 | `LR-FORGE-053` | LangCore Live2D Studio v1.1.0 — exportação PSD/VTS, Agent Driver MCP, lip sync | AGPL-3.0-only no código da v1.1.0 (MIT até v1.0.0). Arte CC BY-NC-ND 4.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para leitura estática na tag | `repositories/langcore-live2d-studio/REPORT.md` |
 | `LR-FORGE-054` | `BEIzzI-awa/langcore-vts-kit` v0.1.0 — conversão PSD2Live para VTube Studio | MIT nos scripts. PSD2Live GPL-3.0 e Cubism Core proprietário baixados à parte | DOCUMENTED | **ADAPT** | — nenhuma | Alta para leitura estática; conversão não executada | `repositories/langcore-vts-kit/REPORT.md` |
+| `LR-FORGE-055` | `MengTo/Skills` e repositórios públicos — autoria espacial, assets e QA | MIT só para código autoral das skills no pin. Demos, mídias, fontes e JS vendorizado têm escopo separado. 21 repositórios são referência | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para código e fixtures executadas no Linux | `repositories/mengto-skills/REPORT.md` |
 | `LR-FORGE-056` | `egoist/motionscript` · vídeo programático | NOASSERTION. Incorporação bloqueada | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para fonte e licença ausente na revisão | `repositories/egoist-motionscript/REPORT.md` |
 | `LR-FORGE-057` | `pjyazdian/MotionScript` · semântica de animação esquelética | README declara MIT, com LICENSE ausente e incorporação bloqueada. Dados e código derivado têm direitos próprios | PARTIALLY_TESTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para fonte e prova sintética Linux | `repositories/pjyazdian-motionscript/REPORT.md` |
 

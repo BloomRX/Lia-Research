@@ -1,10 +1,18 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-11 · Autoria espacial e ecossistema Meng To
+
+- `LR-FORGE-055` registra [a auditoria](repositories/mengto-skills/REPORT.md), 289 skills e 29 repositórios públicos. O pin permite retomar a consulta individual por família, evidência, scripts, dependências e direitos.
+- [A prova de planta](cross-project/forge-engine/experiments/plan-to-level/README.md) manteve overrides e âncoras entre revisões, reproduziu dois bloqueios físicos e reabriu glTF em Godot 4.7.2 e Blender 4.3.2 headless no Linux. Bellwater passou 9 testes. O gate G2-1 ganhou execução dos controles anteriores.
+- [Complemento M1/M3 e Studio](audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes), [matriz](ecosystem/CROSS-PROJECT-CAPABILITIES.md#6-autoria-espacial-e-revisão) e critérios de promoção. Homologação Windows/AMD e decisões de adoção continuam pendentes.
+
+- A revisão da PR #7 delimitou o MIT de `LR-FORGE-055`, marcou os 21 repositórios sem licença confirmada como referência e fixou as fontes primárias de meshoptimizer, Rapier, Jolt e Diorama na [matriz](data/inventory/license-matrix.tsv). O handoff registrou a checagem de conformidade GLB, a autoridade de cada produto e `not_reported` na trilha offline.
+
 ## 2026-12-11 · Composição temporal e semântica MotionScript
 
 - Duas fichas inéditas no catálogo, `LR-FORGE-056` para [render programático](repositories/egoist-motionscript/REPORT.md) e `LR-FORGE-057` para [descrição de movimento](repositories/pjyazdian-motionscript/REPORT.md).
 - [Provas próprias](cross-project/forge-engine/experiments/motion-signals/README.md) de PTS em CFR/VFR, timebase FBX e busca por intervalos. O FBX padrão da fixture atrasou eventos um frame após importar em Blender 4.3.2 Linux. O mesmo arquivo com origem explícita recuperou os intervalos.
-- [Handoff](audits/TRANSFER-PACKAGE-2026-12-11.md#complemento-motionscript) no pipeline e catálogo existentes. Issue #2 de licença aberta e sem comentários na consulta de 11/12/2026, com acompanhamento no backlog.
+- [Handoff](audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript) no pipeline e catálogo existentes. Issue #2 de licença aberta e sem comentários na consulta de 11/12/2026, com acompanhamento no backlog.
 
 - A revisão da PR #8 confirmou a pendência de licença do mos após um novo comentário de terceiro. `LR-FORGE-057` explicita o bloqueio de incorporação e a recomendação de implementação independente. As fontes primárias e os limites entram na [matriz de licença](data/inventory/license-matrix.tsv).
 
