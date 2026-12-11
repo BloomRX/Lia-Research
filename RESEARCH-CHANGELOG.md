@@ -6,6 +6,8 @@
 - A [prova pontual](repositories/free-game-assets/poc/receipt.json) mediu sete arquivos de cinco assets, conferiu cinco checksums upstream, inspecionou formatos e combinou uma entrada local e duas referências externas no Resource Catalog descartável.
 - O handoff aponta entrada candidata no Forge, execução supervisionada no Studio e curadoria no Agent Hub. Os testes de importação no Unreal e de qualidade no Windows/RX 580 ficam no backlog.
 
+- Revisão independente de `LR-FORGE-058` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-11. O parecer conferiu a árvore `a31a8d9`.
+
 ## 2026-12-11 · Consolidação das pesquisas e reconciliação dos produtos
 
 - Revisão independente de `LR-FORGE-055`, `LR-FORGE-056` e `LR-FORGE-057` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-11. Pareceres registrados nas PRs [#7](https://github.com/BloomRX/Lia-Research/pull/7) e [#8](https://github.com/BloomRX/Lia-Research/pull/8). A [PR #9](https://github.com/BloomRX/Lia-Research/pull/9) reúne o histórico da arena e da main.
