@@ -196,3 +196,7 @@ Os itens 23, 26 e 32 preservam o checkpoint histórico. O estado atual de AgentT
 ### Free Game Assets
 
 `LR-FORGE-058` fica como candidato a uma entrada pontual no Asset Bank e à consulta sob demanda pelo Resource Catalog existente. Após os gates em curso, incluir em fixture autorizada um GLB, um FBX e um material do recorte com os controles de tangentes, pivô, cor e proveniência. Relatos segue a rota supervisionada já planejada para o Studio. [Ficha e critérios](repositories/free-game-assets/REPORT.md#7-studio-e-unreal-engine).
+
+### Investigação futura · Unreal Engine 5.9
+
+Após as homologações em curso, avaliar compatibilidade do Preview local `F:\UE_5.9` com a final, Studio como agente personalizado do Unreal Assistant via Agent Client Protocol, MCP nativo e Python, Fab Agent API/MCP como provedor complementar do Asset Bank, Unreal Canvas e automação de MetaHuman, PCG, materiais, UMG, Niagara, MetaSounds e Sequencer. Usar fixtures e custo adicional zero, sem APIs pagas. Preservar as ferramentas atuais salvo justificativa de troca. Blueprint, Actors, Verse e Scene Graph ficam como consideração arquitetural futura, com Relatos em UE5. [Recorte e critérios](comparisons/UE59-AGENT-SWARM.md#investigação-futura-após-as-homologações-em-curso)

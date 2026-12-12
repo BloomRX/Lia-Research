@@ -29,6 +29,8 @@ Acompanhar o Studio no desenvolvimento real do Relatos pela candidata e pelas mi
 
 Forge, Agent Hub, Desktop e Design Foundation continuam suas missões em paralelo. Forge Engine integra o roteiro do Lia Forge. Lia Go e Lia Model Lab permanecem pausados. AgentToLia e LiaVoiceStudio estão arquivados. Acompanhar somente os reaproveitamentos registrados no [backlog](RESEARCH-BACKLOG.md#retomada-operacional--2026-12-11). Relatos e Project Arcane validam capacidades como consumidores.
 
+A investigação da Unreal 5.9 final e de suas ferramentas para agentes fica após as homologações em curso. [Backlog e critérios](RESEARCH-BACKLOG.md#investigação-futura--unreal-engine-59)
+
 ## Parte A — o que falta pesquisar
 
 O que falta pesquisar, na ordem em que faz diferença. Cada item tem dono sugerido,

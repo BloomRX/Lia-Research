@@ -12,6 +12,7 @@
 
 | ID | Tema | Relatório principal | Origem |
 |---|---|---|---|
+| `LR-CMP-007` | Coordenação de agentes e evidências no Studio | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | revisão estática e relato da Epic |
 | `LR-STUDIO-001` | IDE Rust/Tauri como referência | `repositories/openidea/REPORT.md` | pesquisa externa (novo) |
 | `LR-STUDIO-002` | 49 agentes / 75 skills de gamedev, escada de design | `repositories/claude-code-game-studios/REPORT.md` | pesquisa externa (novo) |
 | `LR-STUDIO-003` | ReScript (avaliação de stack) | `repositories/rescript-lang/REPORT.md` | pesquisa externa (novo) |
