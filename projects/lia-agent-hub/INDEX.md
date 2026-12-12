@@ -12,6 +12,7 @@
 
 | ID | Tema | Relatório principal | Origem |
 |---|---|---|---|
+| `LR-CMP-007` | Broker, contexto seletivo e envelopes para coordenação de agentes | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | contrato supervisionado e medição M3 |
 | `LR-LIC-001` | Licença e proveniência de Skills (consolidação) | `projects/lia-agent-hub/skills/SKILL-LICENSE-CONSOLIDATION.md` | `SKILL-LICENSE-AND-PROVENANCE-AUDIT.md` |
 | `LR-AGENT-002` | Manifestos de workflow e skillsets | `repositories/claude-trading-skills/REPORT.md` | externo (novo) |
 | `LR-AGENT-003` | Permissões com escopo, evidência por execução | `repositories/meldwork/REPORT.md` | externo (novo) |

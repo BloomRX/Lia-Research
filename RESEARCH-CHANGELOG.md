@@ -1,5 +1,9 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-12 · Coordenação de agentes na UE 5.9
+
+- `LR-CMP-007` compara o [fluxo da Epic com Studio, Alethe e Hub](comparisons/UE59-AGENT-SWARM.md) em nove critérios e registra reaproveitamentos pequenos. O backlog guarda a investigação Unreal para depois das homologações. Revisão estática, com acesso ao vídeo pendente.
+
 ## 2026-12-11 · Ferramentas Free Game Assets para os editores do Forge
 
 - `LR-FORGE-058` §5.1 avalia oito ferramentas web (normal map UI e 3D, ruído, padrão SVG, ícones de tecla, SVG Editor, conversor de imagem e pixel art). Para cada uma registra licença, terceiros, sinais de execução offline, editor existente do Forge e caminho (REFERENCE_ONLY, ADAPT ou REIMPLEMENTAR), com aceite mínimo por fixture própria.
