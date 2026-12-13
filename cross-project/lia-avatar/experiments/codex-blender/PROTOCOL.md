@@ -12,7 +12,7 @@
 
 ## Preparação e fixtures
 
-Separar workspaces, caches e perfis Codex autorizados com e sem plugin fora das árvores dos produtos. Fixar versão do cliente, modelo, esforço, acesso a ferramentas, arte, eixos, unidade, rest pose, câmera, Blender, GPU/driver e sementes quando disponíveis. Fazer inventário do plugin pelo canal oficial e guardar o hash dos arquivos de configuração e manifesto permitidos. Se o pacote continuar indisponível, registrar o braço correspondente como impedido e completar os controles locais. Na bancada, Blender carrega configurações de fábrica, com autorun desabilitado, scripts revisados e saída de erro observada. [Blender CLI](https://docs.blender.org/manual/en/4.3/advanced/command_line/arguments.html)
+Separar workspaces, caches e perfis Codex autorizados com e sem plugin fora das árvores dos produtos. Fixar versão do cliente, modelo, esforço, acesso a ferramentas, arte, eixos, unidade, rest pose, câmera, Blender, GPU/driver e sementes quando disponíveis. Fazer inventário do plugin pelo canal oficial e guardar o hash dos arquivos de configuração e manifesto permitidos. Se o pacote continuar indisponível, registrar o braço correspondente como impedido e completar os controles locais. Na bancada, Blender carrega configurações de fábrica, com autorun desabilitado, scripts revisados e saída de erro observada. [Blender CLI](https://github.com/blender/blender/blob/v4.3.2/source/creator/creator_args.cc)
 
 | Fixture própria | Produção e controle |
 |---|---|
