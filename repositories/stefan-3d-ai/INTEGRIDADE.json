@@ -1,0 +1,849 @@
+{
+  "archive_bytes": 4602616466,
+  "archive_sha256": "8d51a2af271b5a7d512f7aae217a0f685f1a257eee67e1b9ae576abcf50fc19e",
+  "members_checked": 2119,
+  "files": 2119,
+  "dirs": 0,
+  "logical_bytes": 4930663497,
+  "counts_by_suffix": {
+    "(sem extensão)": 16,
+    ".aspx": 9,
+    ".asset": 76,
+    ".assets": 9,
+    ".blend": 14,
+    ".browser": 9,
+    ".cjs": 4,
+    ".cmd": 2,
+    ".config": 21,
+    ".cs": 46,
+    ".csproj": 2,
+    ".css": 6,
+    ".csv": 26,
+    ".dll": 394,
+    ".exe": 6,
+    ".glb": 37,
+    ".html": 61,
+    ".in": 1,
+    ".info": 3,
+    ".ini": 3,
+    ".inputactions": 1,
+    ".jpg": 121,
+    ".js": 122,
+    ".json": 93,
+    ".jsonl": 3,
+    ".log": 4,
+    ".map": 9,
+    ".md": 64,
+    ".meta": 99,
+    ".mjs": 167,
+    ".mp4": 54,
+    ".npy": 2,
+    ".npz": 2,
+    ".png": 225,
+    ".py": 285,
+    ".ress": 6,
+    ".sh": 1,
+    ".shader": 11,
+    ".slnx": 1,
+    ".srt": 1,
+    ".svg": 1,
+    ".txt": 23,
+    ".unity": 4,
+    ".uss": 3,
+    ".wav": 3,
+    ".webp": 65,
+    ".wlt": 1,
+    ".xml": 3
+  },
+  "counts_by_group": {
+    "01-astral-tiger/astra63": 69,
+    "01-astral-tiger/fable52": 150,
+    "01-astral-tiger/inputs": 6,
+    "01-astral-tiger/neon": 70,
+    "02-car-robot/astra63": 69,
+    "02-car-robot/fable52": 37,
+    "02-car-robot/inputs": 8,
+    "02-car-robot/last-time": 3,
+    "02-car-robot/neon": 36,
+    "03-grand-central/astra63": 72,
+    "03-grand-central/fable52": 56,
+    "03-grand-central/inputs": 7,
+    "03-grand-central/neon": 54,
+    "04-excavator/astra63": 258,
+    "04-excavator/fable52": 227,
+    "04-excavator/inputs": 7,
+    "04-excavator/neon": 324,
+    "05-titanic/astra63": 68,
+    "05-titanic/fable52": 77,
+    "05-titanic/inputs": 16,
+    "05-titanic/neon": 72,
+    "06-castle-rematch/astra63": 50,
+    "06-castle-rematch/fable52": 17,
+    "06-castle-rematch/inputs": 3,
+    "06-castle-rematch/last-time": 7,
+    "06-castle-rematch/neon": 17,
+    "07-tiger-run/astra63": 61,
+    "07-tiger-run/fable52": 52,
+    "07-tiger-run/inputs": 16,
+    "07-tiger-run/neon": 60,
+    "08-crash-derby/astra63": 55,
+    "08-crash-derby/fable52": 44,
+    "08-crash-derby/inputs": 1,
+    "08-crash-derby/neon": 33,
+    "índice/apoio": 17
+  },
+  "gltf_binary": {
+    "GPT 6.3 Astra/01-astral-tiger/astra63/tiger.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 76768,
+      "primitives": 2,
+      "uv0_primitives": 1,
+      "skinning_primitives": 2,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        44
+      ],
+      "animations": 5,
+      "materials": 2,
+      "images": 3,
+      "extensions_used": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/astra63/source/assets/review.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 76768,
+      "primitives": 2,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 2,
+      "images": 3,
+      "extensions_used": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/astra63/source/assets/tripo.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4838,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/fable52/tiger.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 22372,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        43
+      ],
+      "animations": 5,
+      "materials": 1,
+      "images": 4,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/fable52/source/generated/tripo_3q.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4755,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/fable52/source/generated/tripo_side.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4844,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/neon/tiger.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 28728,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        38
+      ],
+      "animations": 6,
+      "materials": 1,
+      "images": 4,
+      "extensions_used": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/01-astral-tiger/neon/source/generated/tiger_tripo_p2_raw.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4788,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/02-car-robot/inputs/car.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 1931752,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/balloon.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 7682,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/captain.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 13093,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/climber.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 13935,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/looter.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 21575,
+      "primitives": 2,
+      "uv0_primitives": 2,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 2,
+      "images": 6,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/relic.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4084,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/sprinter.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 10185,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/temple.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4154,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/tiger.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 22372,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        43
+      ],
+      "animations": 12,
+      "materials": 1,
+      "images": 4,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/assets/trickster.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 11886,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/fable52/source/generated/temple.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4323,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/balloon.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 11762,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/captain.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 20461,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/climber.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 20290,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/looter.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 30900,
+      "primitives": 2,
+      "uv0_primitives": 2,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 2,
+      "images": 6,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/relic.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4084,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/relic_bag.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 10337,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/sprinter.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 20372,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/inputs/looters/trickster.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 20479,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/balloon_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 5292,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/captain_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 6138,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/climber_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 6087,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 3,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/looter_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 7724,
+      "primitives": 2,
+      "uv0_primitives": 2,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 2,
+      "images": 6,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/relic_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 2041,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/sprinter_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 6111,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/star_temple_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 4668,
+      "primitives": 5,
+      "uv0_primitives": 5,
+      "skinning_primitives": 0,
+      "morph_target_slots": 0,
+      "joints_per_skin": [],
+      "animations": 0,
+      "materials": 5,
+      "images": 2,
+      "extensions_used": [
+        "KHR_materials_emissive_strength",
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/tiger_extended_full.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 28728,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        38
+      ],
+      "animations": 12,
+      "materials": 1,
+      "images": 4,
+      "extensions_used": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": []
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/tiger_runtime.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 28728,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        38
+      ],
+      "animations": 12,
+      "materials": 1,
+      "images": 4,
+      "extensions_used": [
+        "EXT_texture_webp",
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    },
+    "GPT 6.3 Astra/07-tiger-run/neon/source/assets/trickster_opt.glb": {
+      "chunks_after_json": [
+        "BIN\u0000"
+      ],
+      "triangles": 6143,
+      "primitives": 1,
+      "uv0_primitives": 1,
+      "skinning_primitives": 1,
+      "morph_target_slots": 0,
+      "joints_per_skin": [
+        24
+      ],
+      "animations": 2,
+      "materials": 1,
+      "images": 3,
+      "extensions_used": [
+        "EXT_texture_webp"
+      ],
+      "extensions_required": [
+        "EXT_texture_webp"
+      ]
+    }
+  }
+}

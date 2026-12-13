@@ -1,0 +1,15 @@
+933115bf4c5ce61ded3e2126854e5e3d9749b64d7c4e1a4725f0e8558b1412e9  ./README.md
+1f3beccf6cdc3a66d9f14f2dc0edfdddda2811cf767b81174f722875139c1775  ./artifacts/isee-layers.zip
+37844130ab43edada6016cf4bdc059ae3c0b8a9823d7fecf12113fc32efbd01f  ./artifacts/isee-missing-smoothed-depth.zip
+6e145ec85d46f88d6843bfc4c7c58c6855be6799e6babdbf4582331f8c644b15  ./fixtures/isee_zip_fixture.py
+d9a0e3995a95e6e4d4f4e98bc053f3d15e232475002541aadbfdc10942e2a813  ./fixtures/keshin_lip_fixture.mjs
+25971f5736c7ef540b28693325a3e5d5637ae5c0d84105571fc26d7329aa5d5f  ./fixtures/nav_fixture.cpp
+2f0a1aff733dcb63c328f8f4a18217b2416cb0b05702801ba8988c0f90ba820a  ./fixtures/reactive_fixture.py
+392b2bd7157e3c37d9a3b6b824bbd9b1d27eb534c097db8732e6ed52b7191f8c  ./logs/isee-zip-smoke.json
+dda90572d84ab9a5d49fd02771f1f181a2466d16304dff1df1774894289df9fb  ./logs/keshin-lip-smoke.json
+7766e4712060a0494bd3f9389629541cb61079c1b5f92abbbec971245961607c  ./logs/live2d-forge-original.txt
+3e6315af6e3904b568e1a266903555e785f6e8a080cf0a4beba6af925c6fb2c3  ./logs/live2d-forge-smoke.tap
+b66dae95f17ae76102a0aa5dae34d6ca16163be24e8439859b3c2addd164d4ec  ./logs/reactive-smoke.txt
+0335377f93a90c59d3d1fb11492712ba3924a80eb2df1f3a63cba89076155a48  ./logs/recast-smoke.txt
+44834620e9ba93bffd2d5d36aeef8cec3d40bc59e24a2f3483cac0022257a4b0  ./pins.json
+a4ec2915aac231d5a3fd6e22363378568e85c11515974a125c945154dd97a8ef  ./results.json

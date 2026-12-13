@@ -22,6 +22,10 @@ Ele não substitui `governance/RESEARCH-METHODOLOGY.md`, `governance/INVESTIGATI
 nem `governance/TESTING-PROTOCOL.md`. Onde houver conflito, vale o protocolo do repositório:
 a Skill é método importado, não autoridade.
 
+### Atualização de operação · 2026-12-13
+
+As tabelas 1–9 preservam a rodada histórica de 20/11. Na conferência de 13/12, `lia-agent-orchestration` e `alethe` já estão na main do Lia-Project no pino `0e1a3bf`. A retomada e a revisão de evidência mantêm os pinos canônicos do Lia-Studio abaixo. O [fluxo de orçamento, retomada e retenção](RESEARCH-ORCHESTRATOR.md#31-orçamento-retomada-e-retenção) aplica essas fontes com o contexto seletivo do Hub. Esta atualização referencia os métodos. O catálogo de Skills, suas versões e a política dos hosts permanecem nas origens. [Orquestração](https://github.com/BloomRX/Lia-Project/blob/0e1a3bf0992f174c2760c33f9c70dcc54dd9a638/.agents/skills/lia-agent-orchestration/SKILL.md) · [Alethe](https://github.com/BloomRX/Lia-Project/blob/0e1a3bf0992f174c2760c33f9c70dcc54dd9a638/.agents/skills/alethe/SKILL.md) · [Retomada](https://github.com/BloomRX/Lia-Studio/blob/203b60f17d177f7faf79d293b95f078d0d0a729a/.agents/skills/lia-project-resume/SKILL.md) · [Revisão de evidência](https://github.com/BloomRX/Lia-Studio/blob/203b60f17d177f7faf79d293b95f078d0d0a729a/.agents/skills/lia-game-test-evidence-review/SKILL.md)
+
 ## 1. Onde está o catálogo (e o que ele não é)
 
 | Objeto | Localização | O que é |

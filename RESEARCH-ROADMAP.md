@@ -336,3 +336,7 @@ começar a executar:
 3. uma decisão está aberta há mais de um trimestre e ninguém a bloqueou tecnicamente.
 
 Nesses casos, o próximo passo não é pesquisa: é decisão.
+
+## Missão 07 · continuidade por evidência
+
+A [conferência A–G](audits/MISSAO-07-FECHAMENTO-2026-12-13.md) aponta as lacunas remanescentes nas bancadas já aprovadas para planejamento. Primeiros recortes após os respectivos gates são ingestão de camadas e face híbrida com arte própria, navegação com teste de chegada e idempotência do replay com dados próprios. Os resultados Windows/RX 580, o runtime final e decisões de adoção ainda exigem os aceites de produto.

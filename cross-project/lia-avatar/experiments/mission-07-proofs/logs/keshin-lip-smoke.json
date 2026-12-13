@@ -1,0 +1,61 @@
+{
+  "oscillator_hz": [
+    780,
+    1250
+  ],
+  "peak_amplitude_per_oscillator": 0.2,
+  "signal_steps": 60,
+  "step_seconds": 0.016666666666666666,
+  "closed_below": 0.01,
+  "settings": {
+    "gate": 0.012,
+    "gain": 1,
+    "scale": 1.15,
+    "centers": null,
+    "sens": 1
+  },
+  "results": [
+    {
+      "sample_rate_hz": 44100,
+      "window_samples": 2048,
+      "initial_silence": {
+        "volume": 0,
+        "detected": false
+      },
+      "tone": {
+        "formants_hz": [
+          770,
+          1250
+        ],
+        "volume": 0.9999999999999967,
+        "rms": 0.1991514070971203
+      },
+      "release": {
+        "steps": 21,
+        "ms": 350,
+        "volume": 0.009403562551495184
+      }
+    },
+    {
+      "sample_rate_hz": 48000,
+      "window_samples": 2048,
+      "initial_silence": {
+        "volume": 0,
+        "detected": false
+      },
+      "tone": {
+        "formants_hz": [
+          770,
+          1250
+        ],
+        "volume": 0.9999999999999967,
+        "rms": 0.20057076682611233
+      },
+      "release": {
+        "steps": 21,
+        "ms": 350,
+        "volume": 0.009403562551495184
+      }
+    }
+  ]
+}

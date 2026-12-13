@@ -273,3 +273,8 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### Lia Avatar SDK · autoria por agentes
 
 O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+## Missão 07 · fechamento de evidências
+
+- [LR-FORGE-061 · Stefan 3D AI](../../repositories/stefan-3d-ai/REPORT.md) preserva os procedimentos de geometria, rig, luz, ambientes, simulação e VFX que podem ser verificados no motor de produção existente.
+- [LR-FORGE-062 · Cinco provas preservadas](../../cross-project/lia-avatar/experiments/mission-07-proofs/README.md) ancora as bancadas existentes. [Conferência A–G e lacunas](../../audits/MISSAO-07-FECHAMENTO-2026-12-13.md)

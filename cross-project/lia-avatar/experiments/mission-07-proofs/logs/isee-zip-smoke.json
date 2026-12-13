@@ -1,0 +1,111 @@
+{
+  "composite_exterior_alpha": 0,
+  "face_input_depth": 96,
+  "manifest": {
+    "schema_version": 1,
+    "width": 24,
+    "height": 24,
+    "layers": [
+      {
+        "tag": "back hair",
+        "label": "後ろ髪",
+        "file": "back hair.png",
+        "pixels": 324,
+        "bbox": [
+          3,
+          3,
+          21,
+          21
+        ],
+        "empty": false,
+        "visible": true
+      },
+      {
+        "tag": "head",
+        "label": "頭（体の段）",
+        "file": "head.png",
+        "pixels": 182,
+        "bbox": [
+          6,
+          4,
+          19,
+          18
+        ],
+        "empty": false,
+        "visible": false
+      },
+      {
+        "tag": "face",
+        "label": "顔",
+        "file": "face.png",
+        "pixels": 132,
+        "bbox": [
+          7,
+          7,
+          18,
+          19
+        ],
+        "empty": false,
+        "visible": true,
+        "raw_depth_file": "face_depth.png",
+        "depth_file": "face_dz.png",
+        "depth_median": 0.3765
+      },
+      {
+        "tag": "eyebrow",
+        "label": "眉",
+        "file": "eyebrow.png",
+        "pixels": 1,
+        "bbox": [
+          9,
+          9,
+          10,
+          10
+        ],
+        "empty": true,
+        "visible": false
+      }
+    ],
+    "stack_order": "back_to_front",
+    "source": "src_img.png",
+    "composite": "composite.png",
+    "depth": true
+  },
+  "complete": {
+    "ok": true,
+    "missing": [],
+    "files": 9,
+    "members": [
+      "composite.png",
+      "layers/back hair.png",
+      "layers/head.png",
+      "layers/face.png",
+      "layers/face_dz.png",
+      "layers/face_depth.png",
+      "layers/eyebrow.png",
+      "src_img.png",
+      "layers.json"
+    ],
+    "bytes": 2837,
+    "sha256": "1f3beccf6cdc3a66d9f14f2dc0edfdddda2811cf767b81174f722875139c1775"
+  },
+  "missing_smoothed_depth": {
+    "ok": false,
+    "missing": [
+      "layers/face_dz.png"
+    ],
+    "files": 8,
+    "members": [
+      "composite.png",
+      "layers/back hair.png",
+      "layers/head.png",
+      "layers/face.png",
+      "layers/face_depth.png",
+      "layers/eyebrow.png",
+      "src_img.png",
+      "layers.json"
+    ],
+    "bytes": 2646,
+    "sha256": "37844130ab43edada6016cf4bdc059ae3c0b8a9823d7fecf12113fc32efbd01f"
+  }
+}

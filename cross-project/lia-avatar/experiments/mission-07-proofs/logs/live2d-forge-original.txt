@@ -1,0 +1,24 @@
+✔ a still head transmits a breath down long locks without moving the root or folding the mesh (125.11344ms)
+✔ a loose cuff trails the free hand while every arm layer shares the wrist and sleeve exit (54.173292ms)
+✔ separate palm and finger layers stay together at an unrigged sleeve opening (16.10158ms)
+✔ breath bows the elbow without displacing a supported hand (18.362794ms)
+✔ a pair in perspective plants both feet but preserves raised legs and the hip seam (7.72371ms)
+✔ a suspended panel opens twice per breath and follows stance without shearing its seam (109.740512ms)
+✔ shoulder-length rear strands rebound during a breath with no wind or head turn (60.248225ms)
+✔ a broad rear bundle resists tip lift while its upper section and narrow braids stay free (141.205204ms)
+✔ reference frames separate idle stretch from a rigid turn and translation (2.283658ms)
+✔ compression, shear and reflections cannot hide behind uniform horizontal edge lengths (0.78876ms)
+✔ empty padding stays out of painted percentiles but retains its fold count (0.760318ms)
+✔ reject mismatched clips, changed topology, missing artwork and unreliable controls (0.8152ms)
+✔ rest pose rejects collapsed yaw, misplaced openings and jaw-sized mouths (4.054048ms)
+✔ two named forearms cannot share one chain (0.753898ms)
+✔ belt support requires painted overlap without competing arm ink (0.318457ms)
+✔ sleeve garment dup catches partial textured placket copied over outerwear_back while ignoring flat overlap (20.544349ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 444.318763

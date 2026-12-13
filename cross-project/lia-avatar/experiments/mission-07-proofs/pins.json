@@ -1,0 +1,151 @@
+{
+  "record": "LR-FORGE-062",
+  "source": {
+    "record": "Adendo 07A da missão 07",
+    "visibility": "internal",
+    "linkage": "O adendo interno aponta para o commit público destes resultados."
+  },
+  "recast": {
+    "repository": "https://github.com/recastnavigation/recastnavigation",
+    "commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+    "verification": "HEAD, árvore Git e checkout local limpo",
+    "directories": {
+      "Recast": "9ac0e4af4abc4c6dba9b4514998faff420c255a8",
+      "Detour": "0d4b9468848b5888e1b022cb37f648416b262810"
+    }
+  },
+  "keshin2d": {
+    "repository": "https://github.com/rotejin/Keshin2D",
+    "commit": "ff2cfd99816e11b31e4f81f14c95241a310e6765",
+    "verification": "HEAD local e blob no pin",
+    "files": [
+      {
+        "path": "js/lipsync.js",
+        "git_blob": "4dfc9ce34fbfcd84c4c4dd04239662cd5624283c",
+        "sha256": "9ef7dd4c0f0c1f82619246a5fab235c1d238237e1ca00139122259c6f8f73d89"
+      }
+    ]
+  },
+  "i_seethrough": {
+    "repository": "https://github.com/atemoyacode-sudo/i-See-through",
+    "commit": "8c8d874b26ef9a81c618a65b2dd6b388ed491c45",
+    "verification": "Pin registrado em 07A e blob conferido na listagem de árvore da coleta",
+    "tree_snapshot_sha256": "5e541b60f0219e3bb255d73b996d1db503debe56a2f31ac429406d959eb4a2fa",
+    "files": [
+      {
+        "path": "src/i_seethrough/layers.py",
+        "git_blob": "ef6a007c927e789c5c90605d469823df5305230b",
+        "sha256": "805cf112d56791a5152ecc788c7716d0b5ac56a0afa6b9ac127974d23629f0ba"
+      }
+    ]
+  },
+  "live2d_forge": {
+    "repository": "https://github.com/pengx17/live2d-forge",
+    "commit": "e46b3422a80d7a94c25eea8659e9a0f7e68201de",
+    "verification": "Pin registrado em 07A e blobs conferidos na listagem de árvore da coleta",
+    "tree_snapshot_sha256": "4685fb3b53ab821e91ccb803e75986e32851670e800977a3e722d6b3808923d3",
+    "files": [
+      {
+        "path": "scripts/breath_follow.test.mjs",
+        "git_blob": "108b1836dcaa894cb3f234a4bdc9690e1f59487a",
+        "sha256": "ab4eb6ad8052fb2c7bd6c89a9579b49a108b40818956fc076d85398319f6ba1c"
+      },
+      {
+        "path": "scripts/idle_response.test.mjs",
+        "git_blob": "dbc59cdb100bca076778be38ef617b16e4950c12",
+        "sha256": "6613d7ce59cd538d06a700fb09a94a84ed7d5b830d192aae80b0d06d64e187bd"
+      },
+      {
+        "path": "scripts/mesh_strain.test.mjs",
+        "git_blob": "e6b7466842df874b98fe69bd23372dba3c20b9e4",
+        "sha256": "6ca7e2fcbf2076576315e2b0dc50bb0b317daf1902521ae9d796a8378058a53d"
+      },
+      {
+        "path": "scripts/pose_qa.test.mjs",
+        "git_blob": "d034f061e52659bedd4bd4ebbb62e57b2e51fad5",
+        "sha256": "32e2977af44b64cdbfeb6f1f2b23c8249774595df566a729ad8ee755d78e3774"
+      },
+      {
+        "path": "scripts/mesh_strain.mjs",
+        "git_blob": "0d6bd9d0764a8f9ee80711fc0094c6e1c1535c65",
+        "sha256": "855c1182f12e82f4580066c799aa08a371b826e02efc730eff8f84bea81cb964"
+      },
+      {
+        "path": "scripts/pose_qa.mjs",
+        "git_blob": "5d7acfc57eb50e2584a23c73f838a3a9a76fb5b2",
+        "sha256": "1d22ef65e24cdfb7351d2bf0e1f87f035f0556ece85791bbe61147fa51b5b024"
+      },
+      {
+        "path": "stage/k2d/acrylic.js",
+        "git_blob": "75178981b4c81b6ce2dcd6f9deaa05eceead8a58",
+        "sha256": "cdd7fa2d44c9cc96030858bec37cd3c4972a95f2fdaada124baaf14a9f2b71fc"
+      },
+      {
+        "path": "stage/k2d/acting_director.js",
+        "git_blob": "937f4dd032553fde41cf5e0e7c74606d33d42166",
+        "sha256": "e2d08dc55f204b628fa38036a0583744485ac7ea153eee3a3f94acb69eab8efb"
+      },
+      {
+        "path": "stage/k2d/breath_follow.js",
+        "git_blob": "ce0523b5eb7e47c2d658b0067cc751783e849e07",
+        "sha256": "05b48b52c0dc004a1359d8216d9412f3019c6ac7f3026564ae7b904cd8ddc4e3"
+      },
+      {
+        "path": "stage/k2d/engine.js",
+        "git_blob": "9d09e8322b1860ccb8ad0752a2be8f1125bb4977",
+        "sha256": "5e60dc796dfe0cb4304582908166e5a3f2b4d1e626c73063e8b6afb0ad220926"
+      },
+      {
+        "path": "stage/k2d/hair_inertia_k2d.js",
+        "git_blob": "477406bb3176b280b8ec42369ce93f72081d8cf9",
+        "sha256": "a9a3d1db5d092511da599fa02316c0df97b4ced3dd03781d37794e35ad5c28b6"
+      },
+      {
+        "path": "stage/k2d/hair_surface.js",
+        "git_blob": "0fbb48810f456d023c38452853aff0c438992fb3",
+        "sha256": "db767da8eeb746092f419f86b7f2ed2b0d218736d74cc5040e0f37f14b04f48b"
+      },
+      {
+        "path": "stage/k2d/head3d_k2d.js",
+        "git_blob": "6db6d12a9bf123aab037c64228db9939e0e1960b",
+        "sha256": "1f7768dabcf4a35476ece45a296f6bf7ff6bb50731f395dc46505166beb04f5b"
+      },
+      {
+        "path": "stage/k2d/keyshape_k2d.js",
+        "git_blob": "60ab9ec7db5bfe420f73f2391b461ba3d82d7e43",
+        "sha256": "e3c0d352d06979a5039c53d0a2b16a9a002abece9758cf7fb91d54f626e10a14"
+      },
+      {
+        "path": "stage/k2d/limb_physics_k2d.js",
+        "git_blob": "735d6fb24bacf2deb7f95d7f20397683b25e1475",
+        "sha256": "e101a006fdd4474b94513bbdf132fade707d5ae63515d71dc8ce7054f02659cd"
+      },
+      {
+        "path": "stage/k2d/ornament_volume.js",
+        "git_blob": "c7be48ffdfc75f8739122e29457449f09cc6a598",
+        "sha256": "05cfeb3ddd9b6bb6d0e66c56a347231d845416c6254ff9fc2b4e62a1ece87381"
+      },
+      {
+        "path": "stage/k2d/painted_expression.js",
+        "git_blob": "71fa804228ea9a44329567879d5e1019e560870e",
+        "sha256": "575de29ee9cb3ffad97cd6cc2bcefe5fab6efd117812b376a18f96a93fb8cde5"
+      },
+      {
+        "path": "stage/k2d/scalp_k2d.js",
+        "git_blob": "6a8a63293bafba86be3e9215dc1edef653765c09",
+        "sha256": "7f27aeb65071dfd101e1f8eabeb06e734e57b94f2b9fe7c7e62fe1eede9ce03a"
+      },
+      {
+        "path": "stage/k2d/webgpu_renderer.js",
+        "git_blob": "781c3ee3547286158c0d98bf860b239df8d88c44",
+        "sha256": "7c6ae44f8ba64f1f6bf81bb6b49700948e41999b6de5268fabfbb31940bf4aae"
+      }
+    ]
+  },
+  "reactive": {
+    "files": [
+      "fixtures/reactive_fixture.py"
+    ],
+    "upstream_dependency": null
+  }
+}
