@@ -1,5 +1,13 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-13 · NanoLive2D Studio · investigação P0
+
+- `LR-FORGE-059` cataloga o [pin NanoLive2D Studio](repositories/nano-live2d-studio/REPORT.md), a implementação do rig e o limite dos presets, a troca PSD, seis projetos relacionados e a autoria com partes existentes sem API Gemini paga.
+- A checagem de bytes identificou o modelo facial oficial e seis arquivos de execução do MediaPipe. A origem de trechos compartilhados e os direitos dos presets seguem em aberto.
+- A [matriz proposta](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580) cobre deformação, autoria, RX 580 e regressão VRM após os gates vigentes. A publicação tem escopo documental.
+- Revisão independente de `LR-FORGE-059` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-13. Conferidos o pin `ce265e0` e as correções de contagem, integridade e delimitação de direitos.
+
+
 ## 2026-12-12 · Coordenação de agentes na UE 5.9
 
 - `LR-CMP-007` compara o [fluxo da Epic com Studio, Alethe e Hub](comparisons/UE59-AGENT-SWARM.md) em nove critérios e registra reaproveitamentos pequenos. O backlog guarda a investigação Unreal para depois das homologações. Revisão estática, com acesso ao vídeo pendente.
