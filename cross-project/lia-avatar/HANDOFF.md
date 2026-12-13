@@ -1,5 +1,7 @@
 # Handoff técnico · Lia Avatar como SDK Core, 2D e 3D
 
+[Fechamento por diferenças da missão 07](../../audits/MISSAO-07-FECHAMENTO-2026-12-13.md) · [Cinco provas preservadas](experiments/mission-07-proofs/README.md) · [Stefan 3D AI](../../repositories/stefan-3d-ai/REPORT.md)
+
 | Campo | Valor |
 |---|---|
 | Data | 2026-12-13 |

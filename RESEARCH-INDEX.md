@@ -172,6 +172,7 @@ tem autoridade para criar).
 | `LR-FORGE-058` | Free Game 3D Assets e Free Game UI Assets · APIs, CLIs e aquisição sob demanda | CC0 nos assets amostrados e no código dos plugins. Uso dos serviços sob termos próprios | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para arquivos e metadados inspecionados. Unreal e aceite artístico pendentes | `repositories/free-game-assets/REPORT.md` |
 | `LR-FORGE-059` | NanoLive2D Studio · investigação P0 de autoria 2D, PSD e runtime | MIT autoral na raiz. Direitos de presets, mídia e origem por módulo pendentes. MediaPipe com escopos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código lido e identidade dos binários. RX 580, generalização e regressão VRM pendentes | `repositories/nano-live2d-studio/REPORT.md` |
 | `LR-FORGE-060` | OpenAI SVG & 3D Design · autoria Codex/Blender para VRM e VRMA | NOASSERTION para pacote e exemplos. Direitos e termos por artefato | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Guia, mídia pública e pontos de integração confirmados. Inventário do plugin e prova na RX 580 pendentes | `repositories/openai-svg-3d-design/REPORT.md` |
+| `LR-FORGE-061` | Stefan 3D AI · oito desafios, 24 entregas e pacote oficial auditado | NOASSERTION para o pacote. Direitos por artefato | PARTIALLY_TESTED | **REFERENCE_ONLY** | — nenhuma | Integridade integral e técnicas de autoria inspecionadas. Reprodução parcial | `repositories/stefan-3d-ai/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 
@@ -233,6 +234,7 @@ valendo como os cinco projetos inventariados.
 | `LR-MCP-004` | `confirm: true` como JSON Schema e `tools_integrity` — o par de plugins MCP do AppFlowy (verificador executado) | `cross-project/mcp/APPFLOWY-AI-PLUGINS-GATES.md` |
 | `LR-LIC-007` | Add-ons e direitos por componente do 3d-create | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` |
 | `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
+| `LR-FORGE-062` | Cinco provas locais da missão 07 com scripts, pinos, negativos e hashes | `cross-project/lia-avatar/experiments/mission-07-proofs/README.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
 | `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` |
 

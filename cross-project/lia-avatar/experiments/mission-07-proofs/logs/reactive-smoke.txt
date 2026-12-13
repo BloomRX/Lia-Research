@@ -1,0 +1,8 @@
+ 15 fps sustained edge seconds = [1.1125, 3.516667]
+ 30 fps sustained edge seconds = [1.1125, 3.516667]
+ 60 fps sustained edge seconds = [1.1125, 3.516667]
+120 fps sustained edge seconds = [1.1125, 3.516667]
+jitter, impulse, tracking noise, dropout, NaN, hold, cooldown, large stall, reset, instance isolation: PASS
+ 15 Hz tracking quantization delay = 8.333 ms
+ 30 Hz tracking quantization delay = 8.333 ms
+ 60 Hz tracking quantization delay = 8.333 ms

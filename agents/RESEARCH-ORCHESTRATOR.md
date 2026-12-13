@@ -66,6 +66,21 @@ Nenhum passo deste fluxo produz autorização de adoção. O último passo entre
 recomendação a quem decide — e essa pessoa não é o Orchestrator.
 ```
 
+## 3.1. Orçamento, retomada e retenção
+
+Aplicar o [conjunto operacional](SKILLS-OPERATING-SET.md) no nível de cada investigação. O objetivo é produzir evidência que altere a decisão de transferência, com o menor contexto suficiente.
+
+| Momento | Ação no Research | Recibo mínimo |
+| --- | --- | --- |
+| Abertura ou retomada | Consultar primeiro o índice, o catálogo, o último checkpoint e o recorte do produto. Conferir apenas os pinos que afetam o objetivo. Um achado ou teste anterior com fonte, versão, entradas, ambiente e gate compatíveis é reaproveitado por link. | Versão de base, IDs reutilizados, questão nova, lacunas e mais recente revisão confirmada |
+| Antes de aprofundar | Fixar orçamento de prazo, chamadas ou tamanho de amostra conforme a pergunta e a capacidade observável. Definir sinal suficiente e critério de parada. Usar scripts determinísticos para inventário, extração, classificação, deduplicação e testes. Manter tabelas e logs extensos no artefato, com resumos e linhas de evidência no contexto do agente. | Orçamento observado, limite da amostra, insumos, algoritmo/comando e condição para escalada |
+| Delegação e revisão | Aplicar brief mínimo, um escritor por caminho e faixa proporcional, conforme a Skill de orquestração. Delegar só quando houver trabalho independente ou revisão com ganho em relação ao custo. O revisor recebe diff, pinos, evidências e a conclusão contestável. Quando houver motivo material para elevar esforço, registrar a causa. | Quem escreveu, quem revisou, arquivos afetados, teste focal e decisão resultante |
+| Checkpoint | Preservar o menor pacote necessário para repetir e conferir a conclusão. Confirmar a referência remota e o acesso aos dados essenciais antes de fechar uma prova. A referência canônica de retenção governa o descarte de intermediários. | IDs, SHA e links, script, entradas autorais, comando, ambiente, resultado, hashes, casos negativos, pendências e decisão seguinte |
+
+Por investigação, anotar no checkpoint os tokens efetivamente informados pelo runtime, chamadas observáveis com escopo, modelo, esforço, duração e retrabalho. Usar `not_reported` quando o runtime não expuser a medição. Contar inícios de worker, invocações de ferramenta e requisições de provedor em campos distintos. Manter separadas estimativa de contexto, tokens reportados, cache quando disponível, equivalência de preço e cobrança real. Um pino novo ou uma fonte nova só reabre a parte da conclusão que ela pode mudar.
+
+A política canônica de admissão, medição e retenção continua nos repositórios de origem. As instruções acima definem a aplicação no fluxo de pesquisa. [Orquestração Lia](https://github.com/BloomRX/Lia-Project/blob/0e1a3bf0992f174c2760c33f9c70dcc54dd9a638/.agents/skills/lia-agent-orchestration/SKILL.md) · [Método Alethe](https://github.com/BloomRX/Lia-Project/blob/0e1a3bf0992f174c2760c33f9c70dcc54dd9a638/.agents/skills/alethe/SKILL.md) · [Retenção canônica](https://github.com/BloomRX/Lia-AgentHub/blob/c2676a94f06ab91e66135233f892f613389c45a6/AGENTS.md#git-como-fonte-de-verdade-e-retenção-mínima) · [Contexto seletivo e evidência M3](https://github.com/BloomRX/Lia-AgentHub/blob/c2676a94f06ab91e66135233f892f613389c45a6/docs/operations/M3-OTIMIZACOES-MEDICAO.md)
+
 ## 4. Priorização
 
 Ordem de precedência ao escolher o que pesquisar:

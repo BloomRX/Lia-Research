@@ -1,5 +1,12 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-13 · Missão 07, fechamento por diferenças
+
+- LR-FORGE-061 · Arquivo oficial Stefan 3D AI verificado por inteiro. O relatório preserva os recortes de execução, derivados de metadados e técnicas que interessam à Lia. [Relatório](repositories/stefan-3d-ai/REPORT.md)
+- LR-FORGE-062 · Cinco provas executadas preservadas com comandos, fixtures, pinos, resultados e limites. [Evidências](cross-project/lia-avatar/experiments/mission-07-proofs/README.md)
+- O fluxo de Research passou a exigir orçamento e critério de parada antes de aprofundar, revisão por diferença e checkpoint remoto das provas. [Conferência e auditoria](audits/MISSAO-07-FECHAMENTO-2026-12-13.md) · [Instruções](agents/RESEARCH-ORCHESTRATOR.md#31-orçamento-retomada-e-retenção)
+- Revisão independente de LR-FORGE-061 e LR-FORGE-062 · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-13. Conferência de integridade, rastreabilidade, distinção entre execução e inspeção e exposição pública no diff corrigido.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

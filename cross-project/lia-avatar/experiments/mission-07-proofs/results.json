@@ -1,0 +1,312 @@
+{
+  "record": "LR-FORGE-062",
+  "status": "PARTIALLY_TESTED",
+  "date_utc": "2026-12-13",
+  "environment": {
+    "platform": "Linux x86_64",
+    "g++": "14.2.0",
+    "node": "24.22.3",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0"
+  },
+  "smoke_invocations": {
+    "recast": 1,
+    "keshin2d": 2,
+    "i_seethrough": 2,
+    "live2d_forge": 1,
+    "reactive": 1
+  },
+  "recast": {
+    "fixture": "fixtures/nav_fixture.cpp",
+    "fixture_origin": "original",
+    "smoke_log": "logs/recast-smoke.txt",
+    "original_binary_sha256": "c15de39823bbe137cb7af6b9103a1b72c93b4fc6de952d3a56d614ab4e6b027c",
+    "smoke_stdout_matches_original_binary": true,
+    "smoke_exit_code": 0,
+    "bridge_m": 0.9,
+    "cell_size_m": 0.05,
+    "cell_height_m": 0.05,
+    "agent_height_m": 1.75,
+    "agent_max_climb_m": 0.3,
+    "walkable_slope_deg": 45,
+    "start_m": [
+      2,
+      0,
+      2
+    ],
+    "goal_m": [
+      7,
+      0,
+      2
+    ],
+    "cases": [
+      {
+        "name": "open-small",
+        "radius_m": 0.2,
+        "mesh_polygons": 9,
+        "query_success": true,
+        "partial_result": false,
+        "reaches_goal": true
+      },
+      {
+        "name": "closed-small",
+        "radius_m": 0.2,
+        "mesh_polygons": 2,
+        "query_success": true,
+        "partial_result": true,
+        "reaches_goal": false
+      },
+      {
+        "name": "open-large",
+        "radius_m": 0.55,
+        "mesh_polygons": 6,
+        "query_success": true,
+        "partial_result": true,
+        "reaches_goal": false
+      }
+    ]
+  },
+  "keshin2d": {
+    "fixture": "fixtures/keshin_lip_fixture.mjs",
+    "fixture_origin": "reconstructed",
+    "source_limit": "Script, áudio, logs e comando originais indisponíveis. Reprodução usa amplitude e janelas explicitadas na fixture.",
+    "smoke_log": "logs/keshin-lip-smoke.json",
+    "smoke_exit_code": 0,
+    "smoke_runs": 2,
+    "identical_output_bytes": true,
+    "sample_rates_hz": [
+      44100,
+      48000
+    ],
+    "formants_hz_both_rates": [
+      770,
+      1250
+    ],
+    "initial_silence_volume": 0,
+    "closing_threshold": 0.01,
+    "closing_steps_both_rates": 21
+  },
+  "i_seethrough": {
+    "fixture": "fixtures/isee_zip_fixture.py",
+    "fixture_origin": "reconstructed",
+    "source_limit": "ZIPs, coordenadas exatas, logs e comando originais indisponíveis. Os bounds e hashes registram a reprodução.",
+    "smoke_log": "logs/isee-zip-smoke.json",
+    "smoke_exit_code": 0,
+    "smoke_runs": 2,
+    "identical_output_bytes": true,
+    "identical_archive_bytes": true,
+    "canvas": [
+      24,
+      24
+    ],
+    "manifest_version": 1,
+    "parts": 4,
+    "depth_face_uint8": 96,
+    "depth_face_median_reported": 0.3765,
+    "complete": {
+      "path": "artifacts/isee-layers.zip",
+      "ok": true,
+      "entries": 9
+    },
+    "negative": {
+      "path": "artifacts/isee-missing-smoothed-depth.zip",
+      "ok": false,
+      "entries": 8,
+      "missing": [
+        "layers/face_dz.png"
+      ]
+    },
+    "weight_inference_executed": false,
+    "psd_executed": false
+  },
+  "live2d_forge": {
+    "original_log": "logs/live2d-forge-original.txt",
+    "smoke_log": "logs/live2d-forge-smoke.tap",
+    "smoke_exit_code": 0,
+    "files": 4,
+    "passed": 16,
+    "failed": 0,
+    "original_node_reported_duration_ms": 444.318763,
+    "smoke_node_reported_duration_ms": 593.124629,
+    "tests": [
+      {
+        "script": "scripts/breath_follow.test.mjs",
+        "cases": [
+          {
+            "name": "a still head transmits a breath down long locks without moving the root or folding the mesh",
+            "passed": true,
+            "original_duration_ms": 125.11344,
+            "smoke_duration_ms": 141.22543
+          },
+          {
+            "name": "a loose cuff trails the free hand while every arm layer shares the wrist and sleeve exit",
+            "passed": true,
+            "original_duration_ms": 54.173292,
+            "smoke_duration_ms": 82.335939
+          },
+          {
+            "name": "separate palm and finger layers stay together at an unrigged sleeve opening",
+            "passed": true,
+            "original_duration_ms": 16.10158,
+            "smoke_duration_ms": 37.486503
+          },
+          {
+            "name": "breath bows the elbow without displacing a supported hand",
+            "passed": true,
+            "original_duration_ms": 18.362794,
+            "smoke_duration_ms": 44.531101
+          }
+        ]
+      },
+      {
+        "script": "scripts/idle_response.test.mjs",
+        "cases": [
+          {
+            "name": "a pair in perspective plants both feet but preserves raised legs and the hip seam",
+            "passed": true,
+            "original_duration_ms": 7.72371,
+            "smoke_duration_ms": 9.06468
+          },
+          {
+            "name": "a suspended panel opens twice per breath and follows stance without shearing its seam",
+            "passed": true,
+            "original_duration_ms": 109.740512,
+            "smoke_duration_ms": 162.810155
+          },
+          {
+            "name": "shoulder-length rear strands rebound during a breath with no wind or head turn",
+            "passed": true,
+            "original_duration_ms": 60.248225,
+            "smoke_duration_ms": 82.46826
+          },
+          {
+            "name": "a broad rear bundle resists tip lift while its upper section and narrow braids stay free",
+            "passed": true,
+            "original_duration_ms": 141.205204,
+            "smoke_duration_ms": 148.468452
+          }
+        ]
+      },
+      {
+        "script": "scripts/mesh_strain.test.mjs",
+        "cases": [
+          {
+            "name": "reference frames separate idle stretch from a rigid turn and translation",
+            "passed": true,
+            "original_duration_ms": 2.283658,
+            "smoke_duration_ms": 7.860873
+          },
+          {
+            "name": "compression, shear and reflections cannot hide behind uniform horizontal edge lengths",
+            "passed": true,
+            "original_duration_ms": 0.78876,
+            "smoke_duration_ms": 0.59997
+          },
+          {
+            "name": "empty padding stays out of painted percentiles but retains its fold count",
+            "passed": true,
+            "original_duration_ms": 0.760318,
+            "smoke_duration_ms": 0.891468
+          },
+          {
+            "name": "reject mismatched clips, changed topology, missing artwork and unreliable controls",
+            "passed": true,
+            "original_duration_ms": 0.8152,
+            "smoke_duration_ms": 22.70187
+          }
+        ]
+      },
+      {
+        "script": "scripts/pose_qa.test.mjs",
+        "cases": [
+          {
+            "name": "rest pose rejects collapsed yaw, misplaced openings and jaw-sized mouths",
+            "passed": true,
+            "original_duration_ms": 4.054048,
+            "smoke_duration_ms": 8.041024
+          },
+          {
+            "name": "two named forearms cannot share one chain",
+            "passed": true,
+            "original_duration_ms": 0.753898,
+            "smoke_duration_ms": 0.679179
+          },
+          {
+            "name": "belt support requires painted overlap without competing arm ink",
+            "passed": true,
+            "original_duration_ms": 0.318457,
+            "smoke_duration_ms": 0.19318
+          },
+          {
+            "name": "sleeve garment dup catches partial textured placket copied over outerwear_back while ignoring flat overlap",
+            "passed": true,
+            "original_duration_ms": 20.544349,
+            "smoke_duration_ms": 11.054155
+          }
+        ]
+      }
+    ]
+  },
+  "reactive": {
+    "fixture": "fixtures/reactive_fixture.py",
+    "fixture_origin": "original",
+    "smoke_log": "logs/reactive-smoke.txt",
+    "smoke_exit_code": 0,
+    "clock_rate_hz": 240,
+    "settings": {
+      "normalized_amplitude_cap": 2,
+      "filter_tau_s": 0.07,
+      "dead_zone": 0.25,
+      "charge_decay_tau_s": 0.7,
+      "trigger_threshold": 0.62,
+      "rearm_threshold": 0.25,
+      "cooldown_s": 1.5,
+      "stale_after_ms": 250
+    },
+    "presentation_fps": [
+      15,
+      30,
+      60,
+      120
+    ],
+    "irregular_presentation_matches": true,
+    "sustained_edges_ticks": [
+      267,
+      844
+    ],
+    "sustained_edges_seconds_rounded": [
+      1.1125,
+      3.516667
+    ],
+    "acquisition_quantization": {
+      "rates_hz": [
+        15,
+        30,
+        60
+      ],
+      "delay_ms_each_rounded": 8.333
+    },
+    "no_edge": [
+      "50_ms_impulse",
+      "tracking_noise",
+      "capture_dropout_before_threshold",
+      "nan",
+      "large_stall"
+    ],
+    "single_edge": [
+      "held_signal",
+      "early_retrigger_during_cooldown"
+    ],
+    "reset_and_instance_isolation": true,
+    "historical_short_pause": {
+      "pause_s": 0.9,
+      "observation": "Carga acima do limiar de rearme, sem segunda borda."
+    }
+  },
+  "agent_metadata": {
+    "model": "not_reported",
+    "effort": "not_reported",
+    "tokens": "not_reported"
+  }
+}

@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: a still head transmits a breath down long locks without moving the root or folding the mesh
+ok 1 - a still head transmits a breath down long locks without moving the root or folding the mesh
+  ---
+  duration_ms: 141.22543
+  type: 'test'
+  ...
+# Subtest: a loose cuff trails the free hand while every arm layer shares the wrist and sleeve exit
+ok 2 - a loose cuff trails the free hand while every arm layer shares the wrist and sleeve exit
+  ---
+  duration_ms: 82.335939
+  type: 'test'
+  ...
+# Subtest: separate palm and finger layers stay together at an unrigged sleeve opening
+ok 3 - separate palm and finger layers stay together at an unrigged sleeve opening
+  ---
+  duration_ms: 37.486503
+  type: 'test'
+  ...
+# Subtest: breath bows the elbow without displacing a supported hand
+ok 4 - breath bows the elbow without displacing a supported hand
+  ---
+  duration_ms: 44.531101
+  type: 'test'
+  ...
+# Subtest: a pair in perspective plants both feet but preserves raised legs and the hip seam
+ok 5 - a pair in perspective plants both feet but preserves raised legs and the hip seam
+  ---
+  duration_ms: 9.06468
+  type: 'test'
+  ...
+# Subtest: a suspended panel opens twice per breath and follows stance without shearing its seam
+ok 6 - a suspended panel opens twice per breath and follows stance without shearing its seam
+  ---
+  duration_ms: 162.810155
+  type: 'test'
+  ...
+# Subtest: shoulder-length rear strands rebound during a breath with no wind or head turn
+ok 7 - shoulder-length rear strands rebound during a breath with no wind or head turn
+  ---
+  duration_ms: 82.46826
+  type: 'test'
+  ...
+# Subtest: a broad rear bundle resists tip lift while its upper section and narrow braids stay free
+ok 8 - a broad rear bundle resists tip lift while its upper section and narrow braids stay free
+  ---
+  duration_ms: 148.468452
+  type: 'test'
+  ...
+# Subtest: reference frames separate idle stretch from a rigid turn and translation
+ok 9 - reference frames separate idle stretch from a rigid turn and translation
+  ---
+  duration_ms: 7.860873
+  type: 'test'
+  ...
+# Subtest: compression, shear and reflections cannot hide behind uniform horizontal edge lengths
+ok 10 - compression, shear and reflections cannot hide behind uniform horizontal edge lengths
+  ---
+  duration_ms: 0.59997
+  type: 'test'
+  ...
+# Subtest: empty padding stays out of painted percentiles but retains its fold count
+ok 11 - empty padding stays out of painted percentiles but retains its fold count
+  ---
+  duration_ms: 0.891468
+  type: 'test'
+  ...
+# Subtest: reject mismatched clips, changed topology, missing artwork and unreliable controls
+ok 12 - reject mismatched clips, changed topology, missing artwork and unreliable controls
+  ---
+  duration_ms: 22.70187
+  type: 'test'
+  ...
+# Subtest: rest pose rejects collapsed yaw, misplaced openings and jaw-sized mouths
+ok 13 - rest pose rejects collapsed yaw, misplaced openings and jaw-sized mouths
+  ---
+  duration_ms: 8.041024
+  type: 'test'
+  ...
+# Subtest: two named forearms cannot share one chain
+ok 14 - two named forearms cannot share one chain
+  ---
+  duration_ms: 0.679179
+  type: 'test'
+  ...
+# Subtest: belt support requires painted overlap without competing arm ink
+ok 15 - belt support requires painted overlap without competing arm ink
+  ---
+  duration_ms: 0.19318
+  type: 'test'
+  ...
+# Subtest: sleeve garment dup catches partial textured placket copied over outerwear_back while ignoring flat overlap
+ok 16 - sleeve garment dup catches partial textured placket copied over outerwear_back while ignoring flat overlap
+  ---
+  duration_ms: 11.054155
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 593.124629
