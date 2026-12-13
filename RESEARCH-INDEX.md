@@ -170,6 +170,7 @@ tem autoridade para criar).
 | `LR-FORGE-056` | `egoist/motionscript` · vídeo programático | NOASSERTION. Incorporação bloqueada | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para fonte e licença ausente na revisão | `repositories/egoist-motionscript/REPORT.md` |
 | `LR-FORGE-057` | `pjyazdian/MotionScript` · semântica de animação esquelética | README declara MIT, com LICENSE ausente e incorporação bloqueada. Dados e código derivado têm direitos próprios | PARTIALLY_TESTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para fonte e prova sintética Linux | `repositories/pjyazdian-motionscript/REPORT.md` |
 | `LR-FORGE-058` | Free Game 3D Assets e Free Game UI Assets · APIs, CLIs e aquisição sob demanda | CC0 nos assets amostrados e no código dos plugins. Uso dos serviços sob termos próprios | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para arquivos e metadados inspecionados. Unreal e aceite artístico pendentes | `repositories/free-game-assets/REPORT.md` |
+| `LR-FORGE-059` | NanoLive2D Studio · investigação P0 de autoria 2D, PSD e runtime | MIT autoral na raiz. Direitos de presets, mídia e origem por módulo pendentes. MediaPipe com escopos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código lido e identidade dos binários. RX 580, generalização e regressão VRM pendentes | `repositories/nano-live2d-studio/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 

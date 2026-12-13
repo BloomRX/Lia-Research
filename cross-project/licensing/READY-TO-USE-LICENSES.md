@@ -131,6 +131,7 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-056` | egoist/motionscript | referência técnica | bloqueado para CLI, skill, binários e exemplos | Licença ausente em main/v0.1.2. Issue #2 aberta |
 | `LR-FORGE-057` | pjyazdian/MotionScript | reimplementar método com fixtures próprias | bloqueado para incorporação do upstream | README aponta para LICENSE ausente. PoseScript/text2pose CC BY-NC-SA 4.0. Modelos, dados e galerias têm direitos próprios |
 | `LR-FORGE-058` | Free Game Assets, assets amostrados e plugins nos pins | CC0 no escopo indicado. Consultas e downloads pontuais pelas interfaces oficiais | sim para conteúdo e código cobertos | Sites, ferramentas e terceiros têm análise separada. Manter links de origem, licença e hashes. [LR-FORGE-058](../../repositories/free-game-assets/REPORT.md#3-acesso-licença-e-proveniência) |
+| `LR-FORGE-059` | NanoLive2D Studio no pin `ca35275` | Referência de técnicas para Forge e Desktop. MIT raiz no código coberto, dependências com escopos próprios | Incorporação pendente de proveniência, avisos e decisão do produto | Presets e mídia com cadeia de direitos pendente. SHA-256 confirma identidade dos binários MediaPipe. Direitos do modelo são separados do SDK. [Ficha](../../repositories/nano-live2d-studio/REPORT.md#6-direitos-e-identidade-de-módulos-e-assets) |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

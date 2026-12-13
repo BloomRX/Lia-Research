@@ -318,6 +318,10 @@ L-4 (AIRI)         ──► DR-0001 (escopo do que é Lia)
 | Modelos validados | 0/44 | ≥3 |
 | Artefatos distribuíveis sem NOTICE | 17 estimados | 0 |
 
+### Investigação P0 · rig 2D no Forge e no Desktop
+
+`LR-FORGE-059` cataloga a hipótese de autoria sobre o Rig2D existente e de execução de um rig opcional no Stage. Após os gates de C2/C3, avaliar primeiro deformação e round-trip com peças próprias. A passagem ao Desktop depende do ensaio Windows/RX 580 e da regressão do fluxo VRM. [Ficha e critérios](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580)
+
 ### 9. Condição de parada
 
 A base **não** deve crescer indefinidamente. Sinais de que deve parar de pesquisar e

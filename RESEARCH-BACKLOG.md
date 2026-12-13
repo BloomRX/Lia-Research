@@ -200,3 +200,7 @@ Os itens 23, 26 e 32 preservam o checkpoint histórico. O estado atual de AgentT
 ### Investigação futura · Unreal Engine 5.9
 
 Após as homologações em curso, avaliar compatibilidade do Preview local `F:\UE_5.9` com a final, Studio como agente personalizado do Unreal Assistant via Agent Client Protocol, MCP nativo e Python, Fab Agent API/MCP como provedor complementar do Asset Bank, Unreal Canvas e automação de MetaHuman, PCG, materiais, UMG, Niagara, MetaSounds e Sequencer. Usar fixtures e custo adicional zero, sem APIs pagas. Preservar as ferramentas atuais salvo justificativa de troca. Blueprint, Actors, Verse e Scene Graph ficam como consideração arquitetural futura, com Relatos em UE5. [Recorte e critérios](comparisons/UE59-AGENT-SWARM.md#investigação-futura-após-as-homologações-em-curso)
+
+### NanoLive2D Studio · P0 documental
+
+A investigação `LR-FORGE-059` entra como referência para autoria no Forge e runtime no Desktop. Após C2/C3, a primeira hipótese é um rig próprio com malha, pivô, costura, máscara e sidecar. A matriz inclui perfis com papéis ausentes, Windows/RX 580 e regressão VRM no Stage. [Ficha e matriz](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580)
