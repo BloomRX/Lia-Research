@@ -322,6 +322,10 @@ L-4 (AIRI)         ──► DR-0001 (escopo do que é Lia)
 
 `LR-FORGE-059` cataloga a hipótese de autoria sobre o Rig2D existente e de execução de um rig opcional no Stage. Após os gates de C2/C3, avaliar primeiro deformação e round-trip com peças próprias. A passagem ao Desktop depende do ensaio Windows/RX 580 e da regressão do fluxo VRM. [Ficha e critérios](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580)
 
+### Investigação P0 · autoria de modelos e clipes no Lia Avatar SDK
+
+`LR-FORGE-060` consolida o radar e a autoria Codex/Blender. Depois de C2/C3, comprovar contratos e oráculos de deformação, rodar benchmark pareado e validar formatos em dois consumidores. A instalação compartilhada para Forge e Waifu e a futura distribuição em adaptadores externos dependem dos aceites e das decisões de produto. [Handoff e ordem de ensaio](cross-project/lia-avatar/HANDOFF.md)
+
 ### 9. Condição de parada
 
 A base **não** deve crescer indefinidamente. Sinais de que deve parar de pesquisar e

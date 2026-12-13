@@ -204,3 +204,7 @@ Após as homologações em curso, avaliar compatibilidade do Preview local `F:\U
 ### NanoLive2D Studio · P0 documental
 
 A investigação `LR-FORGE-059` entra como referência para autoria no Forge e runtime no Desktop. Após C2/C3, a primeira hipótese é um rig próprio com malha, pivô, costura, máscara e sidecar. A matriz inclui perfis com papéis ausentes, Windows/RX 580 e regressão VRM no Stage. [Ficha e matriz](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580)
+
+### Lia Avatar SDK · P0 documental
+
+Reusar o radar de 44 candidatos. Após os gates C2/C3, usar arte própria, Blender e Forge para controle determinístico de autoria e retarget. Só incluir braço com SVG & 3D Design quando o inventário oficial puder ser conferido. [Protocolo](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
