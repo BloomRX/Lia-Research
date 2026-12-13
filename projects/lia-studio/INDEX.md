@@ -216,3 +216,7 @@ A candidata de contas e supervisão contém Conversa por turnos, retomada, execu
 ## Free Game Assets · 2026-12-11
 
 Rota candidata para importar uma fixture autorizada no Unreal pelo adapter supervisionado, com recibos de escala, pivô, texturas, versão e licença. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+### Lia Avatar SDK · admissão e execução supervisionada
+
+O estudo Codex/Blender preserva o transporte atual do Studio. A rodada com plugin fica em bancada separada e só transfere artefato com revisão e recibo. [Protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)

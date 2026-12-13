@@ -156,3 +156,7 @@ A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanha
 ### NanoLive2D Studio · runtime 2D opcional
 
 `LR-FORGE-059` registra a hipótese de rodar um rig próprio no Stage do Desktop após validar autoria no Forge. O protocolo inclui regressões de carregamento VRM, expressões, clipes e recuperação de dispositivo. [Parecer Desktop](../../repositories/nano-live2d-studio/REPORT.md#8-runtime-opcional-para-lia-desktop)
+
+### Lia Avatar SDK · consumo compartilhado
+
+Waifu e Forge são os primeiros consumidores planejados. O Stage existente é referência do teste de regressão VRM e Three.js é candidato inicial de backend. [SDK e consumidores](../../cross-project/lia-avatar/HANDOFF.md#2-consumidores-e-adaptadores)

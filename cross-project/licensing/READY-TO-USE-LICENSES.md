@@ -27,7 +27,7 @@ Se o repositório **não tem arquivo de licença**, a resposta a (1) e (2) é **
 `storytold/photocraft` (pasta `artcraft`) ela diz `Apache-2.0`, mas o repositório oferece
 `LICENSE-MIT` **e** `LICENSE-APACHE` — o consumidor escolhe. Quem lê o selo perde uma
 opção de uso. Conferido em 2026-11-20 (`audits/REAUDIT-2026-11-20.md`). Está tabulado em `data/inventory/license-matrix.tsv`
-(100 registros, um por objeto ou recorte, com colunas `usar_como`, `fork`, `modificar`, `comercial`,
+(101 registros, um por objeto ou recorte, com colunas `usar_como`, `fork`, `modificar`, `comercial`,
 `redistribuir`, `atribuicao`, `copyleft`, `patente`, `notice_obrigatorio`).
 
 ## 2. Tabela-mestra (o resumo que evita a pesquisa)
@@ -132,6 +132,7 @@ Cuidado com Apache-2.0 em pacote de Skills: copiar **uma pasta** de Skill leva s
 | `LR-FORGE-057` | pjyazdian/MotionScript | reimplementar método com fixtures próprias | bloqueado para incorporação do upstream | README aponta para LICENSE ausente. PoseScript/text2pose CC BY-NC-SA 4.0. Modelos, dados e galerias têm direitos próprios |
 | `LR-FORGE-058` | Free Game Assets, assets amostrados e plugins nos pins | CC0 no escopo indicado. Consultas e downloads pontuais pelas interfaces oficiais | sim para conteúdo e código cobertos | Sites, ferramentas e terceiros têm análise separada. Manter links de origem, licença e hashes. [LR-FORGE-058](../../repositories/free-game-assets/REPORT.md#3-acesso-licença-e-proveniência) |
 | `LR-FORGE-059` | NanoLive2D Studio no pin `ca35275` | Referência de técnicas para Forge e Desktop. MIT raiz no código coberto, dependências com escopos próprios | Incorporação pendente de proveniência, avisos e decisão do produto | Presets e mídia com cadeia de direitos pendente. SHA-256 confirma identidade dos binários MediaPipe. Direitos do modelo são separados do SDK. [Ficha](../../repositories/nano-live2d-studio/REPORT.md#6-direitos-e-identidade-de-módulos-e-assets) |
+| `LR-FORGE-060` | SVG & 3D Design, exemplos e workflows Codex/Blender | Referência de autoria. Plugin opcional pendente de inventário e termos por perfil | NOASSERTION para incorporação e redistribuição de componentes do plugin | Tratar direitos de pacote, Skills, scripts, insumos, demos e saídas separadamente. [Ficha](../../repositories/openai-svg-3d-design/REPORT.md#3-licenças-por-artefato) |
 
 Recorte de add-ons com decisões por componente em `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md`.
 

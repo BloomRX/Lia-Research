@@ -1,5 +1,13 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
+
+- `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
+- O [handoff consolidado](cross-project/lia-avatar/HANDOFF.md) reaproveita 44 fichas do radar, propõe Core, 2D e 3D como SDK de propósito geral e avalia consumidores internos e externos.
+- O [protocolo pareado](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md) fica para depois dos gates C2/C3. Mede qualidade, tempo, tokens, RAM e VRAM com arte própria. A revisão não autoriza instalação, distribuição ou integração.
+- Revisão independente de `LR-FORGE-060` e do handoff · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-13. Conferidos o candidato `9955367`, as correções de isolamento do Core, fontes, direitos, política Studio e os 44 IDs do radar.
+
+
 ## 2026-12-13 · NanoLive2D Studio · investigação P0
 
 - `LR-FORGE-059` cataloga o [pin NanoLive2D Studio](repositories/nano-live2d-studio/REPORT.md), a implementação do rig e o limite dos presets, a troca PSD, seis projetos relacionados e a autoria com partes existentes sem API Gemini paga.

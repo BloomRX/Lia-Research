@@ -269,3 +269,7 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### NanoLive2D Studio · autoria 2D e troca PSD
 
 `LR-FORGE-059` propõe estudar malha deformável, pivôs, keyforms, Glue e máscaras sobre a rota Rig2D existente. O primeiro ensaio depois de C2/C3 usa arte própria e sidecar versionado. [Parecer Forge](../../repositories/nano-live2d-studio/REPORT.md#7-reaproveitamento-no-forge-engine)
+
+### Lia Avatar SDK · autoria por agentes
+
+O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)

@@ -11,9 +11,9 @@
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
 | Status | Base consolidada em 2026-12-11. Homologação no hardware Windows/AMD alvo pendente. Testes de software registrados em `data/testing/test-log.tsv`, **89 linhas** para 46 objetos |
-| Arquivos Markdown | 288 (contagem de 2026-12-13), validados por `tools/validate.py` |
-| Relatórios externos | 92 objetos, 1 relatório cada (`repositories/*/REPORT.md`) |
-| Catálogo | `catalog/catalog.tsv` — 92 linhas, gerado de `tools/build_catalog.py` |
+| Arquivos Markdown | 291 (contagem de 2026-12-13), validados por `tools/validate.py` |
+| Relatórios externos | 93 objetos, 1 relatório cada (`repositories/*/REPORT.md`) |
+| Catálogo | `catalog/catalog.tsv` — 93 linhas, gerado de `tools/build_catalog.py` |
 | Decisões (governança) | 4 aceitas · 12 pendentes · 3 rejeitadas · 2 referência · 1 pasta vazia por desenho (`ADAPTED/`) · mais DRs tomadas em documento sem mover arquivo (DR-0014, DR-0021) |
 
 > **Aviso de escopo.** Este repositório registra *pesquisa*, não *implementação*.
