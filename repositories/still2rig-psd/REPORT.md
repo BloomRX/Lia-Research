@@ -4,7 +4,7 @@
 |---|---|
 | ID | `LR-FORGE-025` |
 | Nome | `shinshin86/still2rig-psd` — orquestrador de CLI (Node) + scripts (Python) + `webui` (vite/TS) que transforma **uma** imagem estática de personagem em PSD em camadas, com QA estrutural, por dois caminhos: See-through em Google Colab (L4) ou geração de imagem do Codex |
-| Tipo | repositório de código (ferramenta agent-guided, `private: true`, nada publicado em registry) que **também** empacota uma Skill (`.agents/skills/still2rig-psd/SKILL.md`) |
+| Tipo | repositório de código (ferramenta agent-guided e runtime Canvas publicado separadamente) que **também** empacota uma Skill (`.agents/skills/still2rig-psd/SKILL.md`) |
 | Licença | **MIT** — `LICENSE` lido no arquivo (1.068 B, `Copyright (c) 2026 Yuki Shindo`), mais `NOTICE.md` (1.724 B) com quatro terceiros e um `LICENSE` de terceiro redistribuído em `webui/third-party/Anime2.5DRig-LICENSE.txt` |
 | Categoria | forge (produção de ativos de personagem: decomposição em camadas + contrato de QA) |
 | Projetos beneficiados | Lia Forge 2.0 (cadeia de personagem), Lia Agent Hub (superfície de Skill), Lia Studio (preview local 127.0.0.1) |
@@ -17,8 +17,8 @@
 | Decisão de adoção | — nenhuma registrada (fora da autoridade desta base) |
 | SHA completo | `b5c1bedccf8f6e556b40a645eda9d00fb56aa5d7` |
 | Proveniência do SHA | **CONFIRMADA** — `gh api repos/shinshin86/still2rig-psd/commits/main` em 2026-11-27; o zipball baixado tem o mesmo prefixo (`b5c1bed`) |
-| HEAD atual | `b5c1bedccf8f6e556b40a645eda9d00fb56aa5d7` — HEAD == SHA analisado; nenhum commit desde 2026-11-11 |
-| Upstream conferido | 2026-11-27 — ativo (72 commits, 13 PRs, todos mergeados), **0 releases e 0 tags**, criado 2026-08-29, ★183, 16 forks, 3 watchers, 0 issues abertas, 1.177 kB, tópicos `anime-characters · avatar · image-to-psd · psd` |
+| HEAD atual | `5f13a7c1038bb8271fe75a8e28a72359d42387df` |
+| Upstream conferido | 2026-12-14 · mudou desde a análise · release de runtime Canvas v0.1.0 |
 | Proveniência do conteúdo | **árvore inteira lida localmente** (zipball: 159 arquivos, 26 diretórios) + 3 upstreams conferidos por API (`shitagaki-lab/see-through`, `shinshin86/colab-mcp-go`, `852wa/Anime2.5DRig`) + diff byte a byte do arquivo redistribuído. Nada de blog, nenhuma busca de terceiro: o objeto é o próprio repositório |
 | Data | 2026-11-27 |
 | Última verificação | 2026-11-27 |
@@ -252,3 +252,9 @@ aponta, documento manda") deixar de ser preferência e virar escolha com custo c
 ## Revisão de upstream · 2026-12-10
 
 `60aecc28d422` corrige buracos na máscara facial e perda de braços durante reparo por camada. `898a93a3cf5f` acrescenta demo interativa do runtime e preservação de braços no enquadramento. O runtime 0.1.0 possui texto MIT próprio. O gate adicional reabre apenas casos de máscara, oclusão e braço. Direitos do backend, ativos e distribuição permanecem verificação por componente. O resultado histórico continua vinculado ao commit ensaiado. [Diff](https://github.com/shinshin86/still2rig-psd/compare/60aecc28d422...898a93a3cf5f) · [Runtime](https://github.com/shinshin86/still2rig-psd/tree/898a93a3cf5f/runtime)
+
+## Atualização de upstream · 2026-12-14
+
+A [release v0.1.0](https://github.com/shinshin86/still2rig-psd/releases/tag/v0.1.0) de 11/12 publica `still2rig-psd-runtime`. No [wrapper do HEAD conferido](https://github.com/shinshin86/still2rig-psd/blob/5f13a7c1038bb8271fe75a8e28a72359d42387df/runtime/src/index.ts), `loadAvatar(canvas, psd)` recebe o arquivo em memória. A API expõe expressão, câmera, ações e `setVoiceMouth`. O runtime declara MIT, com avisos de Anime2.5DRig e de outras dependências na árvore. Direitos de PSD, áudio e ilustração da demo ficam separados. [Licença do runtime](https://github.com/shinshin86/still2rig-psd/blob/5f13a7c1038bb8271fe75a8e28a72359d42387df/runtime/LICENSE)
+
+A oportunidade é uma fixture Canvas com o mesmo PSD próprio do Forge e do Avatar 2D. Checar partes transparentes, expressão ausente, pivôs, resposta de boca e retorno a idle. O runtime novo foi lido estaticamente. A prova anterior do pipeline em camadas permanece vinculada a `b5c1bed`. [Inventário da rodada](../../audits/CATALOGO-UPSTREAM-COMPANIONS-2026-12-14.md)

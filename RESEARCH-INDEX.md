@@ -62,7 +62,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (93 objetos · 97 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (98 objetos · 102 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -130,6 +130,11 @@ tem autoridade para criar).
 | `LR-PROV-002` | `daytonaio/daytona` — 71.271 ★ e uma árvore de 3 arquivos: código para um lugar privado, licença só na tag | AGPL-3.0 **apenas em `v0.190.0`**; `main` sem `LICENSE` | DOCUMENTED | **REJECT** | — nenhuma | Alta (3 arquivos, todos lidos) | `repositories/daytona/REPORT.md` |
 
 | `LR-UI-006` | `raymond-van/animama` — companion de mesa (Electron + FastAPI) com avatar VRM/Three.js, 24 emoções persistentes, memória Markdown versionada, formato de animação próprio (`animaPoseClip/2.0`) e inventário de licença por arquivo com gate no CI | **AGPL-3.0-only** no original; 5.953 arquivos com licença própria (ativos **não** são AGPL) | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta no que foi lido em código/doc/issue; **nula** em desempenho (nada do produto executado) | `repositories/animama/REPORT.md` |
+| `LR-UI-007` | AIRI — runtime do companion e delta v0.16.1 | MIT autoral | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | estática | `repositories/airi/REPORT.md` |
+| `LR-UI-008` | Open-LLM-VTuber — barge-in e lip sync | MIT no backend. Frontend sob termos adicionais | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | estática | `repositories/open-llm-vtuber/REPORT.md` |
+| `LR-UI-009` | Amica — gestos VRMA e transições Web | MIT para a maior parte do código | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | estática | `repositories/amica/REPORT.md` |
+| `LR-UI-010` | ChatdollKit — consumidor Unity, diálogo e reprodução | Apache-2.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | estática | `repositories/chatdollkit/REPORT.md` |
+| `LR-UI-011` | AITuber OnAir — bibliotecas para streaming | MIT autoral | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | estática | `repositories/aituber-onair/REPORT.md` |
 | `LR-MCP-005` | `bitbonsai/mcpvault` — MCP local de vault Markdown: 18 ferramentas medidas (11 em `--read-only`), denylist, `patch_note` com contagem prévia, **446/446 testes**, zero chamada de rede no build | MIT | TESTED | **ADAPT** | — nenhuma | Alta | `repositories/mcpvault/REPORT.md` |
 | `LR-AGENT-019` | `MemPalace/mempalace` (3.12.0) — memória textual com busca vetorial: arquitetura de palace global + extração por agente, **PT-BR real no produto** (47/47 chaves); mineração e busca não executáveis offline neste ambiente | MIT | PARTIALLY_TESTED | **REFERENCE_ONLY** | — nenhuma | Média | `repositories/mempalace/REPORT.md` |
 | `LR-FORGE-024` | `raymond-van/animama-avatar-converter` — invólucro de qualidade em volta do conversor Mochiya (VRChat→VRM 1.0): validador de pré-requisitos, reparo de esqueleto, CLI que dirige o Unity sem `-nographics`, e uma checagem estática que prova que não há código de rede | **MIT** (1.068 B); UniVRM `v0.131.2` e Mochiya em commit fixo, ambos MIT; pacote npm com **zero** dependências | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta na estrutura e nos dois verificadores (executados aqui: 46 testes + `check.mjs`); nenhuma em conversão real (`BLOCKED` — exige Unity) | `repositories/animama-avatar-converter/REPORT.md` |
@@ -336,6 +341,8 @@ forks `litellm*` listados, porém 404 por nome), `rescript-lang` (39), `AppFlowy
 `AppFlowy-Cloud` arquivado).
 
 ## 6. Lacunas declaradas
+
+[Reauditoria de 14/12](audits/CATALOGO-UPSTREAM-COMPANIONS-2026-12-14.md) · [inventário por upstream](data/inventory/upstream-reaudit-2026-12-14.tsv) · LangCore sem HEAD acessível e novo runtime Canvas do Still2Rig PSD.
 
 | Lacuna | Rótulo | Onde está registrada |
 |---|---|---|
