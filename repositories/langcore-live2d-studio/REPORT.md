@@ -10,8 +10,8 @@
 | Versão analisada | tag `v1.1.0` → `83af89d079a2b1f08771fe458785e4b198aa297b` (release publicada em 2026-12-11T06:21:31Z) |
 | SHA completo | `83af89d079a2b1f08771fe458785e4b198aa297b` |
 | Proveniência do SHA | **INFORMADO_NO_RELATORIO** · tag resolvida por `gh api repos/Misakago/langcore-live2d-studio/tags` em 2026-12-11 |
-| HEAD atual | `bfff90880b38b0b2d6ed26f7e643dcc3e6d126b6` (2026-12-11T09:28:40Z, 11 commits à frente da tag; o `LICENSE` tem o mesmo blob `be3f7b28` na tag e no HEAD) |
-| Upstream conferido | 2026-12-11 · HEAD diverge da tag em acessórios, presença e READMEs; nada lido além da tag para esta ficha |
+| HEAD atual | INDISPONÍVEL em 2026-12-14. Último HEAD histórico conferido: `bfff90880b38b0b2d6ed26f7e643dcc3e6d126b6` (2026-12-11) |
+| Upstream conferido | 2026-12-14 · repositório público sem HEAD acessível. Pin histórico preservado |
 | Categoria | autoria e runtime 2D/2.5D de personagem, exportação Live2D/VTS, condução por agente, lip sync |
 | Projetos beneficiados | Lia Forge (exportação de personagem em camadas, lip sync por envelope) e Lia Studio (contrato de condução de avatar por agente) |
 | Licença | **Dividida por escopo e por versão.** v1.1.0: código AGPL-3.0-only (`LICENSE` e `package.json`); arte, partes, `rig.json` e mídia de vitrine CC BY-NC-ND 4.0 (`docs/ASSETS_LICENSE.md` e `public/characters/*/LICENSE.md`); marcas LangCore e Noumi reservadas; `public/mediapipe/**` Apache-2.0. Pino ensaiado `5ea6521` e tag `v1.0.0` (`b36f71f`) tinham `LICENSE` MIT. Licença comercial dual só por contato com os mantenedores |
@@ -86,3 +86,9 @@ Revisão estática por API do GitHub: release, tags, árvore recursiva, `LICENSE
 ## 10. Disposição
 
 **REFERENCE_ONLY.** Os padrões de exportação, condução por agente e lip sync estão mapeados no [pacote de transferência](../../audits/TRANSFER-PACKAGE-2026-12-11.md). Código, Skill e arte da v1.1.0 ficam fora dos produtos. Evidência: links fixados ao SHA `83af89d` acima.
+
+## Disponibilidade de upstream · 2026-12-14
+
+A [origem pública](https://github.com/Misakago/langcore-live2d-studio) mantém a página e declara `main` como branch padrão. O GraphQL não retornou `defaultBranchRef`. O REST de commits devolveu HTTP 409 `Git Repository is empty`, inclusive ao tentar o último commit histórico observado. O comando `git ls-remote --symref` terminou com status zero e sem refs. O registro descreve o estado observado. A causa permanece indeterminada.
+
+Preservar os pinos históricos, a distinção de licenças por versão e a procedência das evidências existentes. Materiais sem permissão de redistribuição ficam na origem. O [LangCore VTS Kit](../langcore-vts-kit/REPORT.md) é um upstream separado e manteve seu pin na conferência. [Inventário da rodada](../../audits/CATALOGO-UPSTREAM-COMPANIONS-2026-12-14.md)

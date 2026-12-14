@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-14 · Reauditoria do catálogo e companions
+
+- A [reauditoria](audits/CATALOGO-UPSTREAM-COMPANIONS-2026-12-14.md) confere 94 itens, separa HEAD de release e preserva as versões ensaiadas.
+- `LR-UI-007` a `LR-UI-011` catalogam AIRI, Open-LLM-VTuber, Amica, ChatdollKit e AITuber OnAir. A auditoria histórica das Skills AIRI continua em `LR-LIC-003`.
+- O delta do Still2Rig PSD fixa a release de runtime Canvas. O LangCore Live2D Studio apareceu sem HEAD público acessível. Revisão independente focal conferiu as licenças separadas do Open-LLM-VTuber, a ausência de refs do LangCore e a classificação do AIRI.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

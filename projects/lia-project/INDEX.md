@@ -160,3 +160,7 @@ A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanha
 ### Lia Avatar SDK · consumo compartilhado
 
 Waifu e Forge são os primeiros consumidores planejados. O Stage existente é referência do teste de regressão VRM e Three.js é candidato inicial de backend. [SDK e consumidores](../../cross-project/lia-avatar/HANDOFF.md#2-consumidores-e-adaptadores)
+
+### Companions de voz e avatar · 2026-12-14
+
+[AIRI](../../repositories/airi/REPORT.md), [Open-LLM-VTuber](../../repositories/open-llm-vtuber/REPORT.md), [Amica](../../repositories/amica/REPORT.md), [ChatdollKit](../../repositories/chatdollkit/REPORT.md) e [AITuber OnAir](../../repositories/aituber-onair/REPORT.md) são referências para a bancada de voz, interrupção, memória e interoperabilidade. A revisão documental mantém o Stage existente como baseline do Desktop/Waifu. [Reauditoria](../../audits/CATALOGO-UPSTREAM-COMPANIONS-2026-12-14.md)
