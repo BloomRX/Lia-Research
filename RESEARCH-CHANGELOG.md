@@ -1,5 +1,12 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Recuperação JCode e índice de transferência
+
+- `LR-AGENT-021` preserva [conclusões, pin e evidências da análise estática do JCode](repositories/jcode/REPORT.md), com replays candidatos nos componentes existentes.
+- O [índice de transferência](audits/TRANSFER-INDEX-2026-12-15.md) localiza as entregas das PRs 16 a 19, discrimina material publicado, rascunhos e lacunas de acesso e aponta próximos aceites para Alethe, Studio, Forge, Avatar e Agent Hub.
+
+- Revisão independente de `LR-AGENT-021` e do índice · **APROVADA COM RESSALVAS** · sessão Codex independente · 2026-12-15. Aplicados os ajustes de proveniência, horizonte de reenvio e escopo do recibo de uso.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
