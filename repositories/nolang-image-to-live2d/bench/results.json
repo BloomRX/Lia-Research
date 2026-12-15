@@ -1,0 +1,188 @@
+{
+  "forge": {
+    "metrics": {
+      "A_wall_ms": 135.117,
+      "C_wall_ms": 136.184,
+      "node": "v24.22.3",
+      "process_max_rss_kib": 75088
+    },
+    "report": {
+      "A": {
+        "end_diff": 0,
+        "max_frame_step_changed_pixels": 251,
+        "neutral_diff": 0,
+        "peak_rgba_sha256": "ea3653191adf8b43b807b823c710d3cd377b40313a9862c46854f2fd3f5b66dc"
+      },
+      "C": {
+        "end_diff": 0,
+        "max_frame_step_changed_pixels": 251,
+        "neutral_diff": 0,
+        "original_badge_sha256": "6fcd9588e092d529938936b4ee3385804343fffa68975b85e0b38a4ba8e887d7",
+        "original_preserved": true,
+        "patch_inside_changed": 9,
+        "patch_outside_changed": 0,
+        "peak_rgba_sha256": "306a08e69a36ff5c975876948a3066c0185697c74234d25cd1879c932173fcf2",
+        "pixels_of_revealed_torso_recovered_vs_A": 588
+      },
+      "count": 31,
+      "duration_ms": 1000,
+      "engine_sha256": {
+        "shared/forge-engine/raster-groups.mjs": "af9bc9b6bf7b6c5f1c6e1da05f506d2bc36170cd99ad1b463551ed28bea915a3",
+        "shared/forge-engine/raster-rig.mjs": "38a2f4934cb6d89886fde70de2b534f7a385ab63f14b29cbc4fac416d83226ed",
+        "shared/imaging/core.mjs": "042772d198fbb738d50bed8ef9fa50acd0979449aa7eaddd734f5dcf024834d9"
+      },
+      "layers_in_native_test": 10,
+      "tip_peak": [
+        142.676471,
+        128.362731
+      ],
+      "visible_source_sha256": "b01d2ae59a0fcc4b16fb0a05be546a581f650e08fc6a3c5c61adf74066581bdc"
+    }
+  },
+  "native_probe": {
+    "compiled_probe": false,
+    "exit": 1,
+    "output_sha256": "2139fb84685ef33f2db248094a74f817ecde7b71c8c7f6610b762133a6735774",
+    "status": "blocked_at_missing_sdk_and_core"
+  },
+  "no_paid_calls": true,
+  "no_sdk": true,
+  "nolang": {
+    "metrics": {
+      "ik_wall_ms": 26.709
+    },
+    "report": {
+      "fixture_source_sha256": "8a183fd3df3d35712abe1cc36128c5922c27b60cd32378f6193365a4eaf492ae",
+      "ik": {
+        "max_interframe_joint_angle_vector_deg": 2.88837,
+        "max_residual_px": 0.0,
+        "non_finite_rejected": true,
+        "reached": 31,
+        "rejects_unreachable_as_reached_false": true,
+        "samples": 31
+      },
+      "native_sdk_playback": "blocked_without_licensed_sdk",
+      "negative_controls": {
+        "alpha_sequence": true,
+        "hand_variants": 5,
+        "rejects_deleted_layer": true,
+        "rejects_missing_intermediate": true,
+        "rejects_narrower_parameter_range": true,
+        "rejects_one_frame_peak": true,
+        "rejects_short_alpha": true,
+        "rejects_wrong_alpha_hash": true,
+        "stray_finger_islands": [
+          {
+            "box": [
+              21,
+              17,
+              23,
+              25
+            ],
+            "finger": "index",
+            "neighbor": "middle",
+            "pixels": 16
+          }
+        ]
+      },
+      "paid_calls": 0,
+      "partial_build": {
+        "atlas_sizes": [
+          [
+            512,
+            512
+          ]
+        ],
+        "clipping": "static_pack_only",
+        "composite_sha256": "09ee63283d862a4259ec5c4caff3b69ceea6e8401cf296deabd1e808f39ab159",
+        "expressions": 8,
+        "groups": [
+          {
+            "Ids": [
+              "ParamMouthOpenY"
+            ],
+            "Name": "LipSync",
+            "Target": "Parameter"
+          },
+          {
+            "Ids": [
+              "ParamEyeLOpen",
+              "ParamEyeROpen"
+            ],
+            "Name": "EyeBlink",
+            "Target": "Parameter"
+          }
+        ],
+        "layers": 15,
+        "motions": 5,
+        "package_member_sha256": {
+          "LiaResearchFixture.cdi3.json": "09cce9a2ea3d632ea010e2b371af0a8cf42aba5b7411679b9addd8f3f45c6899",
+          "LiaResearchFixture.moc3": "e391c880d26ed26195f531e628442f9fcceb778086621e9279143d34292466c8",
+          "LiaResearchFixture.model3.json": "89af63072dc88694b2bf6654dfb4f04a20bc7b3ec97edf91b523aa98343c9620",
+          "LiaResearchFixture.physics3.json": "5ce05c45707790d3bec23155aed0eeb79396b343b5e4c5b21300336226338214",
+          "atlas0.png": "45936c7e41f152f79a0d22af8d28eaad0a43077b8a9052429231460548ba7424",
+          "expressions/angry.exp3.json": "bbd1060857d6db60c97f68266e82fb23fdc99a368a13e6e7eacd170527243faa",
+          "expressions/embarrassed.exp3.json": "b168af4b266b25e76d8b6f37aa7c0e8a51351c109e1689ee555c7b5a0b0af471",
+          "expressions/gentle.exp3.json": "fdf66cda430fd0c0831834527f6c524be81af9db735fad26fdbf9347c3c56291",
+          "expressions/happy.exp3.json": "fccd4f8f6f9888f1bc034ba09a412baad6ecba43c06781f33d317552bc08cfa1",
+          "expressions/sad.exp3.json": "bd5a0bbba380bf7d0b4481cac39b6648a5145a27da02bd5f0c2b9ea11d74b617",
+          "expressions/serious.exp3.json": "f0cfb4c8c334a63fb141650e20ed847bbc2df80f31b06d230a27d3e889eadf74",
+          "expressions/surprise.exp3.json": "4a8a9e7923719f44d6a102999345b97ab2ae33d5cd0310ed65daed12370b9ec8",
+          "expressions/thinking.exp3.json": "9501840b608ff04692d442a119f078eb331e330b8009bd82537e48a29668f302",
+          "motions/L.motion3.json": "de873f04ceadd4fc4b6986be0fc5762a160f310ee61da7686ca89fdedef9f427",
+          "motions/S.motion3.json": "96f68cd4be2adc8c8c9eff0f10048f2084bca22c831840c4a09939003b6dd5e5",
+          "motions/head_tilt.motion3.json": "5097c390a61e77b8f98032146fbbe5bd87ff3691e80444a52f0f052d339de54b",
+          "motions/nod.motion3.json": "1f7aebc434ed6b7c4b635f018d971e95d47aa44de0018a816d3320aba379d757",
+          "motions/shake_head.motion3.json": "3c2ff8d1063f7e0bf717d74a803da282d2aa2cb6b12edf8e32c4f56ea8b2f1b3"
+        },
+        "params": 19,
+        "physics3": true,
+        "psd_bytes": 179336,
+        "psd_sha256": "cb7ae7e586ec3c65688fe97121d61a5c1f820d44248da3dbc8a62d71331bf6df",
+        "static_composite_diff_rgba_pixels": 0
+      },
+      "sheet_checks": {
+        "accepted_padding": {
+          "height": 204,
+          "width": 168,
+          "x": 4,
+          "y": 6
+        },
+        "count": 5,
+        "malformed_pose_sheet_passes_structure_only": true,
+        "rejects_changed_visible_source": true,
+        "rejects_duplicate": true,
+        "rejects_other_source": true,
+        "visual": "pending"
+      }
+    }
+  },
+  "nolang_build_with_compiler": {
+    "max_child_rss_kib": 195628,
+    "psd_verified": true,
+    "wall_ms": 3762.849
+  },
+  "protocol": "synthetic-abc-v1",
+  "repeat_equal": true,
+  "self_test": {
+    "errors": 0,
+    "exit": 0,
+    "failures": 0,
+    "output_sha256": "308e3cd8245075c0e7f20acfdb09bf9c8b5492142f540b9038364a5949d2521d",
+    "run": 16
+  },
+  "source_script_sha256": {
+    "forge_fixture.mjs": "85f576beb5d9c314bf6eb4ca6ee961cb21e4851c4cf1f25516d14c2b49be7e2a",
+    "make_fixture.py": "7bd0f3b91b65c757b033ca2d08e1b17d7c56a975e8aba74856d79118332c3113",
+    "nolang_checks.py": "0f6d761b4d60f6c578b69d2e4d7456e558ba34cc024ff39653176d0955b6b9a0"
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.5",
+    "g++": "14.2.0",
+    "headers": "Debian 13 user scope; installed system runtimes used",
+    "numpy_installed": "2.3.5",
+    "pillow": "13.0.0",
+    "platform": "Linux x86-64",
+    "python": "3.12.14"
+  }
+}

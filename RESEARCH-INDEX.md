@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 93 objetos externos (97 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **7 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 94 objetos externos (98 linhas com sub-documentos) + 5 dossiês internos + 38 digests transversais + **7 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -62,7 +62,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (93 objetos · 97 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (94 objetos · 98 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -172,6 +172,7 @@ tem autoridade para criar).
 | `LR-FORGE-058` | Free Game 3D Assets e Free Game UI Assets · APIs, CLIs e aquisição sob demanda | CC0 nos assets amostrados e no código dos plugins. Uso dos serviços sob termos próprios | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Alta para arquivos e metadados inspecionados. Unreal e aceite artístico pendentes | `repositories/free-game-assets/REPORT.md` |
 | `LR-FORGE-059` | NanoLive2D Studio · investigação P0 de autoria 2D, PSD e runtime | MIT autoral na raiz. Direitos de presets, mídia e origem por módulo pendentes. MediaPipe com escopos próprios | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código lido e identidade dos binários. RX 580, generalização e regressão VRM pendentes | `repositories/nano-live2d-studio/REPORT.md` |
 | `LR-FORGE-060` | OpenAI SVG & 3D Design · autoria Codex/Blender para VRM e VRMA | NOASSERTION para pacote e exemplos. Direitos e termos por artefato | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Guia, mídia pública e pontos de integração confirmados. Inventário do plugin e prova na RX 580 pendentes | `repositories/openai-svg-3d-design/REPORT.md` |
+| `LR-FORGE-065` | NoLang Image-to-Live2D · preparação, autoria 2D e QA | Apache-2.0. Assets, MOC3 e Cubism têm gates próprios | PARTIALLY_TESTED | **ADAPT** | — nenhuma | Build sintético parcial e compositor CPU, SDK/Windows pendentes | `repositories/nolang-image-to-live2d/REPORT.md` |
 
 ## 2. Projetos do ecossistema — dossiês internos (5)
 
@@ -194,7 +195,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (37)
+## 3. Digests transversais (38)
 
 | ID | Tema | Documento |
 |---|---|---|
@@ -235,6 +236,7 @@ valendo como os cinco projetos inventariados.
 | `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
 | `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` |
+| `LR-FORGE-066` | Gemini R5 · Shape Keys, PhysBone, Animo, Mankyu e referências de roupa | `cross-project/character-creation/GEMINI-X-2026-12-15.md` |
 
 ## 3-bis. Comparações
 
