@@ -194,7 +194,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (37)
+## 3. Digests transversais (38)
 
 | ID | Tema | Documento |
 |---|---|---|
@@ -235,6 +235,7 @@ valendo como os cinco projetos inventariados.
 | `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
 | `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` |
+| `LR-FORGE-063` | Produção 2D e vídeo → sprites · delta T11, controle temporal, processamento local e direitos de providers | `cross-project/character-creation/VIDEO-TO-SPRITES-T11-RESEARCH.md` |
 
 ## 3-bis. Comparações
 
