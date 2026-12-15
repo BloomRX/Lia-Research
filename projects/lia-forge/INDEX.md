@@ -273,3 +273,7 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### Lia Avatar SDK · autoria por agentes
 
 O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+### Produção 2D e vídeo para sprites · T11
+
+`LR-FORGE-063` cruza as rotas de raster, rig 2D e atlas com ingestão por timestamps, detecção de ciclos e revisão de identidade por versão. A prioridade é uma fixture local nos fluxos T11 A/B/D com aceite no consumidor. [Relatório](../../cross-project/character-creation/VIDEO-TO-SPRITES-T11-RESEARCH.md)
