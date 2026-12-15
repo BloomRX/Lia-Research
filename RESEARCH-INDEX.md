@@ -278,6 +278,7 @@ Histórico das rodadas, em ordem cronológica (todas em 2026-11-20 UTC):
 | `LR-AGENT-012` | competências candidatas a skill | `cross-project/character-creation/CHARACTER-CREATION-SKILLS-ANALYSIS.md` | análise |
 | `LR-FORGE-009` | Live2D: movimento só com JSON, padrão gerador+validador+verificação, licenças da pilha | `cross-project/character-creation/LIVE2D-MOTION-AUTHORING-RESEARCH.md` | ferramenta |
 | `LR-MODEL-008` | AetherAI: serviço de assets 2D (pixel art, sprite animation), direitos e tokens | `cross-project/character-creation/AETHERAI-GAME-ASSET-SERVICE-RESEARCH.md` | serviço |
+| `LR-STUDIO-014` | Radar de referências de rigging 2D: o que os links realmente entregam, critérios A-1…A-8 e prova de autoria | `cross-project/character-creation/2D-RIGGING-REFERENCE-RADAR.md` | triagem complementar (agente Arena, 2026-12-15) |
 | — | matriz de evidências (**51 registros** = 46 da 7.0 + 3 da 7.1 + 2 da 7.2; 52 linhas com o cabeçalho) | `cross-project/character-creation/CHARACTER-CREATION-EVIDENCE-MATRIX.tsv` | dado |
 
 Os três pipelines completos estão em `CHARACTER-2D-TO-3D-PIPELINES.md` §4 (IDs de pipeline
