@@ -1,5 +1,12 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Auditoria incremental Alethe · LR-CMP-009
+
+- [Comparação pinada](comparisons/alethe-upstream/AUDIT.md) distingue v19, v24, pós-v24, Lia atual e recomendações anteriores. [Estratégia](comparisons/alethe-upstream/MIGRATION.md) ordena os portes e preserva o crédito MIT, a infraestrutura Lia e os contratos existentes.
+- [Prova contábil focal](comparisons/alethe-upstream/probe-results.json) reproduziu diferenças da admissão de estimativas, das métricas negativas e dos mecanismos pós-v24 de retomada e cálculo incremental. Execução local com dados sintéticos e sem provedor.
+
+- Revisão independente de `LR-CMP-009` · **APROVADA** para publicação documental · 2026-12-15. Conferidos pinos, MIT, hosts e limites dos guardas, CI, prova contábil e ordem de migração.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

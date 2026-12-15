@@ -1,0 +1,90 @@
+{
+  "budget": {
+    "lia": {
+      "admitted": 1,
+      "estimate_recorded": 4,
+      "estimated_admission_arg": true,
+      "negative_cost_counted": false,
+      "negative_tokens_counted": false
+    },
+    "post": {
+      "admitted": 2,
+      "estimate_recorded": null,
+      "estimated_admission_arg": false,
+      "negative_cost_counted": true,
+      "negative_tokens_counted": true
+    },
+    "v19": {
+      "admitted": 2,
+      "estimate_recorded": null,
+      "estimated_admission_arg": false,
+      "negative_cost_counted": true,
+      "negative_tokens_counted": true
+    },
+    "v24": {
+      "admitted": 2,
+      "estimate_recorded": null,
+      "estimated_admission_arg": false,
+      "negative_cost_counted": true,
+      "negative_tokens_counted": true
+    }
+  },
+  "post_resume": {
+    "lost_resume_detected": {
+      "absent_claude": false,
+      "different_agy": true,
+      "different_claude": true,
+      "different_copilot": false,
+      "same_claude": false
+    },
+    "report_increment": [
+      {
+        "costUsd": 2,
+        "costUsdReported": 5,
+        "incremental": "confirmed",
+        "provider": "claude",
+        "tokens": 9,
+        "tokensReported": 9
+      },
+      {
+        "costUsd": null,
+        "costUsdReported": null,
+        "incremental": "confirmed",
+        "provider": "agy",
+        "tokens": 17,
+        "tokensReported": 57
+      },
+      {
+        "costUsd": null,
+        "costUsdReported": null,
+        "incremental": "unconfirmed",
+        "provider": "agy",
+        "tokens": 4,
+        "tokensReported": 4
+      },
+      {
+        "costUsd": null,
+        "costUsdReported": null,
+        "incremental": "unconfirmed",
+        "provider": "agy",
+        "tokens": 13,
+        "tokensReported": 13
+      },
+      {
+        "costUsd": null,
+        "costUsdReported": null,
+        "incremental": "unconfirmed",
+        "provider": "copilot",
+        "tokens": 11,
+        "tokensReported": 11
+      }
+    ]
+  },
+  "provider_calls": 0,
+  "source_sha256": {
+    "lia": "c7a21fd8738a535ce068ef293924f29136d83997ad600629abf9571bcadf5a92",
+    "post": "51bda7ad33fce160a94a6cb2edbe34ce1c37d7bd4625b42ac4abb3c6b614d73d",
+    "v19": "ff06ae449d9b99b3f539a4cd0ae6b09e34ff8a132d9593e6ccab26b3be3fc70d",
+    "v24": "49de2596f625695d6c3dd5b48bd62fdb66d43cef3ed04d589b2e9a942c567eb5"
+  }
+}

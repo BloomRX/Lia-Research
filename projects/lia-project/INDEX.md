@@ -160,3 +160,7 @@ A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanha
 ### Lia Avatar SDK · consumo compartilhado
 
 Waifu e Forge são os primeiros consumidores planejados. O Stage existente é referência do teste de regressão VRM e Three.js é candidato inicial de backend. [SDK e consumidores](../../cross-project/lia-avatar/HANDOFF.md#2-consumidores-e-adaptadores)
+
+## Auditoria incremental Alethe · 2026-12-15
+
+Upstream v19, v24 e pós-v24, PR #75, JCode e recomendação de migração compatível. [LR-CMP-009](../../comparisons/alethe-upstream/AUDIT.md)
