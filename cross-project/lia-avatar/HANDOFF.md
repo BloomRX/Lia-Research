@@ -136,3 +136,7 @@ As prioridades P0, P1 e P2 vêm do radar original. A classe abaixo é o papel pr
 | AV-RAD-044 · [HeadAudio](https://github.com/met4citizen/HeadAudio/tree/9f7654914559cf3beaf731117d2efa91958ef640) | P0 · Avatar Core | B | Classificação acústica em AudioWorklet. Modelo inglês exige prova pt-BR e direitos próprios. |
 
 Os quatro lotes originais conservam os detalhes de implementação, licença, dependências, Windows, hardware e as fontes de mídia. Este registro incorpora os 44 candidatos, as prioridades anteriores e os pontos que influenciam a ordem de adoção sem repetir a descoberta.
+
+## Delta do radar de 14/12
+
+[LR-FORGE-064](../character-creation/GEMINI-X-2026-12-14.md) cruza LangCore e FACS com o candidato atual do Avatar. As lacunas prioritárias são o pré-voo de partes em AV3a/AV3b e a exposição de expressões VRM pelos adapters AV4. Os gates de produto e as provas anteriores permanecem no handoff da Missão 07.
