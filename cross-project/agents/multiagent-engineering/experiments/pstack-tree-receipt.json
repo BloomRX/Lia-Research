@@ -1,0 +1,73 @@
+{
+  "method": "GitHub Git blob IDs, tree sizes in bytes, direct skills only",
+  "trees": {
+    "cursor": 643,
+    "mirror": 713,
+    "cursor_only": 0,
+    "mirror_only": 70,
+    "shared_same_blob": 616,
+    "shared_changed_blob": 27
+  },
+  "skills": {
+    "cursor": 60,
+    "mirror": 60,
+    "cursor_only": 0,
+    "mirror_only": 0,
+    "shared_same_blob": 44,
+    "shared_changed_blob": 16
+  },
+  "skill_bytes": {
+    "cursor": 185645,
+    "mirror": 196617
+  },
+  "principle_files": 24,
+  "explicit_policy_yaml_files_in_mirror": 59,
+  "changed_shared_skills": [
+    "arena",
+    "automate-me",
+    "create-verification-skill",
+    "how",
+    "interrogate",
+    "ketchup",
+    "maintain-verification-skill",
+    "no-comments",
+    "no-prose",
+    "poteto-help",
+    "poteto-mode",
+    "recall",
+    "reflect",
+    "setup-pstack",
+    "show-me-your-work",
+    "swarm"
+  ],
+  "sample": {
+    "arena": {
+      "cursor_bytes": 4601,
+      "mirror_bytes": 5029
+    },
+    "interrogate": {
+      "cursor_bytes": 2314,
+      "mirror_bytes": 2353
+    },
+    "no-prose": {
+      "cursor_bytes": 4332,
+      "mirror_bytes": 4498
+    },
+    "poteto-mode": {
+      "cursor_bytes": 11238,
+      "mirror_bytes": 15194
+    },
+    "recall": {
+      "cursor_bytes": 5176,
+      "mirror_bytes": 6060
+    },
+    "swarm": {
+      "cursor_bytes": 2718,
+      "mirror_bytes": 3448
+    }
+  },
+  "measured_runtime_context_bytes": "not_reported",
+  "input_tokens": "not_reported",
+  "output_tokens": "not_reported",
+  "cache_tokens": "not_reported"
+}

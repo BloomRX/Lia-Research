@@ -1,0 +1,422 @@
+{
+  "metrics": {
+    "arch": "x86_64",
+    "children_cpu_ms": "not_reported",
+    "os": "Linux",
+    "parent_cpu_ms": 5.636,
+    "parent_peak_rss_bytes": 12451840,
+    "python": "3.12.14",
+    "vram": "not_reported",
+    "wall_ms": 212.658
+  },
+  "result_sha256": "352793711abd76c3380b58d1d532543e67c0b2aa91eb5bcd0bf103f287a4c8e7",
+  "results": {
+    "cache_tokens": "not_reported",
+    "context": {
+      "A": {
+        "bytes": 2217,
+        "bytes_by_turn": [
+          554,
+          415,
+          422,
+          272,
+          554
+        ],
+        "reference_errors": [],
+        "turns": 5
+      },
+      "B": {
+        "bytes": 1252,
+        "bytes_by_turn": [
+          554,
+          2,
+          140,
+          2,
+          554
+        ],
+        "reference_errors": [
+          "4:origin"
+        ],
+        "turns": 5
+      },
+      "C": {
+        "bytes": 1383,
+        "bytes_by_turn": [
+          554,
+          2,
+          140,
+          133,
+          554
+        ],
+        "reference_errors": [],
+        "turns": 5
+      }
+    },
+    "fixture_sha256": "fb3f415283606da22cae8fee7824d8675b9b913c4dce5277eb5b87d80316cef6",
+    "gates": {
+      "A": {
+        "cases": [
+          {
+            "expected": null,
+            "found": null,
+            "id": "clean",
+            "stage": null
+          },
+          {
+            "expected": "unit",
+            "found": "unit",
+            "id": "unit-regression",
+            "stage": "development"
+          },
+          {
+            "expected": "public_path",
+            "found": null,
+            "id": "public-path",
+            "stage": null
+          },
+          {
+            "expected": "public_path",
+            "found": null,
+            "id": "public-path-posix",
+            "stage": null
+          },
+          {
+            "expected": "draft",
+            "found": null,
+            "id": "draft-lost",
+            "stage": null
+          },
+          {
+            "expected": "draft",
+            "found": null,
+            "id": "draft-missing-metadata",
+            "stage": null
+          },
+          {
+            "expected": "package",
+            "found": null,
+            "id": "package-absent",
+            "stage": null
+          },
+          {
+            "expected": "package",
+            "found": null,
+            "id": "package-other-build",
+            "stage": null
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "diagnostic-absolute-path",
+            "stage": null
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "benign-optional-capability",
+            "stage": null
+          }
+        ],
+        "detected": 1,
+        "false_positives": 0,
+        "missed": 6
+      },
+      "B": {
+        "cases": [
+          {
+            "expected": null,
+            "found": null,
+            "id": "clean",
+            "stage": null
+          },
+          {
+            "expected": "unit",
+            "found": "unit",
+            "id": "unit-regression",
+            "stage": "development"
+          },
+          {
+            "expected": "public_path",
+            "found": "public_path",
+            "id": "public-path",
+            "stage": "preflight"
+          },
+          {
+            "expected": "public_path",
+            "found": "public_path",
+            "id": "public-path-posix",
+            "stage": "preflight"
+          },
+          {
+            "expected": "draft",
+            "found": "draft",
+            "id": "draft-lost",
+            "stage": "transition"
+          },
+          {
+            "expected": "draft",
+            "found": "draft",
+            "id": "draft-missing-metadata",
+            "stage": "transition"
+          },
+          {
+            "expected": "package",
+            "found": null,
+            "id": "package-absent",
+            "stage": null
+          },
+          {
+            "expected": "package",
+            "found": null,
+            "id": "package-other-build",
+            "stage": null
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "diagnostic-absolute-path",
+            "stage": null
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "benign-optional-capability",
+            "stage": null
+          }
+        ],
+        "detected": 5,
+        "false_positives": 0,
+        "missed": 2
+      },
+      "C": {
+        "cases": [
+          {
+            "expected": null,
+            "found": null,
+            "id": "clean",
+            "stage": null
+          },
+          {
+            "expected": "unit",
+            "found": "unit",
+            "id": "unit-regression",
+            "stage": "development"
+          },
+          {
+            "expected": "public_path",
+            "found": "public_path",
+            "id": "public-path",
+            "stage": "preflight"
+          },
+          {
+            "expected": "public_path",
+            "found": "public_path",
+            "id": "public-path-posix",
+            "stage": "preflight"
+          },
+          {
+            "expected": "draft",
+            "found": "draft",
+            "id": "draft-lost",
+            "stage": "transition"
+          },
+          {
+            "expected": "draft",
+            "found": "draft",
+            "id": "draft-missing-metadata",
+            "stage": "transition"
+          },
+          {
+            "expected": "package",
+            "found": "package",
+            "id": "package-absent",
+            "stage": "package"
+          },
+          {
+            "expected": "package",
+            "found": "package",
+            "id": "package-other-build",
+            "stage": "package"
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "diagnostic-absolute-path",
+            "stage": null
+          },
+          {
+            "expected": null,
+            "found": null,
+            "id": "benign-optional-capability",
+            "stage": null
+          }
+        ],
+        "detected": 7,
+        "false_positives": 0,
+        "missed": 0
+      }
+    },
+    "human_interventions": 0,
+    "input_tokens": "not_reported",
+    "journal_bytes_total": 1613,
+    "model_invocations": 0,
+    "output_tokens": "not_reported",
+    "probe_sha256": "a8c3b048c4adbdfbf0a0cc291e7444049859124b57912aa7fa9435f7efc7c65d",
+    "provider_calls": 0,
+    "recovery": {
+      "A": [
+        {
+          "expected": "review_required",
+          "id": "interrupted-before-validation",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "lost-ack-after-validation",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "truncated-tail-after-validation",
+          "reason": "malformed_log",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "development-receipt",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "profile-unknown",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "different-payload-same-id",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "duplicate-call-record",
+          "reason": "no_final_ack",
+          "state": "review_required",
+          "usage_events": 0
+        }
+      ],
+      "B": [
+        {
+          "expected": "review_required",
+          "id": "interrupted-before-validation",
+          "reason": "missing_package_receipt",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "lost-ack-after-validation",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 2
+        },
+        {
+          "expected": "complete",
+          "id": "truncated-tail-after-validation",
+          "reason": "malformed_log",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "development-receipt",
+          "reason": "missing_package_receipt",
+          "state": "review_required",
+          "usage_events": 1
+        },
+        {
+          "expected": "review_required",
+          "id": "profile-unknown",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 1
+        },
+        {
+          "expected": "review_required",
+          "id": "different-payload-same-id",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 3
+        },
+        {
+          "expected": "complete",
+          "id": "duplicate-call-record",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 3
+        }
+      ],
+      "C": [
+        {
+          "expected": "review_required",
+          "id": "interrupted-before-validation",
+          "reason": "missing_route_or_package",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "lost-ack-after-validation",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 1
+        },
+        {
+          "expected": "complete",
+          "id": "truncated-tail-after-validation",
+          "reason": "salvaged_tail",
+          "state": "complete",
+          "usage_events": 1
+        },
+        {
+          "expected": "review_required",
+          "id": "development-receipt",
+          "reason": "missing_route_or_package",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "profile-unknown",
+          "reason": "missing_route_or_package",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "review_required",
+          "id": "different-payload-same-id",
+          "reason": "receipt_conflict",
+          "state": "review_required",
+          "usage_events": 0
+        },
+        {
+          "expected": "complete",
+          "id": "duplicate-call-record",
+          "reason": "validation",
+          "state": "complete",
+          "usage_events": 1
+        }
+      ]
+    }
+  }
+}

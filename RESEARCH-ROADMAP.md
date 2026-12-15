@@ -31,6 +31,8 @@ Forge, Agent Hub, Desktop e Design Foundation continuam suas missões em paralel
 
 A investigação da Unreal 5.9 final e de suas ferramentas para agentes fica após as homologações em curso. [Backlog e critérios](RESEARCH-BACKLOG.md#investigação-futura--unreal-engine-59)
 
+O [handoff LR-CMP-008](cross-project/agents/multiagent-engineering/HANDOFF.md) mantém como gates de experimentação a correlação de tentativas, a prova do executável e o contexto por versão. A validação contra a fila e os pacotes Windows reais depende do fluxo e da autorização dos responsáveis.
+
 ## Parte A — o que falta pesquisar
 
 O que falta pesquisar, na ordem em que faz diferença. Cada item tem dono sugerido,

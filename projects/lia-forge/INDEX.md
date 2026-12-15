@@ -273,3 +273,7 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### Lia Avatar SDK · autoria por agentes
 
 O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+## Engenharia multiagente · 2026-12-15
+
+Contratos de operações e evidência do candidato empacotado nos fluxos existentes. [Handoff LR-CMP-008](../../cross-project/agents/multiagent-engineering/HANDOFF.md)
