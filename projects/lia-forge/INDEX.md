@@ -273,3 +273,7 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### Lia Avatar SDK · autoria por agentes
 
 O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+## Produção Lia 2D e animação · 2026-12-15
+
+[NoLang e bancada A/B/C](../../repositories/nolang-image-to-live2d/REPORT.md) · [Radar R5](../../cross-project/character-creation/GEMINI-X-2026-12-15.md).

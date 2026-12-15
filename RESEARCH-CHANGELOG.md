@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Lia 2D, NoLang e Radar R5
+
+- `LR-FORGE-065` fixa [NoLang Image-to-Live2D](repositories/nolang-image-to-live2d/REPORT.md), a proveniência e os direitos de cada componente. A [bancada A/B/C](repositories/nolang-image-to-live2d/bench/README.md) preserva prova com PSD/MOC3 parcial e o compositor CPU do Forge em fixture própria. [Protocolo](repositories/nolang-image-to-live2d/PROTOCOL.md) registra gates de produção no formato nativo.
+- `LR-FORGE-066` atualiza o [radar 2D/3D](cross-project/character-creation/GEMINI-X-2026-12-15.md). A referência NoLang remete à ficha P0, com novos itens organizados por receptor.
+- Revisão independente de `LR-FORGE-065` · **APROVADA COM RESSALVAS DOCUMENTAIS** · sessão Codex independente · 2026-12-15. Escopo da inspeção de direitos, links R5 e recibos ajustados.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
