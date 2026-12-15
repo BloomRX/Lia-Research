@@ -169,3 +169,7 @@ Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e 
 ## Free Game Assets · 2026-12-11
 
 Curadoria candidata dos contratos e referências das APIs, com recuperação seletiva e permissões distintas para consulta, aquisição e importação. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+## Engenharia multiagente · 2026-12-15
+
+Recibos de regiões verificadas, carregamento seletivo e revisão proporcional. [Handoff LR-CMP-008](../../cross-project/agents/multiagent-engineering/HANDOFF.md)

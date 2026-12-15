@@ -1,0 +1,39 @@
+{
+  "result_sha256": "7a97db8e3a46e0dfb0eefc36adcd950859613823f2c03d28bfbba74dcdd72acd",
+  "results": {
+    "arms": {
+      "A": {
+        "member_bytes": 1684,
+        "members": 16,
+        "reader_calls": 5,
+        "reference_errors": []
+      },
+      "B": {
+        "member_bytes": 947,
+        "members": 9,
+        "reader_calls": 3,
+        "reference_errors": [
+          "4:origin"
+        ]
+      },
+      "C": {
+        "member_bytes": 1047,
+        "members": 10,
+        "reader_calls": 4,
+        "reference_errors": []
+      }
+    },
+    "fixture_sha256": "fb3f415283606da22cae8fee7824d8675b9b913c4dce5277eb5b87d80316cef6",
+    "input_tokens": "not_reported",
+    "pin": "c2676a94f06ab91e66135233f892f613389c45a6",
+    "probe_sha256": "83bec1a6db61641078df9e99301758b25c9f3386c5c7b0ce480b884b784e59f6",
+    "provider_calls": 0,
+    "source_files": {
+      "adapters/safe_extract.py": "c347fc151f68dc0330cb86619dfb7e772b70ab066af5fd1defe225c8cb1620c6",
+      "adapters/skill_consumer.py": "5a27a21effea3fa446e9c19ae03d0b32b38778ce613c7e24bf3f66ba8c0b83a1",
+      "domain/errors.py": "6aa29dfd25998929491f507baf57f37dd7ee93c774ed8994bda3be5123a66d06",
+      "domain/integrity.py": "81351479fbda651c0902bc4d099eb9c8ab204d0d3505a4fd5299f48c6fdc488b",
+      "domain/paths.py": "97560e45705ef3d6ed1e1c8c98a7132117d77196554939d174d4d08359ac5045"
+    }
+  }
+}

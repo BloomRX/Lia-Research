@@ -1,5 +1,11 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Engenharia multiagente · LR-CMP-008
+
+- [Missão](cross-project/agents/multiagent-engineering/REPORT.md) compara GStack, PStack, Matt Pocock Skills, Sandcastle, LLM Wiki e AStack com código Lia em pinos específicos. A [matriz](cross-project/agents/multiagent-engineering/SKILLS-MATRIX.md) e o [handoff](cross-project/agents/multiagent-engineering/HANDOFF.md) priorizam deltas nos contratos e Skills atuais.
+- [Provas](cross-project/agents/multiagent-engineering/experiments/README.md) preservam fixtures A/B/C para contexto, gates de pacote e retomada, incluindo uma contraprova controlada sobre o leitor seletivo do Hub. Resultados observados no Linux, sem modelo, sem homologação Windows.
+- Revisão independente de `LR-CMP-008` · **APROVADA COM RESSALVAS** · sessão Codex independente · 2026-12-15. Aplicados ajustes de escopo da prova de rota/autenticação, do leitor Hub e da comparação GStack em esforços diferentes.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

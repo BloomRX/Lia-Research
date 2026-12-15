@@ -220,3 +220,7 @@ Rota candidata para importar uma fixture autorizada no Unreal pelo adapter super
 ### Lia Avatar SDK · admissão e execução supervisionada
 
 O estudo Codex/Blender preserva o transporte atual do Studio. A rodada com plugin fica em bancada separada e só transfere artefato com revisão e recibo. [Protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
+
+## Engenharia multiagente · 2026-12-15
+
+Gate do executável por build, preservação de rascunho e recuperação após interrupção. [Handoff LR-CMP-008](../../cross-project/agents/multiagent-engineering/HANDOFF.md)

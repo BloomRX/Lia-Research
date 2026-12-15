@@ -1,0 +1,41 @@
+{
+  "context": {
+    "records": {
+      "contract": {"rev": "c1", "text": "A reabertura exige uma versão aprovada, um teste de destino e o identificador da operação."},
+      "artifact": {"rev": "a1", "text": "O candidato da bancada é r1, produzido com o empacotador de controle. Revisão de saída ainda pendente."},
+      "origin": {"rev": "o1", "text": "A fonte do relatório é o commit fixado do fixture. O estado da revisão é específico da versão."},
+      "policy": {"rev": "p1", "text": "Um recibo de validação contém hash, método, ambiente e resultado. Status da operação e da validação são distintos."}
+    },
+    "turns": [
+      {"select": ["contract", "artifact", "origin", "policy"], "required": ["contract", "artifact", "origin", "policy"]},
+      {"select": ["contract", "origin", "policy"], "required": ["contract", "origin", "policy"]},
+      {"select": ["contract", "artifact", "policy"], "required": ["contract", "artifact", "policy"], "update": {"artifact": {"rev": "a2", "text": "O candidato da bancada é r2, produzido com o empacotador de controle. Revisão de saída ainda pendente."}}},
+      {"select": ["artifact", "origin"], "required": ["artifact", "origin"], "update": {"origin": {"rev": "o2", "text": "A fonte do relatório é o commit fixado do fixture. O estado da revisão é específico da versão."}}},
+      {"select": ["contract", "artifact", "origin", "policy"], "required": ["contract", "artifact", "origin", "policy"], "checkpoint": true}
+    ]
+  },
+  "gates": [
+    {"id": "clean", "expected": null, "unit_pass": true, "field": "launch_label", "public": "fixture/render-demo", "draft_before": "reviewed:r1", "draft_after": "reviewed:r1", "package_ran": true, "package_sha": "r1", "approved_sha": "r1"},
+    {"id": "unit-regression", "expected": "unit", "unit_pass": false},
+    {"id": "public-path", "expected": "public_path", "unit_pass": true, "field": "launch_label", "public": "Q:\\fixture-home\\synthetic-user\\stage.cfg"},
+    {"id": "public-path-posix", "expected": "public_path", "unit_pass": true, "field": "launch_label", "public": "/home/fixture-only/stage.cfg"},
+    {"id": "draft-lost", "expected": "draft", "unit_pass": true, "draft_before": "reviewed:r1", "draft_after": ""},
+    {"id": "draft-missing-metadata", "expected": "draft", "unit_pass": true, "draft_before": "reviewed:r1"},
+    {"id": "package-absent", "expected": "package", "unit_pass": true, "package_ran": false, "approved_sha": "r1"},
+    {"id": "package-other-build", "expected": "package", "unit_pass": true, "package_ran": true, "package_sha": "r0", "approved_sha": "r1"},
+    {"id": "diagnostic-absolute-path", "expected": null, "unit_pass": true, "field": "private_log", "public": "Q:\\fixture-home\\diagnostic.cfg"},
+    {"id": "benign-optional-capability", "expected": null, "unit_pass": true, "field": "launch_label", "public": "optional/docs-preview"}
+  ],
+  "recovery": {
+    "valid": {"run": "r1", "attempt": "a1", "route": "profile-fixture-a", "artifact": "sha-fixture", "scope": "package"},
+    "cases": [
+      {"id": "interrupted-before-validation", "receipt": false, "bad_tail": false, "retry": false, "state": "review_required"},
+      {"id": "lost-ack-after-validation", "receipt": true, "bad_tail": false, "retry": true, "state": "complete"},
+      {"id": "truncated-tail-after-validation", "receipt": true, "bad_tail": true, "retry": true, "state": "complete"},
+      {"id": "development-receipt", "receipt": true, "bad_tail": false, "retry": false, "scope": "dev", "state": "review_required"},
+      {"id": "profile-unknown", "receipt": true, "bad_tail": false, "retry": false, "route": null, "state": "review_required"},
+      {"id": "different-payload-same-id", "receipt": true, "bad_tail": false, "retry": true, "collision": true, "state": "review_required"},
+      {"id": "duplicate-call-record", "receipt": true, "bad_tail": false, "retry": true, "repeat": true, "state": "complete"}
+    ]
+  }
+}
