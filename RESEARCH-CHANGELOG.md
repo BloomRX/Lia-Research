@@ -1,5 +1,10 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Radar Gemini/X de 14/12
+
+- `LR-FORGE-064` registra os [deltas de camadas, FACS e animação](cross-project/character-creation/GEMINI-X-2026-12-14.md), preservando os pinos e provas anteriores.
+- Recupera os posts e destinos literais, separa LangCore 47 partes do pack ai-deepseek de 39 e identifica o limite atual do adapter Three na tradução AV4.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
