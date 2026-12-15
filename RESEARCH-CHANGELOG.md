@@ -1,5 +1,9 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Tsui v0.10 e autoria direta em C++
+
+- `LR-FORGE-060` recebeu o [delta da publicação v0.10](repositories/openai-svg-3d-design/REPORT.md#11-atualização-p0--autoria-direta-em-c-de-hajime-tsui-v010), com permalink, hash do texto e do vídeo, limites do teste relatado e situação dos direitos. A [bancada F01](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md#extensão-f01--autoria-direta-e-regressão-por-região) ganhou regressão visual por região, reabertura do GLB, gates VRM e retomada sob orçamento. Execução comparativa pendente.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

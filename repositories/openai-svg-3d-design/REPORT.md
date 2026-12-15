@@ -20,7 +20,7 @@
 | Recomendação | **REFERENCE_ONLY** · ferramenta de produção opcional, sujeita a inventário, licença e ensaio isolado |
 | Decisão de adoção | — nenhuma registrada |
 | Data | 2026-12-13 |
-| Última verificação | 2026-12-13 |
+| Última verificação | 2026-12-15 · atualização Tsui v0.10; inventário do plugin permanece no pin anterior |
 | Próxima revisão | 2027-01-13 ou quando houver acesso ao pacote |
 | Confiança | Alta para páginas, frames amostrados e código interno lido. Inventário do plugin, generalização e benchmark pendentes |
 
@@ -89,6 +89,35 @@ Foram reproduzidas a consulta a fontes oficiais, a inspeção XML das duas amost
 
 O [protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md) contém critérios de qualidade, tempo, tokens, RAM e VRAM para bancada Windows/RX 580. A execução fica para depois de C2/C3, com propriedade e direitos conferidos. [Handoff consolidado](../../cross-project/lia-avatar/HANDOFF.md) · [DR-0024](../../decisions/ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md) · [DR-0025](../../decisions/ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md)
 
+## 11. Atualização P0 · autoria direta em C++ de Hajime Tsui, v0.10
+
+**Fonte e escopo.** A publicação de 15/12/2026, 13:57:37 UTC, identifica a versão 0.10 e dá três entradas ao agente: diretório de entrega, rosto frontal em alta resolução e ficha com quatro vistas. O post que ela cita documenta a divulgação imediatamente anterior. O fluxo de autoria direta em C++ já aparecia em publicação anterior do mesmo autor. Este delta pertence ao braço C++ da matriz F01 e preserva a comparação com Forge nativo, Blender e Blender com SVG & 3D Design. [Publicação v0.10][tsui010] · [Post citado][tsuipre] · [Referência anterior em C++][tsuicpp] · [Fechamento da Missão 07][mission07]
+
+| Nível de evidência | O que foi verificado |
+|---|---|
+| Documento público inspecionado | O oEmbed oficial confirma a publicação e a introdução. A leitura integral do campo `text` da captura pública complementar confirma as 14 fases. SHA-256 UTF-8 desse campo completo `eddc348123abbf01731bf106698ddf98f5c994059b64e15f9da8d3f8bc980953`. Abrange a introdução e o prompt. [oEmbed][tsuioembed] · [Captura complementar][tsuicapture] |
+| Demonstração inspecionada | A folha de contato do vídeo exibe rosto de frente e em elevação, cabelo visto por trás, variação da boca e figura de corpo inteiro. `ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration,size -of compact clip.mp4` confirmou 1126 × 846, 42,767 s e 7.246.405 bytes. SHA-256 `238d6360fdf9cc46138ebbda2244d902492892a658eaa0c8ad7883ae95762446`. Amostragem `ffmpeg -i clip.mp4 -vf 'fps=1/6,scale=256:-1,tile=4x2' -frames:v 1 contact.png`. [Vídeo publicado][tsuivideo] |
+| Resultado relatado | O autor relata um único teste em Codex Cloud com GPT-6.3 Astra:Max e entrega em GLB. A nota S para brilho dos olhos e as notas A/B por região vieram da avaliação do próprio modelo. O vídeo permite avaliar a aparência apresentada. O arquivo, o rig, o C++ e o rebuild seguem sem inspeção. VRM 1.0, física automática de cabelo, tracking, custo e desempenho na RX 580 seguem sem validação. O texto admite sessões acima de 6 h; duração efetiva, tokens e esforço de revisão independente são `not_reported`. [Publicação v0.10][tsui010] |
+
+### Deltas das 14 fases
+
+| Fases | Técnica proposta por Tsui | Aplicação seletiva no Lia |
+|---|---|---|
+| 1–2 · análise e estrutura editável | Medir as referências. Construir volumes com seções interpoladas, contornos com splines e cabelo com mechas independentes. Conservar fonte reeditável | Agente ou artista resolve inconsistências entre vistas e define seções, contornos e massas. Forge pode amostrar as curvas, gerar superfícies e conferir costuras, orientação, densidade, UV e reconstrução das regiões. A prova deve medir se a topologia continua deformável e tolera edição |
+| 3–6 · rosto, volume, cabelo, corpo e roupa | Proteger o rosto frontal. Ajustar volume das bochechas, mandíbula e boca sob ângulos altos. Refinar cabelo, roupa e acessórios separados | O agente compara anatomia, expressão neutra, estilo e identidade. Forge mede landmarks projetados, silhuetas, costuras, interseções e deltas das regiões protegidas. Volumes ocultos permanecem hipóteses de autoria até revisão |
+| 7–8 · inspeção, expressões e movimento | Reabrir a exportação, capturar vistas combinadas de yaw/pitch, orbitar e exercitar expressão, visemas e movimentos | Usar a auditoria de deformação e o validador glTF existentes no Forge. O consumidor Avatar reabre o mesmo hash e registra o que renderiza. Agente julga deformação facial, leitura da expressão, clipping e deformações estranhas durante o movimento. [Auditoria][deform] · [Validador][gltf] · [Carregador VRM do Stage][stage] |
+| 9–10 · revisão independente e simulação de aceite | Obter avaliações sem acesso à autoavaliação. Simular uma revisão exigente de usuário | Separar a autoria da avaliação e entregar aos revisores imagens, fixture e rubrica sem identificação de braço/modelo. O aceite da identidade oficial continua com o responsável pela arte |
+| 11–12 · seleção de versões e rubrica | Comparar com câmera, luz, resolução e expressão idênticas. Manter a melhor versão por região e justificar S/A/B/C com evidência | Registrar baseline aceito, diferenças e impacto em regiões adjacentes. Conservar versões completas e revisar dependências antes de combinar regiões. A rubrica S/A/B/C documenta defeitos e evidências por região/vista. Somente o critério de aceite calibrado na bancada decide promoção |
+| 13–14 · validação, rebuild e entrega | Reconstruir, exportar novamente, verificar o pacote e entregar GLB, fonte, viewer offline, comparativos e histórico | Forge verifica manifesto, dependências, hashes, reexportação, relatório de estrutura e diferença visual do arquivo reaberto. Reusar consumidor existente onde ele cubra o teste, inclusive o controle offline. Um rebuild com bytes diferentes precisa explicar a variação e repetir os gates estruturais e visuais |
+
+### Rota para Lia VRM e limites de reutilização
+
+Começar em M1/M2 e usar cópia de trabalho das fichas oficiais aprovadas da Lia após o primeiro gate. Vincular versão, hash, pose e direitos no manifesto. Fonte, âncoras e revisão ficam no Forge. A avaliação do derivado cabe ao Avatar 3D pelo contrato de rig e reprodução já previsto. A exportação GLB recebe um gate próprio. A promoção a VRM 1.0 passa pelo conversor humanoide existente e pelas verificações de rig, morphs, materiais e reprodução descritas na [bancada](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md#extensão-f01--autoria-direta-e-regressão-por-região). [Contrato GLB→VRM][rigvrm] · [Handoff Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+A maior contribuição é tornar comparáveis as revisões do rosto e preservar partes já aprovadas durante a correção. O Forge já cobre partes do plano de workflow, auditoria e exportação. Câmeras reprodutíveis do arquivo entregue, QA por região, render cego e checkpoints com hashes são deltas a testar. A autoria de anatomia e estilo, coerência das mechas, plausibilidade das regiões ocultas e decisão sobre reparos continuam dependendo de julgamento visual.
+
+Na publicação e no texto lido não foi identificada licença explícita de redistribuição integral do prompt. Registrar link e paráfrase autoral. Exigir autorização para redistribuição integral e verificar separadamente os direitos de imagens, código, dependências e assets caso se tornem disponíveis. A captura e o vídeo foram usados na inspeção, com hashes registrados. [Publicação v0.10][tsui010]
+
 [plugin]: https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1
 [guide]: https://learn.chatgpt.com/guides/svg-3d-design
 [plugins]: https://learn.chatgpt.com/docs/plugins
@@ -107,6 +136,13 @@ O [protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.
 [workflowpost]: https://x.com/hajimetwi3/status/2131734608668700809
 [dancepost]: https://x.com/hajimetwi3/status/2131760961291981154
 [posespost]: https://x.com/hajimetwi3/status/2131850615680811017
+[tsui010]: https://x.com/hajimetwi3/status/2132837487890550820
+[tsuipre]: https://x.com/hajimetwi3/status/2132812415146287487
+[tsuicpp]: https://x.com/hajimetwi3/status/2132131703481360391
+[tsuioembed]: https://publish.twitter.com/oembed?omit_script=true&url=https%3A%2F%2Fx.com%2Fhajimetwi3%2Fstatus%2F2132837487890550820
+[tsuicapture]: https://api.vxtwitter.com/hajimetwi3/status/2132837487890550820
+[tsuivideo]: https://video.twimg.com/amplify_video/2132836309211480064/vid/avc1/1126x846/UnY_zPQPl2BKTgeb.mp4
+[mission07]: https://github.com/BloomRX/Lia-Research/blob/5e635eacf69ee585c51ae1aa8dbccae5fd955fc7/audits/MISSAO-07-FECHAMENTO-2026-12-13.md
 [mp]: https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
 [rtm]: https://arxiv.org/abs/2303.07399
 [zoo]: https://github.com/opencv/opencv_zoo
