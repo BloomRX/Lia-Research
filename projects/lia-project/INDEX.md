@@ -16,6 +16,7 @@ quando o relatório vive em `repositories/` ou `cross-project/`, o ponteiro est�
 | ID | Tema | Relatório principal | Origem no projeto |
 |---|---|---|---|
 | `LR-CMP-007` | Alethe v19 e fila Windows em comparação com a Epic | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | `.agents/skills/alethe` e `tools/alethe-queue` nas branches M8 |
+| `LR-AGENT-021` | Alethe, recibos de uso idempotentes e diagnóstico de KV cache | [JCode](../../repositories/jcode/REPORT.md) | análise estática recuperada |
 | `LR-LIC-005` | Licenças prontas para cada dependência de terceiro (sem reabrir relatório) | `cross-project/licensing/READY-TO-USE-LICENSES.md` | derivado de 18 relatórios |
 | `LR-SEC-007` | Checklist de auditoria com classe **desktop/IPC** e achado validado por schema | `repositories/cloudflare-security-audit-skill/REPORT.md` | pesquisa externa (novo) |
 | `LR-MODEL-001` | Catálogo de modelos, providers e runtimes | `cross-project/model-routing/MODEL-CATALOG-DIGEST.md` | `docs/research/LIA-MODEL-PROVIDER-CATALOG.md` |
