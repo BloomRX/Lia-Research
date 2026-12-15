@@ -1,5 +1,10 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Produção 2D e vídeo para sprites
+
+- `LR-FORGE-063` acrescenta o [delta T11](cross-project/character-creation/VIDEO-TO-SPRITES-T11-RESEARCH.md) ao inventário de pesquisas do Forge, com a matriz de providers, receitas versionadas e gates para processamento e QA local.
+- A revisão confirmou o gate de conteúdo no adapter Blender. O delta temporal mantém os produtos em revisão documental. A transcrição foi conferida integralmente, com identificação de HappyWan e ressalva sobre a variante. O ensaio FFV1 de cadência variável confirmou a diferença entre emenda de silhueta e contato completo.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
