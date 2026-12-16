@@ -1,5 +1,7 @@
 # Índice — Lia Forge
 
+**Adendo F01 (2026-12-16):** `cross-project/lia-avatar/experiments/codex-blender/MAGMADEV-2026-12-16.md` — comparação de métodos a partir do relato público MagmaDev, sem execução. Reusar a ficha de image-to-live2d em proposta na PR #23.
+
 ---
 
 

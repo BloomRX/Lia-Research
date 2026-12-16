@@ -234,7 +234,7 @@ valendo como os cinco projetos inventariados.
 | `LR-LIC-007` | Add-ons e direitos por componente do 3d-create | `cross-project/licensing/3D-CREATE-ADDONS-AND-RIGHTS.md` |
 | `LR-FORGE-051` | Motor de produção próprio do Forge — mapa de capacidades, cinco arquiteturas, direitos por rota e três provas reproduzíveis | `cross-project/forge-engine/FORGE-ENGINE-DIGEST.md` |
 | `LR-LIC-006` | como se lê uma licença dividida: método em 5 passos e os 3 formatos medidos em 13 repositórios | `cross-project/licensing/SPLIT-LICENSE-SCAN.md` |
-| `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md` |
+| `LR-AGENT-020` | exame integral de um vídeo público de fluxo de jogo assistido por IA, com prova própria de planta 2D → colisores, e as quatro trilhas sintéticas anexas (cabelo, projeção, contexto, recibos) | `cross-project/agents/AI-GAMEDEV-VIDEO-STUDY.md`; adendo F01: `cross-project/lia-avatar/experiments/codex-blender/MAGMADEV-2026-12-16.md` |
 
 ## 3-bis. Comparações
 
