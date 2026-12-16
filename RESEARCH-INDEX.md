@@ -35,6 +35,8 @@ outro documento e não aqui, o outro documento está errado.
 - **Transferência de 2026-12-10.** [Plano por produto](audits/TECH-TRANSFER-2026-11-28.md#atualização-de-2026-12-10) e [matriz de capacidades](ecosystem/CROSS-PROJECT-CAPABILITIES.md#5-reconciliação-de-2026-12-10). Os IDs e resultados dos pinos históricos são preservados.
 - **Consolidação de 2026-12-11.** As três fichas `LR-FORGE-055` a `057` têm fontes primárias, gates de produto e provas próprias no [pacote de transferência](audits/TRANSFER-PACKAGE-2026-12-11.md). A [reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) orienta a retomada.
 
+- **Auditoria arquitetural Lia de 2026-12-16.** [Responsabilidades, desvios e retomada](audits/AUDITORIA-ARQUITETURAL-LIA-2026-12-16.md) · [Adendo P0 e checklist dos pilotos 03–07](cross-project/lia-avatar/experiments/codex-blender/AUDITORIA-PILOTOS-03-07.md).
+
 ## Legenda
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
 > anteriores à contribuição da rodada 06: §1 passou a 87 linhas (65 + as 22 fichas novas; 83 objetos e

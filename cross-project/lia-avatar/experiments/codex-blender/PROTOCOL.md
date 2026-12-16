@@ -10,6 +10,10 @@
 | Custos | Capacidades já incluídas da conta autorizada. Sem compra de créditos, APIs pagas, CUDA, ROCm, TRELLIS ou Tripo |
 | Saída | Arte, clipes e recibos em bancada. Promoção exige decisão própria |
 
+## Aplicação à produção oficial da Lia
+
+O [adendo P0 dos pilotos 03–07](AUDITORIA-PILOTOS-03-07.md#aplicação-ad-da-f01) vincula A (baseline histórico), B (código direto), C (Blender procedural, com CP0/CP1 quando disponíveis) e D (híbrido condicionado) a esta F01. Recuperar a cadeia original e passar o gate de identidade no recorte facial antes de refinar os pilotos ou escalar ao corpo inteiro. Aplicam-se os controles, recibos e requisitos de promoção abaixo. O [delta Tsui v0.10](https://github.com/BloomRX/Lia-Research/pull/24) é complementar.
+
 ## Preparação e fixtures
 
 Separar workspaces, caches e perfis Codex autorizados com e sem plugin fora das árvores dos produtos. Fixar versão do cliente, modelo, esforço, acesso a ferramentas, arte, eixos, unidade, rest pose, câmera, Blender, GPU/driver e sementes quando disponíveis. Fazer inventário do plugin pelo canal oficial e guardar o hash dos arquivos de configuração e manifesto permitidos. Se o pacote continuar indisponível, registrar o braço correspondente como impedido e completar os controles locais. Na bancada, Blender carrega configurações de fábrica, com autorun desabilitado, scripts revisados e saída de erro observada. [Blender CLI](https://github.com/blender/blender/blob/v4.3.2/source/creator/creator_args.cc)

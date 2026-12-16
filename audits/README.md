@@ -23,4 +23,6 @@ evita publicar link morto e dá gatilho de revisão.
 | `audits/INTERNAL-RECOVERY-2026-11-28.md` | **35 branches · 47 componentes** | **inventário primeiro-party**, não conferência de upstream: o que a casa já escreveu de si mesma e onde está (13/14 repositórios têm branch à frente da `main`; 574 commits fora da `main`); 44 handoffs, 3 linhas vermelhas, 8 retificações; **0** dossiês novos, **0** `estado_pesquisa` alterados, **0** ensaios |
 | `audits/TECH-TRANSFER-2026-11-28.md` | 15 sondados · 14 na fila | **síntese de transferência**, não conferência: consolida as Rodadas 01–03 da issue #1 em 5 frentes com requisito, aceite e risco de licença; 0 dossiês novos, 0 `estado_pesquisa` alterados |
 
+- [Auditoria arquitetural do ecossistema Lia, 16/12](AUDITORIA-ARQUITETURAL-LIA-2026-12-16.md) · matriz de responsabilidades, evidências por pino e adendo P0 dos pilotos 03–07.
+
 Voltar: `README.md` · `catalog/README.md`
