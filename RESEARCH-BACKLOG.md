@@ -208,3 +208,22 @@ A investigação `LR-FORGE-059` entra como referência para autoria no Forge e r
 ### Lia Avatar SDK · P0 documental
 
 Reusar o radar de 44 candidatos. Após os gates C2/C3, usar arte própria, Blender e Forge para controle determinístico de autoria e retarget. Só incluir braço com SVG & 3D Design quando o inventário oficial puder ser conferido. [Protocolo](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
+
+### Animo for Blender 1.1.1 BETA · entrada de 16/12/2026
+
+**TRIAGED · STATIC_REVIEW_ONLY · REFERENCE_ONLY (parecer preliminar).** Não é relatório de catálogo nem decisão de adoção. Prioridade P1 para a família **Animação e movimento** do Forge, depois dos gates atuais C2/C3 e da investigação de autoria da Lia. Não criar outra superfície de autoria no Studio.
+
+| Campo | Registro |
+|---|---|
+| Autor e fonte oficial | Ehsan Bayat — [Animo for Blender no Gumroad](https://ehsanbayat.gumroad.com/l/AnimoForBlender), consultado em 16/12/2026. |
+| Instalação | [Tutorial oficial para a versão recebida](https://www.youtube.com/watch?v=Ib0xgomT0xY). O painel é aberto com K; o menu contextual do painel oferece opções adicionais, segundo a instrução de uso fornecida. |
+| Artefato recebido | `Animo_for_Blender_v1_1_1_BETA.zip` — 1.254.426 bytes; SHA-256 `71037a52f6a116b0e7416e23a0e50186d983b1f5168202fc8100204ba22f81b2`. Identificação pelos bytes recebidos; não se afirma equivalência byte a byte com novo download do fornecedor. |
+| Conferência estática | CRC de todos os membros passou; 134 arquivos internos (43 Python, 89 PNG, 2 JSON); os 43 scripts foram analisados sintaticamente sem execução (AST). Metadados internos `bl_info`: versão 1.1.1, Blender mínimo declarado 4.2.0. A descrição de distribuição recebida anuncia 4.0–5.2; compatibilidade efetiva precisa ser testada, especialmente 4.0/4.1. |
+| Termos | A página oficial permite uso gratuito inclusive em trabalhos comerciais. Restringe alteração, redistribuição, revenda, sublicenciamento e publicação da ferramenta/código; não confere autoria ao usuário. O ZIP não contém arquivo separado de licença. Preservar o original não versionado e obter futuras cópias diretamente do autor. Não incorporar scripts, ícones ou pacote às aplicações ou distribuir com Forge; consultar o autor antes de qualquer uso além dos termos. |
+| Estado de execução | Nenhum addon instalado, importado ou executado; sem homologação de Blender, Windows, GPU, segurança em runtime, qualidade da animação, desempenho ou exportação. Nenhum código/arte do fornecedor arquivado neste Git público. |
+
+**Relevância para Forge.** Ferramenta de assistência à animação no Blender (não gerador de malha, não rig automático e não runtime Avatar). O pacote contém módulos relativos a manipulação de keyframes, suavização, interpolação, edição temporal, seleção de controles, camadas de animação, espelhamento, mudança de espaço, pivôs temporários, offsets, curvas/trajetórias, transformação e bake. A existência dos módulos e metadados é evidência estática; o comportamento de cada operador permanece não testado. Distinguir Animo de Animama (`LR-UI-006`) e comparar com [Animation Snapper Pro](repositories/animation-snapper-pro/REPORT.md), sem presumir equivalência.
+
+**Bancada candidata (sem adoção):** na máquina Windows, com instalação original autorizada do Blender, perfil e cena descartáveis e um rig próprio simples, comparar workflow manual e workflow com Animo. Verificar (1) camadas aditivas/substitutivas e bake; (2) tween, easing, suavização e retiming; (3) espelhamento, offsets, pivôs e mudança de espaço; (4) edição reversível, undo/redo, reabertura e não alteração dos canais protegidos; (5) exportação GLB/VRMA e fidelidade de clipes no consumidor existente. Registrar SHA da ferramenta, versão do Blender, tempo, passos, falhas e evidência visual. Priorizar o tratamento de animações e expressões já produzidas, não usar a ferramenta para explicar a qualidade da geometria 3D. Sem gasto pago, instalação automática ou mudança na arquitetura dos produtos.
+
+**Revisão:** auto-checagem de escopo e exposição pública nesta entrada; revisão independente documental/licença e validador do repositório pendentes antes de promover a relatório catalogado. Sem novo ID LR ou alteração de catálogo nesta triagem.
