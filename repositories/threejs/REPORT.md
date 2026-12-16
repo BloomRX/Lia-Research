@@ -1,5 +1,7 @@
 # three.js (r187) — a biblioteca que os agentes já usam como língua-alvo: o `llms.txt` de primeira mão, 836 páginas de API em Markdown, o bundle que não encolhe tanto quanto se espera, e os Skills/MCP que giram em volta
 
+[Conferência incremental de 16/12/2026](../../cross-project/gamedev/RADAR-GAMEDEV-2026-12-16.md#engines-formatos-e-bibliotecas). O pino e os testes originais desta ficha mantêm seu escopo.
+
 | Campo | Valor |
 |---|---|
 | ID | `LR-STUDIO-013` |
@@ -187,6 +189,8 @@ O `LR-STUDIO-006` traz `skills/web-engines/threejs-scene-setup/SKILL.md` (247 li
 **É a primeira Skill nesta base que descreve um teste de render com contadores em vez de pixels** — e a que melhor se encaixa no `governance/TESTING-PROTOCOL.md`, porque o `renderer.info` é verificável em sandbox sem GPU (o que aqui não roda é o navegador, não o render).
 
 ### 8.4 `img2threejs` — a Skill de 22.023 estrelas, auditada por direito próprio
+
+[Delta img2threejs v2.5](../../cross-project/gamedev/RADAR-SKILLS-2026-12-16.md#img2threejs--delta-v25). A medição abaixo permanece no v2.0.1.
 
 `img2threejs/img2threejs` (Apache-2.0, criado 2026-07-15, push 2026-11-25, 45.119 kB; contribuidores `kokorolx` 81 · `hoainho` 38 · `github-actions[bot]` 1). A base o conhecia como cópia vendorizada dentro de `LR-STUDIO-012` e já lhe tinha lido a licença na origem (2026-11-22, `projects/lia-studio/INDEX.md` §5). Aqui ele foi aberto por inteiro e **executado**. Medidas no tag `v2.0.1`:
 

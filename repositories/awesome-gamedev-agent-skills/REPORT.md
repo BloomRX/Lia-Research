@@ -1,5 +1,7 @@
 # awesome-gamedev-agent-skills — 79 Skills de game dev + roteador, para 12 engines
 
+[Conferência incremental de 16/12/2026](../../cross-project/gamedev/RADAR-SKILLS-2026-12-16.md). O pino e os testes originais desta ficha mantêm seu escopo.
+
 | Campo | Valor |
 |---|---|
 | ID | `LR-STUDIO-006` |
