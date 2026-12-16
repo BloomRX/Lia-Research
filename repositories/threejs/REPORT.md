@@ -190,6 +190,8 @@ O `LR-STUDIO-006` traz `skills/web-engines/threejs-scene-setup/SKILL.md` (247 li
 
 ### 8.4 `img2threejs` — a Skill de 22.023 estrelas, auditada por direito próprio
 
+[Delta img2threejs v2.5](../../cross-project/gamedev/RADAR-SKILLS-2026-12-16.md#img2threejs--delta-v25). A medição abaixo permanece no v2.0.1.
+
 `img2threejs/img2threejs` (Apache-2.0, criado 2026-07-15, push 2026-11-25, 45.119 kB; contribuidores `kokorolx` 81 · `hoainho` 38 · `github-actions[bot]` 1). A base o conhecia como cópia vendorizada dentro de `LR-STUDIO-012` e já lhe tinha lido a licença na origem (2026-11-22, `projects/lia-studio/INDEX.md` §5). Aqui ele foi aberto por inteiro e **executado**. Medidas no tag `v2.0.1`:
 
 - `SKILL.md` = **466 linhas · 4.234 palavras · 34.273 B**, com frontmatter `name`, `description` (com gatilhos de uso **e** de não-uso), `license: Apache-2.0` e **`version: 2.0.1` no topo** — a forma exata que o `LR-STUDIO-012` registrou como ausente no vendor (que aninhou `version` em `metadata:` e quebrou dois testes próprios).

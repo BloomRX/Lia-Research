@@ -1,6 +1,6 @@
 # Radar GameDev · engines, autoria, Skills e assets · 16/12/2026
 
-**LR-FORGE-067 · Recorte:** 25 referências recebidas, 24 repositórios únicos. Foram separados Phaser e Bevy, que vieram na mesma linha, e deduplicado Three.js. Os [pinos completos](../../data/inventory/gamedev-radar-2026-12-16.tsv) refletem o HEAD da branch padrão consultado, com data Git e árvore. O rótulo de licença da API é metadado. Os termos por componente estão nas fichas. Cruzamento com Lia Research main em 89758bc e handoffs já indexados. [Índice](../../RESEARCH-INDEX.md)
+**LR-FORGE-067 · Recorte:** 26 referências recebidas, 25 repositórios únicos. Foram separados Phaser e Bevy, que vieram na mesma linha, e deduplicado Three.js. Os [pinos completos](../../data/inventory/gamedev-radar-2026-12-16.tsv) refletem o HEAD da branch padrão consultado, com data Git e árvore. O rótulo de licença da API é metadado. Os termos por componente estão nas fichas. Cruzamento com Lia Research main em 89758bc e handoffs já indexados. [Índice](../../RESEARCH-INDEX.md)
 
 **Evidência:** árvores e fontes selecionadas inspecionadas. Uma prova funcional para jsfxr foi executada em Linux/Node. Nenhuma instalação de plugins, ativação de MCP, execução de engine, download de pesos ou serviço pago. Desempenho no alvo RX 580 e tokens desta coleta ficam **not_reported** quando ausentes. Prioridades referem-se aos próximos ensaios. Adoção, distribuição e instalação têm aceites próprios.
 
@@ -8,7 +8,7 @@
 
 - LangCore **LR-FORGE-053**, Claude Code Game Studios **LR-STUDIO-002**, Awesome Gamedev Agent Skills **LR-STUDIO-006** e Three.js **LR-STUDIO-013** já têm fichas. Donchitos permanece no mesmo pin. A reprodução de build e documentação de Three.js no r187 é evidência histórica. O HEAD foi inspecionado separadamente. [Índice canônico](../../RESEARCH-INDEX.md)
 - A fundação Forge já cobre Material Maker, Bevy e Rapier. Rapier/Jolt têm prova anterior em WASM. ComfyUI, TRELLIS.2 e Blender MCP aparecem nos levantamentos de produção e direitos. [Fundamentos gráficos](../forge-engine/docs/FUNDAMENTOS-GRAFICOS.md) · [Física e áudio](../forge-engine/docs/FISICA-ANIMACAO-AUDIO.md) · [Direitos](../licensing/3D-CREATE-ADDONS-AND-RIGHTS.md)
-- Cinco itens de Skills e autoria assistida estão na [ficha de Skills](RADAR-SKILLS-2026-12-16.md). LangCore, ComfyUI, TRELLIS.2, ACE-Step e Material Maker estão na [ficha de assets e hardware](RADAR-ASSETS-2026-12-16.md). Os outros 14 itens estão abaixo.
+- Seis itens de Skills e autoria assistida estão na [ficha de Skills](RADAR-SKILLS-2026-12-16.md). LangCore, ComfyUI, TRELLIS.2, ACE-Step e Material Maker estão na [ficha de assets e hardware](RADAR-ASSETS-2026-12-16.md). Os outros 14 itens estão abaixo.
 
 ## MCPs por host
 
@@ -56,4 +56,4 @@ As duas tentativas estão registradas no [log de testes](../../data/testing/test
 
 ## Checkpoint
 
-Cobertura encerrada com 24/24 pinos e três notas vinculadas no índice. Próxima retomada: escolher um ensaio na ordem acima e fixar somente as dependências da fixture escolhida. A coleta de inventário executou três consultas GitHub por repositório (72 no total desse inventário). Essa contagem exclui as leituras de fonte e as revisões paralelas. Modelo/esforço efetivamente reportados pelo executor, tokens, custo de franquia e duração total: **not_reported**.
+Cobertura encerrada com 25/25 pinos e três notas vinculadas no índice. Próxima retomada: escolher um ensaio na ordem acima e fixar somente as dependências da fixture escolhida. A coleta de inventário executou três consultas GitHub por repositório (75 no total desse inventário). Essa contagem exclui as leituras de fonte e as revisões paralelas. Modelo/esforço efetivamente reportados pelo executor, tokens, custo de franquia e duração total: **not_reported**.

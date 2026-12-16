@@ -60,3 +60,25 @@ Inspeção estática de cinco árvores e amostras de fonte fixadas por SHA, com 
 [lia-don]: https://github.com/BloomRX/Lia-Research/blob/89758bc587255679249c78eb2e37644987984fb3/repositories/claude-code-game-studios/REPORT.md
 [lia-licenses]: https://github.com/BloomRX/Lia-Research/blob/89758bc587255679249c78eb2e37644987984fb3/projects/lia-agent-hub/skills/SKILL-LICENSE-CONSOLIDATION.md
 [game-script]: https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/22f5f356cd94e1d3f52266131f6a80813c1fcc35/skills/workflows/game-loop/scripts/game_loop.py
+
+## img2threejs · delta v2.5
+
+**P1 · adaptar o método de revisão na F01.** O HEAD e a tag **v2.5** apontam para **79a683f**, publicado em 16/12/2026, 130 commits à frente de v2.0.1. README e CHANGELOG denominam a versão da Skill **2.5.0**; o instalador npm continua com versão **0.2.0** no manifesto. O código do repositório tem licença **Apache-2.0**. Imagens, marcas, plugins, modelos externos e saídas de fornecedores têm direitos próprios. A LR-STUDIO-013 já registrava **1.416 testes Python aprovados, 64 skips e 20 testes do instalador aprovados** no v2.0.1. Esses resultados continuam históricos. O v2.5 foi inspecionado estaticamente nesta rodada. [Release][i2trelease] · [Comparação][i2tcompare] · [Licença][i2tlicense] · [Ficha anterior][lia-three]
+
+| Delta | Evidência e aplicação |
+|---|---|
+| **Autoria procedural a partir de uma imagem** | As PRs #209 e #210 formalizam o perfil explícito **procedural-generic** para obter especificação editável, fábrica Three.js, renders e notas de incerteza. A ficha distingue observação na imagem, inferência por método e região desconhecida. Uma foto frontal permite medir aquela projeção; o perfil e a traseira servem como verificação de plausibilidade. Para a Lia, manter as vistas oficiais e usar uma fixture monovista de objeto rígido para testar se o recibo evidencia regiões inferidas e incógnitas. [Entrada][i2tintake] · [Revisão][i2tevidence] |
+| **Receita por peça e material** | O fluxo propõe seções, perfis, formas assimétricas e decisão explícita entre relevo, decalque e material. A revisão humanamente visível usa recortes, câmeras e comparação por região. O Forge pode reaproveitar a separação entre spec, fonte editável, QA e reabertura. Isso complementa o braço B da [F01](../lia-avatar/experiments/codex-blender/PROTOCOL.md) para autoria por código. A qualidade do rosto e do cabelo da Lia continua dependente das fichas oficiais e de aceite visual. [Métodos][i2tintake] · [Contrato de exportação][i2ttarget] |
+| **Turntable e recibo** | Um teste no upstream codifica o caso negativo: os mesmos bytes de captura, rotulados como quatro ângulos, podem passar no gate de cobertura. Para a F01, vincular cada frame ao estado da câmera e ao hash do export. Comparar também hashes/deltas entre capturas e conferir casos de simetria antes de aceitar a cobertura visual. [Teste de escopo][i2ttest] |
+| **Windows/RX 580 e custo** | A rota genérica explícita usa o núcleo Python 3.10+ stdlib e renderiza em navegador Three.js. Ela documenta funcionamento sem provedor de malha e sem plugin naquele perfil. Agente com visão e navegador compatível continuam necessários ao fluxo de revisão. A escolha automática pode preferir GLB texturizado se detectar um gerador configurado, incluindo serviços que consomem créditos. Personagens animados usam plugin separado. A estimativa editorial de tokens permanece estimativa; desempenho, qualidade e consumo no Windows/RX 580 seguem sem medição. [README][i2treadme] · [Roteamento][i2tstate] · [Estimativa de custo][i2tcost] |
+
+[i2trelease]: https://github.com/img2threejs/img2threejs/releases/tag/v2.5
+[i2tcompare]: https://github.com/img2threejs/img2threejs/compare/v2.0.1...79a683fb92526b5126b92a76686d59c58f4b9a78
+[i2tlicense]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/LICENSE
+[i2tintake]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/grimoire/intake/procedural_decisions.md
+[i2tevidence]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/grimoire/review/procedural_evidence.md
+[i2ttarget]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/docs/EMISSION_TARGET_SOCKET.md
+[i2ttest]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/forge/tests/test_procedural_evidence_scope.py
+[i2treadme]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/README.md
+[i2tstate]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/forge/state.py
+[i2tcost]: https://github.com/img2threejs/img2threejs/blob/79a683fb92526b5126b92a76686d59c58f4b9a78/docs/TOKEN_COST.md
