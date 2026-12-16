@@ -1,5 +1,7 @@
 # three.js (r187) — a biblioteca que os agentes já usam como língua-alvo: o `llms.txt` de primeira mão, 836 páginas de API em Markdown, o bundle que não encolhe tanto quanto se espera, e os Skills/MCP que giram em volta
 
+[Conferência incremental de 16/12/2026](../../cross-project/gamedev/RADAR-GAMEDEV-2026-12-16.md#engines-formatos-e-bibliotecas). O pino e os testes originais desta ficha mantêm seu escopo.
+
 | Campo | Valor |
 |---|---|
 | ID | `LR-STUDIO-013` |

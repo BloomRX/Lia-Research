@@ -1,5 +1,7 @@
 # Claude Code Game Studios — 49 agentes e 75 skills de processo de gamedev
 
+[Conferência incremental de 16/12/2026](../../cross-project/gamedev/RADAR-SKILLS-2026-12-16.md). O pino e os testes originais desta ficha mantêm seu escopo.
+
 | Campo | Valor |
 |---|---|
 | ID | `LR-STUDIO-002` |

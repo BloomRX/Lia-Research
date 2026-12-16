@@ -1,5 +1,7 @@
 # LangCore Live2D Studio v1.1.0 — estúdio WebGL2 sem SDK Cubism, exportação PSD para VTube Studio, Agent Driver MCP e lip sync por envelope de áudio
 
+[Conferência incremental de 16/12/2026](../../cross-project/gamedev/RADAR-ASSETS-2026-12-16.md#langcore-live2d-studio). O pino e os testes originais desta ficha mantêm seu escopo.
+
 | Campo | Valor |
 |---|---|
 | ID | `LR-FORGE-053` |
