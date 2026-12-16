@@ -1,5 +1,10 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-16 · Adendo editorial MagmaDev à bancada F01
+
+- [Adendo documental](cross-project/lia-avatar/experiments/codex-blender/MAGMADEV-2026-12-16.md): fonte pública, cenas procedurais, reparo facial, cadeia de produção e limites de comparação. Complementa `LR-AGENT-020` e a bancada F01 de `LR-FORGE-060`; não cria nova ficha nem repete `LR-FORGE-065` da PR #23.
+- Rascunho, sem execução ou adoção. Validação integral e revisão independente pendentes.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
