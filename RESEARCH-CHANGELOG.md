@@ -1,5 +1,14 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-15 · Radar de referências de rigging 2D (complemento, por solicitação do dono)
+
+- `LR-STUDIO-014` abre [a triagem](cross-project/character-creation/2D-RIGGING-REFERENCE-RADAR.md) dos 10 links de `x.com` fornecidos pelo dono (PixelHachi, Apple_Teaspoon, meiuwun, toyxyz3). **Estado `RESEARCHED` · execução `NÃO EXECUTADO`**: nenhuma mídia baixada, nenhum ativo incorporado, nenhuma capacidade promovida.
+- A triagem **contradiz a premissa do pedido**: dos 6 posts indicados, 5 abertos, nenhum é tutorial nem demonstração de editor — são vitrine comercial, post curatorial e uma busca de atribuição. Um link (`…8606457659764`) permanece **NÃO RESOLVIDO**: túmulo no endpoint público de incorporação; a alegação de "estrutura de camadas no editor" não foi verificada.
+- O achado acionável vem do próprio meio: o autor declara que **a única prova sólida de autoria seria uma gravação de mão (handcam)**. Isso virou o critério **A-7** — a ferramenta registra o processo, não o autor — e desloca o problema de "detectar timelapse sintético" (forense caro) para "gravar a sessão de autoria" (barato). Os oito critérios **A-1…A-8** são propostas de teste, não testes executados.
+- Cruzamento com a prateleira existente: física secundária já está coberta por `LR-FORGE-030`/`-035`/`-038`/`-042`/`-044`, camadas PSD por `LR-FORGE-025` (**TESTED**) e Live2D por `LR-FORGE-053`/`-054`. **Os links não revelam técnica inédita**; revelam padrão de aceitação do cliente e ritmo comercial (48 h por encomenda).
+- Correção de vocabulário aplicada e registrada: **"Lia Avatar" não é projeto** desta base (as âncoras reais são `LR-FORGE-047`, `LR-FORGE-024` e o contrato de avatar em `audits/TRANSFER-PACKAGE-2026-12-11.md` §3) e **"NoLang" tem zero ocorrências** (vizinho real: `LR-FORGE-009`). Três identificadores citados de memória nesta sessão **não existem** no `HEAD` atual e foram substituídos pelos reais antes do commit.
+- Saneamento do ambiente antes da medição: o índice do *sandbox* estava quebrado (HEAD órfão, 1 arquivo) e foi reconstruído a partir da ponta remota `ae50e9f`; as contagens da rodada são medidas neste `HEAD` — **286 `.md` · 90 relatórios · catálogo 90 linhas** — e não herdadas. `tools/validate.py --today 2026-12-15` fecha em **0 erros · 0 avisos · 19 notas**.
+
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
 
 - `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.

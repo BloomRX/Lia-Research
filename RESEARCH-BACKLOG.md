@@ -156,6 +156,11 @@ existe relatório e não existe ID — dizer "avaliado" aqui seria mentira.
 | 46 | Trocar `zipfile._EndRecData` (API privada da stdlib) por leitura própria do fim do arquivo central, e cobrir `AttributeError` no `except` de `archives`, para o `scan` degradar um pacote em vez de abortar quando a stdlib mudar |
 | 47 | Confirmar com o dono quais nomes voltam ao mapa `PROJECTS` versionado: os três projetos de jogo que a `DR-0024` já nomeia nesta base podem voltar (são públicos aqui); os **outros dois** identificadores do mapa da PR não estão em nenhuma rota canônica e continuam fora — enquanto não decidir, os cinco ficam em `LIA_RESOURCE_PROJECTS` (privado) |
 | 48 | Reescrever a autoria dos três commits da PR #3 para a identidade de noreply do GitHub, se o dono quiser histórico canônico uniforme — só ele pode fazer isso no branch dele, e nenhuma linha da base depende desse campo |
+| 54 | Reabrir o post `2132128606457659764` do radar `LR-STUDIO-014` com **sessão autenticada do dono** — o endpoint público devolve túmulo e a página, erro. É o único link do conjunto que poderia documentar **hierarquia de camadas no editor**; sem ele, o critério **A-1** continua derivado de fonte secundária e não da referência que o dono apontou |
+| 55 | Triar o portfólio de **Apple_Teaspoon** como rigger (creditada no radar como autora de um dos clipes admirados) e do canal de **toyxyz3** (2,5D, YouTube, ★35.416) atrás de método documentado; e avaliar **meiuwun** (EN/PT-BR) como ponte de idioma. Nenhuma mídia foi vista — é triagem de *referência*, não de aquisição |
+| 56 | Decidir se **A-1** (`check-psd-layer-naming`) e **A-7** (registrador local de sessão de autoria) entram na fila do Lia Forge como verificadores/recursos. A-7 é o item de maior retorno do radar porque a própria comunidade admite não ter prova de autoria; nenhum dos dois existe hoje |
+| 57 | Confirmar na documentação oficial da Live2D os **limites de orçamento do editor** citados no radar (100 ArtMesh, 30 partes, 30 parâmetros, warp 9×9) antes de escrever o teste **A-5**: vieram de fonte secundária e estão marcados `NOT RUN` |
+| 58 | Consertar a execução de `tools/test_resource_catalog.py`: o arquivo **não tem bloco `if __name__ == "__main__"`**, então `python3 tools/test_resource_catalog.py` termina com código **0 sem executar nada** (medido em 2026-12-15; só via `loadTestsFromModule` ele roda os 10 testes). Adicionar o runner, ou o gate vira falso positivo |
 | 43 | Reconciliar `MISSION.md` §4 com a numeração real das seções (o texto referencia `MISSION.md` §4.1 como princípio de adoção e §4.2 como direção da `DR-0025`; conferir se alguma rota antiga ainda aponta para §4 a seco) |
 ### Achado novo em 2026-11-27 — o que um manifesto de bundle não garante
 
@@ -208,3 +213,19 @@ A investigação `LR-FORGE-059` entra como referência para autoria no Forge e r
 ### Lia Avatar SDK · P0 documental
 
 Reusar o radar de 44 candidatos. Após os gates C2/C3, usar arte própria, Blender e Forge para controle determinístico de autoria e retarget. Só incluir braço com SVG & 3D Design quando o inventário oficial puder ser conferido. [Protocolo](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
+
+## Fila da reauditoria de upstream · 2026-12-17
+
+Saída de `audits/UPSTREAM-DELTAS-2026-12-17.md`. Numeração continua a §5. Nada abaixo foi executado.
+
+| Ordem | O que | Por quê agora |
+|---|---|---|
+| 54 | Parecer de direitos sobre `islandmed/SculptForge` (exceção §7) e reclassificação de `LR-FORGE-002` | A exceção foi adicionada em **2026-11-18**, um dia depois do nosso pino: o bloqueio registrado hoje não descreve a licença vigente do projeto. Decisão humana, interage com DR-0025 |
+| 55 | `mapbox/earcut` v3.2.5 — três casos de tesselagem como fixtures | Barato, reproduzível e do tipo que vaza para o export silenciosamente (estouro de pilha, convexo 10k lados, malha clockwise) |
+| 56 | `storytold/texturecraft` do pino (anterior a v0.7.0) até v0.7.3 — abertura 8× e GPU de heap pequeno | É o **único** sinal da rodada inteira que fala do nosso recorte de 16 GB/RX 580 |
+| 57 | Anotações MCP (`readOnlyHint`/`destructiveHint`/`openWorldHint`) no catálogo do Hub | 18 ferramentas de um servidor real já declaram; a nossa supervisão não distingue leitura de mutação por ferramenta |
+| 58 | Re-pinar as 9 fontes sem pino (base = primeiro release pós-data da ficha) | 6 delas publicaram releases novos no período e hoje ficam INDETERMINADA na matriz |
+| 62 | Adotar `DR-0026` P8: registrar a release vigente na data de cada pino novo | O pino do jcode na PR #20 foi superado pelo v1.8.0 **11 minutos depois**; sem a release de referência o pino parece atual e já não está |
+| 59 | Ler os 4 textos de licença nomeados no §4 do relatório (SculptForge, remotion ×2, openidea, photocraft) | Superfícies de plugin de agente e dicionário de terceiros com termos em movimento — portão antes de qualquer aproveitamento |
+| 60 | Cobrir as 58 linhas `A_AVALIAR` da matriz | Triagem mecânica ainda não é parecer: 42 por release novo, 30 por licença/NOTICE |
+| 61 | Ligar o checkpoint semanal de 401 alvos à pipeline da PR #29 | A rodada de 16→17 detectou 1 release estável nova (`gstack` v1.112.0.0→v1.112.1.0) e 1 nightly, com 0 erros de API |

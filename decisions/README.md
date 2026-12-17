@@ -77,3 +77,4 @@ O [pacote de transferência vigente](../audits/TRANSFER-PACKAGE-2026-12-11.md) a
 
 | DR-0024 | **Consolidação funcional, não fragmentação** (política de recomendação + classificação dos repositórios da casa) | [`ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md`](ACCEPTED/DR-0024-CONSOLIDACAO-FUNCIONAL-NAO-FRAGMENTACAO.md) | não — governança |
 | DR-0025 | Motor próprio do Forge como direção (não autoriza stack nem piloto) | [`ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md`](ACCEPTED/DR-0025-MOTOR-PROPRIO-DO-FORGE.md) | não — governança |
+| DR-0026 | Calibração da checagem de upstream (relógio do pino, pisos de API, separação triagem/parecer/execução) | [`PENDING/DR-0026-CALIBRACAO-CHECAGEM-DE-UPSTREAM.md`](PENDING/DR-0026-CALIBRACAO-CHECAGEM-DE-UPSTREAM.md) | não — governança |
