@@ -188,3 +188,18 @@ existe relatório e não existe ID — dizer "avaliado" aqui seria mentira.
 |---|---|---|
 | Licença de `egoist/motionscript` | [Issue #2](https://github.com/egoist/motionscript/issues/2) aberta em 11/12/2026. A rechecagem encontrou [um comentário de terceiro](https://github.com/egoist/motionscript/issues/2#issuecomment-7623328472) pedindo licença. `main` e `v0.1.2` seguem sem licença explícita | Reconsultar na reauditoria de 11/01/2027 ou quando houver licença publicada. Verificar cobertura de código, releases, skill, exemplos e regras de distribuição antes de reclassificar. [Ficha](repositories/egoist-motionscript/REPORT.md) |
 | Semântica de clipes | [Fixture BVH/GLB/FBX](cross-project/forge-engine/experiments/motion-signals/README.md) passou no Linux com timebase explícito | Depois dos gates atuais de M1, testar bind e perfil humanoide, 2 rigs, VRMA e Unreal em clipes próprios. Registrar tempo, false positives e qualidade da recuperação no consumidor |
+
+## Fila da reauditoria de upstream · 2026-12-17
+
+Saída de `audits/UPSTREAM-DELTAS-2026-12-17.md`. Numeração continua a §5. Nada abaixo foi executado.
+
+| Ordem | O que | Por quê agora |
+|---|---|---|
+| 54 | Parecer de direitos sobre `islandmed/SculptForge` (exceção §7) e reclassificação de `LR-FORGE-002` | A exceção foi adicionada em **2026-11-18**, um dia depois do nosso pino: o bloqueio registrado hoje não descreve a licença vigente do projeto. Decisão humana, interage com DR-0025 |
+| 55 | `mapbox/earcut` v3.2.5 — três casos de tesselagem como fixtures | Barato, reproduzível e do tipo que vaza para o export silenciosamente (estouro de pilha, convexo 10k lados, malha clockwise) |
+| 56 | `storytold/texturecraft` v0.7.2→v0.7.3 — abertura 8× e GPU de heap pequeno | É o **único** sinal da rodada inteira que fala do nosso recorte de 16 GB/RX 580 |
+| 57 | Anotações MCP (`readOnlyHint`/`destructiveHint`/`openWorldHint`) no catálogo do Hub | 18 ferramentas de um servidor real já declaram; a nossa supervisão não distingue leitura de mutação por ferramenta |
+| 58 | Re-pinar as 9 fontes sem pino (base = primeiro release pós-data da ficha) | 6 delas publicaram releases novos no período e hoje ficam INDETERMINADA na matriz |
+| 59 | Ler os 4 textos de licença nomeados no §4 do relatório (SculptForge, remotion ×2, openidea, photocraft) | Superfícies de plugin de agente e dicionário de terceiros com termos em movimento — portão antes de qualquer aproveitamento |
+| 60 | Cobrir as 58 linhas `A_AVALIAR` da matriz | Triagem mecânica ainda não é parecer: 42 por release novo, 30 por licença/NOTICE |
+| 61 | Ligar o checkpoint semanal de 401 alvos à pipeline da PR #29 | A rodada de 16→17 detectou 1 release estável nova (`gstack` v1.112.0.0→v1.112.1.0) e 1 nightly, com 0 erros de API |
