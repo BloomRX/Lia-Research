@@ -8,11 +8,13 @@ UP-05023bb877b5	MaxLiu22/Motion2MixamoRig
 UP-057a458a4608	mapeditor/tiled
 UP-05a1108a7d25	zjp-shadow/CharacterGen
 UP-05a4ba06aaa2	garrytan/gbrain-evals
+UP-06114bc91dbb	shanraisshan/claude-code-best-practice
 UP-070e6e45e379	opf/openproject-open_desk
 UP-07a4c2e8af31	opf/openproject-costs
 UP-0939aa823a2d	VectorSpaceLab/OmniGen2
 UP-09745d35e12b	AppFlowy-IO/AppFlowy-Cloud-Billing-Client
 UP-0a4ce56a94af	mattpocock/dictionary-of-ai-coding
+UP-0a74c942a5d7	rfgplk/fibmalloc
 UP-0b06508e8222	AppFlowy-IO/AppFlowy-Plugins
 UP-0bb10ffffba8	Orama-Interactive/Pixelorama
 UP-0bb9fbed5e3e	franciscop/ola
@@ -57,6 +59,7 @@ UP-2434cb73b495	google-gemini/cookbook
 UP-263a8c37e796	storytold/deckcraft
 UP-26526d412eb8	MMD-Blender/blender_mmd_tools
 UP-26ef90891cbd	haiyangliu0/character-policy
+UP-29509e802482	mksglu/context-mode
 UP-29fbfc901c2c	audacity/audacity
 UP-2a3c8fb8adda	jasongzy/Make-It-Animatable
 UP-2a5687d308a5	MengTo/Spring
@@ -108,6 +111,7 @@ UP-4e79dd931e55	uezo/ChatdollKit
 UP-5049f2c77c87	storytold/craft-fonts
 UP-50a55e55a115	qddegtya/qualm
 UP-512ee45b0813	witnesstodark/mr-mak-workspace
+UP-5138f40ce2ab	magnitudedev/magnitude
 UP-51513f5a547b	hlang-tech/hlang
 UP-5193c9150e2d	storytold/craft-contrib
 UP-5278af0e6ecf	shinshin86/mesh-avatar-studio
@@ -162,11 +166,13 @@ UP-7041d92ce49a	storytold/craft-ai-integrations
 UP-71157b0e82c0	MengTo/sylva
 UP-713d142b0c3f	AppFlowy-IO/y-crdt
 UP-71bed7f985b2	PixarAnimationStudios/OpenUSD
+UP-720decdc7219	saadkamal/opensky
 UP-7294219916c0	opf/OpenProjectExcel
 UP-72c0d48d22c2	backnotprop/machine
 UP-72f3244408cb	storytold/designcraft
 UP-74de10812ed5	raymond-van/animama-avatar-converter
 UP-75404d2bcad0	jkuhlmann/cgltf
+UP-7568919dc954	hindsightai/hindsight
 UP-75dd42379125	storytold/materialcraft
 UP-76be5bedb6d0	jonobr1/two.js
 UP-7901a5c406d8	majidmanzarpour/threejs-game-skills
@@ -189,6 +195,7 @@ UP-8376b3dc7655	mattpocock/ai-hero-cli
 UP-83badfecc1ed	yeemachine/kalidokit
 UP-83fa22f11e96	TadasBaltrusaitis/OpenFace
 UP-84ff4fc9363a	Tencent-Hunyuan/Hunyuan3D-2.1
+UP-8537a712af73	Koimsurai/Arke
 UP-853dfbfef853	ToTheBeginning/PuLID
 UP-867dc91f9575	mattpocock/sandcastle
 UP-86f076c31d72	motion-canvas/motion-canvas
@@ -334,6 +341,7 @@ UP-d53f13ec7b30	AppFlowy-IO/AppFlowy-Docker-CI
 UP-d5c8590d4826	storytold/artcraft
 UP-d6b9025bcb59	ttencate/jfxr
 UP-d74684486c99	MengTo/aura-releases
+UP-d772894183f6	OpenMontageInc/OpenMontage
 UP-d777d0d875de	backnotprop/pstack
 UP-d77c8de7e902	BehaviorTree/BehaviorTree.CPP
 UP-d9bb336fd54a	AcademySoftwareFoundation/OpenColorIO

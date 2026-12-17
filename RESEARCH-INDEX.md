@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 93 objetos externos (97 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **7 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 101 objetos externos (105 linhas com sub-documentos) + 5 dossiês internos + 37 digests transversais + **7 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -37,6 +37,8 @@ outro documento e não aqui, o outro documento está errado.
 
 - **LR-BENCH-002 · Reauditoria de upstreams de 2026-12-16.** [Cobertura, matriz e handoff](audits/upstream-2026-12-16/README.md) · [monitor diário/semanal](audits/upstream-2026-12-16/MONITORAMENTO.md).
 
+- **Adendo de 2026-12-17.** [Oito upstreams, pinos e handoff](audits/upstream-2026-12-16/ADENDO-2026-12-17.md).
+
 ## Legenda
 > **Contagem dos títulos de seção (2026-11-29).** `(61 objetos)` em §1 e `(34)` em §3 eram os valores
 > anteriores à contribuição da rodada 06: §1 passou a 87 linhas (65 + as 22 fichas novas; 83 objetos e
@@ -64,7 +66,7 @@ Definições: `catalog/CATALOG-SCHEMA.md`. Máquina: `catalog/catalog.tsv`.
 
 ---
 
-## 1. Tecnologia externa — auditoria (93 objetos · 97 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
+## 1. Tecnologia externa — auditoria (101 objetos · 105 linhas, sendo 4 sub-documentos de `LR-MCP-001`)
 
 Colunas separadas por exigência de `MISSION.md` §3: **estado** (quanto já se sabe),
 **recomendação** (opinião técnica) e **decisão de adoção** (não existe, e esta base não
@@ -72,6 +74,14 @@ tem autoridade para criar).
 
 | ID | Objeto | Licença | Estado | Recomendação | Decisão de adoção | Confiança | Documento |
 |---|---|---|---|---|---|---|---|
+| `LR-AGENT-030` | `hindsightai/hindsight` | MIT | DOCUMENTED | **ADAPT** | — nenhuma | Alta para código e documentação | `repositories/hindsight/REPORT.md` |
+| `LR-AGENT-031` | `mksglu/context-mode` | Elastic-2.0 | DOCUMENTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para código e documentação | `repositories/context-mode/REPORT.md` |
+| `LR-AGENT-032` | `shanraisshan/claude-code-best-practice` | MIT | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código e documentação | `repositories/claude-code-best-practice/REPORT.md` |
+| `LR-AGENT-033` | `magnitudedev/magnitude` | Apache-2.0 | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código e documentação | `repositories/magnitude/REPORT.md` |
+| `LR-FORGE-070` | `Koimsurai/Arke` | AGPL-3.0 | DOCUMENTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para código e documentação | `repositories/arke/REPORT.md` |
+| `LR-FORGE-071` | `OpenMontageInc/OpenMontage` | AGPL-3.0 | DOCUMENTED | **INDEPENDENT_REIMPLEMENTATION** | — nenhuma | Alta para código e documentação | `repositories/openmontage/REPORT.md` |
+| `LR-FORGE-072` | `rfgplk/fibmalloc` | MIT | DOCUMENTED | **REFERENCE_ONLY** | — nenhuma | Alta para código e documentação | `repositories/fibmalloc/REPORT.md` |
+| `LR-UI-015` | `saadkamal/opensky` | MIT | DOCUMENTED | **ADAPT** | — nenhuma | Alta para código e documentação | `repositories/opensky/REPORT.md` |
 | `LR-MCP-001` | `homeassistant-ai/ha-mcp` | MIT | DOCUMENTED | **ADAPT** | — nenhuma | Alta | `repositories/ha-mcp/REPORT.md` |
 | `LR-MCP-001-A` | proposta de arquitetura residencial | — | proposta derivada de `LR-MCP-001` | **ADAPT** | — nenhuma | Alta | `repositories/ha-mcp/ARCHITECTURE-PROPOSAL.md` |
 | `LR-MCP-001-B` | matriz de risco R0–R3 | — | proposta derivada de `LR-MCP-001` | **ADAPT** | pendente (decisão do projeto) | Alta | `repositories/ha-mcp/RISK-MATRIX.md` |

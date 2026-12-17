@@ -32,3 +32,7 @@ python3 tools/check_upstream.py snapshot --input data/inventory/upstream-watch-t
 ```
 
 Revisar changes com analysis_signal=true. Guardar o último checkpoint íntegro, o checkpoint de incidentes e os agregados semanais. Se mudança afetar produto, conferir pino ou checksum do pacote efetivo e definir o teste mínimo, inclusive Windows/AMD quando aplicável. Alterações em ferramentas que acessam dados privados mantêm grants e validação do host. A política diária/semanal é recomendação de operação, com ativação posterior.
+
+## Adendo de 2026-12-17
+
+As oito fontes do [adendo](ADENDO-2026-12-17.md) usam o mesmo arquivo de alvos, agora com 409 entradas. O [checkpoint parcial](../../data/inventory/upstream-checkpoint-2026-12-17-addendum.json) registra somente os oito itens novos. A próxima rodada semanal usa o checkpoint integral de 16/12 como predecessor até existir um checkpoint integral mais recente. Hindsight, Context Mode e OpenSky são os três P0 candidatos ao escopo diário, quando o ciclo for agendado.

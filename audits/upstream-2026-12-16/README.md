@@ -10,6 +10,8 @@
 | Continuidade | [Mecanismo diário e semanal](MONITORAMENTO.md) · [Lista de monitoramento GitHub](../../data/inventory/upstream-watch-targets.tsv) |
 | Handoff | [Desktop e companheiros](DESKTOP.md) · [Studio, Hub e Alethe](STUDIO-HUB-ALETHE.md) · [Forge e Avatar](FORGE-AVATAR.md) |
 
+O [adendo de 17/12](ADENDO-2026-12-17.md) acrescenta oito fontes, usando o mesmo monitor e em checkpoint separado. As contagens abaixo preservam o corte inicial.
+
 ## Cobertura real
 
 | Medida | Contagem e interpretação |
