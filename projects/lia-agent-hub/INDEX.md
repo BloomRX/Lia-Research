@@ -12,6 +12,7 @@
 
 | ID | Tema | Relatório principal | Origem |
 |---|---|---|---|
+| `LR-CMP-007` | Broker, contexto seletivo e envelopes para coordenação de agentes | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | contrato supervisionado e medição M3 |
 | `LR-LIC-001` | Licença e proveniência de Skills (consolidação) | `projects/lia-agent-hub/skills/SKILL-LICENSE-CONSOLIDATION.md` | `SKILL-LICENSE-AND-PROVENANCE-AUDIT.md` |
 | `LR-AGENT-002` | Manifestos de workflow e skillsets | `repositories/claude-trading-skills/REPORT.md` | externo (novo) |
 | `LR-AGENT-003` | Permissões com escopo, evidência por execução | `repositories/meldwork/REPORT.md` | externo (novo) |
@@ -155,7 +156,7 @@ justamente o que o verificador existe para pegar. O `PR #2` (`head 67408b8bc6`, 
 
 ## Pacote de transferência · 2026-12-11
 
-[Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): 8 × 65.536 = 524.288 bytes deixa o lote cheio sem folga no envelope; seleção de contexto por requisitos, nunca por prefixo.
+[Seção Agent Hub do pacote](../../audits/TRANSFER-PACKAGE-2026-12-11.md#2-agent-hub-m3-envelope-folga-limite-por-item-e-seleção-de-contexto): O problema histórico de folga foi resolvido na PR #13. `discoverBatch` publica limites para a leitura de clientes. A M3 integrou também o envelope com sinais críticos, a seleção em lote e as sondas de diagnóstico. [Medição](https://github.com/BloomRX/Lia-AgentHub/blob/0c9dd3ab92e8aee0d31cc30a162bbdddcad79217/docs/operations/M3-OTIMIZACOES-MEDICAO.md).
 
 ## Transferência Meng To · 2026-12-11
 
@@ -164,3 +165,7 @@ Leitura seletiva com preservação de sinais críticos, proveniência e licença
 ## Transferência MotionScript · 2026-12-11
 
 Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e perfil. Tokens offline ficam `not_reported`. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Free Game Assets · 2026-12-11
+
+Curadoria candidata dos contratos e referências das APIs, com recuperação seletiva e permissões distintas para consulta, aquisição e importação. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).

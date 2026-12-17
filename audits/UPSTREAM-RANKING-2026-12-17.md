@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Base | `data/inventory/upstream-deltas-2026-12-17.tsv` (114 fontes) · relatório `audits/UPSTREAM-DELTAS-2026-12-17.md` |
+| Base | `data/inventory/upstream-deltas-2026-12-17.tsv` — **135 linhas**: 114 medidas nesta rodada + 19 reutilizadas da análise focal da PR #29 + 2 pesos verificadas por canal próprio · relatório `audits/UPSTREAM-DELTAS-2026-12-17.md` |
 | Critério de ordenação | impacto no nosso produto × força da evidência × custo do primeiro teste. Não é ordenado por "tamanho do upstream" |
 | Relação com a PR #29 | as 8 linhas do ranking dela tratavam de avisos de segurança e retomada; **aqui nada se repete como conclusão** — onde a fonte é a mesma (`mcpvault`, `MaterialX`, `rembg`), o ângulo é novo e soma |
 | Estado | **triagem com parecer lido**. Nenhuma execução. Métricas de autor = `REPORTED` |
@@ -148,4 +148,4 @@
 ## Duas linhas que a casa deveria abrir por causa desta rodada
 
 - **Protocolo de checagem** (`DR-0026`): releases comparados **à data do pino**, não à data da última coleta; contagens com teto de API sempre marcadas como piso; base alternativa declarada para fontes sem pino; e separação explícita entre triagem e caminho de parecer de direitos.
-- **Precisão de inventário** (sem criar camada nova): `LR-AGENT-021` **não existe** no índice — a série `LR-AGENT-` da main vai até `019`. Quem a PR #29 chama de "JCode" é `JCodesMore/ai-website-cloner-template`, que aparece em `comparisons/SKILL-GATE-COMPARISON.md` (executado, 1 skill, 0/1/1/0/0) e **não está** nas 114 fontes da watch list. Se a casa quer que isso seja monitorado, o dono é o índice atual, não um índice novo.
+- **Índice em trânsito** (sem criar camada nova): `LR-AGENT-021` **existe**, na **PR #20** ([`jcode/REPORT.md` na PR #20](https://github.com/BloomRX/Lia-Research/blob/01cf0f0ef4bbfe128e7eabb4378b1e79be995f46/repositories/jcode/REPORT.md), `DOCUMENTED/STATIC_REVIEW_ONLY/ADAPT`, MIT na raiz) — só não está na main porque a PR continua aberta, e quem a reusa é a PR #22 (`LR-CMP-009`). A fonte é **`1jehuang/jcode`**, com dois fatos novos desta rodada: o pino da PR #20 (`0cc049e7`, 2026-12-14T07:06:18Z) foi **superado pelo v1.8.0 onze minutos depois** (2026-12-14T07:17:58Z), seguido do v1.9.0 (12-15T13:06:10Z); e o HEAD de hoje é `38403b9e9f` (17/12), com **252 commits** à frente do pino segundo a PR #29. Pinar projeto ativo sem registrar a janela de release é como o pino envelhecer em minutos. Corrigi também a minha confusão anterior com `JCodesMore/ai-website-cloner-template` (outro objeto, citado em `comparisons/SKILL-GATE-COMPARISON.md`).

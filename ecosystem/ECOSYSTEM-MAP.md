@@ -8,7 +8,19 @@ Documentos irmãos desta pasta: [`SHARED-TECHNOLOGY-MAP.md`](SHARED-TECHNOLOGY-M
 
 ---
 
-## 1. Os cinco projetos da ordem de serviço
+## Organização vigente · 2026-12-11
+
+| Papel | Projetos |
+|---|---|
+| Produtos ativos | Lia Desktop (`Lia-Project`), Lia Studio, Lia Forge e Lia Agent Hub |
+| Estruturas de apoio | Lia Research e Lia Design Foundation |
+| Projetos pausados | Lia Go e Lia Model Lab |
+| Experimentos arquivados | AgentToLia e LiaVoiceStudio |
+| Jogos consumidores | Relatos e Project Arcane |
+
+Forge Engine é o motor próprio do Lia Forge e segue o planejamento do Forge. A [reconciliação mais recente](../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) acompanha as entregas em curso, os reaproveitamentos e os aceites de cada produto.
+
+## 1. Os cinco projetos da ordem de serviço de 2026-11-17
 
 | Projeto | Repositório real | Branch padrão | Tipos de pesquisa | Observação |
 |---|---|---|---|---|

@@ -12,6 +12,7 @@
 
 | ID | Tema | Relatório principal | Origem |
 |---|---|---|---|
+| `LR-CMP-007` | Coordenação de agentes e evidências no Studio | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | revisão estática e relato da Epic |
 | `LR-STUDIO-001` | IDE Rust/Tauri como referência | `repositories/openidea/REPORT.md` | pesquisa externa (novo) |
 | `LR-STUDIO-002` | 49 agentes / 75 skills de gamedev, escada de design | `repositories/claude-code-game-studios/REPORT.md` | pesquisa externa (novo) |
 | `LR-STUDIO-003` | ReScript (avaliação de stack) | `repositories/rescript-lang/REPORT.md` | pesquisa externa (novo) |
@@ -207,3 +208,15 @@ Orquestrar importação e conferir perfil físico e percurso no motor consumidor
 ## Transferência MotionScript · 2026-12-11
 
 Orquestrar o teste de importação e a conferência de eventos no consumidor pelo mesmo hash e perfil, com recibo de cancelamento. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Estado operacional · 2026-12-11
+
+A candidata de contas e supervisão contém Conversa por turnos, retomada, execução supervisionada e integração Unreal. A prioridade é a rodada M2 do Relatos pela rota normal do Studio, condicionada à autorização de desenvolvimento no host. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+## Free Game Assets · 2026-12-11
+
+Rota candidata para importar uma fixture autorizada no Unreal pelo adapter supervisionado, com recibos de escala, pivô, texturas, versão e licença. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+### Lia Avatar SDK · admissão e execução supervisionada
+
+O estudo Codex/Blender preserva o transporte atual do Studio. A rodada com plugin fica em bancada separada e só transfere artefato com revisão e recibo. [Protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)

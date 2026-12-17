@@ -31,6 +31,10 @@ Duas causas, ambas de protocolo:
 
 **P5 — fontes sem pino têm base declarada.** Se a ficha não tem pino, a base alternativa é o **primeiro release estável posterior à data da ficha**, e a linha fica `INDETERMINADA` no diff (9 casos nesta rodada, 6 deles com release novo). Nunca inferir pino.
 
+**P7 — cobertura se mede contra o índice mesclado + as PRs abertas.** O catálogo da main não é o universo: `LR-AGENT-021` (`1jehuang/jcode`) existe na PR #20 e é reusado na PR #22; `LR-FORGE-060/061/065/067` vivem nas PRs #24/#16/#23/#27; a matriz de 588 fontes mora na PR #29. Antes de afirmar "ficha inexistente", "sem equivalente no índice" ou "fonte nunca vista", a checagem inclui `gh pr list --state open` e o `catalog/catalog.tsv` de cada head. Nesta rodada essa regra nasceu de um erro meu: afirmei que `LR-AGENT-021` não existia e confundi `1jehuang/jcode` com `JCodesMore/ai-website-cloner-template`.
+
+**P8 — pino com janela de release.** Registrar, junto do SHA pino, a release vigente na data do pino. O pino `0cc049e7` do jcode (2026-12-14T07:06:18Z) foi superado pelo v1.8.0 **onze minutos depois**; sem a release de referência, o pino parece atual e já não está.
+
 **P6 — ferramenta certa por fonte.** Diff de código = API de `compare` do GitHub. **Release estável = API de `releases`** (o `tag_sample` do `repos` não basta). Pesos = página do cartão do modelo + árvore de arquivos de licença. Repositórios privados ou ilegíveis para o token da sessão = **`NOT VERIFIABLE`**, nunca "não existe".
 
 ## Critério de aceite
@@ -41,6 +45,8 @@ A adoção desta decisão está concluída quando:
 - [ ] A matriz de deltas tiver colunas de piso/saturação e nenhuma contagem agregada de licença sem a tabela de arquivos correspondente.
 - [ ] As 9 fontes sem pino receberem pino novo ou base alternativa registrada (D5 do handoff).
 - [ ] Os testes mínimos do ranking estiverem em `data/testing/test-log.tsv` com `not_tested` preenchido.
+- [ ] A matriz declarar `origem_cobertura` por linha, distinguindo medido nesta rodada (114), reutilizado da PR #29 (19) e verificado por canal próprio (2), e as 24 fontes de pesos tiverem dono de leitura.
+- [ ] Antes de publicar qualquer "não existe", houver checagem das PRs abertas (P7).
 
 ## O que fica aberto
 

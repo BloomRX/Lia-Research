@@ -431,3 +431,33 @@ agora tem o número do lado de lá. O resto da rodada documentou ainda o formato
 elogiou no vendor e que veio do upstream: `SKILL.md` de 466 linhas tratado como *always-loaded
 router* com **teto de palavras em CI** (`scripts/ci/skill-budget.json`, `max_words 4300`) — ver
 `cross-project/agents/SKILLS-MCP-LANDSCAPE.md` §4 (atualização de 2026-11-28).
+## 16. 2026-12-11 — instalação local no Windows
+
+O checkout em `J:\mr-mak-workspace` está em `main`, com árvore Git limpa,
+na tag `v0.6.6` e no commit `f096373fd0a7d02ce97d18ec5ce68c6bfcb98b54`.
+É a mesma revisão estudada nesta ficha. A instalação local acrescenta uma
+base disponível para ensaios, sem mudar a avaliação **ADAPT**.
+
+| Evidência local | Resultado |
+|---|---|
+| Ambiente do checkout | `node_modules` e `dist/index.html` presentes. |
+| Executável presente | `src-tauri/target/release/mrmak-workspace.exe`, versão de produto 0.6.6, 3.637.760 bytes. SHA-256 `ad71b9e47e30f6e6124b83aa69773a4b9caea570f6d351586689b908bf6f5ad3`. |
+| Launcher | `Start Mr. Mak.cmd` procura primeiro a instalação em `%LOCALAPPDATA%`; nesta inspeção foi encontrado só o binário de release dentro do checkout. |
+| Testes focados | Node `v24.22.2`, **5 PASS**. Os testes cobriram handoff para novo chat no mesmo projeto, falha controlada sem resumo ou sessão ativa e isolamento de relatório HTML por origem, escopo e concessão temporária. |
+
+Reprodução no checkout instalado:
+
+```powershell
+node --test desktop/service/test/handoff.test.mjs desktop/service/test/report-isolation.test.mjs
+```
+
+O executável foi identificado pelo arquivo e sua versão. A janela Tauri, o
+handoff com agentes autenticados e a validade dos controles em execução
+desktop continuam fora da verificação desta rodada. O SHA-256 acima identifica
+o arquivo local e não substitui o digest de um artefato oficial de release.
+
+Para o Lia Studio, os dois padrões com evidência nesta rodada são registrar um
+handoff no mesmo projeto antes de abrir a próxima sessão e servir relatórios
+ativos com escopo e expiração próprios. A transferência deve aproveitar os
+contratos existentes do Studio e do Agent Hub, com fixtures sintéticas nos
+ensaios e revisão separada antes de incorporar qualquer código.

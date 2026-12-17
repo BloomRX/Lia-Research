@@ -15,6 +15,7 @@ quando o relatório vive em `repositories/` ou `cross-project/`, o ponteiro est�
 
 | ID | Tema | Relatório principal | Origem no projeto |
 |---|---|---|---|
+| `LR-CMP-007` | Alethe v19 e fila Windows em comparação com a Epic | [Comparação UE 5.9](../../comparisons/UE59-AGENT-SWARM.md) | `.agents/skills/alethe` e `tools/alethe-queue` nas branches M8 |
 | `LR-LIC-005` | Licenças prontas para cada dependência de terceiro (sem reabrir relatório) | `cross-project/licensing/READY-TO-USE-LICENSES.md` | derivado de 18 relatórios |
 | `LR-SEC-007` | Checklist de auditoria com classe **desktop/IPC** e achado validado por schema | `repositories/cloudflare-security-audit-skill/REPORT.md` | pesquisa externa (novo) |
 | `LR-MODEL-001` | Catálogo de modelos, providers e runtimes | `cross-project/model-routing/MODEL-CATALOG-DIGEST.md` | `docs/research/LIA-MODEL-PROVIDER-CATALOG.md` |
@@ -147,3 +148,15 @@ justamente Electron com teclado e leitor de tela.
 ## Transferência Meng To · 2026-12-11
 
 Visualização sob demanda, teclado e movimento reduzido como referências P1. [Ficha LR-FORGE-055](../../repositories/mengto-skills/REPORT.md#6-ux-seleção-e-eficiência).
+
+## Estado operacional · 2026-12-11
+
+A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanhar primeiro uso, integração de capacidades e aceite visual no Desktop. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+### NanoLive2D Studio · runtime 2D opcional
+
+`LR-FORGE-059` registra a hipótese de rodar um rig próprio no Stage do Desktop após validar autoria no Forge. O protocolo inclui regressões de carregamento VRM, expressões, clipes e recuperação de dispositivo. [Parecer Desktop](../../repositories/nano-live2d-studio/REPORT.md#8-runtime-opcional-para-lia-desktop)
+
+### Lia Avatar SDK · consumo compartilhado
+
+Waifu e Forge são os primeiros consumidores planejados. O Stage existente é referência do teste de regressão VRM e Three.js é candidato inicial de backend. [SDK e consumidores](../../cross-project/lia-avatar/HANDOFF.md#2-consumidores-e-adaptadores)

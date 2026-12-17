@@ -180,14 +180,39 @@ existe relatório e não existe ID — dizer "avaliado" aqui seria mentira.
 | 52 | Desktop/Foundation · ida e volta Stitch e teste físico | ID, revisão, hash, captura, interações e teste de rollback |
 | 53 | Direitos antes de adoção | Charakuru e LangCore por versão e arquivo, custo adicional zero, licença e aprovação |
 
-## 6. Limites desta triagem
+### Retomada operacional · 2026-12-11
 
-## Acompanhamento de MotionScript
+Os itens 23, 26 e 32 preservam o checkpoint histórico. O estado atual de AgentToLia e LiaVoiceStudio é **arquivado**. Acompanhar as sondas já integradas na [PR #13 do Hub](https://github.com/BloomRX/Lia-AgentHub/pull/13), a avaliação do corpus pt-BR C1–C10 no Forge conforme os direitos aplicáveis e o desenho de TTS offline em lote no Studio com código próprio, sem dependência AGPL nem pesos restritos a uso não comercial. Lia Go e Lia Model Lab permanecem pausados.
+
+| Prioridade | Aceite pendente | Evidência de partida |
+|---|---|---|
+| Studio → Relatos | Concluir a rodada M2 pela rota normal do Studio após autorização local e recuperar sessão, hash, build e relatório Unreal | [Reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) |
+| Forge M1 | Acompanhar os gates em curso de GLB/Khronos e deformação antes de propor extensão de planta ou análise de sinais | [Autoria espacial](audits/TRANSFER-PACKAGE-2026-12-11.md#5-complemento-meng-to--autoria-de-ambientes) · [MotionScript](audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript) |
+| Hub M3 | Conferir clientes do lote, seleção de contexto e recibo do envelope com limites e avisos preservados | [Medição integrada](https://github.com/BloomRX/Lia-AgentHub/blob/0c9dd3ab92e8aee0d31cc30a162bbdddcad79217/docs/operations/M3-OTIMIZACOES-MEDICAO.md) |
+| Desktop e Design Foundation | Acompanhar a D02, o primeiro uso e o aceite por superfície e revisão no consumidor | [Reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) |
+
+### Acompanhamento de MotionScript
 
 | Item | Evidência atual | Próximo evento de revisão |
 |---|---|---|
 | Licença de `egoist/motionscript` | [Issue #2](https://github.com/egoist/motionscript/issues/2) aberta em 11/12/2026. A rechecagem encontrou [um comentário de terceiro](https://github.com/egoist/motionscript/issues/2#issuecomment-7623328472) pedindo licença. `main` e `v0.1.2` seguem sem licença explícita | Reconsultar na reauditoria de 11/01/2027 ou quando houver licença publicada. Verificar cobertura de código, releases, skill, exemplos e regras de distribuição antes de reclassificar. [Ficha](repositories/egoist-motionscript/REPORT.md) |
-| Semântica de clipes | [Fixture BVH/GLB/FBX](cross-project/forge-engine/experiments/motion-signals/README.md) passou no Linux com timebase explícito | Depois dos gates atuais de M1, testar bind e perfil humanoide, 2 rigs, VRMA e Unreal em clipes próprios. Registrar tempo, false positives e qualidade da recuperação no consumidor |
+| Semântica de clipes | [Fixture BVH/GLB/FBX](cross-project/forge-engine/experiments/motion-signals/README.md) passou no Linux com base de tempo explícita | Depois dos gates atuais de M1, testar bind, perfil humanoide, dois rigs, VRMA e Unreal em clipes próprios. Registrar tempo, falsos positivos e qualidade da recuperação no consumidor |
+
+### Free Game Assets
+
+`LR-FORGE-058` fica como candidato a uma entrada pontual no Asset Bank e à consulta sob demanda pelo Resource Catalog existente. Após os gates em curso, incluir em fixture autorizada um GLB, um FBX e um material do recorte com os controles de tangentes, pivô, cor e proveniência. Relatos segue a rota supervisionada já planejada para o Studio. [Ficha e critérios](repositories/free-game-assets/REPORT.md#7-studio-e-unreal-engine).
+
+### Investigação futura · Unreal Engine 5.9
+
+Após as homologações em curso, avaliar compatibilidade do Preview local `F:\UE_5.9` com a final, Studio como agente personalizado do Unreal Assistant via Agent Client Protocol, MCP nativo e Python, Fab Agent API/MCP como provedor complementar do Asset Bank, Unreal Canvas e automação de MetaHuman, PCG, materiais, UMG, Niagara, MetaSounds e Sequencer. Usar fixtures e custo adicional zero, sem APIs pagas. Preservar as ferramentas atuais salvo justificativa de troca. Blueprint, Actors, Verse e Scene Graph ficam como consideração arquitetural futura, com Relatos em UE5. [Recorte e critérios](comparisons/UE59-AGENT-SWARM.md#investigação-futura-após-as-homologações-em-curso)
+
+### NanoLive2D Studio · P0 documental
+
+A investigação `LR-FORGE-059` entra como referência para autoria no Forge e runtime no Desktop. Após C2/C3, a primeira hipótese é um rig próprio com malha, pivô, costura, máscara e sidecar. A matriz inclui perfis com papéis ausentes, Windows/RX 580 e regressão VRM no Stage. [Ficha e matriz](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580)
+
+### Lia Avatar SDK · P0 documental
+
+Reusar o radar de 44 candidatos. Após os gates C2/C3, usar arte própria, Blender e Forge para controle determinístico de autoria e retarget. Só incluir braço com SVG & 3D Design quando o inventário oficial puder ser conferido. [Protocolo](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
 
 ## Fila da reauditoria de upstream · 2026-12-17
 

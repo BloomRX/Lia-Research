@@ -1,14 +1,15 @@
-# Deltas de upstream — reauditoria das 114 fontes (2026-12-17)
+# Deltas de upstream — as 135 fontes com mudança (2026-12-17)
 
 | Campo | Valor |
 |---|---|
 | Data | 2026-12-17 |
-| Base de partida | PR #29, commit `884e06b` (matriz `upstream-matrix-2026-12-16.tsv`, 114 fontes, 31 analisadas focalmente) |
-| Escopo desta rodada | **as 114 fontes**, não só as 31: medir o delta pino→HEAD, separar material de rotina, comparar com os nossos produtos e abrir parecer onde há evidência |
+| Base de partida | PR #29 (rascunho), branch `arena/reauditoria-upstreams-2026-12-16` @ `884e06b`: matriz de **588 fontes canônicas**, **135 com mudança**, **31 com análise focal concluída** |
+| Universo | **588 fontes canônicas** na matriz da PR #29: 401 repositórios GitHub, 103 páginas oficiais, 59 referências de evidência, **24 fontes de pesos**, 1 registro de paisagem. Delas, **135 com mudança** confirmada frente a uma base comparável |
+| Escopo desta rodada | **as 135 fontes com mudança**, não só as 31 focais da PR #29: **114 medidas pino→HEAD nesta rodada** (zero sobreposição com as 31 focais), **19 reutilizadas** da análise focal da PR #29 e **2 pesos verificadas** por canal próprio. Fecho: **135/135 com dono identificado, nenhuma repetida** |
 | Natureza | **triagem com parecer pontual**. Nada aqui foi executado contra os nossos produtos; nada foi instalado |
 | Gates da casa | `tools/validate.py`: 0 erros · `tools/build_catalog.py --check`: em dia (90 linhas) · `tools/test_validate.py`: ok (ver §8) |
-| Matriz | `data/inventory/upstream-deltas-2026-12-17.tsv` (114 linhas × 25 colunas) |
-| Evidência | `data/inventory/upstream-releases-post-pin-2026-12-17.tsv` · `data/inventory/upstream-weights-2026-12-17.tsv` (as 2 fontes de pesos, fora das 114) · `data/upstream/checkpoint-2026-12-17-semanal-401.json` |
+| Matriz | `data/inventory/upstream-deltas-2026-12-17.tsv` — **135 linhas × 26 colunas**, com a coluna `origem_cobertura` dizendo quem mediu o quê |
+| Evidência | `data/inventory/upstream-releases-post-pin-2026-12-17.tsv` · `data/inventory/upstream-weights-2026-12-17.tsv` (**as 24 fontes de pesos** da casa: 2 lidas por página aqui, 3 com focal na PR #29, 19 pendentes) · `data/upstream/checkpoint-2026-12-17-semanal-401.json` |
 | Ranking | `audits/UPSTREAM-RANKING-2026-12-17.md` (top 20) |
 | Handoff | `audits/HANDOFF-CLAUDE-UPSTREAM-2026-12-17.md` |
 | Decisão aberta | `decisions/PENDING/DR-0026-CALIBRACAO-CHECAGEM-DE-UPSTREAM.md` |
@@ -28,6 +29,45 @@ Cada fonte tem um **pino** (o SHA que a ficha registrou) e um **HEAD** atual. A 
 
 **Cada linha da matriz traz o pino e o localizador de onde ele vem**, resolvido pela crosswalk da PR #29: `pin_status` = `ANALISADO` (34 fontes, o SHA está num relatório nosso), `PIN_DE_INVENTARIO` (45), `PIN_CITADO` (25), `REFERENCIA` (9, sem SHA), `SEM_LINHAR` (1: `armory3d/armory` — a crosswalk não tem linha para ela).
 
+## 1-bis. Cobertura real (a conta que a PR #29 faz e o índice mesclado não mostra)
+
+A PR #29 mediu o universo inteiro; minha rodada de 114 era um subconjunto dela. Números da matriz da PR #29 [matriz da PR #29](https://github.com/BloomRX/Lia-Research/blob/884e06b0de8301c34a43be02403e7dc4047990f9/data/inventory/upstream-matrix-2026-12-16.tsv), 588 linhas:
+
+| Medida | Contagem |
+|---|---|
+| Fontes canônicas | **588** (401 GitHub · 103 páginas · 59 evidência · **24 pesos** · 1 paisagem) |
+| Verificadas no canal próprio | **522** (397 HEADs GitHub · 24 pesos com metadado · 101 URLs 2xx/3xx) |
+| **Com mudança frente a base comparável** | **135** ← o universo desta rodada |
+| Com base comparável e sem mudança | 197 |
+| Verificadas sem base para medir movimento | 89 |
+| Inacessíveis na coleta | 64 (+1 repositório sem HEAD utilizável) |
+| Com análise focal concluída na PR #29 | **31** (áreas: desktop 14 · forge-avatar 10 · studio 6 · studio+desktop 1) |
+
+**Distribuição das 135 nesta rodada:**
+
+| Quem cobriu | Quantas | Como |
+|---|--:|---|
+| Esta rodada (PR #30) | **114** | `compare` pino→HEAD + releases por data de pino + arquivos de licença por nome/status |
+| PR #29 (análise focal) | **19** | 16 repositórios GitHub + 3 pesos — **reutilizadas, não repetidas**; lista nomeada abaixo |
+| Esta rodada, canal próprio | **2** | pesos `i-See-through` e `Semantic-DACVAE-Japanese-32dim`, lidos pelo cartão (§5) |
+| **Total** | **135** | sobreposição entre as 114 e as 31 focais: **zero** |
+
+As **19 reutilizadas** da PR #29: `1jehuang/jcode` (`LR-AGENT-021`), `NVIDIA/SkillEvaluator` (`LR-STUDIO-010`), `aaif-goose/goose` (`LR-AGENT-015`), `akitaonrails/ai-memory` (`LR-AGENT-011`), `bytedance/deer-flow` (`LR-AGENT-016`), `open-jarvis/OpenJarvis` (`LR-AGENT-001`), `pipecat-ai/pipecat` (`LR-VOICE-005`), `OpenWhispr/openwhispr` (`LR-VOICE-004`), `moeru-ai/airi`, `mrdoob/three.js` (`LR-STUDIO-013`), `pengx17/live2d-forge`, `pixiv/three-vrm`, `saturday06/VRM-Addon-for-Blender` (`LR-FORGE-029`), `shinshin86/aituber-onair`, `shinshin86/mesh-avatar-studio`, `Aratako/Irodori-TTS` e os 3 pesos `Irodori-TTS-v5-Small*` — cada uma entra na matriz com `origem_cobertura = PR #29 · análise focal reutilizada` e `evidencia_porte = CITADA_PR29`, para não haver ambiguidade entre o que eu medi e o que a casa já decidiu.
+
+### 1-três. Índice em trânsito: o que só existe em PR aberta (e não está na main)
+
+A diretriz de consultar as PRs abertas mudou conclusões concretas desta rodada. O índice mesclado **não é** o universo das fichas:
+
+| Objeto | Onde existe | Estado |
+|---|---|---|
+| **`LR-AGENT-021` — `1jehuang/jcode`** | **PR #20** (`arena/indice-transferencia-2026-12-15`, `01cf0f0e`), [‘jcode/REPORT.md’](https://github.com/BloomRX/Lia-Research/blob/01cf0f0ef4bbfe128e7eabb4378b1e79be995f46/repositories/jcode/REPORT.md) | `DOCUMENTED / STATIC_REVIEW_ONLY / ADAPT`, `MIT na raiz do JCode. AgentGrep separado: ver §8` |
+| `LR-CMP-009` (Alethe × JCode) | **PR #22** | reutiliza `LR-AGENT-021` da PR #20 explicitamente |
+| `LR-FORGE-060` · `LR-FORGE-061` · `LR-FORGE-065` · `LR-FORGE-067` | **PRs #24 · #16 · #23 · #27** | fichas novas em trânsito, ausentes da main |
+| Reauditoria de catálogo (AIRI e companions) | **PR #17** | reescreve ~93 linhas do catálogo |
+| Matriz de 588 fontes, crosswalk e mecanismo de monitoramento | **PR #29** (rascunho, `884e06b`) | base desta rodada |
+
+> **Convenção usada aqui:** arquivo que só existe em PR aberta é citado por URL fixada no commit do head (`01cf0f0e` na PR #20, `884e06b` na PR #29), nunca como caminho local — o validador da casa trata caminho local citado como asserção de existência, e ele ainda não é mesclado.
+
 ## 2. Resultado agregado
 
 **Classificação de porte** (regra mecânica, aplicada às 114):
@@ -39,7 +79,9 @@ Cada fonte tem um **pino** (o SHA que a ficha registrou) e um **HEAD** atual. A 
 | ROTINA_ALTO_CHURN | 4 | >1000 commits no intervalo e nenhuma release — ritmo de projeto de grande porte |
 | INDETERMINADA | 9 | sem pino: a mudança é confirmada pela matriz de 16/12, mas o diff não é mensurável |
 | COSMETICA | 1 | HEAD igual ao pino, nenhum arquivo relevante |
-| **total** | **114** | 69 + 31 + 4 + 9 + 1 · rotina somando as duas classes: **35** |
+| **subtotal medido** | **114** | 69 + 31 + 4 + 9 + 1 · rotina somando as duas classes: **35** |
+
+As **21 linhas restantes** da matriz (135 no total) vêm das 19 reutilizadas da PR #29 e das 2 pesos verificadas por cartão: entram como `MATERIAL` com `evidencia_porte = CITADA_PR29` (nada foi re-medido nelas) e `origem_cobertura` preenchida. Nenhuma contagem deste parágrafo se aplica a elas.
 
 **Sinais por fonte** (piso — o `compare` corta em 300 arquivos por página): DOC 89 · CORE 89 · TESTE 86 · CI 79 · SKILL_MCP 51 · CHANGELOG 47 · licença 30 (o coletor rotula a mesma classe como `LIC` e `LICENCA`).
 
@@ -96,9 +138,9 @@ Superfície de terceiros crescendo no mesmo ritmo da funcionalidade (Swarm mode 
 
 O detector por padrão de caminho marcava como "licença" arquivos que são UI/notificação: `mattpocock/cookout → app/modules/cli/lib/server/update-notice.ts`, `storytold/vectorcraft → crash_notice.rs`, `loopx-project/loopx → LinkLoginNotice.tsx`. Os 30 sinais do `compare` **não** são 30 mudanças de licença: a tabela `data/inventory/upstream-license-files-2026-12-17.tsv` é a fonte, arquivo por arquivo, com status e `+/−`. Nenhuma contagem agregada de "licença mudou" deve ser publicada sem ela.
 
-## 5. Pesos e modelos (canal próprio, fora das 114)
+## 5. Pesos e modelos (canal próprio, dentro das 24 da casa)
 
-As 114 fontes são repositórios GitHub. Duas fontes de **pesos** foram consultadas por página, porque não têm pino de repositório:
+A casa tem **24 fontes de pesos** na matriz da PR #29, todas com metadado público coletado lá; **3** têm análise focal concluída (os `Irodori-TTS-v5-Small*`) e **19** seguem sem leitura de cartão. Duas delas foram lidas por página nesta rodada, porque não têm pino de repositório e estavam entre as 135 com mudança:
 
 - **`Takenoko12345678/i-See-through`** — quatro modelos ONNX FP32 (191 714 558 bytes somados; ZIP SHA-256 `872933e1…e364`) para separar uma ilustração de personagem em **camadas editáveis + mapas de profundidade relativa por parte, em CPU** (`body`, `head`, `refiner`, `depth`), com CLI que exporta PSD. A comparação publicada no cartão do modelo: no exemplo *Violet*, 576×1024, uma vez só, Apple M5 32 GiB — **7,96 s** contra **307,92 s** do See-through original; concordância de cor com o entrada **83,62%** (3 canais dentro de ±5) contra 25,89%; o swap do rival subiu 2,08 GiB na etapa de profundidade. **Proveniência exige atenção declarada pelo próprio autor:** os pesos foram **treinados com saídas do `shitagaki-lab/see-through`**, e o cartão manda ler `NOTICE`, o cartão e os arquivos de licença em `third_party` antes de usar ou compartilhar. Relevante para o Forge/Avatar como *pré-processamento de arte em camadas* — não como asset a incorporar.
 - **`Aratako/Semantic-DACVAE-Japanese-32dim`** — VAE de fala derivado de `facebook/dacvae-watermarked` com destilação semântica WavLM; **latente comprimido de 128 → 32 dimensões** mantendo reconstrução competitiva (UTMOSv2 em 100 amostras: original 2,2099 / dacvae-watermarked 2,2841 / 128-dim 2,4812 / **32-dim 2,4024**; em conjunto privado: 2,0322 / 1,8775 / 2,1629 / 2,1421). Licença declarada **MIT**, com a ressalva de que o texto de exemplo do próprio cartão **desliga a marca d'água** do decodificador (`model.decoder.alpha = 0.0` mais um envolvimento que chama o codificador sem o bloco convolucional do `watermark`) — para nós isso é sinal de que a marca d'água do base é contornável em duas linhas, o que muda o valor da proteção. Descrito no relatório técnico Irodori-TTS v5 (arXiv 2612.20156).
@@ -122,8 +164,8 @@ A coluna de compatibilidade da matriz fica **`RECORTE_FOCAL_SEM_HOMOLOGACAO`**: 
 3. **58 linhas seguem `A_AVALIAR`**: porte MATERIAL por critério mecânico, sem parecer humano lido. Triagem não é conclusão.
 4. **Nada foi executado.** Nenhuma release foi instalada, nenhum binário rodado, nenhum número de performance reproduzido. Toda métrica citada é **REPORTED** pelo autor do release, e a matriz traz isso na coluna `nota_vendor`. Ganho anunciado ≠ ganho nosso.
 5. **Não afirmo superioridade** de nenhuma solução externa sobre as nossas. As 20 do ranking são candidatas a teste, com correspondência com fichas existentes.
-6. **Alegações da memória de sessão que não se sustentaram** (retificadas aqui, não publicadas como achado): (a) "chatwoot v4.20.0 traz 30+ correções de segurança" — os corpos de v4.20.0–v4.20.3 que li não dizem isso; (b) "MemPalace v3.10.0 expõe 3 ferramentas MCP com Palace Query Language e identidades `host:harness:project`" — o release estável mais novo é **v3.12.0** e o corpo não menciona nada disso; (c) "LR-AGENT-021 (JCode) é citada na PR #29 como P1 mas não tem linha no índice" — `LR-AGENT-021` **não aparece em lugar nenhum** da main (a série `LR-AGENT-` vai até `019`); não é lacuna de índice, é ID inexistente. A ficha real relacionada a agentes embutidos é outra e fica como pendência no handoff.
-7. **Base da branch:** esta branch está num snapshot anterior ao layout atual da main (`backlog.md`, `decisions.md`, `MONITORAMENTO.md`, `catalog/tests/`, `data/upstream/` não existem aqui; o índice local é `RESEARCH-INDEX.md`/`RESEARCH-BACKLOG.md` com 90 objetos). Os estados de ficha citados na matriz vieram do `catalog/catalog.tsv` da **main** (94 linhas). Duas consequências registradas: `LR-FORGE-058` existe na main e não nesta branch (atraso da base, não lacuna da casa), e o checkpoint semanal foi parar em `data/inventory`/`data/upstream` desta branch — ao integrar com a PR #29, mover para `data/upstream/checkpoints/`.
+6. **Alegações da memória de sessão que não se sustentaram** (retificadas aqui, não publicadas como achado): (a) "chatwoot v4.20.0 traz 30+ correções de segurança" — os corpos de v4.20.0–v4.20.3 que li não dizem isso; (b) "MemPalace v3.10.0 expõe 3 ferramentas MCP com Palace Query Language e identidades `host:harness:project`" — o release estável mais novo é **v3.12.0** e o corpo não menciona nada disso; (c) **retificada a minha própria retificação**: eu havia escrito que `LR-AGENT-021` não existia em lugar nenhum porque consultei só o índice mesclado. **Ele existe** — foi criado na **PR #20** (`arena/indice-transferencia-2026-12-15`, head `01cf0f0e`), com relatório em [‘jcode/REPORT.md’ na PR #20](https://github.com/BloomRX/Lia-Research/blob/01cf0f0ef4bbfe128e7eabb4378b1e79be995f46/repositories/jcode/REPORT.md) com estado `DOCUMENTED / STATIC_REVIEW_ONLY / ADAPT`, licença `MIT na raiz do JCode. AgentGrep separado: ver §8`. A PR #22 (`LR-CMP-009`) reutiliza essa ficha explicitamente. Não está na main porque a PR #20 continua aberta. E a fonte é **`1jehuang/jcode`**, não `JCodesMore/ai-website-cloner-template` (este último é o repositório citado em `comparisons/SKILL-GATE-COMPARISON.md`; confundi o nome do autor com o do projeto).
+7. **Base da branch:** a branch recebeu `origin/main` por **merge local autorizado em 2026-12-17** (25 commits), sem rebase e sem force-push. Depois do merge a base é a mesma da casa: **296 arquivos `.md`**, **93 objetos** em `repositories/*/REPORT.md` e **93 linhas** em `catalog/catalog.tsv` (`tools/build_catalog.py --check` em dia). Os estados de ficha citados na matriz vêm do catálogo mesclado, **não** desnapshot antigo. Duas ressalvas que permanecem: (a) `MONITORAMENTO.md`, `catalog/tests/` e `data/upstream/checkpoints/` são convenções da **PR #29**, que ainda não está na main — o checkpoint desta rodada vive em `data/upstream/checkpoint-2026-12-17-semanal-401.json` e muda de lugar quando a PR #29 for decidida; (b) as fichas criadas em PRs abertas (`LR-AGENT-021` na #20, `LR-FORGE-060/061/065/067` nas #24/#16/#23/#27) seguem fora do índice mesclado, então `estado_nas_fichas` as marca pela PR de origem, não pela main.
 
 ## 8. Gates executados nesta sessão
 

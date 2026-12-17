@@ -255,3 +255,21 @@ Contrato de planta editável, revisões, overrides, adaptadores e política de N
 ## Transferência MotionScript · 2026-12-11
 
 Regras independentes e manifesto de eventos nos clipes próprios, após os gates de interoperabilidade. Vídeo programático como referência para PTS, CFR/VFR e revisão de quadros. [Handoff LR-FORGE-056/057](../../audits/TRANSFER-PACKAGE-2026-12-11.md#6-complemento-motionscript).
+
+## Estado operacional · 2026-12-11
+
+O roadmap do produto inclui o motor próprio. A main registra modelagem, animação, GLB estrutural, BVH com dialeto e VRMA. Os gates Khronos e de deformação têm candidatas em revisão. Acompanhar os aceites M1 por revisão e consumidor. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+## Free Game Assets · 2026-12-11
+
+Consulta sob demanda e ingestão verificada no Asset Bank, com o GLB, FBX, UVs, materiais e decalques observados na prova. Candidatos de autoria ficam nas operações de imagem e materiais do Forge. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1](../../repositories/free-game-assets/REPORT.md#51-avaliação-para-os-editores-do-forge--2026-12-11)). O normal map, o ruído periódico, a conversão de imagem, os padrões SVG e os ícones de tecla serão reimplementados em `src/MeshEditor.jsx`, `src/RasterEditor.jsx` e `shared/imaging/core.mjs`. O Pixel Art Converter é ADAPT do `spritefusion-pixel-snapper` (MIT). O Normal Map 3D e o SVG Editor ficam como referência.
+
+### NanoLive2D Studio · autoria 2D e troca PSD
+
+`LR-FORGE-059` propõe estudar malha deformável, pivôs, keyforms, Glue e máscaras sobre a rota Rig2D existente. O primeiro ensaio depois de C2/C3 usa arte própria e sidecar versionado. [Parecer Forge](../../repositories/nano-live2d-studio/REPORT.md#7-reaproveitamento-no-forge-engine)
+
+### Lia Avatar SDK · autoria por agentes
+
+O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)

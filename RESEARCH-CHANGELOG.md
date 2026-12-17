@@ -9,6 +9,46 @@
 - Correção de vocabulário aplicada e registrada: **"Lia Avatar" não é projeto** desta base (as âncoras reais são `LR-FORGE-047`, `LR-FORGE-024` e o contrato de avatar em `audits/TRANSFER-PACKAGE-2026-12-11.md` §3) e **"NoLang" tem zero ocorrências** (vizinho real: `LR-FORGE-009`). Três identificadores citados de memória nesta sessão **não existem** no `HEAD` atual e foram substituídos pelos reais antes do commit.
 - Saneamento do ambiente antes da medição: o índice do *sandbox* estava quebrado (HEAD órfão, 1 arquivo) e foi reconstruído a partir da ponta remota `ae50e9f`; as contagens da rodada são medidas neste `HEAD` — **286 `.md` · 90 relatórios · catálogo 90 linhas** — e não herdadas. `tools/validate.py --today 2026-12-15` fecha em **0 erros · 0 avisos · 19 notas**.
 
+## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
+
+- `LR-FORGE-060` inspeciona [SVG & 3D Design](repositories/openai-svg-3d-design/REPORT.md), evidências públicas das quatro vistas e 32 poses de Hajime Tsui e a fronteira de execução Codex/Blender no ecossistema.
+- O [handoff consolidado](cross-project/lia-avatar/HANDOFF.md) reaproveita 44 fichas do radar, propõe Core, 2D e 3D como SDK de propósito geral e avalia consumidores internos e externos.
+- O [protocolo pareado](cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md) fica para depois dos gates C2/C3. Mede qualidade, tempo, tokens, RAM e VRAM com arte própria. A revisão não autoriza instalação, distribuição ou integração.
+- Revisão independente de `LR-FORGE-060` e do handoff · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-13. Conferidos o candidato `9955367`, as correções de isolamento do Core, fontes, direitos, política Studio e os 44 IDs do radar.
+
+
+## 2026-12-13 · NanoLive2D Studio · investigação P0
+
+- `LR-FORGE-059` cataloga o [pin NanoLive2D Studio](repositories/nano-live2d-studio/REPORT.md), a implementação do rig e o limite dos presets, a troca PSD, seis projetos relacionados e a autoria com partes existentes sem API Gemini paga.
+- A checagem de bytes identificou o modelo facial oficial e seis arquivos de execução do MediaPipe. A origem de trechos compartilhados e os direitos dos presets seguem em aberto.
+- A [matriz proposta](repositories/nano-live2d-studio/REPORT.md#9-matriz-qualitativa-e-de-desempenho-proposta-para-windowsrx-580) cobre deformação, autoria, RX 580 e regressão VRM após os gates vigentes. A publicação tem escopo documental.
+- Revisão independente de `LR-FORGE-059` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-13. Conferidos o pin `ce265e0` e as correções de contagem, integridade e delimitação de direitos.
+
+
+## 2026-12-12 · Coordenação de agentes na UE 5.9
+
+- `LR-CMP-007` compara o [fluxo da Epic com Studio, Alethe e Hub](comparisons/UE59-AGENT-SWARM.md) em nove critérios e registra reaproveitamentos pequenos. O backlog guarda a investigação Unreal para depois das homologações. Revisão estática, com acesso ao vídeo pendente.
+
+## 2026-12-11 · Ferramentas Free Game Assets para os editores do Forge
+
+- `LR-FORGE-058` §5.1 avalia oito ferramentas web (normal map UI e 3D, ruído, padrão SVG, ícones de tecla, SVG Editor, conversor de imagem e pixel art). Para cada uma registra licença, terceiros, sinais de execução offline, editor existente do Forge e caminho (REFERENCE_ONLY, ADAPT ou REIMPLEMENTAR), com aceite mínimo por fixture própria.
+- A matriz de licenças ganha `spritefusion-pixel-snapper` (MIT, ADAPT_ALLOWED). O `heic2any` embute `libheif` (LGPL) e fica adiado.
+- PR [#10](https://github.com/BloomRX/Lia-Research/pull/10) integrada após os gates documentais, o gate de licença nas fontes primárias e a revisão independente do agy, que aprovou.
+
+## 2026-12-11 · Free Game Assets
+
+- `LR-FORGE-058` registra os [catálogos 3D e UI](repositories/free-game-assets/REPORT.md), os termos de acesso e as licenças dos assets e do código nas versões conferidas.
+- A [prova pontual](repositories/free-game-assets/poc/receipt.json) mediu sete arquivos de cinco assets, conferiu cinco checksums upstream, inspecionou formatos e combinou uma entrada local e duas referências externas no Resource Catalog descartável.
+- O handoff aponta entrada candidata no Forge, execução supervisionada no Studio e curadoria no Agent Hub. Os testes de importação no Unreal e de qualidade no Windows/RX 580 ficam no backlog.
+
+- Revisão independente de `LR-FORGE-058` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-11. O parecer conferiu a árvore `a31a8d9`.
+
+## 2026-12-11 · Consolidação das pesquisas e reconciliação dos produtos
+
+- Revisão independente de `LR-FORGE-055`, `LR-FORGE-056` e `LR-FORGE-057` · **APROVADA** para publicação documental · sessão Codex independente · 2026-12-11. Pareceres registrados nas PRs [#7](https://github.com/BloomRX/Lia-Research/pull/7) e [#8](https://github.com/BloomRX/Lia-Research/pull/8). A [PR #9](https://github.com/BloomRX/Lia-Research/pull/9) reúne o histórico da arena e da main.
+- Reexecutadas as provas próprias de planta e de movimento em Godot e Blender e o controle de PTS em FFmpeg. Os [recibos históricos](data/testing/test-log.tsv) foram mantidos, com as reexecuções acrescentadas ao final.
+- A [reconciliação de produtos](audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11) atualiza o Hub M3, documenta a prioridade Studio → Relatos e registra o estado das candidatas do Forge e do Desktop. O [roadmap](RESEARCH-ROADMAP.md) acompanha o motor próprio dentro do Forge e os reaproveitamentos de experimentos arquivados.
+
 ## 2026-12-11 · Autoria espacial e ecossistema Meng To
 
 - `LR-FORGE-055` registra [a auditoria](repositories/mengto-skills/REPORT.md), 289 skills e 29 repositórios públicos. O pin permite retomar a consulta individual por família, evidência, scripts, dependências e direitos.

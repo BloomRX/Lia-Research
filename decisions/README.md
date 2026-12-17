@@ -44,6 +44,8 @@ Quando o proprietário comunicar uma decisão de adoção, esta base pode **regi
 fato citado** no campo `decisao_de_adocao` do objeto — com origem e data — mas nunca
 inventá-la nem inferi-la de uma recomendação.
 
+O [pacote de transferência vigente](../audits/TRANSFER-PACKAGE-2026-12-11.md) aplica DR-0024 à reutilização de componentes e DR-0025 ao motor próprio do Forge. As escolhas de stack, dependência e piloto continuam registradas como pendentes no [roadmap](../RESEARCH-ROADMAP.md#trilha-g--lia-forge-motor-próprio-piloto-e-homologação).
+
 ## 7. Índice dos registros
 
 | DR | Assunto | Caminho | Decisão sobre adoção? |

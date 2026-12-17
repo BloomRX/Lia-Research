@@ -1,0 +1,860 @@
+{
+  "source_revision": "41ec2de57a253a99ec95615772e9df354bae58f8",
+  "date": "2026-12-11",
+  "platform": "Linux x64",
+  "environment": {
+    "python": "3.12.14",
+    "node": "24.22.3",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "curl": "8.14.1"
+  },
+  "scope": {
+    "asset_count": 5,
+    "binary_or_vector_file_count": 7
+  },
+  "assets": [
+    {
+      "id": "model/anime-axe-kit",
+      "name": "Anime Axe Kit",
+      "metadata_url": "https://3d-api.freegameui.net/v1/assets/model/anime-axe-kit",
+      "updated_at": "2026-11-23T06:50:59.971Z",
+      "created_at": null,
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "category:props",
+        "category:weapons",
+        "style:anime",
+        "world:fantasy",
+        "scene:fantasy-rpg",
+        "scene:weapon-shop",
+        "scene:armory",
+        "scene:castle",
+        "scene:dungeon",
+        "space:indoor-outdoor",
+        "object:axe"
+      ],
+      "category": "小物",
+      "asset_type": "model",
+      "meta": {
+        "project_id": "anime-weapons-assets",
+        "target_id": "anime-axe-kit",
+        "glb_size": 4817604,
+        "search_tags": {
+          "category": "weapons",
+          "objects": [
+            "axe"
+          ],
+          "scenes": [
+            "weapon-shop",
+            "armory",
+            "castle",
+            "dungeon"
+          ],
+          "style": "anime",
+          "worlds": [
+            "fantasy"
+          ],
+          "keywords": {
+            "ja": [
+              "戦斧",
+              "装飾斧"
+            ],
+            "en": [
+              "Axe",
+              "Battle Axe",
+              "War Axe",
+              "Ornate Axe",
+              "Decorative Axe",
+              "Fantasy Axe",
+              "Hand Axe",
+              "Great Axe",
+              "Melee Weapon",
+              "Weapon Kit",
+              "Weapon Pack",
+              "Hero Weapon",
+              "Loot Drop",
+              "RPG Weapon",
+              "Stylized Weapon",
+              "Cartoon Axe",
+              "Medieval Axe",
+              "Two-Handed Axe",
+              "Weapon Prop"
+            ]
+          }
+        },
+        "stats": {
+          "triangles": 25040,
+          "vertices": 32101,
+          "meshes": 183,
+          "materials": 8,
+          "textures": 12,
+          "max_texture_size": 2048,
+          "size_m": [
+            3.045,
+            1.3976,
+            0.146
+          ]
+        },
+        "fbx_version": "v001",
+        "fbx_piece_count": 4
+      },
+      "nine_slice": null
+    },
+    {
+      "id": "material/wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer",
+      "name": "Birch Plywood Exposed Edge",
+      "metadata_url": "https://3d-api.freegameui.net/v1/assets/material/wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer",
+      "updated_at": "2026-11-23T07:14:08.990Z",
+      "created_at": null,
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "material_group:wood",
+        "material_group:plywood"
+      ],
+      "category": "木・竹",
+      "asset_type": "material",
+      "meta": {
+        "classification": {
+          "material_group": "plywood"
+        },
+        "resolution": 2048,
+        "maps": [
+          "basecolor",
+          "normal",
+          "roughness",
+          "metallic",
+          "ao"
+        ],
+        "size_m": [
+          0.3,
+          0.15
+        ],
+        "normal_convention": "OpenGL (+Y)",
+        "orm_layout": "R=AO, G=Roughness, B=Metallic"
+      },
+      "nine_slice": null
+    },
+    {
+      "id": "decal/concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022",
+      "name": "Aged Concrete Wall Moss, Cracks and Water Stains",
+      "metadata_url": "https://3d-api.freegameui.net/v1/assets/decal/concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022",
+      "updated_at": "2026-11-23T07:34:22.417Z",
+      "created_at": null,
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "render:projected",
+        "material:pigment",
+        "finish:weathered",
+        "color:mixed",
+        "use:wall",
+        "decal_group:stains-dirt",
+        "decal_group:moss-mold"
+      ],
+      "category": "染み・汚れ",
+      "asset_type": "decal",
+      "meta": {
+        "classification": {
+          "decal_group": "moss-mold"
+        },
+        "surface": "concrete-wall-aged-combo-decal",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "size_m": [
+          2,
+          2
+        ],
+        "color_space": "sRGB"
+      },
+      "nine_slice": null
+    },
+    {
+      "id": "skybox/realistic-dusk-alien-planet-volcanic",
+      "name": "Alien Lava Plateau and Volcanic Smoke",
+      "metadata_url": "https://3d-api.freegameui.net/v1/assets/skybox/realistic-dusk-alien-planet-volcanic",
+      "updated_at": "2026-11-23T07:19:05.953Z",
+      "created_at": null,
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "style:realistic",
+        "time:dusk",
+        "scene:alien-planet",
+        "theme:sf",
+        "use:background",
+        "horizon:panorama",
+        "skybox_time:dusk",
+        "skybox_style:realistic",
+        "skybox_scene:alien-planet"
+      ],
+      "category": "写実",
+      "asset_type": "skybox",
+      "meta": {
+        "classification": {
+          "skybox_style": "realistic",
+          "skybox_time": "dusk",
+          "skybox_scene": "alien-planet"
+        },
+        "projection": "equirectangular",
+        "dynamic_range": "ldr",
+        "size_px": [
+          4096,
+          2048
+        ],
+        "sun_azimuth_deg": 311.1
+      },
+      "nine_slice": null
+    },
+    {
+      "id": "ic_achievement_quest-retry-sword-loop",
+      "name": "ic_achievement_quest-retry-sword-loop",
+      "metadata_url": "https://api.freegameui.net/assets/ic_achievement_quest-retry-sword-loop",
+      "updated_at": null,
+      "created_at": "2026-11-04",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "quest",
+        "retry",
+        "redo",
+        "sword",
+        "loop",
+        "challenge-again",
+        "quest-log",
+        "mission"
+      ],
+      "category": "achievement",
+      "asset_type": "icon",
+      "meta": null,
+      "nine_slice": null
+    }
+  ],
+  "files": [
+    {
+      "asset_id": "model/anime-axe-kit",
+      "role": "glb",
+      "filename": "anime-axe-kit.glb",
+      "download_reference": "https://3d-api.freegameui.net/files/models/anime-axe-kit/1a6937bdd38a/glb.glb",
+      "bytes_observed": 4817604,
+      "bytes_declared_by_api": 4817604,
+      "sha256_observed": "1a6937bdd38a54bbc3b45f09e67d9cd0673d6e7b5ff9e5395ad95be416de5974",
+      "sha256_declared_by_api": "1a6937bdd38a54bbc3b45f09e67d9cd0673d6e7b5ff9e5395ad95be416de5974",
+      "http": {
+        "content_type": "model/gltf-binary",
+        "content_length": 4817604,
+        "etag": null
+      }
+    },
+    {
+      "asset_id": "model/anime-axe-kit",
+      "role": "fbx_zip",
+      "filename": "anime-axe-kit_fbx.zip",
+      "download_reference": "https://3d-api.freegameui.net/files/models/anime-axe-kit/b3c28b660a0f/fbx_zip.zip",
+      "bytes_observed": 6483219,
+      "bytes_declared_by_api": 6483219,
+      "sha256_observed": "b3c28b660a0f0303742051912350be61c172fee8f7fcf4efc6cac3b0467677a9",
+      "sha256_declared_by_api": "b3c28b660a0f0303742051912350be61c172fee8f7fcf4efc6cac3b0467677a9",
+      "http": {
+        "content_type": "application/zip",
+        "content_length": 6483219,
+        "etag": "\"3c0d19a6af6c1e8e3c06720ecb0cd201\""
+      }
+    },
+    {
+      "asset_id": "material/wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer",
+      "role": "engine_zip",
+      "filename": "wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer_material.zip",
+      "download_reference": "https://3d-api.freegameui.net/files/materials/wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer/1fc82217d2f2/engine_zip.zip",
+      "bytes_observed": 4985820,
+      "bytes_declared_by_api": 4985820,
+      "sha256_observed": "1fc82217d2f263b18967d511ab748a9a54eb2142b9b0d99179441df73ed72445",
+      "sha256_declared_by_api": "1fc82217d2f263b18967d511ab748a9a54eb2142b9b0d99179441df73ed72445",
+      "http": {
+        "content_type": "application/zip",
+        "content_length": 4985820,
+        "etag": "\"30ec411d6a651d3233ee9bdbefa8374d\""
+      }
+    },
+    {
+      "asset_id": "decal/concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022",
+      "role": "image",
+      "filename": "concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022.png",
+      "download_reference": "https://3d-api.freegameui.net/files/decals/concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022/e04a21571ca1/image.png",
+      "bytes_observed": 1673537,
+      "bytes_declared_by_api": 1673537,
+      "sha256_observed": "e04a21571ca16cbd86fe0ae934d25b50207cfa2fabcb8d7048c15f053aad0be8",
+      "sha256_declared_by_api": "e04a21571ca16cbd86fe0ae934d25b50207cfa2fabcb8d7048c15f053aad0be8",
+      "http": {
+        "content_type": "image/png",
+        "content_length": 1673537,
+        "etag": "\"2ecbcfaa1a20c9b201b433e3b0b7e741\""
+      }
+    },
+    {
+      "asset_id": "skybox/realistic-dusk-alien-planet-volcanic",
+      "role": "image",
+      "filename": "realistic-dusk-alien-planet-volcanic.png",
+      "download_reference": "https://3d-api.freegameui.net/files/skyboxes/realistic-dusk-alien-planet-volcanic/a84d2ec75015/image.png",
+      "bytes_observed": 6595532,
+      "bytes_declared_by_api": 6595532,
+      "sha256_observed": "a84d2ec750159ce242b7ba129710b85d25e0b98a550019403dfbf5c11e27b7f7",
+      "sha256_declared_by_api": "a84d2ec750159ce242b7ba129710b85d25e0b98a550019403dfbf5c11e27b7f7",
+      "http": {
+        "content_type": "image/png",
+        "content_length": 6595532,
+        "etag": "\"8d826e498c874fa7fbb0906bfd2fbdcc\""
+      }
+    },
+    {
+      "asset_id": "ic_achievement_quest-retry-sword-loop",
+      "role": "svg",
+      "filename": "ic_achievement_quest-retry-sword-loop.svg",
+      "download_reference": "https://cdn.freegameui.net/svg/icons/achievement/ic_achievement_quest-retry-sword-loop.svg",
+      "bytes_observed": 544,
+      "bytes_declared_by_api": null,
+      "sha256_observed": "a95b6c14c91f5b1895c61a63bdedf426102a6e23ab1512973d9a8377e6552127",
+      "sha256_declared_by_api": null,
+      "http": {
+        "content_type": "image/svg+xml",
+        "content_length": 544,
+        "etag": "\"8c6d42d7ddd03af6d41369fad3f30509\""
+      }
+    },
+    {
+      "asset_id": "ic_achievement_quest-retry-sword-loop",
+      "role": "png",
+      "filename": "ic_achievement_quest-retry-sword-loop.png",
+      "download_reference": "https://cdn.freegameui.net/png/512/icons/achievement/ic_achievement_quest-retry-sword-loop.png",
+      "bytes_observed": 10076,
+      "bytes_declared_by_api": null,
+      "sha256_observed": "c2756277ad7939cd89dadd1f1be1384a39a355dec4c5a4ed3c616110e155a7e6",
+      "sha256_declared_by_api": null,
+      "http": {
+        "content_type": "image/png",
+        "content_length": 10076,
+        "etag": "\"f94d09d667b835e0a48f8edc43b85bfc\""
+      }
+    }
+  ],
+  "bytes_observed_total": 24566332,
+  "rest_observations": {
+    "3d_facets_model_total": 544,
+    "3d_axe_search_total": 6,
+    "ui_sword_search_total": 6,
+    "ui_type_counts": {
+      "button": 502,
+      "decoration": 285,
+      "gauge": 144,
+      "gradation": 232,
+      "icon": 953,
+      "noise": 20,
+      "panel": 283,
+      "shape": 114
+    },
+    "ui_terms_page": "https://freegameui.net/terms/",
+    "ui_terms_linked_module": "https://freegameui.net/assets/terms-dOlaCgIw.js",
+    "ui_terms_linked_module_sha256": "bbea2c844fb07b2d0930005adc699e6e5f557871181db93a8be671febd6f1ffd"
+  },
+  "npm": {
+    "freegame3d": {
+      "version": "1.0.0",
+      "tarball": "https://registry.npmjs.org/freegame3d/-/freegame3d-1.0.0.tgz",
+      "integrity_verified": "sha512-U8TnhUD53r9i9Qz+fRSQ+3fEJfuk/6pwT2dLQduE9+pDSnPTBnTQQQNrFxUqHObELgxJHaoLlod6Mie4q7E2lg==",
+      "declared_license": "CC0-1.0",
+      "source_git_head": "b4003c377b59fd38c7b7a2a69832a257c4f2e012",
+      "license_file_in_package": false,
+      "cli_version_and_get_succeeded": true,
+      "get_json_keys": [
+        "category",
+        "description",
+        "description_en",
+        "files",
+        "formats",
+        "id",
+        "kind",
+        "license",
+        "meta",
+        "name",
+        "name_ja",
+        "page_url",
+        "slug",
+        "subcategory",
+        "tags",
+        "thumb_url"
+      ]
+    },
+    "freegameui": {
+      "version": "1.0.0",
+      "tarball": "https://registry.npmjs.org/freegameui/-/freegameui-1.0.0.tgz",
+      "integrity_verified": "sha512-zxeYp6ZX/j9GdBJZqD8FRi4jwrWO4Yhz1r9mPHtZMQv+kLsuBbEI0G/RR471i2MA0pE9oEWFD9hbk31uHorzwQ==",
+      "declared_license": "CC0-1.0",
+      "source_git_head": "9313c9e0867734be36bf090ac4c7e5a205a9c7fb",
+      "license_file_in_package": false,
+      "cli_version_and_get_succeeded": true,
+      "get_json_keys": [
+        "asset_type",
+        "category",
+        "created_at",
+        "license",
+        "meta",
+        "name",
+        "nine_slice",
+        "png_url",
+        "svg_url",
+        "tags"
+      ]
+    },
+    "gltf-validator": {
+      "version": "2.0.0-dev.3.10",
+      "tarball": "https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz",
+      "integrity_verified": "sha512-odJ4k0tRkGXiDGn78yDBg+fBbAIvBnXxh3RwAta0emSxGtyagFE8B4xELB1oYe3S5RD8Ci3uZAsZaascH2LAEQ==",
+      "declared_license": "Apache-2.0",
+      "source_git_head": "bcd52cc4ba5f333b2999a58f67cc05ddf28b4fb1",
+      "license_file_in_package": true
+    }
+  },
+  "technical_checks": {
+    "anime-axe-kit.glb": {
+      "version": 2,
+      "generator": "Khronos glTF Blender I/O v5.2.40",
+      "mesh_count": 183,
+      "primitive_count": 183,
+      "triangle_count": 25040,
+      "primitive_modes": {
+        "4": 183
+      },
+      "primitives_with_uv0": 183,
+      "primitives_with_uv1": 0,
+      "material_count": 8,
+      "texture_slots_by_role": {
+        "base_color": 4,
+        "metallic_roughness": 4,
+        "occlusion": 4,
+        "normal": 4,
+        "emissive": 0
+      },
+      "texture_count": 12,
+      "images_by_mime": {
+        "image/png": 12
+      },
+      "images_in_buffer_views": 12,
+      "external_uri_count": 0,
+      "extensions_used": [],
+      "extensions_required": [],
+      "animations": 0,
+      "skins": 0
+    },
+    "anime-axe-kit_fbx.zip": {
+      "entries": 24,
+      "uncompressed_bytes": 6651697,
+      "manifest_sha256": "a21db23d077ec07b680bca7de0c186268aac55f2bc8d20b6a5fd0967ff6be3f2",
+      "schema_version": "2.4",
+      "units": "meters",
+      "normal_map": "OpenGL (+Y)",
+      "orm_layout": "R=AO, G=Roughness, B=Metallic",
+      "missing_manifest_references": [],
+      "axis_up": "Y",
+      "axis_forward": "-Z",
+      "axis_conversion": "baked",
+      "piece_names": [
+        "amber-crescent",
+        "halo-wing",
+        "machine-hub",
+        "dusk-serrated"
+      ],
+      "triangles_per_piece_declared": {
+        "amber-crescent": 7796,
+        "halo-wing": 6304,
+        "machine-hub": 5676,
+        "dusk-serrated": 5264
+      },
+      "texture_count": 14,
+      "texture_roles": {
+        "BaseColor": 4,
+        "Normal": 4,
+        "ORM": 4,
+        "MatCap": 2
+      },
+      "material_slots_declared": {
+        "amber-crescent": [
+          "M_anime-axe-kit_amber-crescent"
+        ],
+        "halo-wing": [
+          "M_anime-axe-kit_halo-wing",
+          "M_anime-axe-kit_halo-wing-EmeraldGem"
+        ],
+        "machine-hub": [
+          "M_anime-axe-kit_machine-hub",
+          "M_anime-axe-kit_machine-hub-CyanGlow",
+          "M_anime-axe-kit_machine-hub-VioletLens"
+        ],
+        "dusk-serrated": [
+          "M_anime-axe-kit_dusk-serrated",
+          "M_anime-axe-kit_dusk-serrated-RedGlow"
+        ]
+      }
+    },
+    "wood-birch-plywood-edge-exposed-shelf-300mm-variable-ply-clear-lacquer_material.zip": {
+      "entries": 6,
+      "uncompressed_bytes": 4983428,
+      "manifest_sha256": "92eac65fff22ff541470de04c8cf602d23f91892e89637223c710bdf8de17b65",
+      "schema_version": "1.0",
+      "units": "meters",
+      "normal_map": "OpenGL (+Y)",
+      "orm_layout": "R=AO, G=Roughness, B=Metallic",
+      "missing_manifest_references": [],
+      "size_m": [
+        0.3,
+        0.15
+      ],
+      "textures": {
+        "BaseColor": {
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "bits_per_channel": 8,
+          "png_srgb_chunk": false,
+          "icc_profile_embedded": false,
+          "rgb_range": [
+            [
+              161,
+              242
+            ],
+            [
+              140,
+              249
+            ],
+            [
+              88,
+              210
+            ]
+          ],
+          "horizontal_edge_mean_abs_rgb8": 0.548,
+          "horizontal_adjacent_mean_abs_rgb8": 8.303,
+          "declared_colorspace": "sRGB",
+          "declared_wrap": "repeat",
+          "sha256_observed": "ec5176794c8c0791f851245babf31ab131e6800821e374d415af8748ac9136e3"
+        },
+        "Normal": {
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "bits_per_channel": 8,
+          "png_srgb_chunk": false,
+          "icc_profile_embedded": false,
+          "rgb_range": [
+            [
+              115,
+              140
+            ],
+            [
+              128,
+              128
+            ],
+            [
+              254,
+              255
+            ]
+          ],
+          "declared_colorspace": "Non-Color",
+          "declared_wrap": "repeat",
+          "sha256_observed": "e9d23223c1102904fd4cc233ab278fb6a323ebd0efcee8fa07077ddf2b88ba6c"
+        },
+        "ORM": {
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "bits_per_channel": 8,
+          "png_srgb_chunk": false,
+          "icc_profile_embedded": false,
+          "rgb_range": [
+            [
+              255,
+              255
+            ],
+            [
+              91,
+              113
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "declared_colorspace": "Non-Color",
+          "declared_wrap": "repeat",
+          "sha256_observed": "916089b060a361d510bef0cda6002cc80abc5ef3aa80680ad1a55522fa11a0b8"
+        },
+        "AO": {
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "bits_per_channel": 8,
+          "png_srgb_chunk": true,
+          "icc_profile_embedded": false,
+          "rgb_range": [
+            [
+              222,
+              255
+            ],
+            [
+              222,
+              255
+            ],
+            [
+              222,
+              255
+            ]
+          ],
+          "declared_colorspace": "Non-Color",
+          "declared_wrap": "repeat",
+          "sha256_observed": "e077fb1a190c0c2b5254c76bf0debb2b0de0480df55255f12ea7c4aa19d2654f"
+        }
+      },
+      "normal_green_convention_correlation": null
+    },
+    "concrete-wall-aged-combo-moss-crack-waterstain-restaurant-overlay-114022.png": {
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bits_per_channel": 8,
+      "png_srgb_chunk": false,
+      "icc_profile_embedded": false,
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "transparent_pct": 43.36,
+        "partial_pct": 56.63,
+        "fully_opaque_pct": 0.01,
+        "visible_box_px": [
+          33,
+          50,
+          999,
+          992
+        ]
+      }
+    },
+    "realistic-dusk-alien-planet-volcanic.png": {
+      "dimensions_px": [
+        4096,
+        2048
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "png_srgb_chunk": false,
+      "icc_profile_embedded": false,
+      "horizontal_edge_mean_abs_rgb8": 0.776,
+      "horizontal_adjacent_mean_abs_rgb8": 0.9
+    },
+    "ic_achievement_quest-retry-sword-loop.svg": {
+      "view_box": [
+        0.0,
+        0.0,
+        128.0,
+        128.0
+      ],
+      "element_counts": {
+        "svg": 1,
+        "path": 3
+      },
+      "script_or_foreign_object": 0,
+      "event_attributes": 0,
+      "non_fragment_references": 0
+    },
+    "ic_achievement_quest-retry-sword-loop.png": {
+      "dimensions_px": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bits_per_channel": 8,
+      "png_srgb_chunk": false,
+      "icc_profile_embedded": false,
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "transparent_pct": 79.07,
+        "partial_pct": 0.82,
+        "fully_opaque_pct": 20.12,
+        "visible_box_px": [
+          76,
+          72,
+          436,
+          440
+        ]
+      }
+    }
+  },
+  "khronos": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 167,
+    "numInfos": 16,
+    "numHints": 0,
+    "truncated": false,
+    "codes": {
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 167,
+      "UNUSED_OBJECT": 16
+    }
+  },
+  "blender": {
+    "blender": "4.3.2",
+    "fbx_pieces": {
+      "anime-axe-kit_amber-crescent": {
+        "bounds_blender_m": [
+          0.613349,
+          0.085,
+          1.388136
+        ],
+        "degenerate_uv0_triangles": 0,
+        "image_count": 2,
+        "material_slots": [
+          "M_anime-axe-kit_amber-crescent"
+        ],
+        "mesh_objects": 1,
+        "mesh_objects_by_uv_layers": {
+          "1": 1
+        },
+        "min_blender_m": [
+          -0.365,
+          -0.0425,
+          -0.302637
+        ],
+        "nonfinite_uv0_triangles": 0,
+        "triangles": 7796,
+        "triangles_with_finite_uv0": 7796
+      },
+      "anime-axe-kit_dusk-serrated": {
+        "bounds_blender_m": [
+          0.57,
+          0.114,
+          1.396012
+        ],
+        "degenerate_uv0_triangles": 0,
+        "image_count": 2,
+        "material_slots": [
+          "M_anime-axe-kit_dusk-serrated",
+          "M_anime-axe-kit_dusk-serrated-RedGlow"
+        ],
+        "mesh_objects": 5,
+        "mesh_objects_by_uv_layers": {
+          "1": 5
+        },
+        "min_blender_m": [
+          -0.23,
+          -0.057,
+          -0.302637
+        ],
+        "nonfinite_uv0_triangles": 0,
+        "triangles": 5264,
+        "triangles_with_finite_uv0": 5264
+      },
+      "anime-axe-kit_halo-wing": {
+        "bounds_blender_m": [
+          0.72,
+          0.146,
+          1.397637
+        ],
+        "degenerate_uv0_triangles": 0,
+        "image_count": 2,
+        "material_slots": [
+          "M_anime-axe-kit_halo-wing",
+          "M_anime-axe-kit_halo-wing-EmeraldGem"
+        ],
+        "mesh_objects": 2,
+        "mesh_objects_by_uv_layers": {
+          "1": 2
+        },
+        "min_blender_m": [
+          -0.36,
+          -0.073,
+          -0.302637
+        ],
+        "nonfinite_uv0_triangles": 0,
+        "triangles": 6304,
+        "triangles_with_finite_uv0": 6304
+      },
+      "anime-axe-kit_machine-hub": {
+        "bounds_blender_m": [
+          0.579865,
+          0.138,
+          1.136372
+        ],
+        "degenerate_uv0_triangles": 0,
+        "image_count": 2,
+        "material_slots": [
+          "M_anime-axe-kit_machine-hub",
+          "M_anime-axe-kit_machine-hub-CyanGlow",
+          "M_anime-axe-kit_machine-hub-VioletLens"
+        ],
+        "mesh_objects": 12,
+        "mesh_objects_by_uv_layers": {
+          "1": 12
+        },
+        "min_blender_m": [
+          -0.229865,
+          -0.069,
+          -0.257637
+        ],
+        "nonfinite_uv0_triangles": 0,
+        "triangles": 5676,
+        "triangles_with_finite_uv0": 5676
+      }
+    },
+    "glb": {
+      "bounds_blender_m": [
+        3.045,
+        0.146,
+        1.397637
+      ],
+      "degenerate_uv0_triangles": 0,
+      "image_count": 12,
+      "material_slots": [
+        "MAT_AX_Baked_amber-crescent",
+        "MAT_AX_Baked_dusk-serrated",
+        "MAT_AX_Baked_halo-wing",
+        "MAT_AX_Baked_machine-hub",
+        "MAT_AX_CyanGlow",
+        "MAT_AX_EmeraldGem",
+        "MAT_AX_RedGlow",
+        "MAT_AX_VioletLens"
+      ],
+      "mesh_objects": 183,
+      "mesh_objects_by_uv_layers": {
+        "1": 183
+      },
+      "min_blender_m": [
+        -1.535,
+        -0.073,
+        0.0
+      ],
+      "nonfinite_uv0_triangles": 0,
+      "triangles": 25040,
+      "triangles_with_finite_uv0": 25040
+    }
+  },
+  "resource_catalog": {
+    "term": "weapon",
+    "combined_availability": [
+      "local",
+      "cloud_metadata",
+      "cloud_metadata"
+    ],
+    "local": 1,
+    "external": [
+      "freegame3d:model/anime-axe-kit",
+      "freegameui:ic_achievement_quest-retry-sword-loop"
+    ],
+    "commercial_rights_verified": 0
+  }
+}

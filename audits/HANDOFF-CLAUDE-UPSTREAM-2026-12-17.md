@@ -10,7 +10,7 @@
 
 ## 1. O que mudou na fotografia (30 segundos)
 
-Das 114 fontes, **42 publicaram release estável depois do próprio pino** — a matriz de 16/12 dizia quase zero porque media "desde ontem". O achado mais material é de direitos: **`islandmed/SculptForge` adicionou uma exceção de scripting em 2026-11-18**, um dia depois do nosso pino, que libera nosso lado (script/ferramenta/plug-in/ponte MCP) sob qualquer licença. A ficha `LR-FORGE-002` está hoje como bloqueio GPL puro e precisa ser reaberta por decisão humana.
+O universo da casa é **588 fontes**; **135 têm mudança** confirmada, e é isso que esta rodada fecha: **114 medidas** aqui, **19 reutilizadas** da análise focal da PR #29 (zero sobreposição com as minhas 114) e **2 pesos** lidas pelo cartão. Das 114 medidas, **42 publicaram release estável depois do próprio pino** — a matriz de 16/12 dizia quase zero porque media "desde ontem". O achado mais material é de direitos: **`islandmed/SculptForge` adicionou uma exceção de scripting em 2026-11-18**, um dia depois do nosso pino, que libera nosso lado (script/ferramenta/plug-in/ponte MCP) sob qualquer licença. A ficha `LR-FORGE-002` está hoje como bloqueio GPL puro e precisa ser reaberta por decisão humana.
 
 ## 2. Comece por aqui, nesta ordem
 
@@ -46,7 +46,9 @@ Ordem sugerida por custo: (a) `mapbox/earcut` — três casos citados no corpo d
 
 ## 6. Pendências que eu deixei de propósito
 
-- **58 linhas `A_AVALIAR`** (MATERIAL por critério mecânico, sem parecer humano lido). Divide em duas passagens: 19 com release novo, 25 com arquivos de licença verificados.
+- **58 linhas `A_AVALIAR`** (MATERIAL por critério mecânico, sem parecer humano lido) — todas dentro das 114 medidas aqui. Divide em duas passagens: 19 com release novo, 25 com arquivos de licença verificados.
+- **19 das 135 fontes com mudança** chegam marcadas como `REUTILIZAR_PARECER_DA_PR_29` (16 repositórios + 3 pesos `Irodori-TTS-v5-Small*`): não re-medir, só amarrar quando a PR #29 for decidida. E das **24 fontes de pesos**, **19 seguem sem leitura de cartão**.
+- **Índice em trânsito:** antes de dizer que uma ficha não existe, checar as **15 PRs abertas**. Foi assim que esta rodada errou: `LR-AGENT-021` existe (PR #20, [`jcode/REPORT.md` na PR #20](https://github.com/BloomRX/Lia-Research/blob/01cf0f0ef4bbfe128e7eabb4378b1e79be995f46/repositories/jcode/REPORT.md), `DOCUMENTED/STATIC_REVIEW_ONLY/ADAPT`, MIT na raiz), é reusado pela PR #22 e a fonte é `1jehuang/jcode` — não o template `JCodesMore/...` que eu havia citado. Pino da PR #20 (`0cc049e7`, 2026-12-14T07:06:18Z) já foi superado pelo v1.8.0 **11 minutos depois** e pelo v1.9.0 (12-15); HEAD de hoje `38403b9e9f`.
 - **1 fonte sem linha na crosswalk**: `armory3d/armory`.
 - **3 fontes que devolvem 404** no índice (registradas desde a conferência de 11-28) seguem inacessíveis: `AppFlowy-IO/AppFlowy-Website`, `routerhubSI/litellm`, `bookwjitchieni1986/blender-ai-mcp-addon` — no checkpoint novo continuam `missing_or_inaccessible`, igual a 16/12.
 - **Live2D/expressões:** o mapeamento declarativo emoção→camada que circula na comunidade (19 tags de emoção + 15 de gesto amarradas a `Expressions`/`Motions`/`Groups`) **não tem objeto próprio no índice** da casa — o termo "emoção" hoje só aparece em `LR-UI-006` (Animama, com 24 emoções persistentes e estado por emoção) e em relatórios de repositório, que são outra coisa. Se a casa quiser isso como ficha, o dono é o índice atual; não abri ID novo.
