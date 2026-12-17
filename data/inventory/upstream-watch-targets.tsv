@@ -133,6 +133,7 @@ UP-5bd7f73c3993	xinsir6/ControlNetPlus
 UP-5cba932599d1	AppFlowy-IO/AppFlowy-Builder
 UP-5d6ec8c80f91	KlingAIResearch/LivePortrait
 UP-5d747df0bb12	3DTopia/LGM
+UP-5f4a557c269e	waifucave/Mochi2D
 UP-5fbff355f01f	google/filament
 UP-61a55cd04238	open-mmlab/mmpose
 UP-6245fb86b4ca	backnotprop/prompt-tower
@@ -186,6 +187,7 @@ UP-7ebc9fa55ceb	TencentARC/PhotoMaker
 UP-7ff3058d64df	opf/openproject-backlogs
 UP-80534ef7838a	karpathy/arxiv-sanity-preserver
 UP-818efee524df	MemPalace/mempalace
+UP-81ea9279da5a	shino369/live2d-from-image
 UP-824ce5384ff1	increpare/bfxr
 UP-827df2cee684	nv-tlabs/kimodo
 UP-82b36c6526ba	opf/md-to-pdf
@@ -356,6 +358,7 @@ UP-df5238e0f6a8	moeru-ai/airi
 UP-dfaf3b35948b	MengTo/react-native-for-designers
 UP-e0b65e37250d	chatwoot/chatwoot
 UP-e11053824146	Coding-Solo/godot-mcp
+UP-e1cd36a2cda6	tsunehimatoi/psd2live
 UP-e1e62fdd2255	storytold/craft-libs
 UP-e3ee008bce55	dyad-sh/dyad
 UP-e40a8b8f4e84	effekseer/Effekseer
@@ -405,6 +408,7 @@ UP-fae5af0c8878	GraphiteEditor/Graphite
 UP-fbe6c137a8b9	MengTo/complete-shelf
 UP-fd337d95dc88	astack-tech/astack
 UP-fdac495597b4	storytold/vectorcraft
+UP-fe73985c11db	shino369/echan
 UP-feab19119aca	garrytan/g-harness-evals
 UP-ff7fabb94e61	openai/plugins
 UP-ff9b370db6eb	donmccurdy/glTF-Transform

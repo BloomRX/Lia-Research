@@ -36,3 +36,7 @@ Revisar changes com analysis_signal=true. Guardar o último checkpoint íntegro,
 ## Adendo de 2026-12-17
 
 As oito fontes do [adendo](ADENDO-2026-12-17.md) usam o mesmo arquivo de alvos, agora com 409 entradas. O [checkpoint parcial](../../data/inventory/upstream-checkpoint-2026-12-17-addendum.json) registra somente os oito itens novos. A próxima rodada semanal usa o checkpoint integral de 16/12 como predecessor até existir um checkpoint integral mais recente. Hindsight, Context Mode e OpenSky são os três P0 candidatos ao escopo diário, quando o ciclo for agendado.
+
+## Adendo echan de 2026-12-17
+
+O [adendo de companhia e interoperabilidade](ADENDO-ECHAN-2026-12-17.md) usa a mesma lista do watcher, agora com 413 alvos. O [suplemento echan](../../data/inventory/upstream-checkpoint-2026-12-17-echan.json) abrange quatro fontes. Ele registra o suplemento de oito fontes como predecessor para fins de rastreabilidade. A cadência semanal mantém o predecessor integral conforme o procedimento acima.
