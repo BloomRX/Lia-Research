@@ -8,7 +8,7 @@
 | Natureza | **triagem com parecer pontual**. Nada aqui foi executado contra os nossos produtos; nada foi instalado |
 | Gates da casa | `tools/validate.py`: 0 erros · `tools/build_catalog.py --check`: em dia (90 linhas) · `tools/test_validate.py`: ok (ver §8) |
 | Matriz | `data/inventory/upstream-deltas-2026-12-17.tsv` (114 linhas × 25 colunas) |
-| Evidência | `data/inventory/upstream-releases-post-pin-2026-12-17.tsv` · `data/inventory/upstream-license-files-2026-12-17.tsv` · `data/upstream/checkpoint-2026-12-17-semanal-401.json` |
+| Evidência | `data/inventory/upstream-releases-post-pin-2026-12-17.tsv` · `data/inventory/upstream-weights-2026-12-17.tsv` (as 2 fontes de pesos, fora das 114) · `data/upstream/checkpoint-2026-12-17-semanal-401.json` |
 | Ranking | `audits/UPSTREAM-RANKING-2026-12-17.md` (top 20) |
 | Handoff | `audits/HANDOFF-CLAUDE-UPSTREAM-2026-12-17.md` |
 | Decisão aberta | `decisions/PENDING/DR-0026-CALIBRACAO-CHECAGEM-DE-UPSTREAM.md` |
