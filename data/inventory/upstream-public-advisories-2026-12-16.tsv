@@ -1,0 +1,160 @@
+source	ghsa_id	cve_id	severity	published_at	updated_at	html_url
+aaif-goose/goose	GHSA-422j-768j-jmgx		high	2026-11-26T01:34:04Z	2026-11-26T01:34:05Z	https://github.com/aaif-goose/goose/security/advisories/GHSA-422j-768j-jmgx
+aaif-goose/goose	GHSA-5pvv-4hwj-j3mj		high	2026-11-26T01:34:50Z	2026-11-26T01:34:51Z	https://github.com/aaif-goose/goose/security/advisories/GHSA-5pvv-4hwj-j3mj
+aaif-goose/goose	GHSA-48cx-gcc2-3hmh		high	2026-11-26T01:34:23Z	2026-11-26T01:34:24Z	https://github.com/aaif-goose/goose/security/advisories/GHSA-48cx-gcc2-3hmh
+aaif-goose/goose	GHSA-r5pp-p5r8-466r	CVE-2026-72718	high	2026-07-24T13:01:25Z	2026-08-10T15:28:29Z	https://github.com/aaif-goose/goose/security/advisories/GHSA-r5pp-p5r8-466r
+AcademySoftwareFoundation/MaterialX	GHSA-qvf4-x3cp-jwhp	CVE-2026-57477	high	2026-12-03T01:39:44Z	2026-12-03T01:39:44Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-qvf4-x3cp-jwhp
+AcademySoftwareFoundation/MaterialX	GHSA-h47r-p8xf-mphc	CVE-2026-57478	high	2026-12-03T01:45:24Z	2026-12-03T01:45:24Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-h47r-p8xf-mphc
+AcademySoftwareFoundation/MaterialX	GHSA-wc2g-f5g9-9jpf	CVE-2026-57479	high	2026-12-03T01:50:05Z	2026-12-03T01:50:05Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-wc2g-f5g9-9jpf
+AcademySoftwareFoundation/MaterialX	GHSA-wx6g-fm6f-w822	CVE-2025-53009	low	2025-07-31T15:40:42Z	2025-08-01T15:43:08Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-wx6g-fm6f-w822
+AcademySoftwareFoundation/MaterialX	GHSA-3jhf-gxhr-q4cx	CVE-2025-53010	low	2025-07-31T15:41:12Z	2025-07-31T15:41:12Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-3jhf-gxhr-q4cx
+AcademySoftwareFoundation/MaterialX	GHSA-7qw8-3vmf-gj32	CVE-2025-53011	low	2025-07-31T15:41:50Z	2025-07-31T15:41:50Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-7qw8-3vmf-gj32
+AcademySoftwareFoundation/MaterialX	GHSA-qc2h-74x3-4v3w	CVE-2025-53012	low	2025-07-31T15:42:08Z	2025-07-31T15:42:08Z	https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-qc2h-74x3-4v3w
+AcademySoftwareFoundation/OpenColorIO	GHSA-66xr-9rgw-v6m8	CVE-2026-42450	high	2026-05-13T18:30:11Z	2026-05-13T18:30:11Z	https://github.com/AcademySoftwareFoundation/OpenColorIO/security/advisories/GHSA-66xr-9rgw-v6m8
+AcademySoftwareFoundation/OpenColorIO	GHSA-rxp3-rrgx-f547	CVE-2026-42450	high	2026-05-13T18:27:38Z	2026-05-13T18:27:38Z	https://github.com/AcademySoftwareFoundation/OpenColorIO/security/advisories/GHSA-rxp3-rrgx-f547
+AcademySoftwareFoundation/OpenColorIO	GHSA-28jr-x9w2-5pc4	CVE-2026-42450	high	2026-05-13T18:30:35Z	2026-05-13T18:30:35Z	https://github.com/AcademySoftwareFoundation/OpenColorIO/security/advisories/GHSA-28jr-x9w2-5pc4
+AcademySoftwareFoundation/OpenColorIO	GHSA-fgx7-35rr-5mx2	CVE-2026-42450	high	2026-05-13T18:32:10Z	2026-05-13T18:32:10Z	https://github.com/AcademySoftwareFoundation/OpenColorIO/security/advisories/GHSA-fgx7-35rr-5mx2
+akitaonrails/ai-memory	GHSA-m7mm-crc8-ffcq		medium	2026-12-03T02:08:04Z	2026-12-03T02:08:04Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-m7mm-crc8-ffcq
+akitaonrails/ai-memory	GHSA-qxwf-7hw8-qw28		low	2026-12-03T02:08:05Z	2026-12-03T02:08:05Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-qxwf-7hw8-qw28
+akitaonrails/ai-memory	GHSA-v4vw-rf7v-cxgf		medium	2026-12-03T02:08:51Z	2026-12-03T02:08:52Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-v4vw-rf7v-cxgf
+akitaonrails/ai-memory	GHSA-xj78-fp6w-8r74		medium	2026-11-15T19:49:02Z	2026-11-15T19:49:02Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-xj78-fp6w-8r74
+akitaonrails/ai-memory	GHSA-5xw9-4g32-84fr		low	2026-11-15T19:49:12Z	2026-11-15T19:49:12Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-5xw9-4g32-84fr
+akitaonrails/ai-memory	GHSA-qmg7-f7fg-rg4x		low	2026-11-13T04:47:27Z	2026-11-13T04:47:27Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-qmg7-f7fg-rg4x
+akitaonrails/ai-memory	GHSA-2wxx-chxj-f5vw		low	2026-11-10T04:06:38Z	2026-11-10T04:06:38Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-2wxx-chxj-f5vw
+akitaonrails/ai-memory	GHSA-w35v-rqwx-vq98		medium	2026-11-10T04:06:39Z	2026-11-10T04:06:39Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-w35v-rqwx-vq98
+akitaonrails/ai-memory	GHSA-fqfw-62f9-3jhw		medium	2026-11-08T20:24:11Z	2026-11-08T20:24:11Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-fqfw-62f9-3jhw
+akitaonrails/ai-memory	GHSA-462j-m6hw-9gpf		low	2026-11-08T20:24:24Z	2026-11-08T20:24:24Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-462j-m6hw-9gpf
+akitaonrails/ai-memory	GHSA-mhmf-rmgx-j388		medium	2026-11-08T20:24:26Z	2026-11-08T20:24:26Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-mhmf-rmgx-j388
+akitaonrails/ai-memory	GHSA-xfgc-hc4c-wj7h		medium	2026-11-08T20:24:26Z	2026-11-08T20:24:26Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-xfgc-hc4c-wj7h
+akitaonrails/ai-memory	GHSA-6pmr-q79m-87vp		low	2026-11-08T20:24:27Z	2026-11-08T20:24:27Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-6pmr-q79m-87vp
+akitaonrails/ai-memory	GHSA-f43g-26gw-x9pw		medium	2026-11-08T20:24:28Z	2026-11-08T20:24:28Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-f43g-26gw-x9pw
+akitaonrails/ai-memory	GHSA-h8wj-74hc-vjjp		low	2026-11-08T20:24:29Z	2026-11-08T20:24:29Z	https://github.com/akitaonrails/ai-memory/security/advisories/GHSA-h8wj-74hc-vjjp
+bitbonsai/mcpvault	GHSA-2rq3-fph9-7r5q		high	2026-12-01T10:54:29Z	2026-12-01T10:54:30Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-2rq3-fph9-7r5q
+bitbonsai/mcpvault	GHSA-mh7j-5mh9-pr4f		high	2026-12-01T09:14:38Z	2026-12-01T09:14:39Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-mh7j-5mh9-pr4f
+bitbonsai/mcpvault	GHSA-6p6m-m29v-3gc6		medium	2026-12-01T09:14:19Z	2026-12-01T09:14:19Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-6p6m-m29v-3gc6
+bitbonsai/mcpvault	GHSA-rm42-xq32-mp8x		high	2026-11-29T10:07:44Z	2026-11-29T10:07:45Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-rm42-xq32-mp8x
+bitbonsai/mcpvault	GHSA-97wj-cq79-2crq		medium	2026-10-23T07:15:21Z	2026-10-23T07:15:22Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-97wj-cq79-2crq
+bitbonsai/mcpvault	GHSA-9c83-rr99-vfwj	CVE-2026-57442	medium	2026-06-18T20:20:51Z	2026-06-24T14:58:54Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-9c83-rr99-vfwj
+bitbonsai/mcpvault	GHSA-j99q-93c9-h869	CVE-2026-57441	medium	2026-06-17T17:46:41Z	2026-06-24T14:58:29Z	https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-j99q-93c9-h869
+calcom/cal.diy	GHSA-7hg4-x4pr-3hrg	CVE-2026-23478	critical	2026-01-13T21:27:28Z	2026-01-13T21:38:31Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-7hg4-x4pr-3hrg
+calcom/cal.diy	GHSA-qjx2-5xqp-cpf4		critical	2025-12-07T14:53:31Z	2025-12-08T13:18:29Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-qjx2-5xqp-cpf4
+calcom/cal.diy	GHSA-9r3w-4j8q-pw98	CVE-2025-66489	critical	2025-12-03T10:05:56Z	2025-12-03T17:52:34Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-9r3w-4j8q-pw98
+calcom/cal.diy	GHSA-vgj7-76cw-h6f8		high	2024-12-04T16:51:15Z	2024-12-04T16:51:15Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-vgj7-76cw-h6f8
+calcom/cal.diy	GHSA-p3f6-52gv-cj7m		critical	2024-04-08T18:50:17Z	2024-04-08T18:50:17Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-p3f6-52gv-cj7m
+calcom/cal.diy	GHSA-cpf2-q635-xrwx	CVE-2023-37919	low	2023-07-21T16:43:19Z	2023-07-26T18:20:50Z	https://github.com/calcom/cal.diy/security/advisories/GHSA-cpf2-q635-xrwx
+chatwoot/chatwoot	GHSA-x288-jh8j-348c	CVE-2026-72719	medium	2026-07-16T07:11:26Z	2026-08-10T15:37:03Z	https://github.com/chatwoot/chatwoot/security/advisories/GHSA-x288-jh8j-348c
+chatwoot/chatwoot	GHSA-8qxm-4p4p-cfhm	CVE-2026-44707	medium	2026-05-05T12:39:30Z	2026-05-07T19:00:22Z	https://github.com/chatwoot/chatwoot/security/advisories/GHSA-8qxm-4p4p-cfhm
+chatwoot/chatwoot	GHSA-9pgm-75gg-6948	CVE-2026-44706	high	2026-05-05T11:14:50Z	2026-05-07T18:58:47Z	https://github.com/chatwoot/chatwoot/security/advisories/GHSA-9pgm-75gg-6948
+chatwoot/chatwoot	GHSA-g8f9-hh83-rcq9	CVE-2025-21628	critical	2025-01-09T04:12:53Z	2025-01-09T04:12:53Z	https://github.com/chatwoot/chatwoot/security/advisories/GHSA-g8f9-hh83-rcq9
+Coding-Solo/godot-mcp	GHSA-8jx2-rhfh-q928	CVE-2026-25546	high	2026-02-04T15:59:03Z	2026-02-04T15:59:03Z	https://github.com/Coding-Solo/godot-mcp/security/advisories/GHSA-8jx2-rhfh-q928
+Comfy-Org/ComfyUI	GHSA-rj8c-c4p8-3c5h	CVE-2026-56670	high	2026-07-15T21:49:45Z	2026-07-15T21:49:45Z	https://github.com/Comfy-Org/ComfyUI/security/advisories/GHSA-rj8c-c4p8-3c5h
+Comfy-Org/ComfyUI	GHSA-53g8-45wq-pcv8	CVE-2026-56672	high	2026-07-15T21:49:47Z	2026-07-15T21:49:47Z	https://github.com/Comfy-Org/ComfyUI/security/advisories/GHSA-53g8-45wq-pcv8
+Comfy-Org/ComfyUI	GHSA-rvxv-29p8-pxgq	CVE-2026-56673	high	2026-07-15T21:49:48Z	2026-07-15T21:49:48Z	https://github.com/Comfy-Org/ComfyUI/security/advisories/GHSA-rvxv-29p8-pxgq
+Comfy-Org/ComfyUI	GHSA-pj59-g5vv-74q4	CVE-2026-56671	high	2026-07-15T21:49:46Z	2026-07-15T21:49:46Z	https://github.com/Comfy-Org/ComfyUI/security/advisories/GHSA-pj59-g5vv-74q4
+danielgatis/rembg	GHSA-jx9g-mfxq-7hgv		medium	2026-12-09T18:37:40Z	2026-12-09T18:37:40Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-jx9g-mfxq-7hgv
+danielgatis/rembg	GHSA-qr6x-7v33-6qmg	CVE-2026-115924	high	2026-09-08T13:13:38Z	2026-10-26T19:21:33Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-qr6x-7v33-6qmg
+danielgatis/rembg	GHSA-5xrj-892h-hqc3		high	2026-12-09T18:28:33Z	2026-12-09T18:28:33Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-5xrj-892h-hqc3
+danielgatis/rembg	GHSA-9r52-rh6g-wr6j		medium	2026-07-18T12:48:12Z	2026-07-18T12:48:12Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-9r52-rh6g-wr6j
+danielgatis/rembg	GHSA-3wqj-33cg-xc48	CVE-2026-40086	medium	2026-04-09T23:10:57Z	2026-04-09T23:10:57Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-3wqj-33cg-xc48
+danielgatis/rembg	GHSA-55v6-g8pm-pw4c		medium	2026-04-09T23:11:17Z	2026-04-09T23:11:17Z	https://github.com/danielgatis/rembg/security/advisories/GHSA-55v6-g8pm-pw4c
+daytonaio/daytona	GHSA-fjv8-j4p5-cr9m	CVE-2026-54319	medium	2026-06-17T07:38:11Z	2026-06-17T07:38:11Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-fjv8-j4p5-cr9m
+daytonaio/daytona	GHSA-qxvm-pcfm-qc39	CVE-2026-54322	high	2026-06-09T09:12:44Z	2026-06-12T19:32:28Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-qxvm-pcfm-qc39
+daytonaio/daytona	GHSA-qwxf-2m7m-2m3x	CVE-2026-54324	medium	2026-06-16T11:06:36Z	2026-06-16T11:06:36Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-qwxf-2m7m-2m3x
+daytonaio/daytona	GHSA-ww63-pv5x-vfc8	CVE-2026-54321	high	2026-06-05T11:08:42Z	2026-06-12T19:32:18Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-ww63-pv5x-vfc8
+daytonaio/daytona	GHSA-m6hx-cffh-3f3h	CVE-2026-54320	high	2026-06-05T09:20:19Z	2026-06-12T19:32:03Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-m6hx-cffh-3f3h
+daytonaio/daytona	GHSA-375h-72g4-hc9c	CVE-2026-54323	medium	2026-06-09T09:24:08Z	2026-06-12T19:32:34Z	https://github.com/daytonaio/daytona/security/advisories/GHSA-375h-72g4-hc9c
+decolua/9router	GHSA-32gc-64m7-hj7v	CVE-2026-56682	medium	2026-07-16T08:26:03Z	2026-07-16T08:26:03Z	https://github.com/decolua/9router/security/advisories/GHSA-32gc-64m7-hj7v
+decolua/9router	GHSA-5mj8-gf6m-fhw8	CVE-2026-56681	high	2026-07-16T08:25:39Z	2026-07-16T08:25:39Z	https://github.com/decolua/9router/security/advisories/GHSA-5mj8-gf6m-fhw8
+decolua/9router	GHSA-8g4w-4ffg-8vgx	CVE-2026-56677	high	2026-07-16T08:24:50Z	2026-07-16T08:24:51Z	https://github.com/decolua/9router/security/advisories/GHSA-8g4w-4ffg-8vgx
+decolua/9router	GHSA-6mwv-4mrm-5p3m	CVE-2026-56678	medium	2026-07-10T09:06:32Z	2026-07-10T09:06:32Z	https://github.com/decolua/9router/security/advisories/GHSA-6mwv-4mrm-5p3m
+decolua/9router	GHSA-63p9-g54h-prrp	CVE-2026-62312	high	2026-07-10T09:06:18Z	2026-07-13T21:53:10Z	https://github.com/decolua/9router/security/advisories/GHSA-63p9-g54h-prrp
+decolua/9router	GHSA-vmjq-hvgq-2wv4	CVE-2026-56679	high	2026-07-10T08:57:12Z	2026-07-10T08:57:12Z	https://github.com/decolua/9router/security/advisories/GHSA-vmjq-hvgq-2wv4
+decolua/9router	GHSA-x5c9-v98j-722r	CVE-2026-56675	high	2026-07-07T09:48:36Z	2026-07-07T10:06:07Z	https://github.com/decolua/9router/security/advisories/GHSA-x5c9-v98j-722r
+decolua/9router	GHSA-cmhj-wh2f-9cgx	CVE-2026-56676	high	2026-07-07T09:48:08Z	2026-07-07T10:07:00Z	https://github.com/decolua/9router/security/advisories/GHSA-cmhj-wh2f-9cgx
+decolua/9router	GHSA-86m2-fcxq-5q7c	CVE-2026-55641	high	2026-07-07T09:47:57Z	2026-07-07T09:47:57Z	https://github.com/decolua/9router/security/advisories/GHSA-86m2-fcxq-5q7c
+decolua/9router	GHSA-8gmq-j984-vp4r	CVE-2026-55638	high	2026-07-07T09:47:27Z	2026-07-07T09:47:27Z	https://github.com/decolua/9router/security/advisories/GHSA-8gmq-j984-vp4r
+decolua/9router	GHSA-qj3v-64wj-q825		high	2026-07-03T08:13:09Z	2026-07-22T19:09:01Z	https://github.com/decolua/9router/security/advisories/GHSA-qj3v-64wj-q825
+decolua/9router	GHSA-qvfm-67h2-2qfx	CVE-2026-55500	critical	2026-06-20T03:32:51Z	2026-07-22T19:08:56Z	https://github.com/decolua/9router/security/advisories/GHSA-qvfm-67h2-2qfx
+decolua/9router	GHSA-7cfm-pqrj-xgq7	CVE-2026-55501	high	2026-06-20T03:34:45Z	2026-06-20T10:13:38Z	https://github.com/decolua/9router/security/advisories/GHSA-7cfm-pqrj-xgq7
+decolua/9router	GHSA-4922-8r65-fq26		critical	2026-07-03T08:10:30Z	2026-07-03T08:10:30Z	https://github.com/decolua/9router/security/advisories/GHSA-4922-8r65-fq26
+decolua/9router	GHSA-6g2f-w7g3-77vf	CVE-2026-49353	high	2026-06-13T03:27:30Z	2026-06-13T03:27:30Z	https://github.com/decolua/9router/security/advisories/GHSA-6g2f-w7g3-77vf
+dyad-sh/dyad	GHSA-pqj5-w36j-2839		high	2026-09-28T20:14:02Z	2026-09-28T20:14:02Z	https://github.com/dyad-sh/dyad/security/advisories/GHSA-pqj5-w36j-2839
+dyad-sh/dyad	GHSA-642q-m3h2-7ffw		high	2026-05-13T18:42:39Z	2026-05-13T18:42:39Z	https://github.com/dyad-sh/dyad/security/advisories/GHSA-642q-m3h2-7ffw
+dyad-sh/dyad	GHSA-82fp-gx29-385v		medium	2026-05-06T20:06:29Z	2026-05-06T20:06:29Z	https://github.com/dyad-sh/dyad/security/advisories/GHSA-82fp-gx29-385v
+dyad-sh/dyad	GHSA-7fxm-c5xx-7vpq	CVE-2025-58766	critical	2025-09-17T17:13:53Z	2025-09-17T17:13:53Z	https://github.com/dyad-sh/dyad/security/advisories/GHSA-7fxm-c5xx-7vpq
+elementalsouls/Claude-BugHunter	GHSA-4wf7-g5hc-fwv5		medium	2026-11-29T23:49:53Z	2026-11-29T23:49:53Z	https://github.com/elementalsouls/Claude-BugHunter/security/advisories/GHSA-4wf7-g5hc-fwv5
+elementalsouls/Claude-BugHunter	GHSA-pmmw-qpcm-xcgj		high	2026-11-29T23:49:47Z	2026-11-29T23:49:47Z	https://github.com/elementalsouls/Claude-BugHunter/security/advisories/GHSA-pmmw-qpcm-xcgj
+elementalsouls/Claude-BugHunter	GHSA-vf2h-gj32-wqpj		medium	2026-11-29T23:49:53Z	2026-11-29T23:49:53Z	https://github.com/elementalsouls/Claude-BugHunter/security/advisories/GHSA-vf2h-gj32-wqpj
+elementalsouls/Claude-BugHunter	GHSA-7r2g-4cwq-g66g		low	2026-11-29T23:51:29Z	2026-11-29T23:51:29Z	https://github.com/elementalsouls/Claude-BugHunter/security/advisories/GHSA-7r2g-4cwq-g66g
+elementalsouls/Claude-BugHunter	GHSA-9583-mjmp-hpcj		medium	2026-11-25T23:14:45Z	2026-11-25T23:14:45Z	https://github.com/elementalsouls/Claude-BugHunter/security/advisories/GHSA-9583-mjmp-hpcj
+garrytan/gbrain	GHSA-w75f-h78f-rh4c		low	2026-11-10T14:17:31Z	2026-11-10T14:17:31Z	https://github.com/garrytan/gbrain/security/advisories/GHSA-w75f-h78f-rh4c
+garrytan/gstack	GHSA-249x-w96r-pw6c		high	2026-10-20T17:49:11Z	2026-10-21T18:17:20Z	https://github.com/garrytan/gstack/security/advisories/GHSA-249x-w96r-pw6c
+homeassistant-ai/ha-mcp	GHSA-prrg-fp57-vcx4		medium	2026-10-24T21:30:02Z	2026-10-24T21:30:02Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-prrg-fp57-vcx4
+homeassistant-ai/ha-mcp	GHSA-mx64-982r-65vg		medium	2026-07-19T00:48:45Z	2026-07-19T00:48:45Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-mx64-982r-65vg
+homeassistant-ai/ha-mcp	GHSA-q855-8rh5-jfgq		medium	2026-05-31T23:27:03Z	2026-06-07T17:04:45Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-q855-8rh5-jfgq
+homeassistant-ai/ha-mcp	GHSA-g39v-cvjh-8fpf		medium	2026-05-08T22:19:18Z	2026-05-08T22:19:18Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-g39v-cvjh-8fpf
+homeassistant-ai/ha-mcp	GHSA-fmfg-9g7c-3vq7	CVE-2026-32111	medium	2026-03-11T02:33:02Z	2026-03-11T14:41:59Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-fmfg-9g7c-3vq7
+homeassistant-ai/ha-mcp	GHSA-pf93-j98v-25pv	CVE-2026-32112	medium	2026-03-11T02:33:29Z	2026-03-11T14:42:35Z	https://github.com/homeassistant-ai/ha-mcp/security/advisories/GHSA-pf93-j98v-25pv
+infiniflow/ragflow	GHSA-c6q8-23rp-32cv	CVE-2026-119337	high	2026-10-05T04:38:35Z	2026-10-30T20:09:41Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-c6q8-23rp-32cv
+infiniflow/ragflow	GHSA-wpg4-h5g2-jxm6	CVE-2026-45312	critical	2026-05-09T05:50:23Z	2026-05-11T22:06:15Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-wpg4-h5g2-jxm6
+infiniflow/ragflow	GHSA-vvwj-fvwh-4whx	CVE-2026-28797	critical	2026-04-01T04:03:43Z	2026-04-14T06:02:38Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-vvwj-fvwh-4whx
+infiniflow/ragflow	GHSA-v7cf-w7gj-pgf4	CVE-2026-24770	critical	2026-01-27T08:38:46Z	2026-01-27T15:43:04Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-v7cf-w7gj-pgf4
+infiniflow/ragflow	GHSA-8xw3-v6c2-j84j	CVE-2025-68700	high	2025-12-31T12:30:41Z	2025-12-31T12:30:41Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-8xw3-v6c2-j84j
+infiniflow/ragflow	GHSA-9j5g-g4xm-57w7	CVE-2025-69286	critical	2025-12-31T12:31:11Z	2025-12-31T16:39:44Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-9j5g-g4xm-57w7
+infiniflow/ragflow	GHSA-3gqj-66qm-25jq	CVE-2025-27135	critical	2025-02-25T04:14:24Z	2025-04-14T09:04:22Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-3gqj-66qm-25jq
+infiniflow/ragflow	GHSA-wc5v-g79p-7hch	CVE-2025-25282	high	2025-02-21T06:32:17Z	2025-02-21T23:57:26Z	https://github.com/infiniflow/ragflow/security/advisories/GHSA-wc5v-g79p-7hch
+l0ng-ai/openidea	GHSA-r57w-grff-qmwq		high	2026-12-06T21:56:24Z	2026-12-06T21:56:24Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-r57w-grff-qmwq
+l0ng-ai/openidea	GHSA-wf7m-c7jw-7h79		high	2026-12-06T21:56:27Z	2026-12-06T21:56:27Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-wf7m-c7jw-7h79
+l0ng-ai/openidea	GHSA-rvmv-5q32-j2xr		high	2026-12-06T21:56:23Z	2026-12-06T21:56:23Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-rvmv-5q32-j2xr
+l0ng-ai/openidea	GHSA-8943-x5m8-wrh4		high	2026-12-06T21:56:26Z	2026-12-06T21:56:26Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-8943-x5m8-wrh4
+l0ng-ai/openidea	GHSA-4pqm-g5h4-jq3h		high	2026-12-06T21:56:22Z	2026-12-06T21:56:22Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-4pqm-g5h4-jq3h
+l0ng-ai/openidea	GHSA-66g7-f2pq-rxr5		high	2026-12-06T21:56:21Z	2026-12-06T21:56:21Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-66g7-f2pq-rxr5
+l0ng-ai/openidea	GHSA-hwjm-gpgp-c92v		high	2026-12-03T06:02:29Z	2026-12-03T06:02:29Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-hwjm-gpgp-c92v
+l0ng-ai/openidea	GHSA-mg6x-25v6-7865		high	2026-12-06T21:56:28Z	2026-12-06T21:56:28Z	https://github.com/l0ng-ai/openidea/security/advisories/GHSA-mg6x-25v6-7865
+leejet/stable-diffusion.cpp	GHSA-v2m4-h57v-fr6w	CVE-2026-70660	medium	2026-09-27T13:47:15Z	2026-09-27T13:47:15Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-v2m4-h57v-fr6w
+leejet/stable-diffusion.cpp	GHSA-6q7q-2v9c-x8m7	CVE-2026-70659	high	2026-09-27T13:45:54Z	2026-09-27T13:45:54Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-6q7q-2v9c-x8m7
+leejet/stable-diffusion.cpp	GHSA-rx4w-x86j-vx57	CVE-2026-47748	medium	2026-05-22T17:11:04Z	2026-05-22T17:11:04Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-rx4w-x86j-vx57
+leejet/stable-diffusion.cpp	GHSA-v37x-jwp7-mcvc	CVE-2026-47750	high	2026-05-22T17:11:25Z	2026-05-22T17:11:25Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-v37x-jwp7-mcvc
+leejet/stable-diffusion.cpp	GHSA-2c29-5hxg-fv9g	CVE-2026-47749	high	2026-05-22T17:11:36Z	2026-05-22T17:11:36Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-2c29-5hxg-fv9g
+leejet/stable-diffusion.cpp	GHSA-mghm-5mqc-pwmp	CVE-2026-47747	high	2026-05-22T17:10:35Z	2026-05-22T17:10:35Z	https://github.com/leejet/stable-diffusion.cpp/security/advisories/GHSA-mghm-5mqc-pwmp
+loopx-project/loopx	GHSA-2225-fc9v-43cv		high	2026-08-12T16:55:07Z	2026-08-17T03:38:00Z	https://github.com/loopx-project/loopx/security/advisories/GHSA-2225-fc9v-43cv
+loopx-project/loopx	GHSA-c42j-vw98-9jqm		high	2026-08-12T16:55:08Z	2026-08-17T03:38:03Z	https://github.com/loopx-project/loopx/security/advisories/GHSA-c42j-vw98-9jqm
+loopx-project/loopx	GHSA-hfmf-6xvq-9jw6		high	2026-08-12T16:55:00Z	2026-08-17T03:38:05Z	https://github.com/loopx-project/loopx/security/advisories/GHSA-hfmf-6xvq-9jw6
+loopx-project/loopx	GHSA-vx2m-gpq4-8j5q	CVE-2026-108372	high	2026-08-12T16:55:09Z	2026-10-13T14:41:23Z	https://github.com/loopx-project/loopx/security/advisories/GHSA-vx2m-gpq4-8j5q
+loopx-project/loopx	GHSA-p7c9-q3rc-f4f5		medium	2026-08-12T16:55:10Z	2026-08-17T03:38:09Z	https://github.com/loopx-project/loopx/security/advisories/GHSA-p7c9-q3rc-f4f5
+MemPalace/mempalace	GHSA-7qpw-4fjh-7g82		medium	2026-09-15T23:43:03Z	2026-09-16T00:12:27Z	https://github.com/MemPalace/mempalace/security/advisories/GHSA-7qpw-4fjh-7g82
+moeru-ai/airi	GHSA-h2xc-w722-j227		medium	2026-03-23T08:55:20Z	2026-03-23T08:55:20Z	https://github.com/moeru-ai/airi/security/advisories/GHSA-h2xc-w722-j227
+moeru-ai/airi	GHSA-fvf7-wrqx-3m6c		critical	2025-12-19T09:30:44Z	2026-01-10T07:17:56Z	https://github.com/moeru-ai/airi/security/advisories/GHSA-fvf7-wrqx-3m6c
+moeru-ai/airi	GHSA-9832-f8jx-hw6f	CVE-2025-59053	critical	2025-09-11T15:59:42Z	2025-09-11T16:01:03Z	https://github.com/moeru-ai/airi/security/advisories/GHSA-9832-f8jx-hw6f
+opf/openproject	GHSA-2292-2q7f-ghgj		medium	2026-12-10T14:09:50Z	2026-12-10T14:09:50Z	https://github.com/opf/openproject/security/advisories/GHSA-2292-2q7f-ghgj
+opf/openproject	GHSA-c863-hjph-wgxg		medium	2026-12-03T09:26:18Z	2026-12-03T09:26:18Z	https://github.com/opf/openproject/security/advisories/GHSA-c863-hjph-wgxg
+opf/openproject	GHSA-ghh9-9qg3-hpq2		low	2026-12-03T09:26:20Z	2026-12-03T09:26:20Z	https://github.com/opf/openproject/security/advisories/GHSA-ghh9-9qg3-hpq2
+opf/openproject	GHSA-vmfv-x222-v344		medium	2026-12-03T09:26:28Z	2026-12-03T09:26:28Z	https://github.com/opf/openproject/security/advisories/GHSA-vmfv-x222-v344
+opf/openproject	GHSA-f2g6-vjcp-29xq		medium	2026-12-03T09:26:19Z	2026-12-03T09:26:19Z	https://github.com/opf/openproject/security/advisories/GHSA-f2g6-vjcp-29xq
+opf/openproject	GHSA-w5j7-48mg-xfph		medium	2026-12-03T09:26:29Z	2026-12-03T09:26:29Z	https://github.com/opf/openproject/security/advisories/GHSA-w5j7-48mg-xfph
+opf/openproject	GHSA-3q65-cpc8-6355		medium	2026-12-03T09:26:12Z	2026-12-03T09:26:12Z	https://github.com/opf/openproject/security/advisories/GHSA-3q65-cpc8-6355
+opf/openproject	GHSA-hxxx-g3gp-2mmx		high	2026-12-03T09:26:25Z	2026-12-03T09:26:25Z	https://github.com/opf/openproject/security/advisories/GHSA-hxxx-g3gp-2mmx
+opf/openproject	GHSA-ppmw-74cv-cr98		medium	2026-12-03T09:26:27Z	2026-12-03T09:26:27Z	https://github.com/opf/openproject/security/advisories/GHSA-ppmw-74cv-cr98
+opf/openproject	GHSA-95w7-p5jc-mq6w		medium	2026-12-03T09:26:16Z	2026-12-03T09:26:16Z	https://github.com/opf/openproject/security/advisories/GHSA-95w7-p5jc-mq6w
+opf/openproject	GHSA-8w3p-gv4j-478w		low	2026-12-03T09:26:15Z	2026-12-03T09:26:15Z	https://github.com/opf/openproject/security/advisories/GHSA-8w3p-gv4j-478w
+opf/openproject	GHSA-h2gr-2496-4756		medium	2026-12-03T09:26:21Z	2026-12-03T09:26:21Z	https://github.com/opf/openproject/security/advisories/GHSA-h2gr-2496-4756
+opf/openproject	GHSA-hg98-84jc-26px		medium	2026-11-19T10:51:41Z	2026-11-19T10:51:41Z	https://github.com/opf/openproject/security/advisories/GHSA-hg98-84jc-26px
+opf/openproject	GHSA-hm9j-pvp8-5jwf		medium	2026-12-03T09:26:22Z	2026-12-03T09:26:22Z	https://github.com/opf/openproject/security/advisories/GHSA-hm9j-pvp8-5jwf
+opf/openproject	GHSA-hrw9-6pqq-mmrq		low	2026-11-19T10:51:26Z	2026-11-19T10:51:26Z	https://github.com/opf/openproject/security/advisories/GHSA-hrw9-6pqq-mmrq
+pipecat-ai/pipecat	GHSA-hqm2-cfx2-2vgh	CVE-2026-102682	medium	2026-09-29T17:39:30Z	2026-09-29T17:39:30Z	https://github.com/pipecat-ai/pipecat/security/advisories/GHSA-hqm2-cfx2-2vgh
+pipecat-ai/pipecat	GHSA-j8cv-x86q-rj85	CVE-2026-54695	high	2026-06-17T14:39:37Z	2026-10-14T11:50:32Z	https://github.com/pipecat-ai/pipecat/security/advisories/GHSA-j8cv-x86q-rj85
+pipecat-ai/pipecat	GHSA-3363-2ph6-35wh	CVE-2026-44716	high	2026-05-15T02:17:30Z	2026-05-15T02:17:30Z	https://github.com/pipecat-ai/pipecat/security/advisories/GHSA-3363-2ph6-35wh
+pipecat-ai/pipecat	GHSA-c2jg-5cp7-6wc7	CVE-2025-62373	critical	2026-04-23T12:55:15Z	2026-04-23T12:56:31Z	https://github.com/pipecat-ai/pipecat/security/advisories/GHSA-c2jg-5cp7-6wc7
+PixarAnimationStudios/OpenUSD	GHSA-qgc5-vc49-x7jw		high	2026-10-30T16:28:43Z	2026-10-30T16:28:43Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-qgc5-vc49-x7jw
+PixarAnimationStudios/OpenUSD	GHSA-5hf7-7jmm-gqcf		high	2026-10-30T16:29:08Z	2026-10-30T16:29:08Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-5hf7-7jmm-gqcf
+PixarAnimationStudios/OpenUSD	GHSA-8878-wr6v-j5cm		medium	2026-07-30T21:59:39Z	2026-07-30T21:59:39Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-8878-wr6v-j5cm
+PixarAnimationStudios/OpenUSD	GHSA-75r4-2rhh-hrxw	CVE-2026-92211	high	2026-10-30T16:27:48Z	2026-10-30T16:27:48Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-75r4-2rhh-hrxw
+PixarAnimationStudios/OpenUSD	GHSA-2mw3-69cm-cv25		high	2026-03-02T22:48:32Z	2026-03-02T22:50:51Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-2mw3-69cm-cv25
+PixarAnimationStudios/OpenUSD	GHSA-pvgg-c3xw-vv6r		high	2026-03-02T22:48:55Z	2026-03-02T22:50:33Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-pvgg-c3xw-vv6r
+PixarAnimationStudios/OpenUSD	GHSA-hrc9-fjcq-8gpp		high	2026-03-02T22:49:37Z	2026-03-02T22:49:37Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-hrc9-fjcq-8gpp
+PixarAnimationStudios/OpenUSD	GHSA-2f7j-g9pr-pr8f		high	2026-03-02T22:50:00Z	2026-03-02T22:50:00Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-2f7j-g9pr-pr8f
+PixarAnimationStudios/OpenUSD	GHSA-q75h-g2h7-fgxg		medium	2025-09-03T00:35:26Z	2025-09-03T00:35:26Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-q75h-g2h7-fgxg
+PixarAnimationStudios/OpenUSD	GHSA-58p5-r2f6-g2cj		critical	2025-09-03T02:46:00Z	2025-09-03T02:46:00Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-58p5-r2f6-g2cj
+PixarAnimationStudios/OpenUSD	GHSA-grjp-54v3-c442		medium	2025-10-29T20:34:51Z	2025-10-29T20:34:51Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-grjp-54v3-c442
+PixarAnimationStudios/OpenUSD	GHSA-8wwg-27mq-f669		critical	2025-09-03T02:44:20Z	2025-09-03T02:44:20Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-8wwg-27mq-f669
+PixarAnimationStudios/OpenUSD	GHSA-4j7j-gm3f-m63w		critical	2024-10-30T21:12:47Z	2024-10-30T21:12:47Z	https://github.com/PixarAnimationStudios/OpenUSD/security/advisories/GHSA-4j7j-gm3f-m63w

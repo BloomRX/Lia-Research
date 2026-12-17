@@ -1,0 +1,14 @@
+pr	branch	head	titulo
+28	arena/magmadev-video-2026-12-16	0e07f6c5879cc3e1dd0e62a05efc5d623d597be4	Registra achados MagmaDev e deduplica image-to-live2d na bancada F01
+27	arena/radar-gamedev-links-2026-12-16	02d6a5d86a3ba7a266c6d21db6e0598ff23e0029	LR-FORGE-067 · radar GameDev com 25 referências e prova jsfxr
+26	research/forge-animo-blender-20261216	2db4da4f2b7dfc9cb180c9003b644540f3ba84da	Triagem Forge · Animo for Blender 1.1.1 BETA
+25	arena/auditoria-arquitetural-lia-2026-12-16	664c08c922d9de4f8318c508771b78a5d2a38dfb	Consolida auditoria arquitetural Lia e adendo P0 dos pilotos 03–07
+24	arena/hajime-tsui-010-2026-12-15	bc61b7c35cbd882d90107e1e3db30d5f28228ae2	LR-FORGE-060 · Tsui v0.10 e regressão visual na bancada F01
+23	arena/nolang-image-to-live2d-2026-12-15	ae617ec592c4650c13d26bb723e8620d9259c1d2	Investiga NoLang Image-to-Live2D e consolida Gemini R5
+22	arena/alethe-upstream-2026-12-15	9516acbe63ebf32d48a979c32896774f2403cdae	LR-CMP-009 · Alethe upstream e estratégia seletiva de migração
+21	arena/engenharia-multiagente-2026-12-15	1b21131a58a47eb0ce8c7cf0a6fa2b9ad8dacf90	LR-CMP-008 · Engenharia multiagente e qualidade baseada em evidência
+20	arena/indice-transferencia-2026-12-15	01cf0f0ef4bbfe128e7eabb4378b1e79be995f46	Recupera análise do JCode e indexa entregas recentes
+19	arena/radar-x-2026-12-14	037e00267e99b46536e80e2ffce62c947c627f24	Consolida radar Gemini do X de 14 de dezembro
+18	arena/video-sprites-t11	f6b672c9669d7e6984cd6cea77adf1ae66403340	Investiga produção 2D e vídeo para sprites no T11
+17	arena/upstream-e-companions	cad3bbfff76926b316209a8a2b161c51c2e6a00c	Reaudita o catálogo e inclui AIRI e companions
+16	arena/missao-07-transferencia	5e635eacf69ee585c51ae1aa8dbccae5fd955fc7	Fecha a pesquisa Stefan e preserva as provas da missão 07

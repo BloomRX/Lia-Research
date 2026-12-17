@@ -1,0 +1,150 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-5f4a557c269e",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-81ea9279da5a",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-e1cd36a2cda6",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-fe73985c11db",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "8ff4dabebd979e14c813ec6ebec6bcb3ecf08b0cc4ac533457202ae7c2cff42b",
+  "observed_at": "2026-12-17T12:37:01+00:00",
+  "previous_sha256": "6c58d05b15f616c061755190ca9f32b1b5bd15456b2d11a48d8a5f0bee64587c",
+  "records": [
+    {
+      "id": "UP-5f4a557c269e",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "waifucave/Mochi2D",
+        "disabled": false,
+        "head": "c9076b1e1454332750061774a80dccf999231264",
+        "head_committed_at": "2026-12-10T17:45:05Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-10T17:46:18Z",
+        "repository_id": "R_kgDOVvozpQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "waifucave/Mochi2D",
+      "status": "ok"
+    },
+    {
+      "id": "UP-81ea9279da5a",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "shino369/live2d-from-image",
+        "disabled": false,
+        "head": "151370d86e8ae969c827e16e540b6d611adbcd30",
+        "head_committed_at": "2026-12-14T09:23:05Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-14T09:23:07Z",
+        "repository_id": "R_kgDOWRPkpQ",
+        "stable": {
+          "published_at": "2026-12-13T15:20:13Z",
+          "tag": "v1.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-13T14:39:42Z",
+          "name": "v1.0",
+          "oid": "772d0caf2a6099f7eb4bdd360235d439ffcf4506",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "shino369/live2d-from-image",
+      "status": "ok"
+    },
+    {
+      "id": "UP-e1cd36a2cda6",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "tsunehimatoi/psd2live",
+        "disabled": false,
+        "head": "52ecd2846ecfd352c47764ee4d03dfc9a1d77ccb",
+        "head_committed_at": "2026-12-17T12:09:30Z",
+        "license": "GPL-3.0",
+        "prerelease": {
+          "published_at": "2026-12-13T09:23:56Z",
+          "tag": "v3.12.0"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-17T12:14:30Z",
+        "repository_id": "R_kgDOUMpUkA",
+        "stable": {
+          "published_at": "2026-12-16T06:20:22Z",
+          "tag": "v3.15.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-16T05:49:07Z",
+          "name": "v3.15.0",
+          "oid": "89f4177bad45173b3b6cf0c263b2a8c967f97cb9",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "tsunehimatoi/psd2live",
+      "status": "ok"
+    },
+    {
+      "id": "UP-fe73985c11db",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "shino369/echan",
+        "disabled": false,
+        "head": "9f921936d541e080cbb4aa902a3add72fc9d10b6",
+        "head_committed_at": "2026-12-17T03:47:29Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-17T03:47:36Z",
+        "repository_id": "R_kgDOWSppQQ",
+        "stable": {
+          "published_at": "2026-12-17T03:47:36Z",
+          "tag": "v0.3.1"
+        },
+        "tag_sample": {
+          "date": "2026-12-17T03:47:29Z",
+          "name": "v0.3.1",
+          "oid": "9f921936d541e080cbb4aa902a3add72fc9d10b6",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "shino369/echan",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

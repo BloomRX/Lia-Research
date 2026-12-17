@@ -4,6 +4,7 @@
     python3 tools/check_upstream.py write                 # escreve data/inventory/upstream-reaudit-<hoje>.tsv
     python3 tools/check_upstream.py write --date 2026-11-28
     python3 tools/check_upstream.py          # imprime na tela
+    python3 tools/check_upstream.py snapshot --input fontes.tsv --output checkpoint.json
 
 Faz só leitura pública (`gh api`, sem credencial pessoal, sem clone). Registra
 existência, branch padrão, SHA atual, licença declarada pela API, data do último
@@ -128,6 +129,10 @@ def objects() -> dict[str, tuple[str, str, str]]:
 def main() -> int:
     global OUT
     args = sys.argv[1:]
+    if args[:1] == ["snapshot"]:
+        from upstream_snapshot import main as snapshot_main
+
+        return snapshot_main(args[1:])
     for i, a in enumerate(args):
         if a == "--date" and i + 1 < len(args):
             OUT = os.path.join(ROOT, "data/inventory/upstream-reaudit-%s.tsv" % args[i + 1])

@@ -1,0 +1,278 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-06114bc91dbb",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-0a74c942a5d7",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-29509e802482",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-5138f40ce2ab",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-720decdc7219",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-7568919dc954",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-8537a712af73",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-d772894183f6",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "a28d42ea45ccbec133d655166adbaaba5a01aedee23e6166d15cc216f596bb0a",
+  "observed_at": "2026-12-17T05:51:57+00:00",
+  "previous_sha256": "a4b9a66cdc0715df77336dece089cd035684ec81d2da058f48d1c995221fb97e",
+  "records": [
+    {
+      "id": "UP-06114bc91dbb",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "shanraisshan/claude-code-best-practice",
+        "disabled": false,
+        "head": "cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+        "head_committed_at": "2026-12-16T06:33:17Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-17T03:37:48Z",
+        "repository_id": "R_kgDOQM0_hQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "shanraisshan/claude-code-best-practice",
+      "status": "ok"
+    },
+    {
+      "id": "UP-0a74c942a5d7",
+      "metadata": {
+        "archived": false,
+        "branch": "release",
+        "canonical_source": "rfgplk/fibmalloc",
+        "disabled": false,
+        "head": "469e8522e92e5886df754ce68990c67d3e2c1fb8",
+        "head_committed_at": "2026-12-16T21:48:36Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-16T21:48:41Z",
+        "repository_id": "R_kgDOWUt07w",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "rfgplk/fibmalloc",
+      "status": "ok"
+    },
+    {
+      "id": "UP-29509e802482",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "mksglu/context-mode",
+        "disabled": false,
+        "head": "abf0e862ecea42e120a318abb7736d25c47a1bf3",
+        "head_committed_at": "2026-12-17T03:23:45Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-17T03:23:46Z",
+        "repository_id": "R_kgDORWiFDA",
+        "stable": {
+          "published_at": "2026-12-16T12:58:57Z",
+          "tag": "v2.2.21"
+        },
+        "tag_sample": {
+          "date": "2026-12-16T12:58:40Z",
+          "name": "v2.2.21",
+          "oid": "88ecf757b255ca674a66520abca778826defa094",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "mksglu/context-mode",
+      "status": "ok"
+    },
+    {
+      "id": "UP-5138f40ce2ab",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "magnitudedev/magnitude",
+        "disabled": false,
+        "head": "1c317ad45851a8d34c29012d4fc6db3f77b59b33",
+        "head_committed_at": "2026-12-17T03:33:49Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-17T04:33:55Z",
+        "repository_id": "R_kgDOS4cbDA",
+        "stable": {
+          "published_at": "2026-12-17T04:33:55Z",
+          "tag": "@magnitudedev/cli@0.3.36"
+        },
+        "tag_sample": {
+          "date": "2026-12-17T03:33:49Z",
+          "name": "@magnitudedev/cli@0.3.36",
+          "oid": "1c317ad45851a8d34c29012d4fc6db3f77b59b33",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "magnitudedev/magnitude",
+      "status": "ok"
+    },
+    {
+      "id": "UP-720decdc7219",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "saadkamal/opensky",
+        "disabled": false,
+        "head": "6f30a269d2c456c131eec6325176f73a02a6762c",
+        "head_committed_at": "2026-12-17T05:31:18Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-17T05:31:18Z",
+        "repository_id": "R_kgDOWToFSg",
+        "stable": {
+          "published_at": "2026-12-16T14:11:08Z",
+          "tag": "v0.8.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-16T14:04:53Z",
+          "name": "v0.8.0",
+          "oid": "5bace4ef359b3053426c58c8bf9392be1a407154",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "saadkamal/opensky",
+      "status": "ok"
+    },
+    {
+      "id": "UP-7568919dc954",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "hindsightai/hindsight",
+        "disabled": false,
+        "head": "c48e03cb5a40892b520a85688cea0569a357c4c8",
+        "head_committed_at": "2026-12-16T16:43:22Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-16T18:01:54Z",
+        "repository_id": "R_kgDOQMFwdQ",
+        "stable": {
+          "published_at": "2026-12-10T17:25:53Z",
+          "tag": "v1.3.2"
+        },
+        "tag_sample": {
+          "date": "2026-12-15T16:15:28+01:00",
+          "name": "integrations/openclaw/v1.3.0",
+          "oid": "40a473e7ef5729945fe6cdc36431ec0cedd13d86",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "hindsightai/hindsight",
+      "status": "ok"
+    },
+    {
+      "id": "UP-8537a712af73",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "Koimsurai/Arke",
+        "disabled": false,
+        "head": "2488504b57cdae68ce36e08374b39c6efdc27b37",
+        "head_committed_at": "2026-12-16T08:22:33Z",
+        "license": "AGPL-3.0",
+        "prerelease": {
+          "published_at": "2026-12-15T17:47:47Z",
+          "tag": "v0.13.2-rc.2"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-17T05:13:27Z",
+        "repository_id": "R_kgDOVnVEdg",
+        "stable": {
+          "published_at": "2026-12-15T19:10:32Z",
+          "tag": "v0.13.2"
+        },
+        "tag_sample": {
+          "date": "2026-12-16T02:49:42+08:00",
+          "name": "v0.13.2",
+          "oid": "0fa731a3d10178e0289a245b3b492f145e467b92",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Koimsurai/Arke",
+      "status": "ok"
+    },
+    {
+      "id": "UP-d772894183f6",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "OpenMontageInc/OpenMontage",
+        "disabled": false,
+        "head": "ee02317c6c3e8eb63239dabbe304fecdfeed8987",
+        "head_committed_at": "2026-12-16T17:25:28Z",
+        "license": "AGPL-3.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-16T17:25:28Z",
+        "repository_id": "R_kgDORz_BDQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "OpenMontageInc/OpenMontage",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}
