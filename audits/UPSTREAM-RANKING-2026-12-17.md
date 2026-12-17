@@ -8,7 +8,7 @@
 | Estado | **triagem com parecer lido**. Nenhuma execução. Métricas de autor = `REPORTED` |
 | Como ler prioridade | **P0** = mexe em decisão já tomada · **P1** = libera capacidade ou fecha lacuna · **P2** = vale teste, sem prazo · **P3** = registro |
 
-**Resumo.** 8 itens são de **direitos/licenças ou portão de uso** (1, 2, 11, 15, 18, 19, 20 e o render headless do 1), 7 são de **capacidade técnica do Forge/Avatar** (3, 4, 5, 6, 10, 16, 17), 5 são de **Studio/Agent Hub** (2, 7, 8, 9, 13, 14).
+**Resumo.** **7** itens são de direitos ou portão de uso (1, 11, 13, 15, 18, 19, 20), **7** de capacidade técnica do Forge/Avatar (3, 4, 5, 6, 10, 16, 17) e **6** de Studio/Agent Hub (2, 7, 8, 9, 12, 14). O item 1 carrega também um ganho técnico de render headless em CPU.
 
 ---
 
@@ -31,12 +31,12 @@
 **Próximo teste mínimo.** Rodar v0.19.1 num vault nosso e inspecionar como as anotações aparecem no `tools/list` do MCP; conferir se o nosso hub as propaga ou ignora.
 
 ### 3 · `storytold/texturecraft` v0.7.3 — o único sinal de GPU de heap pequeno em toda a rodada — **P0**
-**Evidência.** Pino `b65ef83c` (inventário) → HEAD, 1175 commits, releases v0.7.3 (2026-12-10) com corpo lido.
-**Oportunidade.** Projetos grandes abrem **~8× mais rápido**; **GPUs Vulkan de heap pequeno não caem mais**; reset de driver de GPU passa a salvar e reiniciar; uso de cache de GPU exposto na barra de status; composição de costuras na GPU; pressão de caneta em X11, Wayland e macOS. É o item mais próximo do nosso recorte de 16 GB + RX 580 em 114 fontes.
+**Evidência.** Pino `b65ef83c` (inventário) → HEAD, 1175 commits; **4 releases estáveis** após o pino: v0.7.0, v0.7.1, v0.7.2, v0.7.3 (2026-12-10), corpo lido.
+**Oportunidade** (4 releases no período: v0.7.0→v0.7.3). Projetos grandes abrem **~8× mais rápido**; **GPUs Vulkan de heap pequeno não caem mais**; reset de driver de GPU passa a salvar e reiniciar; uso de cache de GPU exposto na barra de status; composição de costuras na GPU; pressão de caneta em X11, Wayland e macOS. É o item mais próximo do nosso recorte de 16 GB + RX 580 em 114 fontes.
 **Produto.** Lia Forge.
 **Recomendação.** TESTE_MINIMO_LOCAL.
 **Risco.** A família `storytold` tem `NOTICE` crescendo (item 19) — testar ≠ incorporar.
-**Próximo teste mínimo.** Abrir o maior projeto de textura do nosso corpus em v0.7.2 e v0.7.3 com a mesma cena, medindo tempo de abertura e pico de RAM; depois forçar carga maior que o heap da RX 580 e ver o comportamento.
+**Próximo teste mínimo.** Isolar o ganho abrindo o maior projeto do nosso corpus em v0.7.2 e v0.7.3 com a mesma cena (a nota de 8× é do v0.7.3) e medir o salto do estado pinado até v0.7.3 como um todo — tempo de abertura e pico de RAM; depois forçar carga acima do heap da RX 580 e observar.
 
 ### 4 · `AcademySoftwareFoundation/MaterialX` v1.39.6 — o advisory e o conteúdo que faltava, juntos — **P0**
 **Evidência.** Pino `8e36e886` → v1.39.6 publicado 2026-12-02, 3 commits no intervalo; corpo lido.
@@ -76,7 +76,7 @@
 **Próximo teste mínimo.** Contar, numa corrida real do Studio com 3 delegações, quantas intervenções humanas a política "regra só para coordenador" elimina.
 
 ### 9 · `MemPalace/mempalace` v3.12.0 — o que uma memória em grafo precisa corrigir — **P1**
-**Evidência.** Sem pino (INDETERMINADA); 4 releases no período, mais novo v3.12.0 (2026-11-12), corpo lido.
+**Evidência.** Sem pino (INDETERMINADA); 4 releases no período (v3.9.0, v3.10.0, v3.11.0, v3.12.0 de 2026-11-12), corpo lido — os dois nomes que a memória de sessão atribuía a este release ("Palace Query Language" e identidades `host:harness:project`) **não aparecem** no corpo nem no changelog verificado.
 **Oportunidade.** Mantém texto e bytes de origem íntegros, **re-mines interrompidos passam a ser recuperáveis**, reduz o trabalho de manter palácios grandes, corrige **colisões de identidade de grafo**, **duplicatas de checkpoint concorrentes**, filtragem de documentos e paginação newest-first. São os mesmos eixos que a nossa memória robusta precisa resolver, já nomeados por quem rodou o problema.
 **Produto.** Lia (memória) / Lia Agent Hub.
 **Risco.** Exige Python ≥3.10 (quebra de ABI nos wheels nativos).
@@ -140,7 +140,7 @@
 
 ### 20 · `danielgatis/rembg` v2.0.93 — a correção do advisory já está disponível há 11 releases — **P3**
 **Evidência.** Pino → HEAD, 5 commits, v2.0.93 (2026-12-15), corpo lido (watch mode seguindo renomeação de imagens, expansão de `$HOME`, rejeição de `--extras` inválido). A PR #29 registrou o advisory GHSA-5xrj-892h-hqc3 corrigido em 2.0.82.
-**Oportunidade.** Fecha a pendência da PR #29 com um fato novo: **a versão que resolvemos acompanhar está 11 releases acima da correção**, então o gate documental pode ser concluído com uma checagem de versão efetivamente usada, sem investigação adicional.
+**Oportunidade.** Fecha a pendência da PR #29 com um fato novo: a correção do advisory é a **2.0.82** e o release mais novo é o **v2.0.93** (2026-12-15, 11 números de patch acima), publicado após o nosso pino — o gate documental se resolve conferindo qual versão a casa efetivamente usa, sem investigação adicional.
 **Recomendação.** ATUALIZAR_REFERENCIAL / fechar o gate da PR #29.
 
 ---

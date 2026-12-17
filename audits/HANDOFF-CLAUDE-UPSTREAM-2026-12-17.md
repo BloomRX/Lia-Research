@@ -31,7 +31,7 @@ Das 114 fontes, **42 publicaram release estável depois do próprio pino** — a
 
 ## 4. Testes que um agente pode executar sem esperar decisão
 
-Ordem sugerida por custo: (a) `mapbox/earcut` — três casos citados no corpo da release, só matemática, minutos; (b) `JannisX11/blockbench` — cenário de IK com ancestral animado no nosso rig de teste; (c) `bitbonsai/mcpvault` v0.19.1 — inspecionar `tools/list` e ver se o hub propaga `readOnlyHint`/`destructiveHint`/`openWorldHint`; (d) `storytold/texturecraft` v0.7.2→v0.7.3 — tempo de abertura e pico de RAM no maior projeto do corpus; (e) `MemPalace/mempalace` v3.12.0 — interromper re-mine e retomar.
+Ordem sugerida por custo: (a) `mapbox/earcut` — três casos citados no corpo da release, só matemática, minutos; (b) `JannisX11/blockbench` — cenário de IK com ancestral animado no nosso rig de teste; (c) `bitbonsai/mcpvault` v0.19.1 — inspecionar `tools/list` e ver se o hub propaga `readOnlyHint`/`destructiveHint`/`openWorldHint`; (d) `storytold/texturecraft` v0.7.2→v0.7.3 (e o salto do pino até v0.7.3) — tempo de abertura e pico de RAM no maior projeto do corpus; (e) `MemPalace/mempalace` v3.12.0 — interromper re-mine e retomar.
 
 **Parâmetros obrigatórios em qualquer um deles:** máquina de referência (Windows, Ryzen 5 5500, RX 580, 16 GB), corpus próprio, medir antes/depois, e registrar em `data/testing/test-log.tsv` com nível, ambiente e `not_tested`. Sem medição no recorte, a coluna de compatibilidade continua `RECORTE_FOCAL_SEM_HOMOLOGACAO`.
 
@@ -46,7 +46,7 @@ Ordem sugerida por custo: (a) `mapbox/earcut` — três casos citados no corpo d
 
 ## 6. Pendências que eu deixei de propósito
 
-- **58 linhas `A_AVALIAR`** (MATERIAL por critério mecânico, sem parecer humano lido). Divide em duas passagens: 42 com release novo, 30 com sinal de licença.
+- **58 linhas `A_AVALIAR`** (MATERIAL por critério mecânico, sem parecer humano lido). Divide em duas passagens: 19 com release novo, 25 com arquivos de licença verificados.
 - **1 fonte sem linha na crosswalk**: `armory3d/armory`.
 - **3 fontes que devolvem 404** no índice (registradas desde a conferência de 11-28) seguem inacessíveis: `AppFlowy-IO/AppFlowy-Website`, `routerhubSI/litellm`, `bookwjitchieni1986/blender-ai-mcp-addon` — no checkpoint novo continuam `missing_or_inaccessible`, igual a 16/12.
-- **Live2D/expressões:** o contrato declarativo emoção→camada que a casa procurava (19 tags de emoção + 15 de gesto mapeadas em `Expressions`/`Motions`/`Groups`, conforme NoLang) continua sem equivalente nosso no catálogo. Não virei ficha por fora do índice existente.
+- **Live2D/expressões:** o mapeamento declarativo emoção→camada que circula na comunidade (19 tags de emoção + 15 de gesto amarradas a `Expressions`/`Motions`/`Groups`) **não tem objeto próprio no índice** da casa — o termo "emoção" hoje só aparece em `LR-UI-006` (Animama, com 24 emoções persistentes e estado por emoção) e em relatórios de repositório, que são outra coisa. Se a casa quiser isso como ficha, o dono é o índice atual; não abri ID novo.

@@ -34,11 +34,12 @@ Cada fonte tem um **pino** (o SHA que a ficha registrou) e um **HEAD** atual. A 
 
 | Porte | Fontes | Critério |
 |---|--:|---|
-| MATERIAL | 69 | release estável pós-pino (42), arquivos de licença alterados (30) ou superfície de Skills/MCP alterada com churn contido |
-| ROTINA | 31 | commits sem release nova, sem licença tocada |
+| MATERIAL | 69 | release estável pós-pino, arquivos de licença alterados ou superfície de Skills/MCP tocada com churn contido (os três critérios se sobrepõem: 42 por release, 30 por arquivo de licença; a matriz aplica o primeiro que bate) |
+| ROTINA | 31 | commits sem release nova, sem licença tocada e sem sinal de Skills/MCP |
 | ROTINA_ALTO_CHURN | 4 | >1000 commits no intervalo e nenhuma release — ritmo de projeto de grande porte |
 | INDETERMINADA | 9 | sem pino: a mudança é confirmada pela matriz de 16/12, mas o diff não é mensurável |
 | COSMETICA | 1 | HEAD igual ao pino, nenhum arquivo relevante |
+| **total** | **114** | 69 + 31 + 4 + 9 + 1 · rotina somando as duas classes: **35** |
 
 **Sinais por fonte** (piso — o `compare` corta em 300 arquivos por página): DOC 89 · CORE 89 · TESTE 86 · CI 79 · SKILL_MCP 51 · CHANGELOG 47 · licença 30 (o coletor rotula a mesma classe como `LIC` e `LICENCA`).
 
@@ -106,7 +107,7 @@ Nenhum peso foi baixado. Nada aqui é capacidade implementada.
 
 ## 6. Windows · Ryzen 5 5500 · RX 580 · 16 GB
 
-**Nenhuma das 114 fontes traz medição no nosso recorte.** 25 corpos de release citam Windows/D3D/Vulkan/amd, e três casos merecem registro porque são o mais perto que chegamos de robustez em hardware modesto:
+**Nenhuma das 114 fontes traz medição no nosso recorte.** Dos 42 corpos de release lidos, **9** citam SO/GPU/API (Windows, D3D, Vulkan, amd, GPU ou Linux) no texto do release mais novo, e três casos merecem registro porque são o mais perto que chegamos de robustez em hardware modesto:
 
 - `storytold/texturecraft` v0.7.3: *"Small-heap Vulkan GPUs no longer crash"*, reset de driver de GPU passa a salvar e reiniciar, uso de cache de GPU exposto na barra de status, projetos grandes abrem ~8× mais rápido. É a única nota do lote que trata explicitamente GPU com pouco heap — o que descreve a RX 580.
 - `bitbonsai/mcpvault` v0.19.1: cofres em raiz de unidade Windows (`Z:\`) e raiz de share (`\\host\share`) funcionam em `patch_note`, `update_frontmatter` e `search_notes`.
@@ -142,5 +143,5 @@ A coluna de compatibilidade da matriz fica **`RECORTE_FOCAL_SEM_HOMOLOGACAO`**: 
 1. Dar pino às 9 fontes `SEM_PIN` (a base alternativa do DR-0026) para que saiam de INDETERMINADA — seis delas têm release novo para ler.
 2. Ler de ponta a ponta os 4 textos de licença nomeados em §4 (`SculptForge` exceção, `remotion` agent-plugin e antigravity-plugin, `openidea` THIRD_PARTY, `photocraft` DE-MORPHY) e transformar em parecer de direitos.
 3. Executar os testes mínimos dos 5 primeiros do ranking, começando por `texturecraft` (único sinal de heap pequeno de Vulkan) e `earcut` (três casos reproduzíveis baratos).
-4. Cobrir as 58 `A_AVALIAR` em duas passagens: as 42 com release novo (ler corpo + diff de changelog) e as 30 de licença/NOTICE.
+4. Cobrir as 58 `A_AVALIAR` em duas passagens: as **19** com release novo (ler corpo + diff de changelog) e as **25** com arquivos de licença/NOTICE verificados; as restantes têm só sinal de Skills/MCP ou churn.
 5. Ligar o checkpoint semanal de 401 alvos (`data/upstream/checkpoint-2026-12-17-semanal-401.json`, 43 mudanças desde 16/12: 1 release estável nova — `garrytan/gstack` v1.112.0.0→v1.112.1.0 — e 1 nightly de `storytold/anicraft`) à pipeline da PR #29 para que o `snapshot` vire rotina da casa.
