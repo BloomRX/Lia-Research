@@ -273,3 +273,7 @@ Ferramentas de autoria avaliadas em 11/12 contra os editores existentes ([§5.1]
 ### Lia Avatar SDK · autoria por agentes
 
 O handoff mantém autoria, validação e exportação no Forge e propõe um contrato modular para SDK e adaptadores externos. [Handoff Lia Avatar](../../cross-project/lia-avatar/HANDOFF.md)
+
+## LR-CMP-010 · radar dirigido 18/12
+
+Receitas de mídia com EDL/PTS, upscale RGBA reversível e gates F01 de cobertura multivista. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)

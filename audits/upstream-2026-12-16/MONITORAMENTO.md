@@ -40,3 +40,7 @@ As oito fontes do [adendo](ADENDO-2026-12-17.md) usam o mesmo arquivo de alvos, 
 ## Adendo echan de 2026-12-17
 
 O [adendo de companhia e interoperabilidade](ADENDO-ECHAN-2026-12-17.md) usa a mesma lista do watcher, agora com 413 alvos. O [suplemento echan](../../data/inventory/upstream-checkpoint-2026-12-17-echan.json) abrange quatro fontes. Ele registra o suplemento de oito fontes como predecessor para fins de rastreabilidade. A cadência semanal mantém o predecessor integral conforme o procedimento acima.
+
+## Radar dirigido do X · 2026-12-18
+
+[LR-CMP-010](../../cross-project/gamedev/RADAR-X-2026-12-18.md) registrou 34 fontes GitHub e cinco serviços em triagem estática. São 23 novas identidades no TSV, de 413 para 436 alvos, no escopo semanal. [Checkpoint focal](../../data/inventory/upstream-checkpoint-2026-12-18-radar-x.json) com 34/34 respondidas. A matriz do radar indica URLs oficiais, termos e APIs dos cinco serviços para a revisão manual prevista acima. A coleta focal não substitui o checkpoint semanal integral nem altera a cadência diária.
