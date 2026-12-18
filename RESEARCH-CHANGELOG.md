@@ -2,7 +2,7 @@
 
 ## 2026-12-18 · LR-CMP-010 · radar X dirigido
 
-- [Radar de 34 repositórios e cinco serviços](cross-project/gamedev/RADAR-X-2026-12-18.md) preserva pinos e evidências e concentra o handoff em seis provas nos produtos atuais.
+- [Radar de 35 repositórios e cinco serviços](cross-project/gamedev/RADAR-X-2026-12-18.md) preserva pinos e evidências e concentra o handoff em seis provas nos produtos atuais.
 - A coleta focal usa o watcher da PR #29, com 23 novas identidades GitHub e observação integral dos 34 deste recorte. Conclusões anteriores da PR #30 foram reutilizadas onde aplicáveis.
 
 ## 2026-12-13 · Lia Avatar SDK e autoria Codex/Blender
