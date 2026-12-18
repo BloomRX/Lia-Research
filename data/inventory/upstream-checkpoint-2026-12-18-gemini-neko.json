@@ -1,0 +1,47 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-1e1dbc906c22",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "d3cd7e75fe3d72ea14a0a307b7e8c1a8ca819f4253b5c7f443fdc0a18beed789",
+  "observed_at": "2026-12-18T18:43:25+00:00",
+  "previous_sha256": "4df629711ed2b101384a6ac88c11a3c0c15c9570f4b31a328daee75c49381043",
+  "records": [
+    {
+      "id": "UP-1e1dbc906c22",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "iswhater/gemini-neko-live2d",
+        "disabled": false,
+        "head": "d6e4237434b72547fbfce333d3b39158c06ac151",
+        "head_committed_at": "2026-12-11T09:13:23Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-11T09:17:31Z",
+        "repository_id": "R_kgDOWPTSMg",
+        "stable": {
+          "published_at": "2026-12-11T09:17:32Z",
+          "tag": "v1.0.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-11T09:13:23Z",
+          "name": "v1.0.0",
+          "oid": "d6e4237434b72547fbfce333d3b39158c06ac151",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "iswhater/gemini-neko-live2d",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

@@ -264,7 +264,7 @@ valendo como os cinco projetos inventariados.
 | `LR-CMP-005` | o que a Lia leva do Animama: 15 achados classificados e uma matriz por projeto, com o que **não** está recomendado | `comparisons/ANIMAMA-RECOMMENDATION-MATRIX.md` |
 | `LR-CMP-006` | qual é a integração mínima para a Lia ler notas Markdown de um vault do usuário, com seleção explícita, proveniência, escopo, correção e exclusão — e o que o Project ainda não tem | `comparisons/MD-NOTES-INTEGRATION.md` |
 | `LR-CMP-007` | coordenação Epic UE 5.9 × Studio, Alethe e Hub em nove critérios · `DOCUMENTED` · 2026-12-12 | [comparisons/UE59-AGENT-SWARM.md](comparisons/UE59-AGENT-SWARM.md) |
-| `LR-CMP-010` | Radar X 18/12 · 35 repos e cinco serviços, matriz de capacidade e handoff · DOCUMENTED / NOT_RUN | [Radar dirigido](cross-project/gamedev/RADAR-X-2026-12-18.md) |
+| `LR-CMP-010` | Radar X 18/12 · 36 repos e cinco serviços, matriz de capacidade e handoff · DOCUMENTED / NOT_RUN | [Radar dirigido](cross-project/gamedev/RADAR-X-2026-12-18.md) |
 
 ## 3-ter. Criação de personagens — silhueta primeiro (2026-11-20, ampliada e conciliada em 2026-11-20 UTC)
 
