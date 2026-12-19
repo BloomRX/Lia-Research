@@ -1,0 +1,39 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-038dbf4d37f4",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "5f3661c8fbec7a93985ed2659af6100eab636dd85f05b66d1392849a85a4c619",
+  "observed_at": "2026-12-19T10:12:00+00:00",
+  "previous_sha256": "456dd3d714882ae8be85375a7a703b392785d1225c0ab571e88686a3f0b328c6",
+  "records": [
+    {
+      "id": "UP-038dbf4d37f4",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "0xCodez/astra-3d-studio",
+        "disabled": false,
+        "head": "5bcce5b57e8434bf8b8678474783c2036f58b2b3",
+        "head_committed_at": "2026-12-18T18:14:17Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T18:14:20Z",
+        "repository_id": "R_kgDOWYfiFQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "0xCodez/astra-3d-studio",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

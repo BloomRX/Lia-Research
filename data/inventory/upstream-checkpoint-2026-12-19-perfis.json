@@ -1,0 +1,290 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-2b386bbd08d8",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-449a056d4cff",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-4caa441b1abc",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-8316f0fbf0e7",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-901490b56893",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-909e5874e886",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-94bbdbdda1dd",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-b58b07336223",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-f1d7d3e4b3ec",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "801d6036ef51e6d6f7930412ca4c3c90a2a77db441eb65beb086e75d75c29ace",
+  "observed_at": "2026-12-19T11:20:51+00:00",
+  "previous_sha256": "5de12c28d4e9045510f84db5bd98d936d0fb018e98af171cd5fb7d1a14688dca",
+  "records": [
+    {
+      "id": "UP-2b386bbd08d8",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "heydamir/unslop",
+        "disabled": false,
+        "head": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+        "head_committed_at": "2026-12-18T15:01:00Z",
+        "license": "CC-BY-4.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T15:01:16Z",
+        "repository_id": "R_kgDOVb-mOA",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "heydamir/unslop",
+      "status": "ok"
+    },
+    {
+      "id": "UP-449a056d4cff",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "Nyxera0x/blueprint",
+        "disabled": false,
+        "head": "2d3463e42de902bef64157fdfb0dc1d09790b740",
+        "head_committed_at": "2026-11-24T12:23:42Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-24T12:23:57Z",
+        "repository_id": "R_kgDOV6BjgQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Nyxera0x/blueprint",
+      "status": "ok"
+    },
+    {
+      "id": "UP-4caa441b1abc",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "pierridotite/web-agent-testers",
+        "disabled": false,
+        "head": "b76e503aff86d9783c7cf8f0a41a00b6a8ecb7e6",
+        "head_committed_at": "2026-12-19T08:58:04Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-19T09:44:05Z",
+        "repository_id": "R_kgDOWM3b2g",
+        "stable": {
+          "published_at": "2026-12-11T18:02:40Z",
+          "tag": "v0.2.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-11T17:57:54Z",
+          "name": "v0.2.0",
+          "oid": "32ddb3108e8a6b622a5a1beeb5187e1a526b26dd",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "pierridotite/web-agent-testers",
+      "status": "ok"
+    },
+    {
+      "id": "UP-8316f0fbf0e7",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "op7418/guizang-game-skill",
+        "disabled": false,
+        "head": "6001e56e1eaa60be49e5aa4ef81d08b746a1b4e2",
+        "head_committed_at": "2026-11-11T17:57:21Z",
+        "license": "AGPL-3.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-11T18:22:31Z",
+        "repository_id": "R_kgDOVq2p0A",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "op7418/guizang-game-skill",
+      "status": "ok"
+    },
+    {
+      "id": "UP-901490b56893",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "pierridotite/mobile-agent-testers",
+        "disabled": false,
+        "head": "fa4f3bfff0a96ea2f5e94d2b5cf4ec9446f927c3",
+        "head_committed_at": "2026-12-19T08:39:46Z",
+        "license": "MIT",
+        "prerelease": {
+          "published_at": "2026-11-25T22:20:53Z",
+          "tag": "eval-localsend-1"
+        },
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-19T08:39:47Z",
+        "repository_id": "R_kgDOVwy9GQ",
+        "stable": {
+          "published_at": "2026-12-18T22:26:26Z",
+          "tag": "v0.3.1"
+        },
+        "tag_sample": {
+          "date": "2026-12-18T22:22:06Z",
+          "name": "v0.3.1",
+          "oid": "9483d876a689859335fbf7723a02187a1a3b8ff9",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "pierridotite/mobile-agent-testers",
+      "status": "ok"
+    },
+    {
+      "id": "UP-909e5874e886",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "elvarofficial/code-or-generate",
+        "disabled": false,
+        "head": "127f7372e4d36c616b79f323f80e042a25c5508c",
+        "head_committed_at": "2026-11-30T09:17:07Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-30T09:17:14Z",
+        "repository_id": "R_kgDOV97F5Q",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "elvarofficial/code-or-generate",
+      "status": "ok"
+    },
+    {
+      "id": "UP-94bbdbdda1dd",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "pierridotite/explore-compile-replay",
+        "disabled": false,
+        "head": "18064c41aaad52250f0d18c4d68f8ff2f7cf4582",
+        "head_committed_at": "2026-12-18T23:51:04Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T23:51:05Z",
+        "repository_id": "R_kgDOV5wlWg",
+        "stable": {
+          "published_at": "2026-11-26T15:45:19Z",
+          "tag": "v0.1.0"
+        },
+        "tag_sample": {
+          "date": "2026-11-26T15:43:35Z",
+          "name": "v0.1.0",
+          "oid": "0446150c5a2f43a6020f5f3a775914bed8a304e8",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "pierridotite/explore-compile-replay",
+      "status": "ok"
+    },
+    {
+      "id": "UP-b58b07336223",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "elvarofficial/teardown",
+        "disabled": false,
+        "head": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+        "head_committed_at": "2026-10-31T14:00:48Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-25T11:39:22Z",
+        "repository_id": "R_kgDOVc1e6Q",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "elvarofficial/teardown",
+      "status": "ok"
+    },
+    {
+      "id": "UP-f1d7d3e4b3ec",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "Nyxera0x/cutaway",
+        "disabled": false,
+        "head": "5d8f1c6efe0ed65a8fc7647a7a2a3ee9fbb4d20a",
+        "head_committed_at": "2026-11-06T09:57:09Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-06T09:57:13Z",
+        "repository_id": "R_kgDOVlAA7g",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Nyxera0x/cutaway",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

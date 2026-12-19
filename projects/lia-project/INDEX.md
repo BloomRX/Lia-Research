@@ -160,3 +160,7 @@ A D02 e o diagnóstico do catálogo do Agent Hub estão em candidatas. Acompanha
 ### Lia Avatar SDK · consumo compartilhado
 
 Waifu e Forge são os primeiros consumidores planejados. O Stage existente é referência do teste de regressão VRM e Three.js é candidato inicial de backend. [SDK e consumidores](../../cross-project/lia-avatar/HANDOFF.md#2-consumidores-e-adaptadores)
+
+## LR-CMP-010 · radar dirigido 18/12
+
+Voz preserva Kokoro e o contrato de turno. STT compara somente se houver lacuna no braço local. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)

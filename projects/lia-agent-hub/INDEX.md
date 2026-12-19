@@ -169,3 +169,7 @@ Selecionar eventos e alertas de clipes autorizados por hash, versão da regra e 
 ## Free Game Assets · 2026-12-11
 
 Curadoria candidata dos contratos e referências das APIs, com recuperação seletiva e permissões distintas para consulta, aquisição e importação. [Ficha LR-FORGE-058](../../repositories/free-game-assets/REPORT.md).
+
+## LR-CMP-010 · radar dirigido 18/12
+
+Manifesto, direitos, permissão e proveniência do job criativo nos contratos existentes. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)

@@ -1,0 +1,39 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-a7de2a73a756",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "64765bc797d7586cd9d653d6d703f581aa91cb25a619edffbc4a94e0c11ea906",
+  "observed_at": "2026-12-18T18:07:21+00:00",
+  "previous_sha256": "8c0b57e3baf410f495d28fb10ac11b30f94840619e97fcb19a87d572cd2388af",
+  "records": [
+    {
+      "id": "UP-a7de2a73a756",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "kumi0708/Live2D-like",
+        "disabled": false,
+        "head": "7d49c5771990e9d0411af196c4d03d6f99d66855",
+        "head_committed_at": "2026-12-09T06:36:16Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-09T06:36:18Z",
+        "repository_id": "R_kgDOWMcl7w",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "kumi0708/Live2D-like",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

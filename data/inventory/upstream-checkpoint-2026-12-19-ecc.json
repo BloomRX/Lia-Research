@@ -1,0 +1,50 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-ef4cb6507a2b",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "ff3bd1be17ec423638330cc35aff37630db8f4f1c673da9bf32e8fc3cc66f634",
+  "observed_at": "2026-12-19T11:29:04+00:00",
+  "previous_sha256": "9953ef23f611b2be83772de9ce21f57e016679d38bbdbd691813241d0b7ecb4e",
+  "records": [
+    {
+      "id": "UP-ef4cb6507a2b",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "affaan-m/ECC",
+        "disabled": false,
+        "head": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+        "head_committed_at": "2026-12-19T10:14:38Z",
+        "license": "MIT",
+        "prerelease": {
+          "published_at": "2026-05-25T18:29:31Z",
+          "tag": "v2.0.0-rc.1"
+        },
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-19T10:14:38Z",
+        "repository_id": "R_kgDOQ77-1A",
+        "stable": {
+          "published_at": "2026-10-01T23:00:36Z",
+          "tag": "v2.2.3"
+        },
+        "tag_sample": {
+          "date": "2026-10-01T18:50:59-04:00",
+          "name": "v2.2.3",
+          "oid": "93f9f6154d164ccb9f4dc38858a2bc2d5dcab222",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "affaan-m/ECC",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

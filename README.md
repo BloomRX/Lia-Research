@@ -10,8 +10,8 @@
 | Branch padrão | `main` |
 | Data de fundação | 2026-11-17 |
 | Responsável | Research Orchestrator (agente) / proprietário BloomRX (decisões) |
-| Status | Base consolidada em 2026-12-11. Homologação no hardware Windows/AMD alvo pendente. Testes de software registrados em `data/testing/test-log.tsv`, **95 linhas** para 47 objetos |
-| Arquivos Markdown | 309 (contagem de 2026-12-17), validados por `tools/validate.py` |
+| Status | Base consolidada em 2026-12-11. Homologação no hardware Windows/AMD alvo pendente. Testes de software registrados em `data/testing/test-log.tsv`, **101 linhas** para 47 objetos |
+| Arquivos Markdown | 312 (contagem de 2026-12-19), validados por `tools/validate.py` |
 | Relatórios externos | 104 objetos, 1 relatório cada (`repositories/*/REPORT.md`) |
 | Catálogo | `catalog/catalog.tsv` — 104 linhas, gerado de `tools/build_catalog.py` |
 | Decisões (governança) | 4 aceitas · 12 pendentes · 3 rejeitadas · 2 referência · 1 pasta vazia por desenho (`ADAPTED/`) · mais DRs tomadas em documento sem mover arquivo (DR-0014, DR-0021) |
@@ -214,7 +214,7 @@ A regra aplicada: **nenhum diretório vazio** e nenhuma pasta criada para "compl
 | Criação de personagens (2026-11-20, revisada em 2026-11-20 UTC) | **10 IDs, 10 documentos Markdown e 1 matriz com 51 registros** (46 da rodada 7.0 + 3 da 7.1 + 2 da 7.2), 3 pipelines propostos; **nada executado** e nenhum peso baixado (`cross-project/character-creation/CHARACTER-CREATION-RESEARCH.md`) |
 | Reauditoria técnica (2026-11-20) | 22 objetos reavaliados · 3.576 commits no intervalo · 0 recomendações alteradas · 1 motivo alterado (`audits/TECHNICAL-REAUDIT-2026-11-20.md`) |
 | Validador próprio | `python3 tools/validate.py` (18 verificações, data dinâmica) e `python -m unittest discover -s tools` (**95 testes**) |
-| Registro de testes de software | **95 linhas** em `data/testing/test-log.tsv`, com **47** objetos. **39** `LOCAL_TESTS_PASS` · **27** `LOCAL_SMOKE_PASS` · **14** `BLOCKED` · **12** `PARTIAL` · **2** `NOT_RUN` · **1** `LOCAL_TESTS_FAIL`. Por nível, 64 × nível 1 · 25 × nível 2 · 6 × nível 3 |
+| Registro de testes de software | **101 linhas** em `data/testing/test-log.tsv`, com **47** objetos. **39** `LOCAL_TESTS_PASS` · **33** `LOCAL_SMOKE_PASS` · **14** `BLOCKED` · **12** `PARTIAL` · **2** `NOT_RUN` · **1** `LOCAL_TESTS_FAIL`. Por nível, 70 × nível 1 · 25 × nível 2 · 6 × nível 3 |
 | Catálogo gerado do cabeçalho dos relatórios | PASS — `tools/build_catalog.py --check` |
 | Fase 4 (medição em hardware) | **NOT RUN** — exige execução na máquina do usuário |
 | Revisão humana da entrega | **PENDENTE** — protocolo em `agents/REVIEW-PROTOCOL.md` |

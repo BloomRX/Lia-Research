@@ -220,3 +220,11 @@ Rota candidata para importar uma fixture autorizada no Unreal pelo adapter super
 ### Lia Avatar SDK · admissão e execução supervisionada
 
 O estudo Codex/Blender preserva o transporte atual do Studio. A rodada com plugin fica em bancada separada e só transfere artefato com revisão e recibo. [Protocolo](../../cross-project/lia-avatar/experiments/codex-blender/PROTOCOL.md)
+
+## LR-CMP-010 · radar dirigido 18/12
+
+Recibo de produção e percurso jogável, com Forge como autor e Studio como coordenador. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)
+
+- [LR-CMP-011 · Astra 3D Studio](../../cross-project/gamedev/ASTRA-3D-STUDIO-2026-12-19.md): revisão por passes dos bustos existentes e verificação do export com recibo F01.
+
+- [LR-CMP-012 · radar de criadores](../../cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) com ensaios e fronteiras de transferência.
