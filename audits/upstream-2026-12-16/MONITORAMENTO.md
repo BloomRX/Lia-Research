@@ -48,3 +48,5 @@ O [adendo de companhia e interoperabilidade](ADENDO-ECHAN-2026-12-17.md) usa a m
 O [suplemento Astra 3D Studio](../../data/inventory/upstream-checkpoint-2026-12-19-astra-3d-studio.json) acrescenta 1/1 fonte no mesmo TSV e eleva o total a 439 alvos. A lista de 50 referências do Astra fica como [inventário cruzado](../../data/inventory/astra-3d-studio-referencias-2026-12-19.tsv), sem duplicar os alvos já cobertos.
 
 O [suplemento de criadores](../../data/inventory/upstream-checkpoint-2026-12-19-perfis.json) acrescenta 9/9 fontes e eleva o total a 448. O recorte contém as seis indicações e três deltas prioritários. As outras seis fontes permanecem como referências fixadas no [radar de perfis](../../cross-project/gamedev/RADAR-PERFIS-2026-12-19.md).
+
+O [suplemento ECC](../../data/inventory/upstream-checkpoint-2026-12-19-ecc.json) registra 1/1 fonte e eleva o total a 449 alvos. `everything-claude-code` é alias do mesmo repositório.

@@ -3,6 +3,7 @@
 ## 2026-12-19 · LR-CMP-012 · radar de criadores
 
 - [Radar focal](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) reúne seis repositórios indicados, nove achados e testes de replay, produção, planta e direção visual.
+- O [adendo ECC](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md#4-adendo--ecc-everything-claude-code) registra identidade única, perfis de descoberta e prova proposta para o Hub.
 
 ## 2026-12-19 · LR-CMP-011 · Astra 3D Studio
 

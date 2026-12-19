@@ -266,7 +266,7 @@ valendo como os cinco projetos inventariados.
 | `LR-CMP-007` | coordenação Epic UE 5.9 × Studio, Alethe e Hub em nove critérios · `DOCUMENTED` · 2026-12-12 | [comparisons/UE59-AGENT-SWARM.md](comparisons/UE59-AGENT-SWARM.md) |
 | `LR-CMP-010` | Radar X 18/12 · 37 repos e cinco serviços, matriz de capacidade e handoff · DOCUMENTED / NOT_RUN | [Radar dirigido](cross-project/gamedev/RADAR-X-2026-12-18.md) |
 | `LR-CMP-011` | Astra 3D Studio · 50 referências e QA Final/Clay/Wire dos bustos F01 · DOCUMENTED / NOT_RUN | [Astra 3D Studio](cross-project/gamedev/ASTRA-3D-STUDIO-2026-12-19.md) |
-| `LR-CMP-012` | Radar de criadores · seis repositórios, nove achados e quatro ensaios · DOCUMENTED / NOT_RUN | [Radar de perfis](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) |
+| `LR-CMP-012` | Radar de criadores · seis repositórios, nove achados, quatro ensaios e adendo ECC · DOCUMENTED / NOT_RUN | [Radar de perfis](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) |
 
 ## 3-ter. Criação de personagens — silhueta primeiro (2026-11-20, ampliada e conciliada em 2026-11-20 UTC)
 
