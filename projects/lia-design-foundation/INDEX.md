@@ -109,3 +109,5 @@ O manifesto de revisões do Stitch Design Hub e a transferência seletiva orient
 ## LR-CMP-010 · radar dirigido 18/12
 
 Detector de regressão visual comparado aos padrões de acessibilidade e às telas já aprovadas. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)
+
+- [LR-CMP-012 · radar de criadores](../../cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) com ensaios e fronteiras de transferência.

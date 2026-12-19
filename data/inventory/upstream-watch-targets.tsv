@@ -75,6 +75,7 @@ UP-2a3c8fb8adda	jasongzy/Make-It-Animatable
 UP-2a5687d308a5	MengTo/Spring
 UP-2a9dfb1483ea	pmndrs/react-three-fiber
 UP-2ad719df1703	Wan-Video/Wan2.2
+UP-2b386bbd08d8	heydamir/unslop
 UP-2bd0c1c7231b	AppFlowy-IO/AppFlowy-CI
 UP-2c5278f4b0b5	l0ng-ai/openidea
 UP-2c65aa3fd07e	FFmpeg/FFmpeg
@@ -109,6 +110,7 @@ UP-42c4f2191ed6	ali-vilab/ACE_plus
 UP-43953eecaf2e	linebender/resvg
 UP-43c4fbb0ce17	xinntao/Real-ESRGAN
 UP-441485ef20d8	AppFlowy-IO/AppFlowy-Chat
+UP-449a056d4cff	Nyxera0x/blueprint
 UP-44dd88c96acc	Tencent-Hunyuan/HunyuanImage-3.0
 UP-4727bbe42b4b	bytedance/InfiniteYou
 UP-494626b34f50	blender/blender
@@ -119,6 +121,7 @@ UP-4bbfa922f64f	opf/openproject
 UP-4c166e4f4770	Ryder-Sun/Meldwork
 UP-4c6e1c22cd0b	chr15m/jsfxr
 UP-4c7bc0a61691	AppFlowy-IO/appflowy-ai-plugins
+UP-4caa441b1abc	pierridotite/web-agent-testers
 UP-4d206a8265d4	danielgatis/rembg
 UP-4e79dd931e55	uezo/ChatdollKit
 UP-5049f2c77c87	storytold/craft-fonts
@@ -209,6 +212,7 @@ UP-824ce5384ff1	increpare/bfxr
 UP-827df2cee684	nv-tlabs/kimodo
 UP-82b36c6526ba	opf/md-to-pdf
 UP-82d58943b6f5	gfx-rs/wgpu
+UP-8316f0fbf0e7	op7418/guizang-game-skill
 UP-8342f86b2dab	leejet/stable-diffusion.cpp
 UP-8376b3dc7655	mattpocock/ai-hero-cli
 UP-83badfecc1ed	yeemachine/kalidokit
@@ -237,7 +241,9 @@ UP-8e6b948d6a13	mattpocock/cookout
 UP-8f122c1dc5e6	Zylann/godot_voxel
 UP-8f2f5c4874b2	microsoft/TRELLIS.2
 UP-8f891f119ee5	shinshin86/aituber-onair
+UP-901490b56893	pierridotite/mobile-agent-testers
 UP-902e4d78701a	AppFlowy-IO/AppFlowy-Theme
+UP-909e5874e886	elvarofficial/code-or-generate
 UP-90b6b6cea32b	heygen-com/hyperframes
 UP-90f313036389	nicobailon/skill-diet
 UP-911d033215df	MengTo/my-react-app
@@ -246,6 +252,7 @@ UP-926c30658eb2	bytedance/UNO
 UP-9387360ca726	Yuan-ManX/ai-game-devtools
 UP-93e3bf1a7352	recastnavigation/recastnavigation
 UP-94a919c7e4b8	ashawkey/stable-dreamfusion
+UP-94bbdbdda1dd	pierridotite/explore-compile-replay
 UP-94c77755264d	JacobEGarcia/axia-rig-lab
 UP-95c76d8830b3	humanlayer/skills
 UP-9662e0a7794c	opencv/opencv_zoo
@@ -311,6 +318,7 @@ UP-b36c514d5f34	MengTo/threeui
 UP-b3cdabed7646	calcom/cal.diy
 UP-b48080f3f071	obra/superpowers
 UP-b4bea5f93ba7	nanocle/Charakuru
+UP-b58b07336223	elvarofficial/teardown
 UP-b65c8e670427	decolua/9router
 UP-b7c9d0a2b815	backnotprop/orchestrator
 UP-b7f2c944279b	storytold/lightcraft
@@ -413,6 +421,7 @@ UP-f0977d5ab3f0	loopx-project/loopx
 UP-f11e2f91438d	guansss/pixi-live2d-display
 UP-f155fe09b5aa	free-claude-code-app/free-claude-code
 UP-f19d0d056bd7	storytold/anicraft
+UP-f1d7d3e4b3ec	Nyxera0x/cutaway
 UP-f280b282c360	backnotprop/bro
 UP-f33962127e17	mvanhorn/last30days-skill
 UP-f39746784174	huanngzh/MV-Adapter

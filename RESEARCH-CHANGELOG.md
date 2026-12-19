@@ -1,5 +1,9 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-19 · LR-CMP-012 · radar de criadores
+
+- [Radar focal](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) reúne seis repositórios indicados, nove achados e testes de replay, produção, planta e direção visual.
+
 ## 2026-12-19 · LR-CMP-011 · Astra 3D Studio
 
 - [Astra 3D Studio em 5bcce5b](cross-project/gamedev/ASTRA-3D-STUDIO-2026-12-19.md), com licença indefinida, captura multipasse, tecido procedural, 50 referências cruzadas e proposta autoral de inspeção dos bustos no F01.
