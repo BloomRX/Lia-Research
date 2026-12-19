@@ -50,3 +50,5 @@ O [suplemento Astra 3D Studio](../../data/inventory/upstream-checkpoint-2026-12-
 O [suplemento de criadores](../../data/inventory/upstream-checkpoint-2026-12-19-perfis.json) acrescenta 9/9 fontes e eleva o total a 448. O recorte contém as seis indicações e três deltas prioritários. As outras seis fontes permanecem como referências fixadas no [radar de perfis](../../cross-project/gamedev/RADAR-PERFIS-2026-12-19.md).
 
 O [suplemento ECC](../../data/inventory/upstream-checkpoint-2026-12-19-ecc.json) registra 1/1 fonte e eleva o total a 449 alvos. `everything-claude-code` é alias do mesmo repositório.
+
+O [suplemento artístico](../../data/inventory/upstream-checkpoint-2026-12-19-art.json) observa três fontes e acrescenta duas identidades ao watcher, agora com 451 alvos.

@@ -1,0 +1,116 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-7d181aba7fd1",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-b4bea5f93ba7",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-f73a6df446e0",
+      "kind": "added"
+    }
+  ],
+  "input_sha256": "317f91c1096607fa9a1cdb92331480fac5cfd1c0eb8bdced50e004bb44222d9b",
+  "observed_at": "2026-12-19T16:48:38+00:00",
+  "previous_sha256": "bdd95d5bb0f3b61918c44f852ce9d8b5bb9d55e5c967d029c49847b23227bb7f",
+  "records": [
+    {
+      "id": "UP-7d181aba7fd1",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "maravillalabs/mazat",
+        "disabled": false,
+        "head": "235ef9f24057759fb42347df7ea4d60bb1aef7cd",
+        "head_committed_at": "2026-12-18T22:37:26Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T22:44:00Z",
+        "repository_id": "R_kgDOWXm1SQ",
+        "stable": {
+          "published_at": "2026-12-18T22:44:01Z",
+          "tag": "studio-235ef9f24057"
+        },
+        "tag_sample": {
+          "date": "2026-12-18T22:32:06Z",
+          "name": "studio-e87ca001d466",
+          "oid": "e87ca001d4666e3dd58677f53b4995e7ac9178b3",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "maravillalabs/mazat",
+      "status": "ok"
+    },
+    {
+      "id": "UP-b4bea5f93ba7",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "nanocle/Charakuru",
+        "disabled": false,
+        "head": "a031cf8c5f4ff8823d84e3df6e768ed25d2fcf36",
+        "head_committed_at": "2026-12-06T13:42:32Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-06T13:58:36Z",
+        "repository_id": "R_kgDOU9yHjw",
+        "stable": {
+          "published_at": "2026-12-06T13:39:40Z",
+          "tag": "v2.0.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-06T10:57:18Z",
+          "name": "v2.0.0",
+          "oid": "549b271725dbe5c9b7d30304c8d42d58a0f83222",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "nanocle/Charakuru",
+      "status": "ok"
+    },
+    {
+      "id": "UP-f73a6df446e0",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "azakhary/humanoit",
+        "disabled": false,
+        "head": "29ef3b4d429ff6211194d36fe369158e784d0e1c",
+        "head_committed_at": "2026-12-18T21:41:53Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T23:24:22Z",
+        "repository_id": "R_kgDOWUogDg",
+        "stable": null,
+        "tag_sample": {
+          "date": "2026-12-18T21:26:07+04:00",
+          "name": "v1.1",
+          "oid": "d7b87f15750a9ce6c687b202b86a63cc164211e2",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "azakhary/humanoit",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}

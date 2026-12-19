@@ -1,5 +1,7 @@
 # RESEARCH-CHANGELOG
 
+- 2026-12-19 · [LR-CMP-013](cross-project/gamedev/RADAR-ARTISTICO-2026-12-19.md) · radar artístico, direitos por peça, cabeça/olhos/cabelo e handoff F01.
+
 ## 2026-12-19 · LR-CMP-012 · radar de criadores
 
 - [Radar focal](cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) reúne seis repositórios indicados, nove achados e testes de replay, produção, planta e direção visual.
