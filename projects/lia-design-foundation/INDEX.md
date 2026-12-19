@@ -105,3 +105,9 @@ Revisão por viewport e acessibilidade sob V1.2.0-FROZEN como referências P1. [
 ## Estado operacional · 2026-12-11
 
 O manifesto de revisões do Stitch Design Hub e a transferência seletiva orientam o aceite por superfície. Acompanhar a D02 no Desktop e o gate visual no consumidor. [Reconciliação vigente](../../audits/TRANSFER-PACKAGE-2026-12-11.md#7-estado-dos-produtos-conferido-em-2026-12-11).
+
+## LR-CMP-010 · radar dirigido 18/12
+
+Detector de regressão visual comparado aos padrões de acessibilidade e às telas já aprovadas. [Radar e critérios de transferência](../../cross-project/gamedev/RADAR-X-2026-12-18.md)
+
+- [LR-CMP-012 · radar de criadores](../../cross-project/gamedev/RADAR-PERFIS-2026-12-19.md) com ensaios e fronteiras de transferência.

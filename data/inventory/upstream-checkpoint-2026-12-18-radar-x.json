@@ -1,0 +1,1200 @@
+{
+  "changes": [
+    {
+      "analysis_signal": true,
+      "id": "UP-00f214de9bc6",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-0514f5411806",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-15a714592775",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-15cb940b073e",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-18973d6955f0",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-18f4f0544d32",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-1eed2c53aa08",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-229fba1776b1",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-2a9dfb1483ea",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "fields": {
+        "head": {
+          "after": "b7fe65b00b6ae48e4409e56ae9aed5a13a0caa91",
+          "before": "a969c0ca8ab42e99afa652baf1b724a241893a39"
+        },
+        "head_committed_at": {
+          "after": "2026-12-18T16:39:19Z",
+          "before": "2026-12-16T20:08:34Z"
+        },
+        "pushed_at": {
+          "after": "2026-12-18T16:39:39Z",
+          "before": "2026-12-16T20:57:52Z"
+        }
+      },
+      "id": "UP-2c65aa3fd07e",
+      "kind": "changed"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-3345bcea8b77",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": false,
+      "fields": {
+        "pushed_at": {
+          "after": "2026-12-17T21:38:31Z",
+          "before": "2026-12-04T17:29:03Z"
+        }
+      },
+      "id": "UP-38a8d7ebfa20",
+      "kind": "changed"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-43c4fbb0ce17",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-578caab8714d",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "fields": {
+        "head": {
+          "after": "29399be1348c65a872f114259c09e65556eb24ce",
+          "before": "36d9f2a2fd1a535ad64ae944749878e687391ee0"
+        },
+        "head_committed_at": {
+          "after": "2026-12-18T02:16:06Z",
+          "before": "2026-12-16T12:53:45Z"
+        },
+        "pushed_at": {
+          "after": "2026-12-18T04:11:07Z",
+          "before": "2026-12-16T12:53:53Z"
+        }
+      },
+      "id": "UP-64ebe8083c7a",
+      "kind": "changed"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-65135dd200b3",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-6cc7038936b8",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-6eb476f3e15f",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-90b6b6cea32b",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-96651eb073a5",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "fields": {
+        "head": {
+          "after": "e2673e5886503a2315b52258cc80d497b9bed66b",
+          "before": "384f10e62e105f1d48e6e910fea159a4fcaa976f"
+        },
+        "head_committed_at": {
+          "after": "2026-12-18T17:50:58Z",
+          "before": "2026-12-16T20:31:21Z"
+        },
+        "pushed_at": {
+          "after": "2026-12-18T17:57:30Z",
+          "before": "2026-12-16T20:31:24Z"
+        }
+      },
+      "id": "UP-a9ed102c7e2c",
+      "kind": "changed"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-b9089e974dce",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-b9553040b131",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-d5a4715639ce",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-d772894183f6",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-e52dbf893ece",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-eb4873fbfce7",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "id": "UP-f9a30c9f1ab5",
+      "kind": "added"
+    },
+    {
+      "analysis_signal": true,
+      "fields": {
+        "head": {
+          "after": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4",
+          "before": "b81fd9eb0c96f5cfa06cab4479560bdec4c52592"
+        },
+        "head_committed_at": {
+          "after": "2026-12-18T00:03:21Z",
+          "before": "2026-12-14T22:05:03Z"
+        },
+        "pushed_at": {
+          "after": "2026-12-18T00:03:26Z",
+          "before": "2026-12-14T22:05:03Z"
+        }
+      },
+      "id": "UP-ff7fabb94e61",
+      "kind": "changed"
+    }
+  ],
+  "input_sha256": "9a1413e9200d0cbed679c7fcae3705b868e283371617febb0fa7f03ccb0b6356",
+  "observed_at": "2026-12-18T17:58:47+00:00",
+  "previous_sha256": "a4b9a66cdc0715df77336dece089cd035684ec81d2da058f48d1c995221fb97e",
+  "records": [
+    {
+      "id": "UP-00f214de9bc6",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "scenario-labs/skills",
+        "disabled": false,
+        "head": "ba5474f9524b504f77834029e88bc6eac863325d",
+        "head_committed_at": "2026-12-14T12:52:12Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-18T14:06:25Z",
+        "repository_id": "R_kgDOT2LqbA",
+        "stable": {
+          "published_at": "2026-12-14T12:52:29Z",
+          "tag": "skills-v0.64.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-14T12:52:12Z",
+          "name": "skills-v0.64.0",
+          "oid": "ba5474f9524b504f77834029e88bc6eac863325d",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "scenario-labs/skills",
+      "status": "ok"
+    },
+    {
+      "id": "UP-0514f5411806",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "chongdashu/unreal-mcp",
+        "disabled": false,
+        "head": "4e5f00da50733190481311e254d16d137a84ef33",
+        "head_committed_at": "2025-04-22T02:01:56Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2025-04-22T02:02:27Z",
+        "repository_id": "R_kgDOOQXjAw",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "chongdashu/unreal-mcp",
+      "status": "ok"
+    },
+    {
+      "id": "UP-15a714592775",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "facebookresearch/audiocraft",
+        "disabled": false,
+        "head": "896ec7c47f5e5d1e5aa1e4b260c4405328bf009d",
+        "head_committed_at": "2025-03-13T16:01:11Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-03-03T21:50:32Z",
+        "repository_id": "R_kgDOJsyiaQ",
+        "stable": null,
+        "tag_sample": {
+          "date": "2024-05-02T08:52:09Z",
+          "name": "v1.3.0",
+          "oid": "72cb16f9fb239e9cf03f7bd997198c7d7a67a01c",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "facebookresearch/audiocraft",
+      "status": "ok"
+    },
+    {
+      "id": "UP-15cb940b073e",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "colmap/colmap",
+        "disabled": false,
+        "head": "34d6460a8b889aac918bb67379bcec148da51c88",
+        "head_committed_at": "2026-12-17T19:46:41Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-17T19:46:43Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkyMzAwNzQxNw==",
+        "stable": {
+          "published_at": "2026-09-29T13:42:54Z",
+          "tag": "4.2.1"
+        },
+        "tag_sample": {
+          "date": "2026-11-22T10:44:42Z",
+          "name": "datasets-visual-inertial-example-v1",
+          "oid": "13272c1dc3dfdd286126829a7059d7d09e160ccc",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "colmap/colmap",
+      "status": "ok"
+    },
+    {
+      "id": "UP-18973d6955f0",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "patriciogonzalezvivo/lygia",
+        "disabled": false,
+        "head": "718fbfc0358ad7d077ae6a9614ced233ef08e90e",
+        "head_committed_at": "2026-12-18T15:51:17Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T15:51:17Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkzNTUyNTIzNzU=",
+        "stable": {
+          "published_at": "2026-02-07T18:29:41Z",
+          "tag": "1.4.1"
+        },
+        "tag_sample": {
+          "date": "2026-02-07T18:25:25Z",
+          "name": "1.4.1",
+          "oid": "d2cf07fb9c19545b92b6ce1e8f621656c928c206",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "patriciogonzalezvivo/lygia",
+      "status": "ok"
+    },
+    {
+      "id": "UP-18f4f0544d32",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "Vincentwei1021/video-shotcraft",
+        "disabled": false,
+        "head": "94b137823f3ecc727b72b15bab47877f99f4d2b2",
+        "head_committed_at": "2026-12-17T15:52:50Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-17T15:52:51Z",
+        "repository_id": "R_kgDOTdLZdQ",
+        "stable": {
+          "published_at": "2026-09-01T16:47:16Z",
+          "tag": "showcase-media"
+        },
+        "tag_sample": {
+          "date": "2026-09-01T10:34:41Z",
+          "name": "showcase-media",
+          "oid": "00371a361f8242ee5d35db19a7530fb9fbcacc0e",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Vincentwei1021/video-shotcraft",
+      "status": "ok"
+    },
+    {
+      "id": "UP-1eed2c53aa08",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "nateherkai/herk-edit-kit",
+        "disabled": false,
+        "head": "10511e5af86fc47756ea89803b397422e2d89284",
+        "head_committed_at": "2026-10-14T12:51:10Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-10-14T12:51:12Z",
+        "repository_id": "R_kgDOSGQaBg",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "nateherkai/herk-edit-kit",
+      "status": "ok"
+    },
+    {
+      "id": "UP-229fba1776b1",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "airbnb/lottie-web",
+        "disabled": false,
+        "head": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+        "head_committed_at": "2024-11-19T12:25:21Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2025-09-01T09:01:31Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkzMTA4NTEzMA==",
+        "stable": null,
+        "tag_sample": {
+          "date": "2024-11-19T12:25:21Z",
+          "name": "v5.13.0",
+          "oid": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "airbnb/lottie-web",
+      "status": "ok"
+    },
+    {
+      "id": "UP-2a9dfb1483ea",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "pmndrs/react-three-fiber",
+        "disabled": false,
+        "head": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+        "head_committed_at": "2026-12-03T18:38:47Z",
+        "license": "MIT",
+        "prerelease": {
+          "published_at": "2026-12-05T21:29:05Z",
+          "tag": "v10.0.0-beta.1"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-08T15:33:10Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxNzI1MjE5MjY=",
+        "stable": {
+          "published_at": "2026-10-15T15:35:16Z",
+          "tag": "v9.8.2"
+        },
+        "tag_sample": {
+          "date": "2026-12-05T20:59:49Z",
+          "name": "v10.0.0-beta.1",
+          "oid": "f744c1e92db42fc244b0284e1f62d53affe0f48f",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "pmndrs/react-three-fiber",
+      "status": "ok"
+    },
+    {
+      "id": "UP-2c65aa3fd07e",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "FFmpeg/FFmpeg",
+        "disabled": false,
+        "head": "b7fe65b00b6ae48e4409e56ae9aed5a13a0caa91",
+        "head_committed_at": "2026-12-18T16:39:19Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T16:39:39Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxNjE0NDEw",
+        "stable": null,
+        "tag_sample": {
+          "date": "2026-12-04T18:26:58+01:00",
+          "name": "n5.1.11",
+          "oid": "923bc87cf92633ebddc6cde6d1e6b6d4591ace00",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "FFmpeg/FFmpeg",
+      "status": "ok"
+    },
+    {
+      "id": "UP-3345bcea8b77",
+      "metadata": {
+        "archived": false,
+        "branch": "dev",
+        "canonical_source": "Tonejs/Tone.js",
+        "disabled": false,
+        "head": "d7ef181eef566824dab50d44166abe687b131966",
+        "head_committed_at": "2026-12-18T14:21:23Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T14:21:25Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxNzYxODkwMQ==",
+        "stable": {
+          "published_at": "2026-07-12T15:06:38Z",
+          "tag": "15.1.22"
+        },
+        "tag_sample": {
+          "date": "2025-04-27T15:14:34Z",
+          "name": "15.1.22",
+          "oid": "d2d52ffa8803b35debd9f19f2da08ad1c3540de0",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Tonejs/Tone.js",
+      "status": "ok"
+    },
+    {
+      "id": "UP-38a8d7ebfa20",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "anthropics/skills",
+        "disabled": false,
+        "head": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "head_committed_at": "2026-12-04T17:28:56Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-17T21:38:31Z",
+        "repository_id": "R_kgDOP0wfhg",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "anthropics/skills",
+      "status": "ok"
+    },
+    {
+      "id": "UP-43c4fbb0ce17",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "xinntao/Real-ESRGAN",
+        "disabled": false,
+        "head": "a4abfb2979a7bbff3f69f58f58ae324608821e27",
+        "head_committed_at": "2024-04-02T16:39:11Z",
+        "license": "BSD-3-Clause",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2024-08-06T13:15:18Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkzODczMjY4OTA=",
+        "stable": {
+          "published_at": "2022-09-20T11:58:18Z",
+          "tag": "v0.3.0"
+        },
+        "tag_sample": {
+          "date": "2022-09-20T11:47:38Z",
+          "name": "v0.3.0",
+          "oid": "fa4c8a03ae3dbc9ea6ed471a6ab5da94ac15c2ea",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "xinntao/Real-ESRGAN",
+      "status": "ok"
+    },
+    {
+      "id": "UP-5787b9242c8e",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "Tencent-Hunyuan/Hunyuan3D-2",
+        "disabled": false,
+        "head": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+        "head_committed_at": "2025-10-28T09:58:12Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2025-10-28T09:58:12Z",
+        "repository_id": "R_kgDONtOTwg",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "Tencent-Hunyuan/Hunyuan3D-2",
+      "status": "ok"
+    },
+    {
+      "id": "UP-578caab8714d",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "playcanvas/supersplat",
+        "disabled": false,
+        "head": "ad944eb8aca6eb0eff8c8e9f0e1848b269761b13",
+        "head_committed_at": "2026-12-04T14:14:26Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-07T18:02:21Z",
+        "repository_id": "R_kgDOKigCXg",
+        "stable": {
+          "published_at": "2026-12-04T14:14:50Z",
+          "tag": "v3.10.2"
+        },
+        "tag_sample": {
+          "date": "2026-12-04T14:14:27Z",
+          "name": "v3.10.2",
+          "oid": "6d7e84b7c8924cab910016dbecf48952f00722ad",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "playcanvas/supersplat",
+      "status": "ok"
+    },
+    {
+      "id": "UP-64ebe8083c7a",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "KDE/krita",
+        "disabled": false,
+        "head": "29399be1348c65a872f114259c09e65556eb24ce",
+        "head_committed_at": "2026-12-18T02:16:06Z",
+        "license": "GPL-3.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T04:11:07Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnk0Mzk3NTY3Mw==",
+        "stable": null,
+        "tag_sample": {
+          "date": "2026-11-25T22:45:22+01:00",
+          "name": "v6.0.5.1",
+          "oid": "230508a9aead559204f43fd2c70d38d517a6384e",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "KDE/krita",
+      "status": "ok"
+    },
+    {
+      "id": "UP-65135dd200b3",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "pbakaus/impeccable",
+        "disabled": false,
+        "head": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca",
+        "head_committed_at": "2026-12-18T01:35:05Z",
+        "license": "Apache-2.0",
+        "prerelease": {
+          "published_at": "2026-12-16T20:03:32Z",
+          "tag": "cli-v4.13.19"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-18T16:31:48Z",
+        "repository_id": "R_kgDOQWgufQ",
+        "stable": {
+          "published_at": "2026-12-18T02:08:40Z",
+          "tag": "ext-v1.5.6"
+        },
+        "tag_sample": {
+          "date": "2026-12-18T07:08:32+05:00",
+          "name": "ext-v1.5.6",
+          "oid": "9eb03a8b6ffbd4cffbd114ef677cebe8c8d25da0",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "pbakaus/impeccable",
+      "status": "ok"
+    },
+    {
+      "id": "UP-68e738a8ed69",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "ahujasid/mcp-for-blender",
+        "disabled": false,
+        "head": "4cae3ff6fd797c89a04a954a27f837d7dbcebc78",
+        "head_committed_at": "2026-12-16T09:56:11Z",
+        "license": "GPL-3.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-16T09:56:15Z",
+        "repository_id": "R_kgDOOEqgHw",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "ahujasid/mcp-for-blender",
+      "status": "ok"
+    },
+    {
+      "id": "UP-6cc7038936b8",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "theatre-js/theatre",
+        "disabled": false,
+        "head": "6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+        "head_committed_at": "2024-04-11T09:35:04Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2024-08-14T13:20:18Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxNTM5MzU2Ng==",
+        "stable": null,
+        "tag_sample": {
+          "date": "2024-04-11T10:06:40Z",
+          "name": "0.7.1",
+          "oid": "f03d95a0c0a7a1b66b219a052fe7870b087f49f2",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "theatre-js/theatre",
+      "status": "ok"
+    },
+    {
+      "id": "UP-6eb476f3e15f",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "graphdeco-inria/gaussian-splatting",
+        "disabled": false,
+        "head": "54c035f7834b564019656c3e3fcc3646292f727d",
+        "head_committed_at": "2024-10-30T12:39:22Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2025-10-17T14:28:15Z",
+        "repository_id": "R_kgDOJ3XBig",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "graphdeco-inria/gaussian-splatting",
+      "status": "ok"
+    },
+    {
+      "id": "UP-86f076c31d72",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "motion-canvas/motion-canvas",
+        "disabled": false,
+        "head": "7b91435c301d530351dcf5ebb91dd139c002e405",
+        "head_committed_at": "2026-07-02T20:01:32Z",
+        "license": "MIT",
+        "prerelease": {
+          "published_at": "2025-02-16T09:12:40Z",
+          "tag": "v3.18.0-alpha.0"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-07-02T20:01:32Z",
+        "repository_id": "R_kgDOHw0mqg",
+        "stable": {
+          "published_at": "2024-12-14T20:26:49Z",
+          "tag": "v3.17.2"
+        },
+        "tag_sample": {
+          "date": "2025-02-16T09:12:39Z",
+          "name": "v3.18.0-alpha.0",
+          "oid": "6d685a70e5971f68f1c470a787c0bca2ffbf7878",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "motion-canvas/motion-canvas",
+      "status": "ok"
+    },
+    {
+      "id": "UP-90b6b6cea32b",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "heygen-com/hyperframes",
+        "disabled": false,
+        "head": "ac6882a6f6a6f4ce6379279fcd5c8206ce33f547",
+        "head_committed_at": "2026-12-18T16:26:04Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-18T17:55:50Z",
+        "repository_id": "R_kgDORi26-Q",
+        "stable": {
+          "published_at": "2026-12-15T11:08:02Z",
+          "tag": "v0.10.46"
+        },
+        "tag_sample": {
+          "date": "2026-12-15T10:20:55Z",
+          "name": "v0.10.46",
+          "oid": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "heygen-com/hyperframes",
+      "status": "ok"
+    },
+    {
+      "id": "UP-93e3bf1a7352",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "recastnavigation/recastnavigation",
+        "disabled": false,
+        "head": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+        "head_committed_at": "2026-02-27T07:16:52Z",
+        "license": "Zlib",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-02-27T07:17:13Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxMjg0OTk3Nw==",
+        "stable": {
+          "published_at": "2023-05-21T17:52:00Z",
+          "tag": "v1.6.0"
+        },
+        "tag_sample": {
+          "date": "2023-05-21T13:49:48-04:00",
+          "name": "v1.6.0",
+          "oid": "b4554541b658630816dba41466eb1cefb624519e",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "recastnavigation/recastnavigation",
+      "status": "ok"
+    },
+    {
+      "id": "UP-96651eb073a5",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "greensock/GSAP",
+        "disabled": false,
+        "head": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+        "head_committed_at": "2026-11-04T00:56:17Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-11-04T00:56:41Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnk1OTA1MzMw",
+        "stable": null,
+        "tag_sample": {
+          "date": "2026-11-04T00:56:17Z",
+          "name": "3.15.1",
+          "oid": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "greensock/GSAP",
+      "status": "ok"
+    },
+    {
+      "id": "UP-a9ed102c7e2c",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "remotion-dev/remotion",
+        "disabled": false,
+        "head": "e2673e5886503a2315b52258cc80d497b9bed66b",
+        "head_committed_at": "2026-12-18T17:50:58Z",
+        "license": "NOASSERTION",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-18T17:57:30Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkyNzQ0OTU0MjU=",
+        "stable": {
+          "published_at": "2026-12-14T14:19:08Z",
+          "tag": "v4.0.550"
+        },
+        "tag_sample": {
+          "date": "2026-12-14T13:33:54Z",
+          "name": "v4.0.550",
+          "oid": "cb0fd4d3c3211ac016b6214925e7e93a422cde5e",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "remotion-dev/remotion",
+      "status": "ok"
+    },
+    {
+      "id": "UP-b9089e974dce",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "fishaudio/fish-speech",
+        "disabled": false,
+        "head": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1",
+        "head_committed_at": "2026-10-29T17:05:07Z",
+        "license": "NOASSERTION",
+        "prerelease": {
+          "published_at": "2026-10-13T16:05:05Z",
+          "tag": "v3.0.0-beta"
+        },
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-07T20:06:15Z",
+        "repository_id": "R_kgDOKePR1A",
+        "stable": {
+          "published_at": "2025-05-31T12:15:00Z",
+          "tag": "v1.5.1"
+        },
+        "tag_sample": {
+          "date": "2026-10-13T15:29:06Z",
+          "name": "v3.0.0-beta",
+          "oid": "1ff3c3ed2f80d3106a83909dd25b83129c3d816f",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "fishaudio/fish-speech",
+      "status": "ok"
+    },
+    {
+      "id": "UP-b9553040b131",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "BabylonJS/Babylon.js",
+        "disabled": false,
+        "head": "d57bce4394ae70daad8c92331c8ab775404dc94e",
+        "head_committed_at": "2026-12-18T16:02:53Z",
+        "license": "Apache-2.0",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-18T16:02:54Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxMTAwNzMxMw==",
+        "stable": {
+          "published_at": "2026-12-14T17:03:54Z",
+          "tag": "9.40.0"
+        },
+        "tag_sample": {
+          "date": "2026-12-14T14:31:31Z",
+          "name": "9.40.0",
+          "oid": "b585b0e5d50531d419199d225f272a4cbd52b839",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "BabylonJS/Babylon.js",
+      "status": "ok"
+    },
+    {
+      "id": "UP-c1193f4b1853",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "RodZill4/material-maker",
+        "disabled": false,
+        "head": "8ab66fa760e241a125cfcacf54a204778d349f51",
+        "head_committed_at": "2026-12-05T16:45:20Z",
+        "license": "MIT",
+        "prerelease": {
+          "published_at": "2025-09-21T11:36:57Z",
+          "tag": "1.4rc6"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-05T16:45:21Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnkxNDE5MDU5MjA=",
+        "stable": {
+          "published_at": "2026-10-25T09:18:13Z",
+          "tag": "1.8"
+        },
+        "tag_sample": {
+          "date": "2026-10-24T18:04:47Z",
+          "name": "1.8",
+          "oid": "7d6daae3c74c09720afe4138ce09699ab3591ce1",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "RodZill4/material-maker",
+      "status": "ok"
+    },
+    {
+      "id": "UP-d5a4715639ce",
+      "metadata": {
+        "archived": false,
+        "branch": "master",
+        "canonical_source": "colyseus/colyseus",
+        "disabled": false,
+        "head": "f165c5ef59504f3cf2e6deed57ea61b3510d3cea",
+        "head_committed_at": "2026-12-12T10:32:21Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2026-12-12T10:32:22Z",
+        "repository_id": "MDEwOlJlcG9zaXRvcnk0NjY4NDYzMg==",
+        "stable": {
+          "published_at": "2026-08-25T19:43:34Z",
+          "tag": "0.18"
+        },
+        "tag_sample": {
+          "date": "2026-12-11T19:04:51Z",
+          "name": "@colyseus/tunnel@0.18.1",
+          "oid": "58b87891c927e0d477552448ae8a9de01e7aedfa",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "colyseus/colyseus",
+      "status": "ok"
+    },
+    {
+      "id": "UP-d772894183f6",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "OpenMontageInc/OpenMontage",
+        "disabled": false,
+        "head": "4daa0566053be270ee6109dee0b0c940bcce7301",
+        "head_committed_at": "2026-12-18T17:19:47Z",
+        "license": "AGPL-3.0",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T17:19:47Z",
+        "repository_id": "R_kgDORz_BDQ",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "OpenMontageInc/OpenMontage",
+      "status": "ok"
+    },
+    {
+      "id": "UP-e52dbf893ece",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "openai/whisper",
+        "disabled": false,
+        "head": "86098128c0b4f24f0e2aa2994de830614b474227",
+        "head_committed_at": "2026-08-31T17:19:19Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-08-31T17:19:19Z",
+        "repository_id": "R_kgDOIAstBQ",
+        "stable": {
+          "published_at": "2025-06-26T01:06:09Z",
+          "tag": "v20250625"
+        },
+        "tag_sample": {
+          "date": "2025-06-26T01:00:48Z",
+          "name": "v20250625",
+          "oid": "31243bad24cc746f07d4c8bfdd2d974872cb1803",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "openai/whisper",
+      "status": "ok"
+    },
+    {
+      "id": "UP-eb4873fbfce7",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "nerfstudio-project/nerfstudio",
+        "disabled": false,
+        "head": "50e0e3c70c775e89333256213363badbf074f29d",
+        "head_committed_at": "2025-07-29T02:28:48Z",
+        "license": "Apache-2.0",
+        "prerelease": {
+          "published_at": "2023-05-25T22:16:54Z",
+          "tag": "SIGGRAPH-2023"
+        },
+        "prerelease_coverage": "recent_window",
+        "private": false,
+        "pushed_at": "2025-07-29T02:30:55Z",
+        "repository_id": "R_kgDOHbW6dg",
+        "stable": {
+          "published_at": "2024-11-11T21:22:20Z",
+          "tag": "v1.1.5"
+        },
+        "tag_sample": {
+          "date": "2024-11-11T21:20:42Z",
+          "name": "v1.1.5",
+          "oid": "6b60855003011b2ca23c2fe3f8e2ca6314c69924",
+          "order": "tag_commit_date"
+        },
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "nerfstudio-project/nerfstudio",
+      "status": "ok"
+    },
+    {
+      "id": "UP-f9a30c9f1ab5",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "ndragun92/gamedev-craft",
+        "disabled": false,
+        "head": "3657dd668099efae6ab61447f7cbbc8040020cee",
+        "head_committed_at": "2026-12-18T09:53:07Z",
+        "license": "MIT",
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T09:53:10Z",
+        "repository_id": "R_kgDOWXqI1w",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "ndragun92/gamedev-craft",
+      "status": "ok"
+    },
+    {
+      "id": "UP-ff7fabb94e61",
+      "metadata": {
+        "archived": false,
+        "branch": "main",
+        "canonical_source": "openai/plugins",
+        "disabled": false,
+        "head": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4",
+        "head_committed_at": "2026-12-18T00:03:21Z",
+        "license": null,
+        "prerelease": null,
+        "prerelease_coverage": "all",
+        "private": false,
+        "pushed_at": "2026-12-18T00:03:26Z",
+        "repository_id": "R_kgDOReoB_w",
+        "stable": null,
+        "tag_sample": null,
+        "visibility": "PUBLIC"
+      },
+      "method": "graphql",
+      "source": "openai/plugins",
+      "status": "ok"
+    }
+  ],
+  "releases_window": 24,
+  "schema_version": 1
+}
