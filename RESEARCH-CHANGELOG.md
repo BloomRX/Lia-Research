@@ -1,5 +1,9 @@
 # RESEARCH-CHANGELOG
 
+## 2026-12-19 · LR-CMP-011 · Astra 3D Studio
+
+- [Astra 3D Studio em 5bcce5b](cross-project/gamedev/ASTRA-3D-STUDIO-2026-12-19.md), com licença indefinida, captura multipasse, tecido procedural, 50 referências cruzadas e proposta autoral de inspeção dos bustos no F01.
+
 ## 2026-12-18 · LR-CMP-010 · radar X dirigido
 
 - [Radar de 36 repositórios e cinco serviços](cross-project/gamedev/RADAR-X-2026-12-18.md) preserva pinos e evidências e concentra o handoff em seis provas nos produtos atuais.

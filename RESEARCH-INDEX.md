@@ -5,7 +5,7 @@ veredito e caminho. **Este arquivo é a fonte de verdade dos IDs**: se um ID apa
 outro documento e não aqui, o outro documento está errado.
 
 - **Data de referência:** 2026-11-28 (1 objeto novo auditado nesta data — `mrdoob/three.js`, a primeira biblioteca desta base auditada **como dependência alheia**: o `build/` e a documentação de agente foram **regenerados aqui e comparados byte a byte** com o que está versionado, e o servidor de MCP oficial de three.js foi handshakeado em stdio; na data anterior, 2026-11-27, foi auditado `shinshin86/still2rig-psd`, o primeiro repositório da base cuja **suíte inteira do próprio autor** foi executada aqui, com o pipeline local rodado de ponta a ponta; a rodada anterior, de 2026-11-26, trouxe 3 objetos — o produto Animama, o conversor de avatares e o serviço PerfectVector, o primeiro `Tipo: serviço` do catálogo — e 1 matriz de recomendação; a rodada anterior, de 2026-11-25, trouxe 10 objetos e 1 digest de comparação; reauditoria técnica dos 22 objetos anteriores segue em `data/inventory/upstream-reaudit-2026-11-20.tsv`)
-- **Itens:** 104 objetos externos (108 linhas com sub-documentos) + 5 dossiês internos + 38 digests transversais + **8 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
+- **Itens:** 104 objetos externos (108 linhas com sub-documentos) + 5 dossiês internos + 39 digests transversais + **9 comparações** + 21 arquivos de governança (contados em `decisions/`: 12 `PENDING` + 4 `ACCEPTED` + 3 `REJECTED` + 2 `REFERENCE-ONLY` + 0 `ADAPTED`; o índice de `decisions/README.md` lista 22 `DR-` porque `DR-0020`–`DR-0023` estão reservados ali sem arquivo + **10 documentos de criação de personagens e 1 matriz de execução** + 10 relatórios de 2026-11-17 (na seção própria)
 - **Pouco foi executado.** Existem **56 linhas** em `data/testing/test-log.tsv` (contagem de 2026-11-28,
   36 objetos): **34** execuções locais com resultado positivo (22 suítes completas + 12 smokes de script),
   **9** execuções parciais (`PARTIAL`) e **13** tentativas bloqueadas com motivo — a soma fecha em 56.
@@ -211,7 +211,7 @@ da sessão). Tabela completa e classificação por linha em `audits/RECONCILIACA
 do projeto é legível por esta sessão (HTTP 404 em três grafias prováveis). As três linhas acima continuam
 valendo como os cinco projetos inventariados.
 
-## 3. Digests transversais (38)
+## 3. Digests transversais (39)
 
 | ID | Tema | Documento |
 |---|---|---|
@@ -264,7 +264,8 @@ valendo como os cinco projetos inventariados.
 | `LR-CMP-005` | o que a Lia leva do Animama: 15 achados classificados e uma matriz por projeto, com o que **não** está recomendado | `comparisons/ANIMAMA-RECOMMENDATION-MATRIX.md` |
 | `LR-CMP-006` | qual é a integração mínima para a Lia ler notas Markdown de um vault do usuário, com seleção explícita, proveniência, escopo, correção e exclusão — e o que o Project ainda não tem | `comparisons/MD-NOTES-INTEGRATION.md` |
 | `LR-CMP-007` | coordenação Epic UE 5.9 × Studio, Alethe e Hub em nove critérios · `DOCUMENTED` · 2026-12-12 | [comparisons/UE59-AGENT-SWARM.md](comparisons/UE59-AGENT-SWARM.md) |
-| `LR-CMP-010` | Radar X 18/12 · 36 repos e cinco serviços, matriz de capacidade e handoff · DOCUMENTED / NOT_RUN | [Radar dirigido](cross-project/gamedev/RADAR-X-2026-12-18.md) |
+| `LR-CMP-010` | Radar X 18/12 · 37 repos e cinco serviços, matriz de capacidade e handoff · DOCUMENTED / NOT_RUN | [Radar dirigido](cross-project/gamedev/RADAR-X-2026-12-18.md) |
+| `LR-CMP-011` | Astra 3D Studio · 50 referências e QA Final/Clay/Wire dos bustos F01 · DOCUMENTED / NOT_RUN | [Astra 3D Studio](cross-project/gamedev/ASTRA-3D-STUDIO-2026-12-19.md) |
 
 ## 3-ter. Criação de personagens — silhueta primeiro (2026-11-20, ampliada e conciliada em 2026-11-20 UTC)
 
